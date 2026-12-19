@@ -1576,6 +1576,176 @@
       ],
       "lessonId": "nb-take-word",
       "sectionId": "take-hand-thing-arrow"
+    },
+    "over-uses-over-more-1": {
+      "conceptId": "over-uses-over-more-1",
+      "family": "over-uses",
+      "title": "Over fifty — more than a number",
+      "alt": "A video call with an arc of participants crossing the fifty-person threshold.",
+      "src": "patterns/over-uses/over-uses-over-more-1.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "over-uses",
+        "over-more"
+      ],
+      "lessonId": "nb-over-uses",
+      "sectionId": "over-more"
+    },
+    "over-uses-over-more-2": {
+      "conceptId": "over-uses-over-more-2",
+      "family": "over-uses",
+      "title": "Over two hours — more than a duration",
+      "alt": "A developer fixing a bug beside a clock showing more than two hours.",
+      "src": "patterns/over-uses/over-uses-over-more-2.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "over-uses",
+        "over-more"
+      ],
+      "lessonId": "nb-over-uses",
+      "sectionId": "over-more"
+    },
+    "over-uses-over-time-1": {
+      "conceptId": "over-uses-over-time-1",
+      "family": "over-uses",
+      "title": "Over the weekend — across a time span",
+      "alt": "A learner reviews notes beneath an arc spanning Saturday and Sunday.",
+      "src": "patterns/over-uses/over-uses-over-time-1.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "over-uses",
+        "over-time"
+      ],
+      "lessonId": "nb-over-uses",
+      "sectionId": "over-time"
+    },
+    "over-uses-over-time-2": {
+      "conceptId": "over-uses-over-time-2",
+      "family": "over-uses",
+      "title": "Over lunch — during a meal",
+      "alt": "Two colleagues discuss a plan while sharing lunch.",
+      "src": "patterns/over-uses/over-uses-over-time-2.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "over-uses",
+        "over-time"
+      ],
+      "lessonId": "nb-over-uses",
+      "sectionId": "over-time"
+    },
+    "over-uses-over-across-1": {
+      "conceptId": "over-uses-over-across-1",
+      "family": "over-uses",
+      "title": "All over the desk — spread across a surface",
+      "alt": "Spilled tea spreads across an entire desk.",
+      "src": "patterns/over-uses/over-uses-over-across-1.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "over-uses",
+        "over-across"
+      ],
+      "lessonId": "nb-over-uses",
+      "sectionId": "over-across"
+    },
+    "over-uses-over-across-2": {
+      "conceptId": "over-uses-over-across-2",
+      "family": "over-uses",
+      "title": "Cloth over the monitor — covering",
+      "alt": "A woman drapes a clean cloth across the top of a monitor.",
+      "src": "patterns/over-uses/over-uses-over-across-2.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "over-uses",
+        "over-across"
+      ],
+      "lessonId": "nb-over-uses",
+      "sectionId": "over-across"
+    },
+    "over-uses-over-across-3": {
+      "conceptId": "over-uses-over-across-3",
+      "family": "over-uses",
+      "title": "Over the phone — across a communication channel",
+      "alt": "Two colleagues resolve a problem by phone, connected by an illuminated arc.",
+      "src": "patterns/over-uses/over-uses-over-across-3.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "over-uses",
+        "over-across"
+      ],
+      "lessonId": "nb-over-uses",
+      "sectionId": "over-across"
+    },
+    "over-uses-over-done-1": {
+      "conceptId": "over-uses-over-done-1",
+      "family": "over-uses",
+      "title": "The meeting is over — finished",
+      "alt": "Colleagues rise from a completed meeting under an arc ending at a finish flag.",
+      "src": "patterns/over-uses/over-uses-over-done-1.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "over-uses",
+        "over-done"
+      ],
+      "lessonId": "nb-over-uses",
+      "sectionId": "over-done"
+    },
+    "over-uses-over-done-2": {
+      "conceptId": "over-uses-over-done-2",
+      "family": "over-uses",
+      "title": "Start over — begin again",
+      "alt": "A messy crossed-out form gives way to a blank new form.",
+      "src": "patterns/over-uses/over-uses-over-done-2.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "over-uses",
+        "over-done"
+      ],
+      "lessonId": "nb-over-uses",
+      "sectionId": "over-done"
+    },
+    "over-uses-over-done-3": {
+      "conceptId": "over-uses-over-done-3",
+      "family": "over-uses",
+      "title": "Over and over — repeatedly",
+      "alt": "A developer sees a recurring bug represented by a loop on the monitor.",
+      "src": "patterns/over-uses/over-uses-over-done-3.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "over-uses",
+        "over-done"
+      ],
+      "lessonId": "nb-over-uses",
+      "sectionId": "over-done"
     }
   }
 }
