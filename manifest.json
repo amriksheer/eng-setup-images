@@ -90,6 +90,394 @@
         "disappointment",
         "before-after"
       ]
+    },
+    "get-over-mental-model": {
+      "conceptId": "get-over-mental-model",
+      "family": "get",
+      "title": "Get over — mental model",
+      "alt": "A person on the near side of an obstacle, with an arrow crossing over to a relieved person beyond it.",
+      "src": "concepts/get/get-over-mental-model.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "get",
+        "get-over"
+      ]
+    },
+    "get-over-physical": {
+      "conceptId": "get-over-physical",
+      "family": "get",
+      "title": "Get over — physical crossing",
+      "alt": "A person climbs over a brick wall and lands on the far side.",
+      "src": "concepts/get/get-over-physical.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "get",
+        "get-over"
+      ]
+    },
+    "get-over-realistic": {
+      "conceptId": "get-over-realistic",
+      "family": "get",
+      "title": "Get over — workplace setback",
+      "alt": "A software engineer moves past a failed release and begins planning again.",
+      "src": "concepts/get/get-over-realistic.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "get",
+        "get-over"
+      ]
+    },
+    "get-over-3d": {
+      "conceptId": "get-over-3d",
+      "family": "get",
+      "title": "Get over — 3D model",
+      "alt": "A three-dimensional model connects physical and emotional obstacles with a route beyond.",
+      "src": "concepts/get/get-over-3d.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "get",
+        "get-over"
+      ]
+    },
+    "get-over-storyboard": {
+      "conceptId": "get-over-storyboard",
+      "family": "get",
+      "title": "Get over — storyboard",
+      "alt": "Sequential scenes show a traveller crossing an obstacle and moving onward.",
+      "src": "concepts/get/get-over-storyboard.webp",
+      "roles": [
+        "storyboard"
+      ],
+      "tags": [
+        "get",
+        "get-over"
+      ]
+    },
+    "get-over-atlas": {
+      "conceptId": "get-over-atlas",
+      "family": "get",
+      "title": "Get over — visual atlas",
+      "alt": "Visual atlas connecting crossing a barrier with recovering from illness and disappointment.",
+      "src": "concepts/get/get-over-atlas.webp",
+      "roles": [
+        "visual-atlas"
+      ],
+      "tags": [
+        "get",
+        "get-over"
+      ]
+    },
+    "do-task": {
+      "conceptId": "do-task",
+      "family": "do",
+      "title": "Do + task",
+      "alt": "Shopping, code review and a checklist show carrying out tasks.",
+      "src": "concepts/do/do-task.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "do"
+      ],
+      "lessonId": "nb-do-word"
+    },
+    "do-up": {
+      "conceptId": "do-up",
+      "family": "do",
+      "title": "Do up",
+      "alt": "Hands pull a jacket zipper upward and fasten shirt buttons.",
+      "src": "concepts/do/do-up.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "do"
+      ],
+      "lessonId": "nb-do-word"
+    },
+    "do-without": {
+      "conceptId": "do-without",
+      "family": "do",
+      "title": "Do without",
+      "alt": "A person continues working despite an empty cup and missing phone.",
+      "src": "concepts/do/do-without.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "do"
+      ],
+      "lessonId": "nb-do-word"
+    },
+    "could-do-with": {
+      "conceptId": "could-do-with",
+      "family": "do",
+      "title": "Could do with",
+      "alt": "A tired engineer reaches for coffee.",
+      "src": "concepts/do/could-do-with.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "do"
+      ],
+      "lessonId": "nb-do-word"
+    },
+    "do-away-with": {
+      "conceptId": "do-away-with",
+      "family": "do",
+      "title": "Do away with",
+      "alt": "An old attendance register and manual approval process are abolished.",
+      "src": "concepts/do/do-away-with.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "do"
+      ],
+      "lessonId": "nb-do-word"
+    },
+    "do-a-favour": {
+      "conceptId": "do-a-favour",
+      "family": "do",
+      "title": "Do someone a favour",
+      "alt": "A colleague asks another to swap shifts and receives help.",
+      "src": "concepts/do/do-a-favour.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "do"
+      ],
+      "lessonId": "nb-do-word"
+    },
+    "do-well": {
+      "conceptId": "do-well",
+      "family": "do",
+      "title": "Do well / badly",
+      "alt": "A project moves from struggling to making good progress.",
+      "src": "concepts/do/do-well.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "do"
+      ],
+      "lessonId": "nb-do-word"
+    },
+    "be-done": {
+      "conceptId": "be-done",
+      "family": "do",
+      "title": "Be done with",
+      "alt": "A person puts down a paintbrush, finishes using a laptop and walks away from an argument.",
+      "src": "concepts/do/be-done.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "do"
+      ],
+      "lessonId": "nb-do-word"
+    },
+    "do-the-trick": {
+      "conceptId": "do-the-trick",
+      "family": "do",
+      "title": "Do the trick",
+      "alt": "Turning a key opens a stuck door.",
+      "src": "concepts/do/do-the-trick.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "do"
+      ],
+      "lessonId": "nb-do-word"
+    },
+    "do-pronoun-place": {
+      "conceptId": "do-pronoun-place",
+      "family": "do",
+      "title": "Do — pronoun placement",
+      "alt": "The pronoun goes between do and up, but after without, away with and done with.",
+      "src": "concepts/do/do-pronoun-place.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "do"
+      ],
+      "lessonId": "nb-do-word"
+    },
+    "do-say-it-naturally": {
+      "conceptId": "do-say-it-naturally",
+      "family": "do",
+      "title": "Do — say it naturally",
+      "alt": "Formal phrases are contrasted with natural spoken DO expressions.",
+      "src": "concepts/do/do-say-it-naturally.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "do"
+      ],
+      "lessonId": "nb-do-word"
+    },
+    "do-task-workplace": {
+      "conceptId": "do-task-workplace",
+      "family": "do",
+      "title": "Do + task — code review and dishes",
+      "alt": "An engineer reviews code and a person washes dishes.",
+      "src": "concepts/do/do-task-workplace.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "do"
+      ],
+      "lessonId": "nb-do-word"
+    },
+    "to-mental-model": {
+      "conceptId": "to-mental-model",
+      "family": "to",
+      "title": "To — direction and endpoint",
+      "alt": "A straight arrow connects a traveller to an office and a parcel to a recipient.",
+      "src": "concepts/to/to-mental-model.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "to"
+      ]
+    },
+    "get-over-atlas-original": {
+      "conceptId": "get-over-atlas-original",
+      "family": "get",
+      "title": "Visual Atlas: Get Over Obstacles",
+      "alt": "Visual Atlas: Get Over Obstacles",
+      "src": "concepts/get/get-over-atlas-original.webp",
+      "roles": [
+        "visual-atlas"
+      ],
+      "tags": [
+        "get",
+        "get-over"
+      ]
+    },
+    "get-over-disappointment-original": {
+      "conceptId": "get-over-disappointment-original",
+      "family": "get",
+      "title": "From Disappointment to Determination",
+      "alt": "From Disappointment to Determination",
+      "src": "concepts/get/get-over-disappointment-original.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "get",
+        "get-over"
+      ]
+    },
+    "get-over-wall-sunrise": {
+      "conceptId": "get-over-wall-sunrise",
+      "family": "get",
+      "title": "Overcoming the Wall at Sunrise",
+      "alt": "Overcoming the Wall at Sunrise",
+      "src": "concepts/get/get-over-wall-sunrise.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "get",
+        "get-over"
+      ]
+    },
+    "get-over-setbacks-original": {
+      "conceptId": "get-over-setbacks-original",
+      "family": "get",
+      "title": "Overcoming Setbacks, Moving Forward",
+      "alt": "Overcoming Setbacks, Moving Forward",
+      "src": "concepts/get/get-over-setbacks-original.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "get",
+        "get-over"
+      ]
+    },
+    "get-over-stuck-to-beyond": {
+      "conceptId": "get-over-stuck-to-beyond",
+      "family": "get",
+      "title": "Get Over: From Stuck to Beyond",
+      "alt": "Get Over: From Stuck to Beyond",
+      "src": "concepts/get/get-over-stuck-to-beyond.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "get",
+        "get-over"
+      ]
+    },
+    "get-over-five-step-journey": {
+      "conceptId": "get-over-five-step-journey",
+      "family": "get",
+      "title": "Overcoming the Wall: A Five-Step Journey",
+      "alt": "Overcoming the Wall: A Five-Step Journey",
+      "src": "concepts/get/get-over-five-step-journey.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "get",
+        "get-over"
+      ]
+    },
+    "get-adventure-poster": {
+      "conceptId": "get-adventure-poster",
+      "family": "get",
+      "title": "Ravi’s Colorful GET Adventure Poster",
+      "alt": "Ravi’s Colorful GET Adventure Poster",
+      "src": "concepts/get/get-adventure-poster.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "get"
+      ]
+    },
+    "get-everyday-phrases": {
+      "conceptId": "get-everyday-phrases",
+      "family": "get",
+      "title": "English “Get” Explained: Journey and Everyday Phrases",
+      "alt": "English “Get” Explained: Journey and Everyday Phrases",
+      "src": "concepts/get/get-everyday-phrases.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "get"
+      ]
+    },
+    "get-new-states": {
+      "conceptId": "get-new-states",
+      "family": "get",
+      "title": "Get: Moving Toward New States and Places",
+      "alt": "Get: Moving Toward New States and Places",
+      "src": "concepts/get/get-new-states.webp",
+      "roles": [
+        "learning-visual"
+      ],
+      "tags": [
+        "get"
+      ]
     }
   }
 }
