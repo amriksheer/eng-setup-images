@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="t d">
+<title id="t">Get over — cross the obstacle</title><desc id="d">A person crosses up and over a wall to reach the other side.</desc>
+<rect width="960" height="600" rx="28" fill="#eff6ff"/><path d="M60 485H900" stroke="#94a3b8" stroke-width="5"/>
+<rect x="425" y="290" width="110" height="195" rx="8" fill="#cbd5e1" stroke="#64748b" stroke-width="5"/>
+<path d="M90 420C250 420 320 390 390 300S480 180 550 245S680 420 850 420" fill="none" stroke="#2563eb" stroke-width="10" stroke-linecap="round" stroke-dasharray="16 12"/>
+<g stroke="#0f172a" stroke-width="13" stroke-linecap="round" fill="none"><circle cx="220" cy="295" r="22" fill="#f6c99b" stroke="none"/><path d="M220 320L228 385L190 440M228 385L270 430M224 345L185 365M224 345L265 325"/><circle cx="720" cy="295" r="22" fill="#f6c99b" stroke="none"/><path d="M720 320L728 385L690 440M728 385L770 430M724 345L685 365M724 345L765 325"/></g>
+<g fill="#1e3a8a" font-family="Arial,sans-serif" font-weight="700"><text x="105" y="545" font-size="28">START</text><text x="720" y="545" font-size="28">OTHER SIDE</text><text x="480" y="255" font-size="24" text-anchor="middle">OBSTACLE</text></g></svg>
