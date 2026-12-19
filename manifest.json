@@ -1284,6 +1284,298 @@
       ],
       "lessonId": "c-camera-2-questions",
       "sectionId": "one-verb-all-frames"
+    },
+    "take-word-take-off-remove": {
+      "conceptId": "take-word-take-off-remove",
+      "family": "take-word",
+      "title": "Take your shoes off.",
+      "alt": "A man removes a shoe at the entrance of his home.",
+      "src": "patterns/take-word/take-word-take-off-remove.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "take-word",
+        "take-off"
+      ],
+      "lessonId": "nb-take-word",
+      "sectionId": "take-off"
+    },
+    "take-word-take-off-leave": {
+      "conceptId": "take-word-take-off-leave",
+      "family": "take-word",
+      "title": "Take Friday off / The flight took off",
+      "alt": "A Friday note is lifted from a work calendar and a plane leaves the runway.",
+      "src": "patterns/take-word/take-word-take-off-leave.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "take-word",
+        "take-off"
+      ],
+      "lessonId": "nb-take-word",
+      "sectionId": "take-off"
+    },
+    "take-word-take-off-succeed": {
+      "conceptId": "take-word-take-off-succeed",
+      "family": "take-word",
+      "title": "Our new app really took off.",
+      "alt": "Engineers celebrate a sharply rising app usage graph.",
+      "src": "patterns/take-word/take-word-take-off-succeed.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "take-word",
+        "take-off"
+      ],
+      "lessonId": "nb-take-word",
+      "sectionId": "take-off"
+    },
+    "take-word-take-over-driving": {
+      "conceptId": "take-word-take-over-driving",
+      "family": "take-word",
+      "title": "Let me take over the driving.",
+      "alt": "A younger driver takes control of the car from a tired driver.",
+      "src": "patterns/take-word/take-word-take-over-driving.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "take-word",
+        "take-over"
+      ],
+      "lessonId": "nb-take-word",
+      "sectionId": "take-over"
+    },
+    "take-word-take-over-project": {
+      "conceptId": "take-word-take-over-project",
+      "family": "take-word",
+      "title": "I'll take over the project.",
+      "alt": "Ravi hands his project to a colleague at a workstation.",
+      "src": "patterns/take-word/take-word-take-over-project.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "take-word",
+        "take-over"
+      ],
+      "lessonId": "nb-take-word",
+      "sectionId": "take-over"
+    },
+    "take-word-take-up-yoga": {
+      "conceptId": "take-word-take-up-yoga",
+      "family": "take-word",
+      "title": "I took up yoga last year.",
+      "alt": "A woman practises yoga, illustrating starting a hobby.",
+      "src": "patterns/take-word/take-word-take-up-yoga.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "take-word",
+        "take-up"
+      ],
+      "lessonId": "nb-take-word",
+      "sectionId": "take-up"
+    },
+    "take-word-take-up-space": {
+      "conceptId": "take-word-take-up-space",
+      "family": "take-word",
+      "title": "This old sofa takes up a lot of space.",
+      "alt": "A large sofa fills most of a living room.",
+      "src": "patterns/take-word/take-word-take-up-space.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "take-word",
+        "take-up"
+      ],
+      "lessonId": "nb-take-word",
+      "sectionId": "take-up"
+    },
+    "take-word-take-on-work": {
+      "conceptId": "take-word-take-on-work",
+      "family": "take-word",
+      "title": "I can't take on more work.",
+      "alt": "A busy engineer declines additional tasks.",
+      "src": "patterns/take-word/take-word-take-on-work.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "take-word",
+        "take-on"
+      ],
+      "lessonId": "nb-take-word",
+      "sectionId": "take-on"
+    },
+    "take-word-take-on-hiring": {
+      "conceptId": "take-word-take-on-hiring",
+      "family": "take-word",
+      "title": "Taking on new developers",
+      "alt": "A manager introduces two newly hired developers.",
+      "src": "patterns/take-word/take-word-take-on-hiring.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "take-word",
+        "take-on"
+      ],
+      "lessonId": "nb-take-word",
+      "sectionId": "take-on"
+    },
+    "take-word-take-after-footsteps": {
+      "conceptId": "take-word-take-after-footsteps",
+      "family": "take-word",
+      "title": "Take after — family resemblance",
+      "alt": "Family resemblance and following an older relative's footsteps.",
+      "src": "patterns/take-word/take-word-take-after-footsteps.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "take-word",
+        "take-after"
+      ],
+      "lessonId": "nb-take-word",
+      "sectionId": "take-after"
+    },
+    "take-word-take-back-return-words": {
+      "conceptId": "take-word-take-back-return-words",
+      "family": "take-word",
+      "title": "Take back — return or withdraw",
+      "alt": "Returning an item or withdrawing something said.",
+      "src": "patterns/take-word/take-word-take-back-return-words.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "take-word",
+        "take-back"
+      ],
+      "lessonId": "nb-take-word",
+      "sectionId": "take-back"
+    },
+    "take-word-take-down-notes-post": {
+      "conceptId": "take-word-take-down-notes-post",
+      "family": "take-word",
+      "title": "Take down — record or remove",
+      "alt": "Writing notes and removing a post.",
+      "src": "patterns/take-word/take-word-take-down-notes-post.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "take-word",
+        "take-down"
+      ],
+      "lessonId": "nb-take-word",
+      "sectionId": "take-down"
+    },
+    "take-word-take-out-rubbish": {
+      "conceptId": "take-word-take-out-rubbish",
+      "family": "take-word",
+      "title": "Take out — remove from inside",
+      "alt": "Taking something out from inside a container.",
+      "src": "patterns/take-word/take-word-take-out-rubbish.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "take-word",
+        "take-out"
+      ],
+      "lessonId": "nb-take-word",
+      "sectionId": "take-out"
+    },
+    "take-word-take-in-absorb": {
+      "conceptId": "take-word-take-in-absorb",
+      "family": "take-word",
+      "title": "Take in — absorb information",
+      "alt": "Absorbing and understanding information.",
+      "src": "patterns/take-word/take-word-take-in-absorb.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "take-word",
+        "take-in"
+      ],
+      "lessonId": "nb-take-word",
+      "sectionId": "take-in"
+    },
+    "take-word-pronoun-sandwich-diagram": {
+      "conceptId": "take-word-pronoun-sandwich-diagram",
+      "family": "take-word",
+      "title": "Take it off — pronoun sandwich",
+      "alt": "A diagram places the pronoun between take and its particle.",
+      "src": "patterns/take-word/take-word-pronoun-sandwich-diagram.webp",
+      "roles": [
+        "learning-visual",
+        "grammar",
+        "mental-model"
+      ],
+      "tags": [
+        "take-word",
+        "pronoun-sandwich"
+      ],
+      "lessonId": "nb-take-word",
+      "sectionId": "pronoun-sandwich"
+    },
+    "take-word-say-it-naturally-contrast": {
+      "conceptId": "take-word-say-it-naturally-contrast",
+      "family": "take-word",
+      "title": "Say it naturally — take + word",
+      "alt": "Contrasts formal verbs and everyday take expressions.",
+      "src": "patterns/take-word/take-word-say-it-naturally-contrast.webp",
+      "roles": [
+        "learning-visual",
+        "grammar",
+        "mental-model"
+      ],
+      "tags": [
+        "take-word",
+        "say-it-naturally"
+      ],
+      "lessonId": "nb-take-word",
+      "sectionId": "say-it-naturally"
+    },
+    "take-word-take-hand-thing-arrow-map": {
+      "conceptId": "take-word-take-hand-thing-arrow-map",
+      "family": "take-word",
+      "title": "Take — hand, thing and arrow",
+      "alt": "A visual map connects the hand, object and direction arrow.",
+      "src": "patterns/take-word/take-word-take-hand-thing-arrow-map.webp",
+      "roles": [
+        "learning-visual",
+        "grammar",
+        "mental-model"
+      ],
+      "tags": [
+        "take-word",
+        "take-hand-thing-arrow"
+      ],
+      "lessonId": "nb-take-word",
+      "sectionId": "take-hand-thing-arrow"
     }
   }
 }
