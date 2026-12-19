@@ -9,8 +9,15 @@
       "title": "Get over — cross the obstacle",
       "alt": "A person moves up, over a wall, and down to the other side.",
       "src": "concepts/get/get-over.svg",
-      "roles": ["main", "physical-meaning"],
-      "tags": ["cross", "obstacle", "reach-the-other-side"]
+      "roles": [
+        "main",
+        "physical-meaning"
+      ],
+      "tags": [
+        "cross",
+        "obstacle",
+        "reach-the-other-side"
+      ]
     },
     "get-through": {
       "conceptId": "get-through",
@@ -18,8 +25,16 @@
       "title": "Get through — pass from one end to the other",
       "alt": "A person travels through a tunnel from entrance to exit.",
       "src": "concepts/get/get-through.svg",
-      "roles": ["main", "physical-meaning"],
-      "tags": ["inside", "pass-through", "entrance", "exit"]
+      "roles": [
+        "main",
+        "physical-meaning"
+      ],
+      "tags": [
+        "inside",
+        "pass-through",
+        "entrance",
+        "exit"
+      ]
     },
     "get-along": {
       "conceptId": "get-along",
@@ -27,8 +42,35 @@
       "title": "Get along — move forward side by side",
       "alt": "Two people walk in the same direction together.",
       "src": "concepts/get/get-along.svg",
-      "roles": ["main", "physical-meaning"],
-      "tags": ["together", "relationship", "harmony"]
+      "roles": [
+        "main",
+        "physical-meaning"
+      ],
+      "tags": [
+        "together",
+        "relationship",
+        "harmony"
+      ]
+    },
+    "get-core-atlas": {
+      "conceptId": "get-core-atlas",
+      "family": "get",
+      "title": "GET — a new state or result",
+      "alt": "Six before-and-after stories show obtaining a laptop, becoming tired, arriving home, arranging a repair, getting a colleague to help, and communicating an idea.",
+      "src": "concepts/get/get-core-atlas.png",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "get",
+        "before-after",
+        "change-of-state",
+        "result",
+        "acquisition",
+        "causative"
+      ]
     }
   }
 }
