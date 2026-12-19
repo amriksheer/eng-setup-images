@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="t d">
+<title id="t">Get through — pass from one end to the other</title><desc id="d">A person travels through a tunnel from its entrance to its exit.</desc>
+<rect width="960" height="600" rx="28" fill="#f1f5f9"/><path d="M60 480H900" stroke="#94a3b8" stroke-width="5"/>
+<path d="M280 480V310A200 200 0 0 1 680 310V480" fill="#cbd5e1" stroke="#64748b" stroke-width="8"/><path d="M350 480V325A130 130 0 0 1 610 325V480" fill="#0f172a"/>
+<path d="M95 420H410Q480 420 480 345Q480 270 550 270H850" fill="none" stroke="#38bdf8" stroke-width="11" stroke-linecap="round" stroke-dasharray="18 14"/>
+<g transform="translate(145 380)" stroke="#0f172a" stroke-width="12" stroke-linecap="round" fill="none"><circle cy="-42" r="18" fill="#f6c99b" stroke="none"/><path d="M0 -20V35M0 0L-25 18M0 0L24 15M0 35L-20 70M0 35L25 70"/></g>
+<g fill="#0f172a" font-family="Arial,sans-serif" font-weight="700" font-size="27"><text x="95" y="535">ENTER</text><text x="755" y="535">COME OUT</text><text x="480" y="185" text-anchor="middle">THE ROUTE GOES INSIDE</text></g></svg>
