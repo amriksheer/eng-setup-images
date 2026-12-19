@@ -886,6 +886,404 @@
       ],
       "lessonId": "nb-get-word",
       "sectionId": "say-it-naturally"
+    },
+    "camera-2-person-conference": {
+      "conceptId": "camera-2-person-conference",
+      "family": "camera-2",
+      "title": "Who did you meet at the conference?",
+      "alt": "Ravi meets another engineer at a conference; the question asks the identity of the person he met.",
+      "src": "patterns/camera-2/camera-2-person-conference.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "person"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "person"
+    },
+    "camera-2-person-deployment": {
+      "conceptId": "camera-2-person-deployment",
+      "family": "camera-2",
+      "title": "Who did you ask about the deployment?",
+      "alt": "Ravi asks a teammate about a deployment; the question asks who received his question.",
+      "src": "patterns/camera-2/camera-2-person-deployment.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "person"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "person"
+    },
+    "camera-2-person-prep-give-notes": {
+      "conceptId": "camera-2-person-prep-give-notes",
+      "family": "camera-2",
+      "title": "Who did you give your notes to?",
+      "alt": "Ravi gives notes to a colleague; the question asks the recipient, with to at the end.",
+      "src": "patterns/camera-2/camera-2-person-prep-give-notes.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "person-prep"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "person-prep"
+    },
+    "camera-2-person-prep-lunch": {
+      "conceptId": "camera-2-person-prep-lunch",
+      "family": "camera-2",
+      "title": "Who did you have lunch with?",
+      "alt": "Ravi eats lunch with a companion; the question asks who joined him.",
+      "src": "patterns/camera-2/camera-2-person-prep-lunch.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "person-prep"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "person-prep"
+    },
+    "camera-2-thing-config-change": {
+      "conceptId": "camera-2-thing-config-change",
+      "family": "camera-2",
+      "title": "What did you change in the config?",
+      "alt": "Ravi changes a software setting; the question asks what he changed.",
+      "src": "patterns/camera-2/camera-2-thing-config-change.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "thing"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "thing"
+    },
+    "camera-2-thing-market": {
+      "conceptId": "camera-2-thing-market",
+      "family": "camera-2",
+      "title": "What did you buy from the market?",
+      "alt": "Ravi brings home shopping from a market; the question asks what he bought.",
+      "src": "patterns/camera-2/camera-2-thing-market.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "thing"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "thing"
+    },
+    "camera-2-thing-prep-purpose": {
+      "conceptId": "camera-2-thing-prep-purpose",
+      "family": "camera-2",
+      "title": "What did you use it for?",
+      "alt": "Ravi uses a known laptop for a video meeting; the question asks the purpose.",
+      "src": "patterns/camera-2/camera-2-thing-prep-purpose.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "thing-prep"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "thing-prep"
+    },
+    "camera-2-thing-prep-tool": {
+      "conceptId": "camera-2-thing-prep-tool",
+      "family": "camera-2",
+      "title": "What did you fix it with?",
+      "alt": "Ravi fixes a bicycle with a wrench; the question asks the tool.",
+      "src": "patterns/camera-2/camera-2-thing-prep-tool.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "thing-prep"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "thing-prep"
+    },
+    "camera-2-current-activity-pair-programming": {
+      "conceptId": "camera-2-current-activity-pair-programming",
+      "family": "camera-2",
+      "title": "Who are you working with on this project?",
+      "alt": "Ravi pair-programs with another engineer; the question asks who is working with him now.",
+      "src": "patterns/camera-2/camera-2-current-activity-pair-programming.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "current-activity"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "current-activity"
+    },
+    "camera-2-current-activity-phone": {
+      "conceptId": "camera-2-current-activity-phone",
+      "family": "camera-2",
+      "title": "Who is she talking to?",
+      "alt": "Simran speaks on the phone; the question asks who is on the other end.",
+      "src": "patterns/camera-2/camera-2-current-activity-phone.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "current-activity"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "current-activity"
+    },
+    "camera-2-experience-career": {
+      "conceptId": "camera-2-experience-career",
+      "family": "camera-2",
+      "title": "Who have you worked with so far?",
+      "alt": "Ravi recalls coworkers from earlier work up to the present; the question asks about his experience so far.",
+      "src": "patterns/camera-2/camera-2-experience-career.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "experience"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "experience"
+    },
+    "camera-2-experience-share-document": {
+      "conceptId": "camera-2-experience-share-document",
+      "family": "camera-2",
+      "title": "Who have you shared this document with?",
+      "alt": "Ravi reviews the recipients of a document he has already shared.",
+      "src": "patterns/camera-2/camera-2-experience-share-document.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "experience"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "experience"
+    },
+    "camera-2-responsibility-release": {
+      "conceptId": "camera-2-responsibility-release",
+      "family": "camera-2",
+      "title": "What are you responsible for in this release?",
+      "alt": "Ravi is assigned responsibility for a release work item.",
+      "src": "patterns/camera-2/camera-2-responsibility-release.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "responsibility"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "responsibility"
+    },
+    "camera-2-responsibility-team": {
+      "conceptId": "camera-2-responsibility-team",
+      "family": "camera-2",
+      "title": "Who are you responsible for on the new team?",
+      "alt": "A team lead has responsibility for members of the new team.",
+      "src": "patterns/camera-2/camera-2-responsibility-team.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "responsibility"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "responsibility"
+    },
+    "camera-2-assignment-reporting": {
+      "conceptId": "camera-2-assignment-reporting",
+      "family": "camera-2",
+      "title": "Who are you supposed to report to?",
+      "alt": "Ravi receives a reporting assignment and identifies his designated manager.",
+      "src": "patterns/camera-2/camera-2-assignment-reporting.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "assignment"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "assignment"
+    },
+    "camera-2-assignment-keys": {
+      "conceptId": "camera-2-assignment-keys",
+      "family": "camera-2",
+      "title": "Who am I supposed to give these keys to?",
+      "alt": "A person receives keys and instructions about the intended recipient.",
+      "src": "patterns/camera-2/camera-2-assignment-keys.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "assignment"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "assignment"
+    },
+    "camera-2-intention-travel": {
+      "conceptId": "camera-2-intention-travel",
+      "family": "camera-2",
+      "title": "Who are you planning to go with?",
+      "alt": "Ravi makes his own plan for a future trip and considers a companion.",
+      "src": "patterns/camera-2/camera-2-intention-travel.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "intention"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "intention"
+    },
+    "camera-2-intention-migration": {
+      "conceptId": "camera-2-intention-migration",
+      "family": "camera-2",
+      "title": "Who are you planning to work with on the migration?",
+      "alt": "Ravi plans an upcoming software migration and chooses a collaborator.",
+      "src": "patterns/camera-2/camera-2-intention-migration.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "intention"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "intention"
+    },
+    "camera-2-hypothetical-manager": {
+      "conceptId": "camera-2-hypothetical-manager",
+      "family": "camera-2",
+      "title": "If you were the manager, who would you give this task to?",
+      "alt": "Ravi imagines being the manager and assigning a task to a colleague.",
+      "src": "patterns/camera-2/camera-2-hypothetical-manager.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "hypothetical"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "hypothetical"
+    },
+    "camera-2-hypothetical-build": {
+      "conceptId": "camera-2-hypothetical-build",
+      "family": "camera-2",
+      "title": "If the build broke tonight, who would you escalate it to?",
+      "alt": "Ravi imagines a failed build and considers who to contact.",
+      "src": "patterns/camera-2/camera-2-hypothetical-build.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "hypothetical"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "hypothetical"
+    },
+    "camera-2-one-verb-all-frames-send-time": {
+      "conceptId": "camera-2-one-verb-all-frames-send-time",
+      "family": "camera-2",
+      "title": "Camera 2 — send: past, now, up to now",
+      "alt": "Three contrasting send questions show finished past, action in progress and a result up to now.",
+      "src": "patterns/camera-2/camera-2-one-verb-all-frames-send-time.webp",
+      "roles": [
+        "learning-visual",
+        "grammar",
+        "comparison"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "one-verb-all-frames"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "one-verb-all-frames"
+    },
+    "camera-2-one-verb-all-frames-send-attitude": {
+      "conceptId": "camera-2-one-verb-all-frames-send-attitude",
+      "family": "camera-2",
+      "title": "Camera 2 — send: assignment, plan, imagination",
+      "alt": "Three contrasting send questions show assigned expectation, personal intention and an imagined choice.",
+      "src": "patterns/camera-2/camera-2-one-verb-all-frames-send-attitude.webp",
+      "roles": [
+        "learning-visual",
+        "grammar",
+        "comparison"
+      ],
+      "tags": [
+        "camera-2",
+        "question-frames",
+        "one-verb-all-frames"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sectionId": "one-verb-all-frames"
     }
   }
 }
