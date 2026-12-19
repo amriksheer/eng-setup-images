@@ -71,6 +71,25 @@
         "acquisition",
         "causative"
       ]
+    },
+    "get-over-rich": {
+      "conceptId": "get-over-rich",
+      "family": "get",
+      "title": "Get over — from obstacle to recovery",
+      "alt": "A man climbs over a stone wall and passes beyond it; below, a three-scene sequence shows disappointment giving way to emotional recovery.",
+      "src": "concepts/get/get-over-rich.png",
+      "roles": [
+        "physical-meaning",
+        "mental-model",
+        "real-life-example"
+      ],
+      "tags": [
+        "get-over",
+        "obstacle",
+        "recover",
+        "disappointment",
+        "before-after"
+      ]
     }
   }
 }
