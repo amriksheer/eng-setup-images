@@ -1746,6 +1746,197 @@
       ],
       "lessonId": "nb-over-uses",
       "sectionId": "over-done"
+    },
+    "over-uses-over-more-3": {
+      "conceptId": "over-uses-over-more-3",
+      "family": "over-uses",
+      "title": "Over ₹500 — crossing a price threshold",
+      "alt": "A checkout total of ₹560 crosses the ₹500 mark and qualifies for free delivery.",
+      "src": "patterns/over-uses/over-uses-over-more-3.webp",
+      "roles": [
+        "real-life-example"
+      ],
+      "tags": [
+        "over-uses",
+        "over-more",
+        "price",
+        "threshold",
+        "more-than"
+      ],
+      "lessonId": "nb-over-uses",
+      "sectionId": "over-more"
+    },
+    "over-uses-over-more-4": {
+      "conceptId": "over-uses-over-more-4",
+      "family": "over-uses",
+      "title": "Over vs above — motion versus height",
+      "alt": "A man jumps across a low wall, while a hanging lamp remains higher than a desk.",
+      "src": "patterns/over-uses/over-uses-over-more-4.webp",
+      "roles": [
+        "comparison"
+      ],
+      "tags": [
+        "over-uses",
+        "over-more",
+        "crossing",
+        "height",
+        "above"
+      ],
+      "lessonId": "nb-over-uses",
+      "sectionId": "over-more"
+    },
+    "over-uses-over-time-3": {
+      "conceptId": "over-uses-over-time-3",
+      "family": "over-uses",
+      "title": "Over the last two years — growth across time",
+      "alt": "Two views of an office team show three people growing to six across a two-year timeline.",
+      "src": "patterns/over-uses/over-uses-over-time-3.webp",
+      "roles": [
+        "before-after"
+      ],
+      "tags": [
+        "over-uses",
+        "over-time",
+        "time-span",
+        "team-growth",
+        "past-to-present"
+      ],
+      "lessonId": "nb-over-uses",
+      "sectionId": "over-time"
+    },
+    "over-uses-over-time-4": {
+      "conceptId": "over-uses-over-time-4",
+      "family": "over-uses",
+      "title": "At the weekend vs over the weekend",
+      "alt": "Two calendars contrast a single Saturday meeting with testing work spanning Saturday and Sunday.",
+      "src": "patterns/over-uses/over-uses-over-time-4.webp",
+      "roles": [
+        "comparison"
+      ],
+      "tags": [
+        "over-uses",
+        "over-time",
+        "time-point",
+        "time-span",
+        "weekend"
+      ],
+      "lessonId": "nb-over-uses",
+      "sectionId": "over-time"
+    },
+    "over-uses-over-across-4": {
+      "conceptId": "over-uses-over-across-4",
+      "family": "over-uses",
+      "title": "All over the world — worldwide distribution",
+      "alt": "Clients are represented by offices across several continents on a world map.",
+      "src": "patterns/over-uses/over-uses-over-across-4.webp",
+      "roles": [
+        "real-life-example"
+      ],
+      "tags": [
+        "over-uses",
+        "over-across",
+        "spread",
+        "world",
+        "clients"
+      ],
+      "lessonId": "nb-over-uses",
+      "sectionId": "over-across"
+    },
+    "over-uses-over-across-5": {
+      "conceptId": "over-uses-over-across-5",
+      "family": "over-uses",
+      "title": "On the phone vs over the phone",
+      "alt": "A busy caller contrasts with two remote colleagues resolving a problem using a phone call.",
+      "src": "patterns/over-uses/over-uses-over-across-5.webp",
+      "roles": [
+        "comparison"
+      ],
+      "tags": [
+        "over-uses",
+        "over-across",
+        "phone",
+        "channel",
+        "on-the-phone"
+      ],
+      "lessonId": "nb-over-uses",
+      "sectionId": "over-across"
+    },
+    "over-uses-over-across-6": {
+      "conceptId": "over-uses-over-across-6",
+      "family": "over-uses",
+      "title": "Over — physical crossing",
+      "alt": "A person jumps across a puddle from one dry side to the other.",
+      "src": "patterns/over-uses/over-uses-over-across-6.webp",
+      "roles": [
+        "physical-meaning"
+      ],
+      "tags": [
+        "over-uses",
+        "over-across",
+        "arc",
+        "crossing",
+        "movement"
+      ],
+      "lessonId": "nb-over-uses",
+      "sectionId": "over-across"
+    },
+    "over-uses-over-done-4": {
+      "conceptId": "over-uses-over-done-4",
+      "family": "over-uses",
+      "title": "Over to you — pass the turn",
+      "alt": "A presenter hands a clicker to Priya, transferring the next part of a demo to her.",
+      "src": "patterns/over-uses/over-uses-over-done-4.webp",
+      "roles": [
+        "real-life-example"
+      ],
+      "tags": [
+        "over-uses",
+        "over-done",
+        "handoff",
+        "demo",
+        "turn"
+      ],
+      "lessonId": "nb-over-uses",
+      "sectionId": "over-done"
+    },
+    "over-uses-over-done-5": {
+      "conceptId": "over-uses-over-done-5",
+      "family": "over-uses",
+      "title": "It's over vs start over — finish or restart",
+      "alt": "A completed puzzle contrasts with a rearranged puzzle being started again.",
+      "src": "patterns/over-uses/over-uses-over-done-5.webp",
+      "roles": [
+        "comparison"
+      ],
+      "tags": [
+        "over-uses",
+        "over-done",
+        "completion",
+        "restart",
+        "puzzle"
+      ],
+      "lessonId": "nb-over-uses",
+      "sectionId": "over-done"
+    },
+    "over-uses-over-done-6": {
+      "conceptId": "over-uses-over-done-6",
+      "family": "over-uses",
+      "title": "OVER — visual atlas of four meanings",
+      "alt": "A central arch connects quantity, a time span, a covered surface, and completion.",
+      "src": "patterns/over-uses/over-uses-over-done-6.webp",
+      "roles": [
+        "visual-atlas"
+      ],
+      "tags": [
+        "over-uses",
+        "over-done",
+        "mental-model",
+        "over-more",
+        "over-time",
+        "over-across"
+      ],
+      "lessonId": "nb-over-uses",
+      "sectionId": "over-done"
     }
   }
 }
