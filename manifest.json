@@ -1937,6 +1937,171 @@
       ],
       "lessonId": "nb-over-uses",
       "sectionId": "over-done"
+    },
+    "to-uses-core-mental-model": {
+      "conceptId": "to-uses-core-mental-model",
+      "family": "to-uses",
+      "title": "TO — arrow toward an endpoint",
+      "alt": "A straight arrow leads to a target, with branches for destination, recipient, purpose, time, action and connection.",
+      "src": "patterns/to-uses/to-uses-core-mental-model.webp",
+      "roles": [
+        "mental-model"
+      ],
+      "tags": [
+        "to-uses",
+        "to",
+        "endpoint",
+        "direction"
+      ],
+      "lessonId": "nb-to-uses"
+    },
+    "to-uses-to-place-1": {
+      "conceptId": "to-uses-to-place-1",
+      "family": "to-uses",
+      "title": "Go to the office",
+      "alt": "A commuter walks toward an office building along a direction arrow.",
+      "src": "patterns/to-uses/to-uses-to-place-1.webp",
+      "roles": [
+        "real-life-example"
+      ],
+      "tags": [
+        "to-uses",
+        "to-place",
+        "destination",
+        "commute"
+      ],
+      "lessonId": "nb-to-uses",
+      "sectionId": "to-place"
+    },
+    "to-uses-to-place-2": {
+      "conceptId": "to-uses-to-place-2",
+      "family": "to-uses",
+      "title": "Go to work vs go home",
+      "alt": "Two scenes contrast going to an office with going home, which takes no to.",
+      "src": "patterns/to-uses/to-uses-to-place-2.webp",
+      "roles": [
+        "comparison"
+      ],
+      "tags": [
+        "to-uses",
+        "to-place",
+        "destination",
+        "home",
+        "no-to"
+      ],
+      "lessonId": "nb-to-uses",
+      "sectionId": "to-place"
+    },
+    "to-uses-to-person-1": {
+      "conceptId": "to-uses-to-person-1",
+      "family": "to-uses",
+      "title": "Explain to me",
+      "alt": "Two engineers discuss a formula at a computer, with an arrow connecting speaker and listener.",
+      "src": "patterns/to-uses/to-uses-to-person-1.webp",
+      "roles": [
+        "technical-visual"
+      ],
+      "tags": [
+        "to-uses",
+        "to-person",
+        "explain",
+        "recipient"
+      ],
+      "lessonId": "nb-to-uses",
+      "sectionId": "to-person"
+    },
+    "to-uses-to-person-2": {
+      "conceptId": "to-uses-to-person-2",
+      "family": "to-uses",
+      "title": "Verbs with TO vs no TO",
+      "alt": "Two sound and speech diagrams contrast explain, reply and listen to with tell, ask and answer.",
+      "src": "patterns/to-uses/to-uses-to-person-2.webp",
+      "roles": [
+        "comparison"
+      ],
+      "tags": [
+        "to-uses",
+        "to-person",
+        "recipient",
+        "no-to",
+        "listen"
+      ],
+      "lessonId": "nb-to-uses",
+      "sectionId": "to-person"
+    },
+    "to-uses-to-purpose-1": {
+      "conceptId": "to-uses-to-purpose-1",
+      "family": "to-uses",
+      "title": "Stop to grab tea",
+      "alt": "Two commuters stop beside a roadside chai stall to drink tea and stretch.",
+      "src": "patterns/to-uses/to-uses-to-purpose-1.webp",
+      "roles": [
+        "real-life-example"
+      ],
+      "tags": [
+        "to-uses",
+        "to-purpose",
+        "purpose",
+        "to-infinitive"
+      ],
+      "lessonId": "nb-to-uses",
+      "sectionId": "to-purpose"
+    },
+    "to-uses-to-range-1": {
+      "conceptId": "to-uses-to-range-1",
+      "family": "to-uses",
+      "title": "Monday to Friday and ten to five",
+      "alt": "A weekday calendar and a clock showing 4:50 illustrate endpoints of time ranges.",
+      "src": "patterns/to-uses/to-uses-to-range-1.webp",
+      "roles": [
+        "grammar"
+      ],
+      "tags": [
+        "to-uses",
+        "to-range",
+        "range",
+        "clock",
+        "endpoint"
+      ],
+      "lessonId": "nb-to-uses",
+      "sectionId": "to-range"
+    },
+    "to-uses-to-ing-1": {
+      "conceptId": "to-uses-to-ing-1",
+      "family": "to-uses",
+      "title": "Look forward to seeing you",
+      "alt": "A smiling engineer types a message about a meetup next week, illustrating to followed by -ing.",
+      "src": "patterns/to-uses/to-uses-to-ing-1.webp",
+      "roles": [
+        "real-life-example"
+      ],
+      "tags": [
+        "to-uses",
+        "to-ing",
+        "gerund",
+        "look-forward-to"
+      ],
+      "lessonId": "nb-to-uses",
+      "sectionId": "to-ing"
+    },
+    "to-uses-to-adj-1": {
+      "conceptId": "to-uses-to-adj-1",
+      "family": "to-uses",
+      "title": "According to the logs",
+      "alt": "An engineer inspects server logs at night to establish the restart time.",
+      "src": "patterns/to-uses/to-uses-to-adj-1.webp",
+      "roles": [
+        "technical-visual"
+      ],
+      "tags": [
+        "to-uses",
+        "to-adj",
+        "according-to",
+        "source",
+        "server-logs"
+      ],
+      "lessonId": "nb-to-uses",
+      "sectionId": "to-adj"
     }
   }
 }
