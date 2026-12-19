@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "repository": "amriksheer/eng-setup-images",
+  "baseUrl": "https://raw.githubusercontent.com/amriksheer/eng-setup-images/main/",
+  "images": {
+    "get-over": {
+      "conceptId": "get-over",
+      "family": "get",
+      "title": "Get over — cross the obstacle",
+      "alt": "A person moves up, over a wall, and down to the other side.",
+      "src": "concepts/get/get-over.svg",
+      "roles": ["main", "physical-meaning"],
+      "tags": ["cross", "obstacle", "reach-the-other-side"]
+    },
+    "get-through": {
+      "conceptId": "get-through",
+      "family": "get",
+      "title": "Get through — pass from one end to the other",
+      "alt": "A person travels through a tunnel from entrance to exit.",
+      "src": "concepts/get/get-through.svg",
+      "roles": ["main", "physical-meaning"],
+      "tags": ["inside", "pass-through", "entrance", "exit"]
+    },
+    "get-along": {
+      "conceptId": "get-along",
+      "family": "get",
+      "title": "Get along — move forward side by side",
+      "alt": "Two people walk in the same direction together.",
+      "src": "concepts/get/get-along.svg",
+      "roles": ["main", "physical-meaning"],
+      "tags": ["together", "relationship", "harmony"]
+    }
+  }
+}
