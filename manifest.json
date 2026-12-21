@@ -2685,6 +2685,203 @@
       "lessonId": "nb-go-word",
       "sectionId": "pronoun-place",
       "sourceUrl": "https://share.gemini.google/qLCXZjN7gkKk"
+    },
+    "have-word-overview": {
+      "conceptId": "have-word-overview",
+      "family": "have-word",
+      "title": "Have + Word overview",
+      "alt": "Tea, guests, a returned book and a haircut.",
+      "src": "patterns/have-word/have-word-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "have-word",
+        "overview"
+      ],
+      "lessonId": "nb-have-word",
+      "source": "ChatGPT Images"
+    },
+    "have-word-have-to": {
+      "conceptId": "have-word-have-to",
+      "family": "have-word",
+      "title": "HAVE TO",
+      "alt": "I’ll have to leave early today.",
+      "src": "patterns/have-word/have-word-have-to.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "have-word",
+        "have-to"
+      ],
+      "lessonId": "nb-have-word",
+      "sectionId": "have-to",
+      "source": "ChatGPT Images"
+    },
+    "have-word-have-activity": {
+      "conceptId": "have-word-have-activity",
+      "family": "have-word",
+      "title": "HAVE TEA",
+      "alt": "Let’s have some tea first, then we’ll talk.",
+      "src": "patterns/have-word/have-word-have-activity.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "have-word",
+        "have-activity"
+      ],
+      "lessonId": "nb-have-word",
+      "sectionId": "have-activity",
+      "source": "ChatGPT Images"
+    },
+    "have-word-have-a-look-go": {
+      "conceptId": "have-word-have-a-look-go",
+      "family": "have-word",
+      "title": "HAVE A LOOK",
+      "alt": "Could you have a look at my code?",
+      "src": "patterns/have-word/have-word-have-a-look-go.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "have-word",
+        "have-a-look-go"
+      ],
+      "lessonId": "nb-have-word",
+      "sectionId": "have-a-look-go",
+      "source": "ChatGPT Images"
+    },
+    "have-word-have-over": {
+      "conceptId": "have-word-have-over",
+      "family": "have-word",
+      "title": "HAVE OVER",
+      "alt": "We’re having some friends over on Saturday.",
+      "src": "patterns/have-word/have-word-have-over.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "have-word",
+        "have-over"
+      ],
+      "lessonId": "nb-have-word",
+      "sectionId": "have-over",
+      "source": "ChatGPT Images"
+    },
+    "have-word-have-on": {
+      "conceptId": "have-word-have-on",
+      "family": "have-word",
+      "title": "HAVE ON",
+      "alt": "He had a red turban on today.",
+      "src": "patterns/have-word/have-word-have-on.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "have-word",
+        "have-on"
+      ],
+      "lessonId": "nb-have-word",
+      "sectionId": "have-on",
+      "source": "ChatGPT Images"
+    },
+    "have-word-have-back": {
+      "conceptId": "have-word-have-back",
+      "family": "have-word",
+      "title": "HAVE BACK",
+      "alt": "Have you finished my book? Can I have it back?",
+      "src": "patterns/have-word/have-word-have-back.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "have-word",
+        "have-back"
+      ],
+      "lessonId": "nb-have-word",
+      "sectionId": "have-back",
+      "source": "ChatGPT Images"
+    },
+    "have-word-have-it-done": {
+      "conceptId": "have-word-have-it-done",
+      "family": "have-word",
+      "title": "HAVE IT DONE",
+      "alt": "I had my hair cut yesterday.",
+      "src": "patterns/have-word/have-word-have-it-done.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "have-word",
+        "have-it-done"
+      ],
+      "lessonId": "nb-have-word",
+      "sectionId": "have-it-done",
+      "source": "ChatGPT Images"
+    },
+    "have-word-have-someone-do": {
+      "conceptId": "have-word-have-someone-do",
+      "family": "have-word",
+      "title": "HAVE SOMEONE DO",
+      "alt": "I’ll have Ravi call you back.",
+      "src": "patterns/have-word/have-word-have-someone-do.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "have-word",
+        "have-someone-do"
+      ],
+      "lessonId": "nb-have-word",
+      "sectionId": "have-someone-do",
+      "source": "ChatGPT Images"
+    },
+    "have-word-have-to-do-with": {
+      "conceptId": "have-word-have-to-do-with",
+      "family": "have-word",
+      "title": "HAVE NOTHING TO DO WITH",
+      "alt": "This bug has nothing to do with my change.",
+      "src": "patterns/have-word/have-word-have-to-do-with.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "have-word",
+        "have-to-do-with"
+      ],
+      "lessonId": "nb-have-word",
+      "sectionId": "have-to-do-with",
+      "source": "ChatGPT Images"
+    },
+    "have-word-pronoun-place": {
+      "conceptId": "have-word-pronoun-place",
+      "family": "have-word",
+      "title": "HAVE IT FIXED",
+      "alt": "My watch was broken, so I had it fixed.",
+      "src": "patterns/have-word/have-word-pronoun-place.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "have-word",
+        "pronoun-place"
+      ],
+      "lessonId": "nb-have-word",
+      "sectionId": "pronoun-place",
+      "source": "ChatGPT Images"
     }
   }
 }
