@@ -3867,6 +3867,991 @@
       "lessonId": "nb-know-word",
       "sectionId": "know-him-about-of",
       "source": "ChatGPT Images"
+    },
+    "look-word-overview": {
+      "conceptId": "look-word-overview",
+      "family": "look-word",
+      "title": "LOOK + WORD",
+      "alt": "Look + Word in four everyday scenes.",
+      "src": "patterns/look-word/look-word-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "look-word",
+        "overview"
+      ],
+      "lessonId": "nb-look-word",
+      "source": "ChatGPT Images"
+    },
+    "look-word-look-at": {
+      "conceptId": "look-word-look-at",
+      "family": "look-word",
+      "title": "LOOK AT",
+      "alt": "Look at me when you talk.",
+      "src": "patterns/look-word/look-word-look-at.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "look-word",
+        "look-at"
+      ],
+      "lessonId": "nb-look-word",
+      "sectionId": "look-at",
+      "source": "ChatGPT Images"
+    },
+    "look-word-look-for": {
+      "conceptId": "look-word-look-for",
+      "family": "look-word",
+      "title": "LOOK FOR",
+      "alt": "I’m looking for my charger — has anyone seen it?",
+      "src": "patterns/look-word/look-word-look-for.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "look-word",
+        "look-for"
+      ],
+      "lessonId": "nb-look-word",
+      "sectionId": "look-for",
+      "source": "ChatGPT Images"
+    },
+    "look-word-look-after": {
+      "conceptId": "look-word-look-after",
+      "family": "look-word",
+      "title": "LOOK AFTER",
+      "alt": "Mum isn’t well, so I’m looking after her this week.",
+      "src": "patterns/look-word/look-word-look-after.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "look-word",
+        "look-after"
+      ],
+      "lessonId": "nb-look-word",
+      "sectionId": "look-after",
+      "source": "ChatGPT Images"
+    },
+    "look-word-look-into": {
+      "conceptId": "look-word-look-into",
+      "family": "look-word",
+      "title": "LOOK INTO",
+      "alt": "I’ll look into this error and let you know.",
+      "src": "patterns/look-word/look-word-look-into.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "look-word",
+        "look-into"
+      ],
+      "lessonId": "nb-look-word",
+      "sectionId": "look-into",
+      "source": "ChatGPT Images"
+    },
+    "look-word-look-forward-to": {
+      "conceptId": "look-word-look-forward-to",
+      "family": "look-word",
+      "title": "LOOK FORWARD TO",
+      "alt": "I’m looking forward to working with you.",
+      "src": "patterns/look-word/look-word-look-forward-to.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "look-word",
+        "look-forward-to"
+      ],
+      "lessonId": "nb-look-word",
+      "sectionId": "look-forward-to",
+      "source": "ChatGPT Images"
+    },
+    "look-word-look-up": {
+      "conceptId": "look-word-look-up",
+      "family": "look-word",
+      "title": "LOOK UP",
+      "alt": "If you don’t know a word, look it up in the dictionary.",
+      "src": "patterns/look-word/look-word-look-up.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "look-word",
+        "look-up"
+      ],
+      "lessonId": "nb-look-word",
+      "sectionId": "look-up",
+      "source": "ChatGPT Images"
+    },
+    "look-word-look-out": {
+      "conceptId": "look-word-look-out",
+      "family": "look-word",
+      "title": "LOOK OUT (FOR)",
+      "alt": "Look out! There’s a car coming!",
+      "src": "patterns/look-word/look-word-look-out.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "look-word",
+        "look-out"
+      ],
+      "lessonId": "nb-look-word",
+      "sectionId": "look-out",
+      "source": "ChatGPT Images"
+    },
+    "look-word-look-like": {
+      "conceptId": "look-word-look-like",
+      "family": "look-word",
+      "title": "LOOK + ADJECTIVE · LOOK LIKE",
+      "alt": "You look tired — get some rest.",
+      "src": "patterns/look-word/look-word-look-like.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "look-word",
+        "look-like"
+      ],
+      "lessonId": "nb-look-word",
+      "sectionId": "look-like",
+      "source": "ChatGPT Images"
+    },
+    "look-word-look-over": {
+      "conceptId": "look-word-look-over",
+      "family": "look-word",
+      "title": "LOOK OVER · LOOK THROUGH",
+      "alt": "Could you look over my email before I send it?",
+      "src": "patterns/look-word/look-word-look-over.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "look-word",
+        "look-over"
+      ],
+      "lessonId": "nb-look-word",
+      "sectionId": "look-over",
+      "source": "ChatGPT Images"
+    },
+    "look-word-pronoun-place": {
+      "conceptId": "look-word-pronoun-place",
+      "family": "look-word",
+      "title": "WHERE THE PRONOUN GOES",
+      "alt": "Don’t know this word? Look it up.",
+      "src": "patterns/look-word/look-word-pronoun-place.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "look-word",
+        "pronoun-place"
+      ],
+      "lessonId": "nb-look-word",
+      "sectionId": "pronoun-place",
+      "source": "ChatGPT Images"
+    },
+    "tell-word-overview": {
+      "conceptId": "tell-word-overview",
+      "family": "tell-word",
+      "title": "TELL + WORD",
+      "alt": "Tell + Word in four everyday scenes.",
+      "src": "patterns/tell-word/tell-word-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "tell-word",
+        "overview"
+      ],
+      "lessonId": "nb-tell-word",
+      "source": "ChatGPT Images"
+    },
+    "tell-word-tell-person": {
+      "conceptId": "tell-word-tell-person",
+      "family": "tell-word",
+      "title": "TELL ME",
+      "alt": "Why didn’t you tell me before the meeting?",
+      "src": "patterns/tell-word/tell-word-tell-person.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "tell-word",
+        "tell-person"
+      ],
+      "lessonId": "nb-tell-word",
+      "sectionId": "tell-person",
+      "source": "ChatGPT Images"
+    },
+    "tell-word-tell-to": {
+      "conceptId": "tell-word-tell-to",
+      "family": "tell-word",
+      "title": "TELL TO",
+      "alt": "My manager told me to send the report by Friday.",
+      "src": "patterns/tell-word/tell-word-tell-to.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "tell-word",
+        "tell-to"
+      ],
+      "lessonId": "nb-tell-word",
+      "sectionId": "tell-to",
+      "source": "ChatGPT Images"
+    },
+    "tell-word-tell-that": {
+      "conceptId": "tell-word-tell-that",
+      "family": "tell-word",
+      "title": "TELL A FACT",
+      "alt": "He told me the build had failed.",
+      "src": "patterns/tell-word/tell-word-tell-that.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "tell-word",
+        "tell-that"
+      ],
+      "lessonId": "nb-tell-word",
+      "sectionId": "tell-that",
+      "source": "ChatGPT Images"
+    },
+    "tell-word-tell-about": {
+      "conceptId": "tell-word-tell-about",
+      "family": "tell-word",
+      "title": "TELL ABOUT",
+      "alt": "Tell me about your new project.",
+      "src": "patterns/tell-word/tell-word-tell-about.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "tell-word",
+        "tell-about"
+      ],
+      "lessonId": "nb-tell-word",
+      "sectionId": "tell-about",
+      "source": "ChatGPT Images"
+    },
+    "tell-word-tell-the-truth": {
+      "conceptId": "tell-word-tell-the-truth",
+      "family": "tell-word",
+      "title": "TELL THE TRUTH",
+      "alt": "Tell the truth — did you break the window?",
+      "src": "patterns/tell-word/tell-word-tell-the-truth.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "tell-word",
+        "tell-the-truth"
+      ],
+      "lessonId": "nb-tell-word",
+      "sectionId": "tell-the-truth",
+      "source": "ChatGPT Images"
+    },
+    "tell-word-can-tell": {
+      "conceptId": "tell-word-can-tell",
+      "family": "tell-word",
+      "title": "CAN TELL",
+      "alt": "I can tell you’re tired.",
+      "src": "patterns/tell-word/tell-word-can-tell.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "tell-word",
+        "can-tell"
+      ],
+      "lessonId": "nb-tell-word",
+      "sectionId": "can-tell",
+      "source": "ChatGPT Images"
+    },
+    "tell-word-tell-off": {
+      "conceptId": "tell-word-tell-off",
+      "family": "tell-word",
+      "title": "TELL OFF",
+      "alt": "The teacher told me off for being late.",
+      "src": "patterns/tell-word/tell-word-tell-off.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "tell-word",
+        "tell-off"
+      ],
+      "lessonId": "nb-tell-word",
+      "sectionId": "tell-off",
+      "source": "ChatGPT Images"
+    },
+    "tell-word-tell-on": {
+      "conceptId": "tell-word-tell-on",
+      "family": "tell-word",
+      "title": "TELL ON",
+      "alt": "Please don’t tell on me!",
+      "src": "patterns/tell-word/tell-word-tell-on.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "tell-word",
+        "tell-on"
+      ],
+      "lessonId": "nb-tell-word",
+      "sectionId": "tell-on",
+      "source": "ChatGPT Images"
+    },
+    "tell-word-tell-chunks": {
+      "conceptId": "tell-word-tell-chunks",
+      "family": "tell-word",
+      "title": "TELL THE TRUTH",
+      "alt": "To tell you the truth, I don’t like this plan.",
+      "src": "patterns/tell-word/tell-word-tell-chunks.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "tell-word",
+        "tell-chunks"
+      ],
+      "lessonId": "nb-tell-word",
+      "sectionId": "tell-chunks",
+      "source": "ChatGPT Images"
+    },
+    "tell-word-tell-vs-say": {
+      "conceptId": "tell-word-tell-vs-say",
+      "family": "tell-word",
+      "title": "TELL VS SAY",
+      "alt": "She told me she’d work from home.",
+      "src": "patterns/tell-word/tell-word-tell-vs-say.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "tell-word",
+        "tell-vs-say"
+      ],
+      "lessonId": "nb-tell-word",
+      "sectionId": "tell-vs-say",
+      "source": "ChatGPT Images"
+    },
+    "ask-word-overview": {
+      "conceptId": "ask-word-overview",
+      "family": "ask-word",
+      "title": "ASK + WORD",
+      "alt": "Tell + Word in four everyday scenes.",
+      "src": "patterns/ask-word/ask-word-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ask-word",
+        "overview"
+      ],
+      "lessonId": "nb-ask-word",
+      "source": "ChatGPT Images"
+    },
+    "ask-word-ask-person": {
+      "conceptId": "ask-word-ask-person",
+      "family": "ask-word",
+      "title": "ASK A QUESTION",
+      "alt": "Can I ask you a question?",
+      "src": "patterns/ask-word/ask-word-ask-person.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "ask-word",
+        "ask-person"
+      ],
+      "lessonId": "nb-ask-word",
+      "sectionId": "ask-person",
+      "source": "ChatGPT Images"
+    },
+    "ask-word-ask-to": {
+      "conceptId": "ask-word-ask-to",
+      "family": "ask-word",
+      "title": "ASK TO",
+      "alt": "Once it’s on staging, I’ll ask the testing team to test it.",
+      "src": "patterns/ask-word/ask-word-ask-to.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "ask-word",
+        "ask-to"
+      ],
+      "lessonId": "nb-ask-word",
+      "sectionId": "ask-to",
+      "source": "ChatGPT Images"
+    },
+    "ask-word-ask-for": {
+      "conceptId": "ask-word-ask-for",
+      "family": "ask-word",
+      "title": "ASK FOR HELP",
+      "alt": "Don’t be afraid to ask for help.",
+      "src": "patterns/ask-word/ask-word-ask-for.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "ask-word",
+        "ask-for"
+      ],
+      "lessonId": "nb-ask-word",
+      "sectionId": "ask-for",
+      "source": "ChatGPT Images"
+    },
+    "ask-word-ask-about": {
+      "conceptId": "ask-word-ask-about",
+      "family": "ask-word",
+      "title": "ASK ABOUT",
+      "alt": "The client asked about the delivery date.",
+      "src": "patterns/ask-word/ask-word-ask-about.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "ask-word",
+        "ask-about"
+      ],
+      "lessonId": "nb-ask-word",
+      "sectionId": "ask-about",
+      "source": "ChatGPT Images"
+    },
+    "ask-word-ask-if-wh": {
+      "conceptId": "ask-word-ask-if-wh",
+      "family": "ask-word",
+      "title": "ASK WHERE",
+      "alt": "He asked me where I lived.",
+      "src": "patterns/ask-word/ask-word-ask-if-wh.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "ask-word",
+        "ask-if-wh"
+      ],
+      "lessonId": "nb-ask-word",
+      "sectionId": "ask-if-wh",
+      "source": "ChatGPT Images"
+    },
+    "ask-word-ask-after": {
+      "conceptId": "ask-word-ask-after",
+      "family": "ask-word",
+      "title": "ASK AFTER",
+      "alt": "Mum was asking after you.",
+      "src": "patterns/ask-word/ask-word-ask-after.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "ask-word",
+        "ask-after"
+      ],
+      "lessonId": "nb-ask-word",
+      "sectionId": "ask-after",
+      "source": "ChatGPT Images"
+    },
+    "ask-word-ask-out-over": {
+      "conceptId": "ask-word-ask-out-over",
+      "family": "ask-word",
+      "title": "ASK OUT",
+      "alt": "He finally asked her out to dinner.",
+      "src": "patterns/ask-word/ask-word-ask-out-over.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "ask-word",
+        "ask-out-over"
+      ],
+      "lessonId": "nb-ask-word",
+      "sectionId": "ask-out-over",
+      "source": "ChatGPT Images"
+    },
+    "ask-word-ask-around": {
+      "conceptId": "ask-word-ask-around",
+      "family": "ask-word",
+      "title": "ASK AROUND",
+      "alt": "I’ll ask around the office to see if anyone has a spare monitor.",
+      "src": "patterns/ask-word/ask-word-ask-around.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "ask-word",
+        "ask-around"
+      ],
+      "lessonId": "nb-ask-word",
+      "sectionId": "ask-around",
+      "source": "ChatGPT Images"
+    },
+    "ask-word-ask-polite": {
+      "conceptId": "ask-word-ask-polite",
+      "family": "ask-word",
+      "title": "ASK POLITELY",
+      "alt": "If you don’t mind me asking, where are you from?",
+      "src": "patterns/ask-word/ask-word-ask-polite.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "ask-word",
+        "ask-polite"
+      ],
+      "lessonId": "nb-ask-word",
+      "sectionId": "ask-polite",
+      "source": "ChatGPT Images"
+    },
+    "ask-word-person-place": {
+      "conceptId": "ask-word-person-place",
+      "family": "ask-word",
+      "title": "ASK FOR",
+      "alt": "I asked Ravi for the link, not the password.",
+      "src": "patterns/ask-word/ask-word-person-place.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "ask-word",
+        "person-place"
+      ],
+      "lessonId": "nb-ask-word",
+      "sectionId": "person-place",
+      "source": "ChatGPT Images"
+    },
+    "feel-word-overview": {
+      "conceptId": "feel-word-overview",
+      "family": "feel-word",
+      "title": "FEEL + WORD",
+      "alt": "Tell + Word in four everyday scenes.",
+      "src": "patterns/feel-word/feel-word-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "feel-word",
+        "overview"
+      ],
+      "lessonId": "nb-feel-word",
+      "source": "ChatGPT Images"
+    },
+    "feel-word-feel-adjective": {
+      "conceptId": "feel-word-feel-adjective",
+      "family": "feel-word",
+      "title": "FEEL TIRED",
+      "alt": "I feel a bit tired today.",
+      "src": "patterns/feel-word/feel-word-feel-adjective.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "feel-word",
+        "feel-adjective"
+      ],
+      "lessonId": "nb-feel-word",
+      "sectionId": "feel-adjective",
+      "source": "ChatGPT Images"
+    },
+    "feel-word-feel-like-want": {
+      "conceptId": "feel-word-feel-like-want",
+      "family": "feel-word",
+      "title": "FEEL LIKE",
+      "alt": "I don’t feel like cooking today.",
+      "src": "patterns/feel-word/feel-word-feel-like-want.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "feel-word",
+        "feel-like-want"
+      ],
+      "lessonId": "nb-feel-word",
+      "sectionId": "feel-like-want",
+      "source": "ChatGPT Images"
+    },
+    "feel-word-feels-like-seems": {
+      "conceptId": "feel-word-feels-like-seems",
+      "family": "feel-word",
+      "title": "FEELS LIKE",
+      "alt": "It’s Tuesday, but it feels like Monday.",
+      "src": "patterns/feel-word/feel-word-feels-like-seems.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "feel-word",
+        "feels-like-seems"
+      ],
+      "lessonId": "nb-feel-word",
+      "sectionId": "feels-like-seems",
+      "source": "ChatGPT Images"
+    },
+    "feel-word-feel-that": {
+      "conceptId": "feel-word-feel-that",
+      "family": "feel-word",
+      "title": "I FEEL",
+      "alt": "I feel we should test more before the release.",
+      "src": "patterns/feel-word/feel-word-feel-that.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "feel-word",
+        "feel-that"
+      ],
+      "lessonId": "nb-feel-word",
+      "sectionId": "feel-that",
+      "source": "ChatGPT Images"
+    },
+    "feel-word-feel-about": {
+      "conceptId": "feel-word-feel-about",
+      "family": "feel-word",
+      "title": "FEEL ABOUT",
+      "alt": "How do you feel about the new office?",
+      "src": "patterns/feel-word/feel-word-feel-about.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "feel-word",
+        "feel-about"
+      ],
+      "lessonId": "nb-feel-word",
+      "sectionId": "feel-about",
+      "source": "ChatGPT Images"
+    },
+    "feel-word-feel-for": {
+      "conceptId": "feel-word-feel-for",
+      "family": "feel-word",
+      "title": "FEEL FOR",
+      "alt": "I really feel for you — it’s been a tough week.",
+      "src": "patterns/feel-word/feel-word-feel-for.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "feel-word",
+        "feel-for"
+      ],
+      "lessonId": "nb-feel-word",
+      "sectionId": "feel-for",
+      "source": "ChatGPT Images"
+    },
+    "feel-word-feel-up-to": {
+      "conceptId": "feel-word-feel-up-to",
+      "family": "feel-word",
+      "title": "FEEL UP TO",
+      "alt": "I don’t feel up to going out today.",
+      "src": "patterns/feel-word/feel-word-feel-up-to.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "feel-word",
+        "feel-up-to"
+      ],
+      "lessonId": "nb-feel-word",
+      "sectionId": "feel-up-to",
+      "source": "ChatGPT Images"
+    },
+    "feel-word-feel-free": {
+      "conceptId": "feel-word-feel-free",
+      "family": "feel-word",
+      "title": "FEEL FREE",
+      "alt": "Feel free to message me if you have any questions.",
+      "src": "patterns/feel-word/feel-word-feel-free.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "feel-word",
+        "feel-free"
+      ],
+      "lessonId": "nb-feel-word",
+      "sectionId": "feel-free",
+      "source": "ChatGPT Images"
+    },
+    "feel-word-feel-chunks": {
+      "conceptId": "feel-word-feel-chunks",
+      "family": "feel-word",
+      "title": "FEEL BAD",
+      "alt": "I feel bad about missing your party.",
+      "src": "patterns/feel-word/feel-word-feel-chunks.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "feel-word",
+        "feel-chunks"
+      ],
+      "lessonId": "nb-feel-word",
+      "sectionId": "feel-chunks",
+      "source": "ChatGPT Images"
+    },
+    "feel-word-dative-trap": {
+      "conceptId": "feel-word-dative-trap",
+      "family": "feel-word",
+      "title": "I’M COLD",
+      "alt": "I’m cold — can you turn the heater on?",
+      "src": "patterns/feel-word/feel-word-dative-trap.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "feel-word",
+        "dative-trap"
+      ],
+      "lessonId": "nb-feel-word",
+      "sectionId": "dative-trap",
+      "source": "ChatGPT Images"
+    },
+    "need-word-overview": {
+      "conceptId": "need-word-overview",
+      "family": "need-word",
+      "title": "NEED + WORD",
+      "alt": "Tell + Word in four everyday scenes.",
+      "src": "patterns/need-word/need-word-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "need-word",
+        "overview"
+      ],
+      "lessonId": "nb-need-word",
+      "source": "ChatGPT Images"
+    },
+    "need-word-need-thing": {
+      "conceptId": "need-word-need-thing",
+      "family": "need-word",
+      "title": "NEED A THING",
+      "alt": "I need a new laptop — this one is so slow.",
+      "src": "patterns/need-word/need-word-need-thing.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "need-word",
+        "need-thing"
+      ],
+      "lessonId": "nb-need-word",
+      "sectionId": "need-thing",
+      "source": "ChatGPT Images"
+    },
+    "need-word-need-to": {
+      "conceptId": "need-word-need-to",
+      "family": "need-word",
+      "title": "NEED TO",
+      "alt": "I need to leave before four.",
+      "src": "patterns/need-word/need-word-need-to.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "need-word",
+        "need-to"
+      ],
+      "lessonId": "nb-need-word",
+      "sectionId": "need-to",
+      "source": "ChatGPT Images"
+    },
+    "need-word-no-need": {
+      "conceptId": "need-word-no-need",
+      "family": "need-word",
+      "title": "DON’T NEED TO",
+      "alt": "You don’t need to come early — the meeting is at ten.",
+      "src": "patterns/need-word/need-word-no-need.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "need-word",
+        "no-need"
+      ],
+      "lessonId": "nb-need-word",
+      "sectionId": "no-need",
+      "source": "ChatGPT Images"
+    },
+    "need-word-need-you-to": {
+      "conceptId": "need-word-need-you-to",
+      "family": "need-word",
+      "title": "NEED YOU TO",
+      "alt": "I need you to review this code today.",
+      "src": "patterns/need-word/need-word-need-you-to.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "need-word",
+        "need-you-to"
+      ],
+      "lessonId": "nb-need-word",
+      "sectionId": "need-you-to",
+      "source": "ChatGPT Images"
+    },
+    "need-word-need-help": {
+      "conceptId": "need-word-need-help",
+      "family": "need-word",
+      "title": "NEED HELP",
+      "alt": "I need help with the new setup.",
+      "src": "patterns/need-word/need-word-need-help.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "need-word",
+        "need-help"
+      ],
+      "lessonId": "nb-need-word",
+      "sectionId": "need-help",
+      "source": "ChatGPT Images"
+    },
+    "need-word-needs-ing": {
+      "conceptId": "need-word-needs-ing",
+      "family": "need-word",
+      "title": "NEEDS WASHING",
+      "alt": "The car needs washing.",
+      "src": "patterns/need-word/need-word-needs-ing.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "need-word",
+        "needs-ing"
+      ],
+      "lessonId": "nb-need-word",
+      "sectionId": "needs-ing",
+      "source": "ChatGPT Images"
+    },
+    "need-word-need-time": {
+      "conceptId": "need-word-need-time",
+      "family": "need-word",
+      "title": "NEED TIME",
+      "alt": "I need two more days to finish this.",
+      "src": "patterns/need-word/need-word-need-time.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "need-word",
+        "need-time"
+      ],
+      "lessonId": "nb-need-word",
+      "sectionId": "need-time",
+      "source": "ChatGPT Images"
+    },
+    "need-word-need-offers": {
+      "conceptId": "need-word-need-offers",
+      "family": "need-word",
+      "title": "NEED ANYTHING",
+      "alt": "Do you need anything?",
+      "src": "patterns/need-word/need-word-need-offers.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "need-word",
+        "need-offers"
+      ],
+      "lessonId": "nb-need-word",
+      "sectionId": "need-offers",
+      "source": "ChatGPT Images"
+    },
+    "need-word-if-needed": {
+      "conceptId": "need-word-if-needed",
+      "family": "need-word",
+      "title": "IF NEEDED",
+      "alt": "I can work on Saturday too, if needed.",
+      "src": "patterns/need-word/need-word-if-needed.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "need-word",
+        "if-needed"
+      ],
+      "lessonId": "nb-need-word",
+      "sectionId": "if-needed",
+      "source": "ChatGPT Images"
+    },
+    "need-word-dative-trap": {
+      "conceptId": "need-word-dative-trap",
+      "family": "need-word",
+      "title": "I NEED",
+      "alt": "I need your help.",
+      "src": "patterns/need-word/need-word-dative-trap.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "need-word",
+        "dative-trap"
+      ],
+      "lessonId": "nb-need-word",
+      "sectionId": "dative-trap",
+      "source": "ChatGPT Images"
     }
   }
 }
