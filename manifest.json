@@ -2882,6 +2882,991 @@
       "lessonId": "nb-have-word",
       "sectionId": "pronoun-place",
       "source": "ChatGPT Images"
+    },
+    "make-word-overview": {
+      "conceptId": "make-word-overview",
+      "family": "make-word",
+      "title": "MAKE + WORD",
+      "alt": "Make + Word in four everyday scenes.",
+      "src": "patterns/make-word/make-word-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "make-word",
+        "overview"
+      ],
+      "lessonId": "nb-make-word",
+      "source": "ChatGPT Images"
+    },
+    "make-word-make-sure": {
+      "conceptId": "make-word-make-sure",
+      "family": "make-word",
+      "title": "MAKE SURE",
+      "alt": "Make sure you turn the gas off when you leave.",
+      "src": "patterns/make-word/make-word-make-sure.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "make-word",
+        "make-sure"
+      ],
+      "lessonId": "nb-make-word",
+      "sectionId": "make-sure",
+      "source": "ChatGPT Images"
+    },
+    "make-word-make-it": {
+      "conceptId": "make-word-make-it",
+      "family": "make-word",
+      "title": "MAKE IT",
+      "alt": "The traffic was terrible, but we made it on time.",
+      "src": "patterns/make-word/make-word-make-it.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "make-word",
+        "make-it"
+      ],
+      "lessonId": "nb-make-word",
+      "sectionId": "make-it",
+      "source": "ChatGPT Images"
+    },
+    "make-word-make-sense": {
+      "conceptId": "make-word-make-sense",
+      "family": "make-word",
+      "title": "MAKE SENSE",
+      "alt": "Now it makes sense.",
+      "src": "patterns/make-word/make-word-make-sense.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "make-word",
+        "make-sense"
+      ],
+      "lessonId": "nb-make-word",
+      "sectionId": "make-sense",
+      "source": "ChatGPT Images"
+    },
+    "make-word-make-up": {
+      "conceptId": "make-word-make-up",
+      "family": "make-word",
+      "title": "MAKE UP",
+      "alt": "The two brothers had a fight, but they made up by the evening.",
+      "src": "patterns/make-word/make-word-make-up.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "make-word",
+        "make-up"
+      ],
+      "lessonId": "nb-make-word",
+      "sectionId": "make-up",
+      "source": "ChatGPT Images"
+    },
+    "make-word-make-up-for": {
+      "conceptId": "make-word-make-up-for",
+      "family": "make-word",
+      "title": "MAKE UP FOR",
+      "alt": "I’ll work late today to make up for yesterday’s delay.",
+      "src": "patterns/make-word/make-word-make-up-for.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "make-word",
+        "make-up-for"
+      ],
+      "lessonId": "nb-make-word",
+      "sectionId": "make-up-for",
+      "source": "ChatGPT Images"
+    },
+    "make-word-make-up-mind": {
+      "conceptId": "make-word-make-up-mind",
+      "family": "make-word",
+      "title": "MAKE UP YOUR MIND",
+      "alt": "Have you made up your mind yet?",
+      "src": "patterns/make-word/make-word-make-up-mind.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "make-word",
+        "make-up-mind"
+      ],
+      "lessonId": "nb-make-word",
+      "sectionId": "make-up-mind",
+      "source": "ChatGPT Images"
+    },
+    "make-word-make-out": {
+      "conceptId": "make-word-make-out",
+      "family": "make-word",
+      "title": "MAKE OUT",
+      "alt": "I can’t make out his handwriting.",
+      "src": "patterns/make-word/make-word-make-out.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "make-word",
+        "make-out"
+      ],
+      "lessonId": "nb-make-word",
+      "sectionId": "make-out",
+      "source": "ChatGPT Images"
+    },
+    "make-word-make-do": {
+      "conceptId": "make-word-make-do",
+      "family": "make-word",
+      "title": "MAKE DO",
+      "alt": "We’re out of milk, so we’ll have to make do with black tea today.",
+      "src": "patterns/make-word/make-word-make-do.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "make-word",
+        "make-do"
+      ],
+      "lessonId": "nb-make-word",
+      "sectionId": "make-do",
+      "source": "ChatGPT Images"
+    },
+    "make-word-make-someone": {
+      "conceptId": "make-word-make-someone",
+      "family": "make-word",
+      "title": "MAKE SOMEONE LAUGH",
+      "alt": "His jokes always make us laugh.",
+      "src": "patterns/make-word/make-word-make-someone.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "make-word",
+        "make-someone"
+      ],
+      "lessonId": "nb-make-word",
+      "sectionId": "make-someone",
+      "source": "ChatGPT Images"
+    },
+    "make-word-pronoun-place": {
+      "conceptId": "make-word-pronoun-place",
+      "family": "make-word",
+      "title": "MAKE IT OUT",
+      "alt": "The sign is too small — I can’t make it out.",
+      "src": "patterns/make-word/make-word-pronoun-place.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "make-word",
+        "pronoun-place"
+      ],
+      "lessonId": "nb-make-word",
+      "sectionId": "pronoun-place",
+      "source": "ChatGPT Images"
+    },
+    "come-word-overview": {
+      "conceptId": "come-word-overview",
+      "family": "come-word",
+      "title": "COME + WORD",
+      "alt": "Come + Word in four everyday scenes.",
+      "src": "patterns/come-word/come-word-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "come-word",
+        "overview"
+      ],
+      "lessonId": "nb-come-word",
+      "source": "ChatGPT Images"
+    },
+    "come-word-come-up": {
+      "conceptId": "come-word-come-up",
+      "family": "come-word",
+      "title": "COME UP",
+      "alt": "Sorry, something urgent has come up — I can’t come.",
+      "src": "patterns/come-word/come-word-come-up.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "come-word",
+        "come-up"
+      ],
+      "lessonId": "nb-come-word",
+      "sectionId": "come-up",
+      "source": "ChatGPT Images"
+    },
+    "come-word-come-across": {
+      "conceptId": "come-word-come-across",
+      "family": "come-word",
+      "title": "COME ACROSS",
+      "alt": "I came across some old photos while cleaning the cupboard.",
+      "src": "patterns/come-word/come-word-come-across.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "come-word",
+        "come-across"
+      ],
+      "lessonId": "nb-come-word",
+      "sectionId": "come-across",
+      "source": "ChatGPT Images"
+    },
+    "come-word-come-back": {
+      "conceptId": "come-word-come-back",
+      "family": "come-word",
+      "title": "COME BACK",
+      "alt": "I’ll come back in five minutes.",
+      "src": "patterns/come-word/come-word-come-back.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "come-word",
+        "come-back"
+      ],
+      "lessonId": "nb-come-word",
+      "sectionId": "come-back",
+      "source": "ChatGPT Images"
+    },
+    "come-word-come-over": {
+      "conceptId": "come-word-come-over",
+      "family": "come-word",
+      "title": "COME OVER",
+      "alt": "Come over to our place this evening.",
+      "src": "patterns/come-word/come-word-come-over.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "come-word",
+        "come-over"
+      ],
+      "lessonId": "nb-come-word",
+      "sectionId": "come-over",
+      "source": "ChatGPT Images"
+    },
+    "come-word-come-up-with": {
+      "conceptId": "come-word-come-up-with",
+      "family": "come-word",
+      "title": "COME UP WITH",
+      "alt": "We need to come up with a solution by Monday.",
+      "src": "patterns/come-word/come-word-come-up-with.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "come-word",
+        "come-up-with"
+      ],
+      "lessonId": "nb-come-word",
+      "sectionId": "come-up-with",
+      "source": "ChatGPT Images"
+    },
+    "come-word-come-along": {
+      "conceptId": "come-word-come-along",
+      "family": "come-word",
+      "title": "COME ALONG",
+      "alt": "We’re going to the fair — come along!",
+      "src": "patterns/come-word/come-word-come-along.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "come-word",
+        "come-along"
+      ],
+      "lessonId": "nb-come-word",
+      "sectionId": "come-along",
+      "source": "ChatGPT Images"
+    },
+    "come-word-come-out": {
+      "conceptId": "come-word-come-out",
+      "family": "come-word",
+      "title": "COME OUT",
+      "alt": "The wedding photos came out really well.",
+      "src": "patterns/come-word/come-word-come-out.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "come-word",
+        "come-out"
+      ],
+      "lessonId": "nb-come-word",
+      "sectionId": "come-out",
+      "source": "ChatGPT Images"
+    },
+    "come-word-come-down-with": {
+      "conceptId": "come-word-come-down-with",
+      "family": "come-word",
+      "title": "COME DOWN WITH",
+      "alt": "I think I’m coming down with a cold.",
+      "src": "patterns/come-word/come-word-come-down-with.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "come-word",
+        "come-down-with"
+      ],
+      "lessonId": "nb-come-word",
+      "sectionId": "come-down-with",
+      "source": "ChatGPT Images"
+    },
+    "come-word-come-from": {
+      "conceptId": "come-word-come-from",
+      "family": "come-word",
+      "title": "COME FROM",
+      "alt": "I come from Punjab — a village near Jalandhar.",
+      "src": "patterns/come-word/come-word-come-from.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "come-word",
+        "come-from"
+      ],
+      "lessonId": "nb-come-word",
+      "sectionId": "come-from",
+      "source": "ChatGPT Images"
+    },
+    "come-word-pronoun-place": {
+      "conceptId": "come-word-pronoun-place",
+      "family": "come-word",
+      "title": "COME ACROSS IT",
+      "alt": "That article? I came across it yesterday.",
+      "src": "patterns/come-word/come-word-pronoun-place.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "come-word",
+        "pronoun-place"
+      ],
+      "lessonId": "nb-come-word",
+      "sectionId": "pronoun-place",
+      "source": "ChatGPT Images"
+    },
+    "give-word-overview": {
+      "conceptId": "give-word-overview",
+      "family": "give-word",
+      "title": "GIVE + WORD",
+      "alt": "Give + Word in four everyday scenes.",
+      "src": "patterns/give-word/give-word-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "give-word",
+        "overview"
+      ],
+      "lessonId": "nb-give-word",
+      "source": "ChatGPT Images"
+    },
+    "give-word-give-up": {
+      "conceptId": "give-word-give-up",
+      "family": "give-word",
+      "title": "GIVE UP",
+      "alt": "I gave up sugar last year.",
+      "src": "patterns/give-word/give-word-give-up.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "give-word",
+        "give-up"
+      ],
+      "lessonId": "nb-give-word",
+      "sectionId": "give-up",
+      "source": "ChatGPT Images"
+    },
+    "give-word-give-in": {
+      "conceptId": "give-word-give-in",
+      "family": "give-word",
+      "title": "GIVE IN",
+      "alt": "The kid cried so much that I finally gave in and bought him an ice cream.",
+      "src": "patterns/give-word/give-word-give-in.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "give-word",
+        "give-in"
+      ],
+      "lessonId": "nb-give-word",
+      "sectionId": "give-in",
+      "source": "ChatGPT Images"
+    },
+    "give-word-give-back": {
+      "conceptId": "give-word-give-back",
+      "family": "give-word",
+      "title": "GIVE BACK",
+      "alt": "Give me my charger back, please.",
+      "src": "patterns/give-word/give-word-give-back.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "give-word",
+        "give-back"
+      ],
+      "lessonId": "nb-give-word",
+      "sectionId": "give-back",
+      "source": "ChatGPT Images"
+    },
+    "give-word-give-away": {
+      "conceptId": "give-word-give-away",
+      "family": "give-word",
+      "title": "GIVE AWAY",
+      "alt": "Don’t give away the ending!",
+      "src": "patterns/give-word/give-word-give-away.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "give-word",
+        "give-away"
+      ],
+      "lessonId": "nb-give-word",
+      "sectionId": "give-away",
+      "source": "ChatGPT Images"
+    },
+    "give-word-give-out": {
+      "conceptId": "give-word-give-out",
+      "family": "give-word",
+      "title": "GIVE OUT",
+      "alt": "Give out these handouts before the meeting.",
+      "src": "patterns/give-word/give-word-give-out.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "give-word",
+        "give-out"
+      ],
+      "lessonId": "nb-give-word",
+      "sectionId": "give-out",
+      "source": "ChatGPT Images"
+    },
+    "give-word-give-off": {
+      "conceptId": "give-word-give-off",
+      "family": "give-word",
+      "title": "GIVE OFF",
+      "alt": "The fridge is giving off a strange smell.",
+      "src": "patterns/give-word/give-word-give-off.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "give-word",
+        "give-off"
+      ],
+      "lessonId": "nb-give-word",
+      "sectionId": "give-off",
+      "source": "ChatGPT Images"
+    },
+    "give-word-give-a-call": {
+      "conceptId": "give-word-give-a-call",
+      "family": "give-word",
+      "title": "GIVE A HAND",
+      "alt": "Could you give me a hand with this table?",
+      "src": "patterns/give-word/give-word-give-a-call.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "give-word",
+        "give-a-call"
+      ],
+      "lessonId": "nb-give-word",
+      "sectionId": "give-a-call",
+      "source": "ChatGPT Images"
+    },
+    "give-word-give-it-a-try": {
+      "conceptId": "give-word-give-it-a-try",
+      "family": "give-word",
+      "title": "GIVE IT A TRY",
+      "alt": "You’ve never had golgappe? Give them a try!",
+      "src": "patterns/give-word/give-word-give-it-a-try.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "give-word",
+        "give-it-a-try"
+      ],
+      "lessonId": "nb-give-word",
+      "sectionId": "give-it-a-try",
+      "source": "ChatGPT Images"
+    },
+    "give-word-give-order": {
+      "conceptId": "give-word-give-order",
+      "family": "give-word",
+      "title": "GIVE ME TIME",
+      "alt": "Can you give me five minutes?",
+      "src": "patterns/give-word/give-word-give-order.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "give-word",
+        "give-order"
+      ],
+      "lessonId": "nb-give-word",
+      "sectionId": "give-order",
+      "source": "ChatGPT Images"
+    },
+    "give-word-pronoun-place": {
+      "conceptId": "give-word-pronoun-place",
+      "family": "give-word",
+      "title": "GIVE IT BACK",
+      "alt": "My pen? Give it back to me.",
+      "src": "patterns/give-word/give-word-pronoun-place.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "give-word",
+        "pronoun-place"
+      ],
+      "lessonId": "nb-give-word",
+      "sectionId": "pronoun-place",
+      "source": "ChatGPT Images"
+    },
+    "keep-word-overview": {
+      "conceptId": "keep-word-overview",
+      "family": "keep-word",
+      "title": "KEEP + WORD",
+      "alt": "Keep + Word in four everyday scenes.",
+      "src": "patterns/keep-word/keep-word-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "keep-word",
+        "overview"
+      ],
+      "lessonId": "nb-keep-word",
+      "source": "ChatGPT Images"
+    },
+    "keep-word-keep-ing": {
+      "conceptId": "keep-word-keep-ing",
+      "family": "keep-word",
+      "title": "KEEP TALKING",
+      "alt": "Keep talking — I’m listening.",
+      "src": "patterns/keep-word/keep-word-keep-ing.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "keep-word",
+        "keep-ing"
+      ],
+      "lessonId": "nb-keep-word",
+      "sectionId": "keep-ing",
+      "source": "ChatGPT Images"
+    },
+    "keep-word-keep-up": {
+      "conceptId": "keep-word-keep-up",
+      "family": "keep-word",
+      "title": "KEEP UP",
+      "alt": "Slow down — the kids can’t keep up.",
+      "src": "patterns/keep-word/keep-word-keep-up.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "keep-word",
+        "keep-up"
+      ],
+      "lessonId": "nb-keep-word",
+      "sectionId": "keep-up",
+      "source": "ChatGPT Images"
+    },
+    "keep-word-keep-in-touch": {
+      "conceptId": "keep-word-keep-in-touch",
+      "family": "keep-word",
+      "title": "KEEP IN TOUCH",
+      "alt": "I still keep in touch with my school friends.",
+      "src": "patterns/keep-word/keep-word-keep-in-touch.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "keep-word",
+        "keep-in-touch"
+      ],
+      "lessonId": "nb-keep-word",
+      "sectionId": "keep-in-touch",
+      "source": "ChatGPT Images"
+    },
+    "keep-word-keep-track": {
+      "conceptId": "keep-word-keep-track",
+      "family": "keep-word",
+      "title": "KEEP TRACK OF",
+      "alt": "I keep track of my spending in an app.",
+      "src": "patterns/keep-word/keep-word-keep-track.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "keep-word",
+        "keep-track"
+      ],
+      "lessonId": "nb-keep-word",
+      "sectionId": "keep-track",
+      "source": "ChatGPT Images"
+    },
+    "keep-word-keep-an-eye": {
+      "conceptId": "keep-word-keep-an-eye",
+      "family": "keep-word",
+      "title": "KEEP AN EYE ON",
+      "alt": "Keep an eye on the dal so it doesn’t burn.",
+      "src": "patterns/keep-word/keep-word-keep-an-eye.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "keep-word",
+        "keep-an-eye"
+      ],
+      "lessonId": "nb-keep-word",
+      "sectionId": "keep-an-eye",
+      "source": "ChatGPT Images"
+    },
+    "keep-word-keep-posted": {
+      "conceptId": "keep-word-keep-posted",
+      "family": "keep-word",
+      "title": "KEEP UPDATED",
+      "alt": "I’ll keep you updated every hour.",
+      "src": "patterns/keep-word/keep-word-keep-posted.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "keep-word",
+        "keep-posted"
+      ],
+      "lessonId": "nb-keep-word",
+      "sectionId": "keep-posted",
+      "source": "ChatGPT Images"
+    },
+    "keep-word-keep-adjective": {
+      "conceptId": "keep-word-keep-adjective",
+      "family": "keep-word",
+      "title": "KEEP CLOSED",
+      "alt": "Keep the door closed, or the cat will get out.",
+      "src": "patterns/keep-word/keep-word-keep-adjective.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "keep-word",
+        "keep-adjective"
+      ],
+      "lessonId": "nb-keep-word",
+      "sectionId": "keep-adjective",
+      "source": "ChatGPT Images"
+    },
+    "keep-word-keep-away": {
+      "conceptId": "keep-word-keep-away",
+      "family": "keep-word",
+      "title": "KEEP AWAY",
+      "alt": "Keep the kids away from the stove.",
+      "src": "patterns/keep-word/keep-word-keep-away.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "keep-word",
+        "keep-away"
+      ],
+      "lessonId": "nb-keep-word",
+      "sectionId": "keep-away",
+      "source": "ChatGPT Images"
+    },
+    "keep-word-keep-down": {
+      "conceptId": "keep-word-keep-down",
+      "family": "keep-word",
+      "title": "KEEP DOWN",
+      "alt": "Keep the noise down — the baby’s sleeping.",
+      "src": "patterns/keep-word/keep-word-keep-down.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "keep-word",
+        "keep-down"
+      ],
+      "lessonId": "nb-keep-word",
+      "sectionId": "keep-down",
+      "source": "ChatGPT Images"
+    },
+    "keep-word-pronoun-place": {
+      "conceptId": "keep-word-pronoun-place",
+      "family": "keep-word",
+      "title": "KEEP IT UNDER",
+      "alt": "Your presentation? Keep it under ten minutes.",
+      "src": "patterns/keep-word/keep-word-pronoun-place.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "keep-word",
+        "pronoun-place"
+      ],
+      "lessonId": "nb-keep-word",
+      "sectionId": "pronoun-place",
+      "source": "ChatGPT Images"
+    },
+    "know-word-overview": {
+      "conceptId": "know-word-overview",
+      "family": "know-word",
+      "title": "KNOW + WORD",
+      "alt": "Know + Word in four everyday scenes.",
+      "src": "patterns/know-word/know-word-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "know-word",
+        "overview"
+      ],
+      "lessonId": "nb-know-word",
+      "source": "ChatGPT Images"
+    },
+    "know-word-know-that": {
+      "conceptId": "know-word-know-that",
+      "family": "know-word",
+      "title": "KNOW THAT",
+      "alt": "I knew it would work!",
+      "src": "patterns/know-word/know-word-know-that.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "know-word",
+        "know-that"
+      ],
+      "lessonId": "nb-know-word",
+      "sectionId": "know-that",
+      "source": "ChatGPT Images"
+    },
+    "know-word-know-how-to": {
+      "conceptId": "know-word-know-how-to",
+      "family": "know-word",
+      "title": "KNOW HOW TO",
+      "alt": "Do you know how to drive?",
+      "src": "patterns/know-word/know-word-know-how-to.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "know-word",
+        "know-how-to"
+      ],
+      "lessonId": "nb-know-word",
+      "sectionId": "know-how-to",
+      "source": "ChatGPT Images"
+    },
+    "know-word-know-wh": {
+      "conceptId": "know-word-know-wh",
+      "family": "know-word",
+      "title": "KNOW WHERE",
+      "alt": "Do you know where the meeting is?",
+      "src": "patterns/know-word/know-word-know-wh.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "know-word",
+        "know-wh"
+      ],
+      "lessonId": "nb-know-word",
+      "sectionId": "know-wh",
+      "source": "ChatGPT Images"
+    },
+    "know-word-know-about-of": {
+      "conceptId": "know-word-know-about-of",
+      "family": "know-word",
+      "title": "KNOW OF",
+      "alt": "Do you know of a good dentist?",
+      "src": "patterns/know-word/know-word-know-about-of.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "know-word",
+        "know-about-of"
+      ],
+      "lessonId": "nb-know-word",
+      "sectionId": "know-about-of",
+      "source": "ChatGPT Images"
+    },
+    "know-word-have-known": {
+      "conceptId": "know-word-have-known",
+      "family": "know-word",
+      "title": "HAVE KNOWN",
+      "alt": "We’ve known each other since college.",
+      "src": "patterns/know-word/know-word-have-known.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "know-word",
+        "have-known"
+      ],
+      "lessonId": "nb-know-word",
+      "sectionId": "have-known",
+      "source": "ChatGPT Images"
+    },
+    "know-word-get-to-know": {
+      "conceptId": "know-word-get-to-know",
+      "family": "know-word",
+      "title": "GET TO KNOW",
+      "alt": "I’m still getting to know my new team.",
+      "src": "patterns/know-word/know-word-get-to-know.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "know-word",
+        "get-to-know"
+      ],
+      "lessonId": "nb-know-word",
+      "sectionId": "get-to-know",
+      "source": "ChatGPT Images"
+    },
+    "know-word-know-by": {
+      "conceptId": "know-word-know-by",
+      "family": "know-word",
+      "title": "KNOW BY SIGHT",
+      "alt": "I know him by sight, but we’ve never spoken.",
+      "src": "patterns/know-word/know-word-know-by.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "know-word",
+        "know-by"
+      ],
+      "lessonId": "nb-know-word",
+      "sectionId": "know-by",
+      "source": "ChatGPT Images"
+    },
+    "know-word-know-your-way": {
+      "conceptId": "know-word-know-your-way",
+      "family": "know-word",
+      "title": "KNOW MY WAY AROUND",
+      "alt": "I don’t know my way around London very well.",
+      "src": "patterns/know-word/know-word-know-your-way.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "know-word",
+        "know-your-way"
+      ],
+      "lessonId": "nb-know-word",
+      "sectionId": "know-your-way",
+      "source": "ChatGPT Images"
+    },
+    "know-word-know-chunks": {
+      "conceptId": "know-word-know-chunks",
+      "family": "know-word",
+      "title": "YOU NEVER KNOW",
+      "alt": "Buy a ticket — you never know, you might win!",
+      "src": "patterns/know-word/know-word-know-chunks.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "know-word",
+        "know-chunks"
+      ],
+      "lessonId": "nb-know-word",
+      "sectionId": "know-chunks",
+      "source": "ChatGPT Images"
+    },
+    "know-word-know-him-about-of": {
+      "conceptId": "know-word-know-him-about-of",
+      "family": "know-word",
+      "title": "KNOW PERSONALLY",
+      "alt": "I know him personally — we studied together.",
+      "src": "patterns/know-word/know-word-know-him-about-of.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "know-word",
+        "know-him-about-of"
+      ],
+      "lessonId": "nb-know-word",
+      "sectionId": "know-him-about-of",
+      "source": "ChatGPT Images"
     }
   }
 }
