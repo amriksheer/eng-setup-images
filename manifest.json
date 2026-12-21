@@ -2102,6 +2102,589 @@
       ],
       "lessonId": "nb-to-uses",
       "sectionId": "to-adj"
+    },
+    "put-word-overview": {
+      "conceptId": "put-word-overview",
+      "family": "put-word",
+      "title": "PUT + WORD — place it and let go",
+      "alt": "Six scenes show a man putting a jumper on, a bag down, toys away with a child, milk back in the fridge, a candle out, and a bed together.",
+      "src": "patterns/put-word/put-word-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "put-word",
+        "put-on",
+        "put-down",
+        "put-away",
+        "put-back",
+        "put-out",
+        "put-together"
+      ],
+      "lessonId": "nb-put-word",
+      "sourceUrl": "https://share.gemini.google/Hts7X7ouGfXs"
+    },
+    "put-word-put-on-kettle": {
+      "conceptId": "put-word-put-on-kettle",
+      "family": "put-word",
+      "title": "I’ll put the kettle on for tea.",
+      "alt": "A man places a kettle on a lit gas stove, with two empty cups beside it.",
+      "src": "patterns/put-word/put-word-put-on-kettle.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "put-word",
+        "put-on"
+      ],
+      "lessonId": "nb-put-word",
+      "sectionId": "put-on",
+      "sourceUrl": "https://share.gemini.google/Hts7X7ouGfXs"
+    },
+    "put-word-put-away-money": {
+      "conceptId": "put-word-put-away-money",
+      "family": "put-word",
+      "title": "I put a little money away every month.",
+      "alt": "A man drops banknotes into a glass savings jar on a shelf.",
+      "src": "patterns/put-word/put-word-put-away-money.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "put-word",
+        "put-away"
+      ],
+      "lessonId": "nb-put-word",
+      "sectionId": "put-away",
+      "sourceUrl": "https://share.gemini.google/Hts7X7ouGfXs"
+    },
+    "put-word-put-up-with-snoring": {
+      "conceptId": "put-word-put-up-with-snoring",
+      "family": "put-word",
+      "title": "My wife puts up with my snoring.",
+      "alt": "A man snores in bed while his wife lies awake, a pillow over her ears, smiling patiently.",
+      "src": "patterns/put-word/put-word-put-up-with-snoring.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "put-word",
+        "put-up-with"
+      ],
+      "lessonId": "nb-put-word",
+      "sectionId": "put-up-with",
+      "sourceUrl": "https://share.gemini.google/Hts7X7ouGfXs"
+    },
+    "put-word-put-out-work-fires": {
+      "conceptId": "put-word-put-out-work-fires",
+      "family": "put-word",
+      "title": "I spent all morning putting out fires.",
+      "alt": "At his office desk a man sprays a fire extinguisher at flames on his laptop; the clock shows noon.",
+      "src": "patterns/put-word/put-word-put-out-work-fires.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "put-word",
+        "put-out"
+      ],
+      "lessonId": "nb-put-word",
+      "sectionId": "put-out",
+      "sourceUrl": "https://share.gemini.google/Hts7X7ouGfXs"
+    },
+    "put-word-put-together-slides": {
+      "conceptId": "put-word-put-together-slides",
+      "family": "put-word",
+      "title": "Can you put together a few slides by Friday?",
+      "alt": "At a desk a man gathers separate printed slides into one neat stack.",
+      "src": "patterns/put-word/put-word-put-together-slides.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "put-word",
+        "put-together"
+      ],
+      "lessonId": "nb-put-word",
+      "sectionId": "put-together",
+      "sourceUrl": "https://share.gemini.google/Hts7X7ouGfXs"
+    },
+    "put-word-put-forward-idea": {
+      "conceptId": "put-word-put-forward-idea",
+      "family": "put-word",
+      "title": "She put forward a new idea in the meeting.",
+      "alt": "A woman places a glowing light bulb on the meeting table while her colleagues look at it.",
+      "src": "patterns/put-word/put-word-put-forward-idea.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "put-word",
+        "put-forward"
+      ],
+      "lessonId": "nb-put-word",
+      "sectionId": "put-forward",
+      "sourceUrl": "https://share.gemini.google/Hts7X7ouGfXs"
+    },
+    "put-word-pronoun-sandwich": {
+      "conceptId": "put-word-pronoun-sandwich",
+      "family": "put-word",
+      "title": "Put it on — pronoun sandwich",
+      "alt": "A sandwich with PUT on the top bread, IT in the filling and ON on the bottom bread.",
+      "src": "patterns/put-word/put-word-pronoun-sandwich.webp",
+      "roles": [
+        "learning-visual",
+        "grammar",
+        "mental-model"
+      ],
+      "tags": [
+        "put-word",
+        "pronoun-sandwich"
+      ],
+      "lessonId": "nb-put-word",
+      "sectionId": "pronoun-sandwich",
+      "sourceUrl": "https://share.gemini.google/Hts7X7ouGfXs"
+    },
+    "put-word-put-off-release": {
+      "conceptId": "put-word-put-off-release",
+      "family": "put-word",
+      "title": "Let’s put off the release until next week.",
+      "alt": "A man moves a rocket card to a later day on a wall calendar.",
+      "src": "patterns/put-word/put-word-put-off-release.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "put-word",
+        "put-off"
+      ],
+      "lessonId": "nb-put-word",
+      "sectionId": "put-off",
+      "sourceUrl": "https://share.gemini.google/Hts7X7ouGfXs"
+    },
+    "put-word-put-down-name": {
+      "conceptId": "put-word-put-down-name",
+      "family": "put-word",
+      "title": "Put my name down on the list.",
+      "alt": "A colleague holds a pen to a sign-up list while a man points to an empty line.",
+      "src": "patterns/put-word/put-word-put-down-name.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "put-word",
+        "put-down"
+      ],
+      "lessonId": "nb-put-word",
+      "sectionId": "put-down",
+      "sourceUrl": "https://share.gemini.google/Hts7X7ouGfXs"
+    },
+    "go-word-overview-drawing": {
+      "conceptId": "go-word-overview-drawing",
+      "family": "go-word",
+      "title": "GO + WORD — which way the road bends",
+      "alt": "Six drawings: running, going out to dinner, bars going up, bars going down, reading code line by line, and a green light ahead.",
+      "src": "patterns/go-word/go-word-overview-drawing.webp",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "go-word",
+        "overview",
+        "drawing"
+      ],
+      "lessonId": "nb-go-word"
+    },
+    "go-word-go-shopping-drawing": {
+      "conceptId": "go-word-go-shopping-drawing",
+      "family": "go-word",
+      "title": "We’ll go shopping on Sunday.",
+      "alt": "Two people walk from home to a shopping centre.",
+      "src": "patterns/go-word/go-word-go-shopping-drawing.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "go-word",
+        "go-ing",
+        "drawing"
+      ],
+      "lessonId": "nb-go-word",
+      "sectionId": "go-ing"
+    },
+    "go-word-go-on-meeting-drawing": {
+      "conceptId": "go-word-go-on-meeting-drawing",
+      "family": "go-word",
+      "title": "The meeting went on for three hours.",
+      "alt": "Four clocks show the hours passing while a face goes from smiling to asleep.",
+      "src": "patterns/go-word/go-word-go-on-meeting-drawing.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "go-word",
+        "go-on",
+        "drawing"
+      ],
+      "lessonId": "nb-go-word",
+      "sectionId": "go-on"
+    },
+    "go-word-go-out-dinner-drawing": {
+      "conceptId": "go-word-go-out-dinner-drawing",
+      "family": "go-word",
+      "title": "Shall we go out for dinner tonight?",
+      "alt": "At night two people walk from home to a restaurant.",
+      "src": "patterns/go-word/go-word-go-out-dinner-drawing.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "go-word",
+        "go-out",
+        "drawing"
+      ],
+      "lessonId": "nb-go-word",
+      "sectionId": "go-out"
+    },
+    "go-word-go-off-alarm-drawing": {
+      "conceptId": "go-word-go-off-alarm-drawing",
+      "family": "go-word",
+      "title": "My alarm went off at five.",
+      "alt": "An alarm clock rings at 5:00 beside a person asleep in bed.",
+      "src": "patterns/go-word/go-word-go-off-alarm-drawing.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "go-word",
+        "go-off",
+        "drawing"
+      ],
+      "lessonId": "nb-go-word",
+      "sectionId": "go-off"
+    },
+    "go-word-go-up-go-down-drawing": {
+      "conceptId": "go-word-go-up-go-down-drawing",
+      "family": "go-word",
+      "title": "Go up and go down",
+      "alt": "Left, rising bars beside a house; right, a tall bar drops to half its height.",
+      "src": "patterns/go-word/go-word-go-up-go-down-drawing.webp",
+      "roles": [
+        "learning-visual",
+        "comparison"
+      ],
+      "tags": [
+        "go-word",
+        "go-up-down",
+        "drawing"
+      ],
+      "lessonId": "nb-go-word",
+      "sectionId": "go-up-down"
+    },
+    "go-word-go-through-code-drawing": {
+      "conceptId": "go-word-go-through-code-drawing",
+      "family": "go-word",
+      "title": "I went through your code line by line.",
+      "alt": "A magnifying glass and an arrow move down the lines of a page of code.",
+      "src": "patterns/go-word/go-word-go-through-code-drawing.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "go-word",
+        "go-over-through",
+        "drawing"
+      ],
+      "lessonId": "nb-go-word",
+      "sectionId": "go-over-through"
+    },
+    "go-word-go-for-cheaper-drawing": {
+      "conceptId": "go-word-go-for-cheaper-drawing",
+      "family": "go-word",
+      "title": "We went for the cheaper option.",
+      "alt": "An arrow leads from a person to the cheaper of two phones.",
+      "src": "patterns/go-word/go-word-go-for-cheaper-drawing.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "go-word",
+        "go-for",
+        "drawing"
+      ],
+      "lessonId": "nb-go-word",
+      "sectionId": "go-for"
+    },
+    "go-word-go-with-turban-drawing": {
+      "conceptId": "go-word-go-with-turban-drawing",
+      "family": "go-word",
+      "title": "This turban really goes with your shirt.",
+      "alt": "A smiling man wears a turban and a shirt of the same red.",
+      "src": "patterns/go-word/go-word-go-with-turban-drawing.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "go-word",
+        "go-with",
+        "drawing"
+      ],
+      "lessonId": "nb-go-word",
+      "sectionId": "go-with"
+    },
+    "go-word-go-ahead-deploy-drawing": {
+      "conceptId": "go-word-go-ahead-deploy-drawing",
+      "family": "go-word",
+      "title": "Yes, go ahead and deploy.",
+      "alt": "A green traffic light, a rocket and an arrow straight ahead along the road.",
+      "src": "patterns/go-word/go-word-go-ahead-deploy-drawing.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "go-word",
+        "go-ahead",
+        "drawing"
+      ],
+      "lessonId": "nb-go-word",
+      "sectionId": "go-ahead"
+    },
+    "go-word-pronoun-last-drawing": {
+      "conceptId": "go-word-pronoun-last-drawing",
+      "family": "go-word",
+      "title": "Go over it — the pronoun comes last",
+      "alt": "Three train coaches say GO, OVER and IT; IT is the last coach.",
+      "src": "patterns/go-word/go-word-pronoun-last-drawing.webp",
+      "roles": [
+        "learning-visual",
+        "grammar",
+        "mental-model"
+      ],
+      "tags": [
+        "go-word",
+        "pronoun-place",
+        "drawing"
+      ],
+      "lessonId": "nb-go-word",
+      "sectionId": "pronoun-place"
+    },
+    "go-word-overview": {
+      "conceptId": "go-word-overview",
+      "family": "go-word",
+      "title": "Go + Word",
+      "alt": "All uses in one picture: go + -ing, go out, go up, go down, go through, go ahead.",
+      "src": "patterns/go-word/go-word-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "go-word",
+        "overview"
+      ],
+      "lessonId": "nb-go-word",
+      "sourceUrl": "https://share.gemini.google/qLCXZjN7gkKk"
+    },
+    "go-word-go-ing": {
+      "conceptId": "go-word-go-ing",
+      "family": "go-word",
+      "title": "We’ll go shopping on Sunday.",
+      "alt": "he and his wife walk from home towards a busy market, carrying empty cloth bags.",
+      "src": "patterns/go-word/go-word-go-ing.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "go-word",
+        "go-ing"
+      ],
+      "lessonId": "nb-go-word",
+      "sectionId": "go-ing",
+      "sourceUrl": "https://share.gemini.google/qLCXZjN7gkKk"
+    },
+    "go-word-go-on": {
+      "conceptId": "go-word-go-on",
+      "family": "go-word",
+      "title": "The meeting went on for three hours.",
+      "alt": "a long meeting: cold tea cups, one colleague yawning, he looks tired; the arrow runs on and on to the right.",
+      "src": "patterns/go-word/go-word-go-on.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "go-word",
+        "go-on"
+      ],
+      "lessonId": "nb-go-word",
+      "sectionId": "go-on",
+      "sourceUrl": "https://share.gemini.google/qLCXZjN7gkKk"
+    },
+    "go-word-go-out": {
+      "conceptId": "go-word-go-out",
+      "family": "go-word",
+      "title": "The lights went out during the storm.",
+      "alt": "a storm at the window; the room is suddenly dark and he lights a candle.",
+      "src": "patterns/go-word/go-word-go-out.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "go-word",
+        "go-out"
+      ],
+      "lessonId": "nb-go-word",
+      "sectionId": "go-out",
+      "sourceUrl": "https://share.gemini.google/qLCXZjN7gkKk"
+    },
+    "go-word-go-off": {
+      "conceptId": "go-word-go-off",
+      "family": "go-word",
+      "title": "My alarm went off at five.",
+      "alt": "early morning, still dark: an alarm clock rings loudly and he wakes with a start.",
+      "src": "patterns/go-word/go-word-go-off.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "go-word",
+        "go-off"
+      ],
+      "lessonId": "nb-go-word",
+      "sectionId": "go-off",
+      "sourceUrl": "https://share.gemini.google/qLCXZjN7gkKk"
+    },
+    "go-word-go-up-down": {
+      "conceptId": "go-word-go-up-down",
+      "family": "go-word",
+      "title": "With the new cache, load time has gone down by half.",
+      "alt": "at his desk he smiles at a screen with one tall bar and one bar half as high; the arrow points down.",
+      "src": "patterns/go-word/go-word-go-up-down.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "go-word",
+        "go-up-down"
+      ],
+      "lessonId": "nb-go-word",
+      "sectionId": "go-up-down",
+      "sourceUrl": "https://share.gemini.google/qLCXZjN7gkKk"
+    },
+    "go-word-go-over-through": {
+      "conceptId": "go-word-go-over-through",
+      "family": "go-word",
+      "title": "Let’s go over the numbers before the meeting.",
+      "alt": "he and a colleague lean over one printed sheet, a pen moving along the rows.",
+      "src": "patterns/go-word/go-word-go-over-through.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "go-word",
+        "go-over-through"
+      ],
+      "lessonId": "nb-go-word",
+      "sectionId": "go-over-through",
+      "sourceUrl": "https://share.gemini.google/qLCXZjN7gkKk"
+    },
+    "go-word-go-for": {
+      "conceptId": "go-word-go-for",
+      "family": "go-word",
+      "title": "I’ll go for the dal makhani.",
+      "alt": "in a restaurant he points to one dish on the menu and the waiter writes it down.",
+      "src": "patterns/go-word/go-word-go-for.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "go-word",
+        "go-for"
+      ],
+      "lessonId": "nb-go-word",
+      "sectionId": "go-for",
+      "sourceUrl": "https://share.gemini.google/qLCXZjN7gkKk"
+    },
+    "go-word-go-with": {
+      "conceptId": "go-word-go-with",
+      "family": "go-word",
+      "title": "This turban really goes with your shirt.",
+      "alt": "a friend admires a man whose turban and shirt are the same colour.",
+      "src": "patterns/go-word/go-word-go-with.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "go-word",
+        "go-with"
+      ],
+      "lessonId": "nb-go-word",
+      "sectionId": "go-with",
+      "sourceUrl": "https://share.gemini.google/qLCXZjN7gkKk"
+    },
+    "go-word-go-ahead": {
+      "conceptId": "go-word-go-ahead",
+      "family": "go-word",
+      "title": "Despite the rain, the wedding went ahead as planned.",
+      "alt": "an outdoor wedding continues happily under umbrellas and a tent in the rain.",
+      "src": "patterns/go-word/go-word-go-ahead.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "go-word",
+        "go-ahead"
+      ],
+      "lessonId": "nb-go-word",
+      "sectionId": "go-ahead",
+      "sourceUrl": "https://share.gemini.google/qLCXZjN7gkKk"
+    },
+    "go-word-pronoun-place": {
+      "conceptId": "go-word-pronoun-place",
+      "family": "go-word",
+      "title": "The report? I’ll go over it this evening.",
+      "alt": "a drawing, not a photo: a small train with three coaches that say GO, OVER and IT; IT is the last coach.",
+      "src": "patterns/go-word/go-word-pronoun-place.webp",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "go-word",
+        "pronoun-place"
+      ],
+      "lessonId": "nb-go-word",
+      "sectionId": "pronoun-place",
+      "sourceUrl": "https://share.gemini.google/qLCXZjN7gkKk"
     }
   }
 }
