@@ -5192,6 +5192,686 @@
       ],
       "lessonId": "nb-run-word",
       "source": "ChatGPT Images"
+    },
+    "pick-word-overview-1": {
+      "conceptId": "pick-word-overview-1",
+      "family": "pick-word",
+      "title": "PICK + WORD (1/2)",
+      "alt": "PICK + WORD (1/2) — Pick your toys up off the floor. Kids pick up their parents’ habits very fast. Nobody has this ticket — I’ll pick it up. Pick any date next week that works for you. Stop picking on your little brother!",
+      "src": "patterns/pick-word/pick-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pick-word",
+        "overview"
+      ],
+      "lessonId": "nb-pick-word",
+      "source": "ChatGPT Images"
+    },
+    "pick-word-overview-2": {
+      "conceptId": "pick-word-overview-2",
+      "family": "pick-word",
+      "title": "PICK + WORD (2/2)",
+      "alt": "PICK + WORD (2/2) — Good thing you picked up on that small mistake. After a slow year, business is picking up again. In the meeting, they picked my plan apart. Tea, coffee, lassi — take your pick! He’s new — don’t pick on him.",
+      "src": "patterns/pick-word/pick-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pick-word",
+        "overview"
+      ],
+      "lessonId": "nb-pick-word",
+      "source": "ChatGPT Images"
+    },
+    "figure-sort-check-word-overview-1": {
+      "conceptId": "figure-sort-check-word-overview-1",
+      "family": "figure-sort-check-word",
+      "title": "FIGURE · SORT · CHECK (1/2)",
+      "alt": "FIGURE · SORT · CHECK (1/2) — Don’t worry, we’ll figure it out together. I finally figured out why the build was failing. The bank problem? That’s sorted. I’ll sort out the tickets for the wedding. Sort the list by date, newest first.",
+      "src": "patterns/figure-sort-check-word/figure-sort-check-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "figure-sort-check-word",
+        "overview"
+      ],
+      "lessonId": "nb-figure-sort-check-word",
+      "source": "ChatGPT Images"
+    },
+    "figure-sort-check-word-overview-2": {
+      "conceptId": "figure-sort-check-word-overview-2",
+      "family": "figure-sort-check-word",
+      "title": "FIGURE · SORT · CHECK (2/2)",
+      "alt": "FIGURE · SORT · CHECK (2/2) — Check if the gas is off. We have to check in two hours before the flight. Check out this new tool — it’ll save us a lot of time. I’ll check on the deployment. Grandma is alone — I’ll check on her this evening.",
+      "src": "patterns/figure-sort-check-word/figure-sort-check-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "figure-sort-check-word",
+        "overview"
+      ],
+      "lessonId": "nb-figure-sort-check-word",
+      "source": "ChatGPT Images"
+    },
+    "back-roll-wrap-word-overview-1": {
+      "conceptId": "back-roll-wrap-word-overview-1",
+      "family": "back-roll-wrap-word",
+      "title": "BACK · ROLL · WRAP (1/2)",
+      "alt": "BACK · ROLL · WRAP (1/2) — Thank goodness we had a backup from last night. Thanks for backing me up in the meeting. Neither of them was ready to back down. The rollout went smoothly. We had to roll back last week’s change.",
+      "src": "patterns/back-roll-wrap-word/back-roll-wrap-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "back-roll-wrap-word",
+        "overview"
+      ],
+      "lessonId": "nb-back-roll-wrap-word",
+      "source": "ChatGPT Images"
+    },
+    "back-roll-wrap-word-overview-2": {
+      "conceptId": "back-roll-wrap-word-overview-2",
+      "family": "back-roll-wrap-word",
+      "title": "BACK · ROLL · WRAP (2/2)",
+      "alt": "BACK · ROLL · WRAP (2/2) — He rolled in at ten as if nothing had happened. Can you wrap this up by Friday? It’s freezing outside — wrap up warm. These files are important — back them up. Before we roll out, let’s back up the database.",
+      "src": "patterns/back-roll-wrap-word/back-roll-wrap-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "back-roll-wrap-word",
+        "overview"
+      ],
+      "lessonId": "nb-back-roll-wrap-word",
+      "source": "ChatGPT Images"
+    },
+    "push-point-break-word-overview-1": {
+      "conceptId": "push-point-break-word-overview-1",
+      "family": "push-point-break-word",
+      "title": "PUSH · POINT · BREAK (1/2)",
+      "alt": "PUSH · POINT · BREAK (1/2) — The release has been pushed back a week. The deadline was impossible, so I pushed back politely. My dad always pushed me to learn English. I’ve pushed the fix — can you review it? Thanks for pointing that out — I’ll fix it now.",
+      "src": "patterns/push-point-break-word/push-point-break-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "push-point-break-word",
+        "overview"
+      ],
+      "lessonId": "nb-push-point-break-word",
+      "source": "ChatGPT Images"
+    },
+    "push-point-break-word-overview-2": {
+      "conceptId": "push-point-break-word-overview-2",
+      "family": "push-point-break-word",
+      "title": "PUSH · POINT · BREAK (2/2)",
+      "alt": "PUSH · POINT · BREAK (2/2) — It’s rude to point at people. That’s a good point — I hadn’t thought of that. Mum broke down when she heard the news. Who’s going to break the news to Grandma? If you see a mistake, point it out.",
+      "src": "patterns/push-point-break-word/push-point-break-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "push-point-break-word",
+        "overview"
+      ],
+      "lessonId": "nb-push-point-break-word",
+      "source": "ChatGPT Images"
+    },
+    "fill-hand-hold-show-word-overview-1": {
+      "conceptId": "fill-hand-hold-show-word-overview-1",
+      "family": "fill-hand-hold-show-word",
+      "title": "FILL · HAND · HOLD · SHOW (1/2)",
+      "alt": "FILL · HAND · HOLD · SHOW (1/2) — You have to fill this form out in blue ink. Fill up the tank before the long drive. She handed in her notice last week. That’s my part — now I’ll hand over to Sukh. Hold on tight on the bus.",
+      "src": "patterns/fill-hand-hold-show-word/fill-hand-hold-show-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fill-hand-hold-show-word",
+        "overview"
+      ],
+      "lessonId": "nb-fill-hand-hold-show-word",
+      "source": "ChatGPT Images"
+    },
+    "fill-hand-hold-show-word-overview-2": {
+      "conceptId": "fill-hand-hold-show-word-overview-2",
+      "family": "fill-hand-hold-show-word",
+      "title": "FILL · HAND · HOLD · SHOW (2/2)",
+      "alt": "FILL · HAND · HOLD · SHOW (2/2) — Sorry, I got held up in a meeting. Don’t let fear hold you back. Could you show the new joiners around the office? Can you show me how to run the local server? Where are the keys? Hand them over.",
+      "src": "patterns/fill-hand-hold-show-word/fill-hand-hold-show-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fill-hand-hold-show-word",
+        "overview"
+      ],
+      "lessonId": "nb-fill-hand-hold-show-word",
+      "source": "ChatGPT Images"
+    },
+    "stick-settle-word-overview-1": {
+      "conceptId": "stick-settle-word-overview-1",
+      "family": "stick-settle-word",
+      "title": "STICK · SETTLE (1/2)",
+      "alt": "STICK · SETTLE (1/2) — Please stick to the sprint plan. If it’s working, stick with it. She settled in well in her first week. You deserve better — don’t settle for less.",
+      "src": "patterns/stick-settle-word/stick-settle-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "stick-settle-word",
+        "overview"
+      ],
+      "lessonId": "nb-stick-settle-word",
+      "source": "ChatGPT Images"
+    },
+    "stick-settle-word-overview-2": {
+      "conceptId": "stick-settle-word-overview-2",
+      "family": "stick-settle-word",
+      "title": "STICK · SETTLE (2/2)",
+      "alt": "STICK · SETTLE (2/2) — Things settled down a week after the release. Stick to the rules: every change needs a review. We’ll stick to the schedule.",
+      "src": "patterns/stick-settle-word/stick-settle-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "stick-settle-word",
+        "overview"
+      ],
+      "lessonId": "nb-stick-settle-word",
+      "source": "ChatGPT Images"
+    },
+    "stand-word-overview-1": {
+      "conceptId": "stand-word-overview-1",
+      "family": "stand-word",
+      "title": "STAND + WORD (1/2)",
+      "alt": "STAND + WORD (1/2) — Stand up for your idea; don’t stay quiet. Ravi’s report stood out from the others. I stand by my decision. PR stands for pull request.",
+      "src": "patterns/stand-word/stand-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "stand-word",
+        "overview"
+      ],
+      "lessonId": "nb-stand-word",
+      "source": "ChatGPT Images"
+    },
+    "stand-word-overview-2": {
+      "conceptId": "stand-word-overview-2",
+      "family": "stand-word",
+      "title": "STAND + WORD (2/2)",
+      "alt": "STAND + WORD (2/2) — Can you stand in for me at Friday’s demo? UX stands for user experience. Stand by during the deploy.",
+      "src": "patterns/stand-word/stand-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "stand-word",
+        "overview"
+      ],
+      "lessonId": "nb-stand-word",
+      "source": "ChatGPT Images"
+    },
+    "sign-log-word-overview-1": {
+      "conceptId": "sign-log-word-overview-1",
+      "family": "sign-log-word",
+      "title": "SIGN · LOG (1/2)",
+      "alt": "SIGN · LOG (1/2) — Who’s signing up for Friday’s training? I log in at nine every morning. The app logged me out after ten minutes.",
+      "src": "patterns/sign-log-word/sign-log-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sign-log-word",
+        "overview"
+      ],
+      "lessonId": "nb-sign-log-word",
+      "source": "ChatGPT Images"
+    },
+    "sign-log-word-overview-2": {
+      "conceptId": "sign-log-word-overview-2",
+      "family": "sign-log-word",
+      "title": "SIGN · LOG (2/2)",
+      "alt": "SIGN · LOG (2/2) — Simran signed off on the release. The new teammate has to sign up first. Log in first.",
+      "src": "patterns/sign-log-word/sign-log-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sign-log-word",
+        "overview"
+      ],
+      "lessonId": "nb-sign-log-word",
+      "source": "ChatGPT Images"
+    },
+    "move-word-overview-1": {
+      "conceptId": "move-word-overview-1",
+      "family": "move-word",
+      "title": "MOVE + WORD (1/2)",
+      "alt": "MOVE + WORD (1/2) — The bug is fixed, so let’s move on. To move forward, we need one more developer. Nina moved up to team lead in two years.",
+      "src": "patterns/move-word/move-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "move-word",
+        "overview"
+      ],
+      "lessonId": "nb-move-word",
+      "source": "ChatGPT Images"
+    },
+    "move-word-overview-2": {
+      "conceptId": "move-word-overview-2",
+      "family": "move-word",
+      "title": "MOVE + WORD (2/2)",
+      "alt": "MOVE + WORD (2/2) — We moved into the new flat on Saturday. Move the launch date up by two days. Let’s move on.",
+      "src": "patterns/move-word/move-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "move-word",
+        "overview"
+      ],
+      "lessonId": "nb-move-word",
+      "source": "ChatGPT Images"
+    },
+    "drop-word-overview-1": {
+      "conceptId": "drop-word-overview-1",
+      "family": "drop-word",
+      "title": "DROP + WORD (1/2)",
+      "alt": "DROP + WORD (1/2) — Can you drop me off at the station? Drop by my desk after lunch. Drop in on Nana when you pass his village.",
+      "src": "patterns/drop-word/drop-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "drop-word",
+        "overview"
+      ],
+      "lessonId": "nb-drop-word",
+      "source": "ChatGPT Images"
+    },
+    "drop-word-overview-2": {
+      "conceptId": "drop-word-overview-2",
+      "family": "drop-word",
+      "title": "DROP + WORD (2/2)",
+      "alt": "DROP + WORD (2/2) — Two vendors dropped out of the tender. If you have time, drop by my cabin. I’ll drop by tomorrow.",
+      "src": "patterns/drop-word/drop-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "drop-word",
+        "overview"
+      ],
+      "lessonId": "nb-drop-word",
+      "source": "ChatGPT Images"
+    },
+    "cut-word-overview-1": {
+      "conceptId": "cut-word-overview-1",
+      "family": "cut-word",
+      "title": "CUT + WORD (1/2)",
+      "alt": "CUT + WORD (1/2) — Cut the report down to two pages. The project stalled because of budget cutbacks. Sorry, we got cut off.",
+      "src": "patterns/cut-word/cut-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "cut-word",
+        "overview"
+      ],
+      "lessonId": "nb-cut-word",
+      "source": "ChatGPT Images"
+    },
+    "cut-word-overview-2": {
+      "conceptId": "cut-word-overview-2",
+      "family": "cut-word",
+      "title": "CUT + WORD (2/2)",
+      "alt": "CUT + WORD (2/2) — The sound cut out during the demo. We cut out one question completely. Sorry, I got cut off.",
+      "src": "patterns/cut-word/cut-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "cut-word",
+        "overview"
+      ],
+      "lessonId": "nb-cut-word",
+      "source": "ChatGPT Images"
+    },
+    "pull-word-overview-1": {
+      "conceptId": "pull-word-overview-1",
+      "family": "pull-word",
+      "title": "PULL + WORD (1/2)",
+      "alt": "PULL + WORD (1/2) — We weren’t sure, but we pulled it off. Let me pull up the dashboard. The company pulled out of that market.",
+      "src": "patterns/pull-word/pull-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pull-word",
+        "overview"
+      ],
+      "lessonId": "nb-pull-word",
+      "source": "ChatGPT Images"
+    },
+    "pull-word-overview-2": {
+      "conceptId": "pull-word-overview-2",
+      "family": "pull-word",
+      "title": "PULL + WORD (2/2)",
+      "alt": "PULL + WORD (2/2) — Grandpa pulled through after the operation. I’ll pull up the customer’s account now. I’ll pull up the document.",
+      "src": "patterns/pull-word/pull-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pull-word",
+        "overview"
+      ],
+      "lessonId": "nb-pull-word",
+      "source": "ChatGPT Images"
+    },
+    "speed-slow-scale-word-overview-1": {
+      "conceptId": "speed-slow-scale-word-overview-1",
+      "family": "speed-slow-scale-word",
+      "title": "SPEED · SLOW · SCALE (1/2)",
+      "alt": "SPEED · SLOW · SCALE (1/2) — Dad sped up on the highway. Mum slowed down outside the school. We’ll scale up the servers before the sale.",
+      "src": "patterns/speed-slow-scale-word/speed-slow-scale-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "speed-slow-scale-word",
+        "overview"
+      ],
+      "lessonId": "nb-speed-slow-scale-word",
+      "source": "ChatGPT Images"
+    },
+    "speed-slow-scale-word-overview-2": {
+      "conceptId": "speed-slow-scale-word-overview-2",
+      "family": "speed-slow-scale-word",
+      "title": "SPEED · SLOW · SCALE (2/2)",
+      "alt": "SPEED · SLOW · SCALE (2/2) — The company scaled down its London office. Parallel tests sped up the pipeline. We’ll scale up the servers.",
+      "src": "patterns/speed-slow-scale-word/speed-slow-scale-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "speed-slow-scale-word",
+        "overview"
+      ],
+      "lessonId": "nb-speed-slow-scale-word",
+      "source": "ChatGPT Images"
+    },
+    "shut-boot-start-word-overview-1": {
+      "conceptId": "shut-boot-start-word-overview-1",
+      "family": "shut-boot-start-word",
+      "title": "SHUT · BOOT · START (1/2)",
+      "alt": "SHUT · BOOT · START (1/2) — I shut my laptop down before bed. Reboot the router. Let’s start off with yesterday’s blockers.",
+      "src": "patterns/shut-boot-start-word/shut-boot-start-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "shut-boot-start-word",
+        "overview"
+      ],
+      "lessonId": "nb-shut-boot-start-word",
+      "source": "ChatGPT Images"
+    },
+    "shut-boot-start-word-overview-2": {
+      "conceptId": "shut-boot-start-word-overview-2",
+      "family": "shut-boot-start-word",
+      "title": "SHUT · BOOT · START (2/2)",
+      "alt": "SHUT · BOOT · START (2/2) — We started over with a new framework. I got the numbers wrong, so I started over. We’ll have to start over.",
+      "src": "patterns/shut-boot-start-word/shut-boot-start-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "shut-boot-start-word",
+        "overview"
+      ],
+      "lessonId": "nb-shut-boot-start-word",
+      "source": "ChatGPT Images"
+    },
+    "write-note-word-overview-1": {
+      "conceptId": "write-note-word-overview-1",
+      "family": "write-note-word",
+      "title": "WRITE · NOTE (1/2)",
+      "alt": "WRITE · NOTE (1/2) — Hold on, let me write that down. Please note down the go-live date. Can you write up yesterday’s incident?",
+      "src": "patterns/write-note-word/write-note-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "write-note-word",
+        "overview"
+      ],
+      "lessonId": "nb-write-note-word",
+      "source": "ChatGPT Images"
+    },
+    "write-note-word-overview-2": {
+      "conceptId": "write-note-word-overview-2",
+      "family": "write-note-word",
+      "title": "WRITE · NOTE (2/2)",
+      "alt": "WRITE · NOTE (2/2) — I’ve written up the demo for the team. Note down the key dates.",
+      "src": "patterns/write-note-word/write-note-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "write-note-word",
+        "overview"
+      ],
+      "lessonId": "nb-write-note-word",
+      "source": "ChatGPT Images"
+    },
+    "clean-clear-word-overview-1": {
+      "conceptId": "clean-clear-word-overview-1",
+      "family": "clean-clear-word",
+      "title": "CLEAN · CLEAR (1/2)",
+      "alt": "CLEAN · CLEAR (1/2) — Let’s clean up this function before we merge. I’d like to clear up one point about the invoice. The store room needs a proper clear-out.",
+      "src": "patterns/clean-clear-word/clean-clear-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "clean-clear-word",
+        "overview"
+      ],
+      "lessonId": "nb-clean-clear-word",
+      "source": "ChatGPT Images"
+    },
+    "clean-clear-word-overview-2": {
+      "conceptId": "clean-clear-word-overview-2",
+      "family": "clean-clear-word",
+      "title": "CLEAN · CLEAR (2/2)",
+      "alt": "CLEAN · CLEAR (2/2) — The sky cleared up after the rain. Let’s clear up the mix-up.",
+      "src": "patterns/clean-clear-word/clean-clear-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "clean-clear-word",
+        "overview"
+      ],
+      "lessonId": "nb-clean-clear-word",
+      "source": "ChatGPT Images"
+    },
+    "deal-cope-account-word-overview-1": {
+      "conceptId": "deal-cope-account-word-overview-1",
+      "family": "deal-cope-account-word",
+      "title": "DEAL · COPE · ACCOUNT (1/2)",
+      "alt": "DEAL · COPE · ACCOUNT (1/2) — I’ll deal with the urgent tickets first. Three projects at once? I can’t cope. How do you account for the two-week delay?",
+      "src": "patterns/deal-cope-account-word/deal-cope-account-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deal-cope-account-word",
+        "overview"
+      ],
+      "lessonId": "nb-deal-cope-account-word",
+      "source": "ChatGPT Images"
+    },
+    "deal-cope-account-word-overview-2": {
+      "conceptId": "deal-cope-account-word-overview-2",
+      "family": "deal-cope-account-word",
+      "title": "DEAL · COPE · ACCOUNT (2/2)",
+      "alt": "DEAL · COPE · ACCOUNT (2/2) — The rain accounts for the late deliveries. I’ll deal with the issue.",
+      "src": "patterns/deal-cope-account-word/deal-cope-account-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deal-cope-account-word",
+        "overview"
+      ],
+      "lessonId": "nb-deal-cope-account-word",
+      "source": "ChatGPT Images"
+    },
+    "pass-word-overview-1": {
+      "conceptId": "pass-word-overview-1",
+      "family": "pass-word",
+      "title": "PASS + WORD (1/2)",
+      "alt": "PASS + WORD (1/2) — Please pass this message on to the team. Don’t let this chance pass you by. A man standing in the sun passed out.",
+      "src": "patterns/pass-word/pass-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pass-word",
+        "overview"
+      ],
+      "lessonId": "nb-pass-word",
+      "source": "ChatGPT Images"
+    },
+    "pass-word-overview-2": {
+      "conceptId": "pass-word-overview-2",
+      "family": "pass-word",
+      "title": "PASS + WORD (2/2)",
+      "alt": "PASS + WORD (2/2) — Their father passed away last month. We pass by that café every day. A guest passed out during the meeting.",
+      "src": "patterns/pass-word/pass-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pass-word",
+        "overview"
+      ],
+      "lessonId": "nb-pass-word",
+      "source": "ChatGPT Images"
+    },
+    "play-word-overview-1": {
+      "conceptId": "play-word-overview-1",
+      "family": "play-word",
+      "title": "PLAY + WORD (1/2)",
+      "alt": "PLAY + WORD (1/2) — Dad kept playing down his knee injury. They were joking, so I played along. Stop playing around on your phone during work.",
+      "src": "patterns/play-word/play-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "play-word",
+        "overview"
+      ],
+      "lessonId": "nb-play-word",
+      "source": "ChatGPT Images"
+    },
+    "play-word-overview-2": {
+      "conceptId": "play-word-overview-2",
+      "family": "play-word",
+      "title": "PLAY + WORD (2/2)",
+      "alt": "PLAY + WORD (2/2) — I’m playing around with the new dashboard. I just played along.",
+      "src": "patterns/play-word/play-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "play-word",
+        "overview"
+      ],
+      "lessonId": "nb-play-word",
+      "source": "ChatGPT Images"
+    },
+    "sit-sleep-wake-word-overview-1": {
+      "conceptId": "sit-sleep-wake-word-overview-1",
+      "family": "sit-sleep-wake-word",
+      "title": "SIT · SLEEP · WAKE (1/2)",
+      "alt": "SIT · SLEEP · WAKE (1/2) — Can I sit in on today’s design meeting? I slept on it and decided to say yes. I wake up at six every day.",
+      "src": "patterns/sit-sleep-wake-word/sit-sleep-wake-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sit-sleep-wake-word",
+        "overview"
+      ],
+      "lessonId": "nb-sit-sleep-wake-word",
+      "source": "ChatGPT Images"
+    },
+    "sit-sleep-wake-word-overview-2": {
+      "conceptId": "sit-sleep-wake-word-overview-2",
+      "family": "sit-sleep-wake-word",
+      "title": "SIT · SLEEP · WAKE (2/2)",
+      "alt": "SIT · SLEEP · WAKE (2/2) — Such a big change? Let’s sleep on it. I’ll sit in on the meeting.",
+      "src": "patterns/sit-sleep-wake-word/sit-sleep-wake-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sit-sleep-wake-word",
+        "overview"
+      ],
+      "lessonId": "nb-sit-sleep-wake-word",
+      "source": "ChatGPT Images"
     }
   }
 }
