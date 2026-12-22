@@ -5872,6 +5872,346 @@
       ],
       "lessonId": "nb-sit-sleep-wake-word",
       "source": "ChatGPT Images"
+    },
+    "wind-end-word-overview-1": {
+      "conceptId": "wind-end-word-overview-1",
+      "family": "wind-end-word",
+      "title": "WIND · END (1/2)",
+      "alt": "WIND · END (1/2) — On Friday evenings the office slowly winds down. Let’s wind up the meeting in five minutes. My sister studied engineering but ended up as a designer.",
+      "src": "patterns/wind-end-word/wind-end-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "wind-end-word",
+        "overview"
+      ],
+      "lessonId": "nb-wind-end-word",
+      "source": "ChatGPT Images"
+    },
+    "wind-end-word-overview-2": {
+      "conceptId": "wind-end-word-overview-2",
+      "family": "wind-end-word",
+      "title": "WIND · END (2/2)",
+      "alt": "WIND · END (2/2) — At night, put your phone away and wind down. Let me wind up now.",
+      "src": "patterns/wind-end-word/wind-end-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "wind-end-word",
+        "overview"
+      ],
+      "lessonId": "nb-wind-end-word",
+      "source": "ChatGPT Images"
+    },
+    "go-along-overview-1": {
+      "conceptId": "go-along-overview-1",
+      "family": "go-along",
+      "title": "GO ALONG (1/2)",
+      "alt": "GO ALONG (1/2) — I’ll go along with him. She went along with my idea. How is your project going along? Learn as you go along.",
+      "src": "patterns/go-along/go-along-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "go-along",
+        "overview"
+      ],
+      "lessonId": "nb-go-along",
+      "source": "ChatGPT Images"
+    },
+    "go-along-overview-2": {
+      "conceptId": "go-along-overview-2",
+      "family": "go-along",
+      "title": "GO ALONG (2/2)",
+      "alt": "GO ALONG (2/2) — I had a few concerns initially, but I’m ready to go along with the team’s approach. We’re heading down to the cafeteria — do you want to go along? Sorry, I can’t go along with pushing unreviewed code to production.",
+      "src": "patterns/go-along/go-along-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "go-along",
+        "overview"
+      ],
+      "lessonId": "nb-go-along",
+      "source": "ChatGPT Images"
+    },
+    "head-directions-overview-1": {
+      "conceptId": "head-directions-overview-1",
+      "family": "head-directions",
+      "title": "HEAD · DIRECTIONS (1/2)",
+      "alt": "HEAD · DIRECTIONS (1/2) — I usually head home around 6:30. We’re heading to the conference room. I forgot my access badge — I have to head back to the car. Let’s head over to the cafeteria for tea.",
+      "src": "patterns/head-directions/head-directions-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "head-directions",
+        "overview"
+      ],
+      "lessonId": "nb-head-directions",
+      "source": "ChatGPT Images"
+    },
+    "head-directions-overview-2": {
+      "conceptId": "head-directions-overview-2",
+      "family": "head-directions",
+      "title": "HEAD · DIRECTIONS (2/2)",
+      "alt": "HEAD · DIRECTIONS (2/2) — We’re heading into the final sprint before release. I’m heading down to the ground floor. I’m heading up to the fifth floor for the meeting. I’m heading out for lunch.",
+      "src": "patterns/head-directions/head-directions-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "head-directions",
+        "overview"
+      ],
+      "lessonId": "nb-head-directions",
+      "source": "ChatGPT Images"
+    },
+    "reach-out-overview-1": {
+      "conceptId": "reach-out-overview-1",
+      "family": "reach-out",
+      "title": "REACH OUT (1/2)",
+      "alt": "REACH OUT (1/2) — I’ll reach out to the client. Thanks for reaching out! I’m reaching out to follow up on yesterday’s email. Please reach out anytime if you have questions. Just reaching out to see how your week is going.",
+      "src": "patterns/reach-out/reach-out-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reach-out",
+        "overview"
+      ],
+      "lessonId": "nb-reach-out",
+      "source": "ChatGPT Images"
+    },
+    "reach-out-overview-2": {
+      "conceptId": "reach-out-overview-2",
+      "family": "reach-out",
+      "title": "REACH OUT (2/2)",
+      "alt": "REACH OUT (2/2) — I’ll reach out to the backend team and get an update. Feel free to reach out if anything is unclear. She reached out to me on LinkedIn about a new role. A recruiter reached out to me on LinkedIn. Please check and get back to me.",
+      "src": "patterns/reach-out/reach-out-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reach-out",
+        "overview"
+      ],
+      "lessonId": "nb-reach-out",
+      "source": "ChatGPT Images"
+    },
+    "leave-word-overview-1": {
+      "conceptId": "leave-word-overview-1",
+      "family": "leave-word",
+      "title": "LEAVE + WORD (1/2)",
+      "alt": "LEAVE + WORD (1/2) — What time does the last bus leave? Leave this report at reception. Don’t leave the door open when you go. You left my name out of the list. If we don’t learn AI tools, we’ll be left behind.",
+      "src": "patterns/leave-word/leave-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "leave-word",
+        "overview"
+      ],
+      "lessonId": "nb-leave-word",
+      "source": "ChatGPT Images"
+    },
+    "leave-word-overview-2": {
+      "conceptId": "leave-word-overview-2",
+      "family": "leave-word",
+      "title": "LEAVE + WORD (2/2)",
+      "alt": "LEAVE + WORD (2/2) — Let’s pick up where we left off yesterday. Should we leave that choice up to the client? Jokes aside, let’s leave the excuses aside and fix it. She’s on sick leave today. Forget the old argument — leave it behind.",
+      "src": "patterns/leave-word/leave-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "leave-word",
+        "overview"
+      ],
+      "lessonId": "nb-leave-word",
+      "source": "ChatGPT Images"
+    },
+    "find-word-overview-1": {
+      "conceptId": "find-word-overview-1",
+      "family": "find-word",
+      "title": "FIND + WORD (1/2)",
+      "alt": "FIND + WORD (1/2) — I found a reliable plumber in town. Can you find out about the train times? Did you find this new tool useful? Even after work, I found myself checking emails. I can barely find time to study on weekdays.",
+      "src": "patterns/find-word/find-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "find-word",
+        "overview"
+      ],
+      "lessonId": "nb-find-word",
+      "source": "ChatGPT Images"
+    },
+    "find-word-overview-2": {
+      "conceptId": "find-word-overview-2",
+      "family": "find-word",
+      "title": "FIND + WORD (2/2)",
+      "alt": "FIND + WORD (2/2) — No matter how hard you work, he always finds fault with it. I find it hard to concentrate in a noisy room. I can’t find my office ID card — have you seen it anywhere? How did you find today’s workshop? Nice! You found it before I did.",
+      "src": "patterns/find-word/find-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "find-word",
+        "overview"
+      ],
+      "lessonId": "nb-find-word",
+      "source": "ChatGPT Images"
+    },
+    "bring-word-overview-1": {
+      "conceptId": "bring-word-overview-1",
+      "family": "bring-word",
+      "title": "BRING + WORD (1/2)",
+      "alt": "BRING + WORD (1/2) — Shall I bring you a cup of tea? Don’t bring that old argument up again. Bring the book back when you’ve finished reading it. A good manager brings out the best in everyone. This medicine will bring your fever down quickly.",
+      "src": "patterns/bring-word/bring-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bring-word",
+        "overview"
+      ],
+      "lessonId": "nb-bring-word",
+      "source": "ChatGPT Images"
+    },
+    "bring-word-overview-2": {
+      "conceptId": "bring-word-overview-2",
+      "family": "bring-word",
+      "title": "BRING + WORD (2/2)",
+      "alt": "BRING + WORD (2/2) — We need better tests to bring about real stability. This new project is bringing in good revenue. Bring your brother along to Saturday’s dinner too. We brought the demo forward from Friday to Thursday. You still have my book — bring it back tomorrow.",
+      "src": "patterns/bring-word/bring-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bring-word",
+        "overview"
+      ],
+      "lessonId": "nb-bring-word",
+      "source": "ChatGPT Images"
+    },
+    "hang-fall-carry-word-overview-1": {
+      "conceptId": "hang-fall-carry-word-overview-1",
+      "family": "hang-fall-carry-word",
+      "title": "HANG · FALL · CARRY (1/2)",
+      "alt": "HANG · FALL · CARRY (1/2) — I was still talking when he hung up on me. You go home — there’s no need to hang around here. Hang in there — just two more days, and the project will be done. The child fell off his bike and hurt his knee. My old shoes fell apart in the rain.",
+      "src": "patterns/hang-fall-carry-word/hang-fall-carry-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hang-fall-carry-word",
+        "overview"
+      ],
+      "lessonId": "nb-hang-fall-carry-word",
+      "source": "ChatGPT Images"
+    },
+    "hang-fall-carry-word-overview-2": {
+      "conceptId": "hang-fall-carry-word-overview-2",
+      "family": "hang-fall-carry-word",
+      "title": "HANG · FALL · CARRY (2/2)",
+      "alt": "HANG · FALL · CARRY (2/2) — Don’t fall for that fake link — it’s a scam. My father fell ill just before the trip. Don’t stop for me — please carry on talking. We carried out a few tests on the server last night. The plan is ready — now we have to carry it out.",
+      "src": "patterns/hang-fall-carry-word/hang-fall-carry-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hang-fall-carry-word",
+        "overview"
+      ],
+      "lessonId": "nb-hang-fall-carry-word",
+      "source": "ChatGPT Images"
+    },
+    "get-everyday-drills-overview-1": {
+      "conceptId": "get-everyday-drills-overview-1",
+      "family": "get-everyday-drills",
+      "title": "GET · DAILY LIFE (1/2)",
+      "alt": "GET · DAILY LIFE (1/2) — I just got your email. Text me when you get to the office. Do you get what I’m trying to say? It’s getting cold by evening. Can you get me a cup of coffee?",
+      "src": "patterns/get-everyday-drills/get-everyday-drills-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "get-everyday-drills",
+        "overview"
+      ],
+      "lessonId": "nb-get-everyday-drills",
+      "source": "ChatGPT Images"
+    },
+    "get-everyday-drills-overview-2": {
+      "conceptId": "get-everyday-drills-overview-2",
+      "family": "get-everyday-drills",
+      "title": "GET · DAILY LIFE (2/2)",
+      "alt": "GET · DAILY LIFE (2/2) — Traffic gets much worse after 6 PM. I will get back to you by evening. You will get used to the new workflow. Let’s get rid of unused variables. I get along well with my teammates.",
+      "src": "patterns/get-everyday-drills/get-everyday-drills-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "get-everyday-drills",
+        "overview"
+      ],
+      "lessonId": "nb-get-everyday-drills",
+      "source": "ChatGPT Images"
+    },
+    "get-tenses-causative-overview-1": {
+      "conceptId": "get-tenses-causative-overview-1",
+      "family": "get-tenses-causative",
+      "title": "GET · TENSES & USES (1/2)",
+      "alt": "GET · TENSES & USES (1/2) — I’ve got to leave now, I have a client call at 5. His English has gotten much better since last month. The rain has been getting heavier since morning. He will have gotten home by midnight. He got this job last year.",
+      "src": "patterns/get-tenses-causative/get-tenses-causative-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "get-tenses-causative",
+        "overview"
+      ],
+      "lessonId": "nb-get-tenses-causative",
+      "source": "ChatGPT Images"
+    },
+    "get-tenses-causative-overview-2": {
+      "conceptId": "get-tenses-causative-overview-2",
+      "family": "get-tenses-causative",
+      "title": "GET · TENSES & USES (2/2)",
+      "alt": "GET · TENSES & USES (2/2) — I’ll have to get my car serviced this evening. I got my junior to prepare this report. Did you get your AC fixed? His wallet got stolen in the crowded metro. Walk carefully, or you’ll get hurt.",
+      "src": "patterns/get-tenses-causative/get-tenses-causative-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "get-tenses-causative",
+        "overview"
+      ],
+      "lessonId": "nb-get-tenses-causative",
+      "source": "ChatGPT Images"
     }
   }
 }
