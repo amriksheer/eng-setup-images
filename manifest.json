@@ -8563,6 +8563,434 @@
       "lessonId": "nb-shall",
       "source": "ChatGPT Images",
       "sectionId": "shl-formal"
+    },
+    "on-uses-overview": {
+      "conceptId": "on-uses-overview",
+      "family": "on-uses",
+      "title": "ON",
+      "alt": "Let’s check again on Monday morning at ten. Our office is on the third floor right next to the lift. He’s on the phone with a client right now — he’ll be free in five minutes. Let’s focus on the most urgent bug first.",
+      "src": "patterns/on-uses/on-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "on-uses",
+        "overview"
+      ],
+      "lessonId": "nb-on-uses",
+      "source": "ChatGPT Images"
+    },
+    "on-uses-on-days": {
+      "conceptId": "on-uses-on-days",
+      "family": "on-uses",
+      "title": "ON + DAY OR DATE — on Monday",
+      "alt": "Let’s check again on Monday morning at ten.",
+      "src": "patterns/on-uses/on-uses-on-days.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "on-uses",
+        "on-days"
+      ],
+      "lessonId": "nb-on-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "on-days"
+    },
+    "on-uses-on-transport": {
+      "conceptId": "on-uses-on-transport",
+      "family": "on-uses",
+      "title": "ON + SURFACE, FLOOR & TRANSPORT — on the metro",
+      "alt": "I’m on the metro right now — I’ll reach the office in fifteen minutes.",
+      "src": "patterns/on-uses/on-uses-on-transport.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "on-uses",
+        "on-transport"
+      ],
+      "lessonId": "nb-on-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "on-transport"
+    },
+    "on-uses-on-media": {
+      "conceptId": "on-uses-on-media",
+      "family": "on-uses",
+      "title": "ON THE PHONE / ZOOM / SCREEN / WHATSAPP — on the phone",
+      "alt": "He’s on the phone with a client right now — he’ll be free in five minutes.",
+      "src": "patterns/on-uses/on-uses-on-media.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "on-uses",
+        "on-media"
+      ],
+      "lessonId": "nb-on-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "on-media"
+    },
+    "on-uses-on-verbs": {
+      "conceptId": "on-uses-on-verbs",
+      "family": "on-uses",
+      "title": "FOCUS / DEPEND / INSIST / SPEND ON — focus on",
+      "alt": "Let’s focus on the most urgent bug first.",
+      "src": "patterns/on-uses/on-uses-on-verbs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "on-uses",
+        "on-verbs"
+      ],
+      "lessonId": "nb-on-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "on-verbs"
+    },
+    "in-uses-overview": {
+      "conceptId": "in-uses-overview",
+      "family": "in-uses",
+      "title": "IN",
+      "alt": "We usually do our code reviews in the morning. I’ve sent all the details in an email. The man in the blue shirt is our new designer. Both teams are involved in building this new feature.",
+      "src": "patterns/in-uses/in-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "in-uses",
+        "overview"
+      ],
+      "lessonId": "nb-in-uses",
+      "source": "ChatGPT Images"
+    },
+    "in-uses-in-time": {
+      "conceptId": "in-uses-in-time",
+      "family": "in-uses",
+      "title": "IN + TIME BOX & “IN 10 MINUTES” — in ten minutes",
+      "alt": "I’ll be back in ten minutes and update you.",
+      "src": "patterns/in-uses/in-uses-in-time.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "in-uses",
+        "in-time"
+      ],
+      "lessonId": "nb-in-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "in-time"
+    },
+    "in-uses-in-space": {
+      "conceptId": "in-uses-in-space",
+      "family": "in-uses",
+      "title": "IN + ENCLOSED SPACE, CITY, CAR OR TEXT — in a taxi",
+      "alt": "I’m sitting in a taxi — I’ll be there in twenty minutes.",
+      "src": "patterns/in-uses/in-uses-in-space.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "in-uses",
+        "in-space"
+      ],
+      "lessonId": "nb-in-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "in-space"
+    },
+    "in-uses-in-form": {
+      "conceptId": "in-uses-in-form",
+      "family": "in-uses",
+      "title": "IN ENGLISH, IN CASH, IN BLUE — in English",
+      "alt": "Please write this email in clear, simple English.",
+      "src": "patterns/in-uses/in-uses-in-form.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "in-uses",
+        "in-form"
+      ],
+      "lessonId": "nb-in-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "in-form"
+    },
+    "in-uses-in-verbs": {
+      "conceptId": "in-uses-in-verbs",
+      "family": "in-uses",
+      "title": "INTERESTED / INVOLVED / BELIEVE IN — interested in",
+      "alt": "I’m interested in learning faster ways to work with AI.",
+      "src": "patterns/in-uses/in-uses-in-verbs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "in-uses",
+        "in-verbs"
+      ],
+      "lessonId": "nb-in-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "in-verbs"
+    },
+    "at-uses-overview": {
+      "conceptId": "at-uses-overview",
+      "family": "at-uses",
+      "title": "AT",
+      "alt": "I’m checking the old bug reports at the moment. Write your name right at the top of the form. Don’t shout at each other — let’s talk calmly. I’m terrible at remembering people’s names. I bought this coat at half price at the end of winter. She’s at lunch right now — can I take a message?",
+      "src": "patterns/at-uses/at-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "at-uses",
+        "overview"
+      ],
+      "lessonId": "nb-at-uses",
+      "source": "ChatGPT Images"
+    },
+    "at-uses-at-time": {
+      "conceptId": "at-uses-at-time",
+      "family": "at-uses",
+      "title": "AT + EXACT TIME — at ten",
+      "alt": "Our daily stand-up starts at ten o’clock sharp.",
+      "src": "patterns/at-uses/at-uses-at-time.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "at-uses",
+        "at-time"
+      ],
+      "lessonId": "nb-at-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "at-time"
+    },
+    "at-uses-at-place": {
+      "conceptId": "at-uses-at-place",
+      "family": "at-uses",
+      "title": "AT + PLACE PIN — at home",
+      "alt": "I’m working from home today — I’ll be at home all day.",
+      "src": "patterns/at-uses/at-uses-at-place.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "at-uses",
+        "at-place"
+      ],
+      "lessonId": "nb-at-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "at-place"
+    },
+    "at-uses-at-target": {
+      "conceptId": "at-uses-at-target",
+      "family": "at-uses",
+      "title": "LOOK / POINT / SMILE / LAUGH / SHOUT AT — smile at",
+      "alt": "Don’t forget to smile at your neighbour when you walk past.",
+      "src": "patterns/at-uses/at-uses-at-target.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "at-uses",
+        "at-target"
+      ],
+      "lessonId": "nb-at-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "at-target"
+    },
+    "at-uses-at-skill": {
+      "conceptId": "at-uses-at-skill",
+      "family": "at-uses",
+      "title": "GOOD AT / BAD AT / SURPRISED AT — good at + -ing",
+      "alt": "She’s really good at tracking down tricky bugs.",
+      "src": "patterns/at-uses/at-uses-at-skill.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "at-uses",
+        "at-skill"
+      ],
+      "lessonId": "nb-at-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "at-skill"
+    },
+    "at-uses-at-rate": {
+      "conceptId": "at-uses-at-rate",
+      "family": "at-uses",
+      "title": "AT + SPEED, PRICE, AGE & LEVEL — at eighty",
+      "alt": "Keep the car at eighty instead of driving at a hundred on the highway.",
+      "src": "patterns/at-uses/at-uses-at-rate.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "at-uses",
+        "at-rate"
+      ],
+      "lessonId": "nb-at-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "at-rate"
+    },
+    "at-uses-at-event": {
+      "conceptId": "at-uses-at-event",
+      "family": "at-uses",
+      "title": "AT + EVENT OR MEAL — at a tech conference",
+      "alt": "We met at a tech conference five years ago.",
+      "src": "patterns/at-uses/at-uses-at-event.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "at-uses",
+        "at-event"
+      ],
+      "lessonId": "nb-at-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "at-event"
+    },
+    "at-uses-at-chunks": {
+      "conceptId": "at-uses-at-chunks",
+      "family": "at-uses",
+      "title": "FIXED CHUNKS — At first, …",
+      "alt": "At first I found this new tool a bit odd, though I like it now.",
+      "src": "patterns/at-uses/at-uses-at-chunks.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "at-uses",
+        "at-chunks"
+      ],
+      "lessonId": "nb-at-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "at-chunks"
+    },
+    "for-uses-overview": {
+      "conceptId": "for-uses-overview",
+      "family": "for-uses",
+      "title": "FOR",
+      "alt": "We took a tea break for ten minutes. Too much screen time is bad for your eyes. We’re heading out for lunch at half past twelve. Sorry for joining the call five minutes late. I bought this second-hand monitor for a great price.",
+      "src": "patterns/for-uses/for-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "for-uses",
+        "overview"
+      ],
+      "lessonId": "nb-for-uses",
+      "source": "ChatGPT Images"
+    },
+    "for-uses-for-time": {
+      "conceptId": "for-uses-for-time",
+      "family": "for-uses",
+      "title": "FOR + DURATION — for five years",
+      "alt": "I’ve been working with this team for five years.",
+      "src": "patterns/for-uses/for-uses-for-time.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "for-uses",
+        "for-time"
+      ],
+      "lessonId": "nb-for-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "for-time"
+    },
+    "for-uses-for-person": {
+      "conceptId": "for-uses-for-person",
+      "family": "for-uses",
+      "title": "FOR + PERSON — for you",
+      "alt": "There’s a parcel for you at reception.",
+      "src": "patterns/for-uses/for-uses-for-person.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "for-uses",
+        "for-person"
+      ],
+      "lessonId": "nb-for-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "for-person"
+    },
+    "for-uses-for-purpose": {
+      "conceptId": "for-uses-for-purpose",
+      "family": "for-uses",
+      "title": "FOR + NOUN / -ING — head out for lunch",
+      "alt": "We’re heading out for lunch at half past twelve.",
+      "src": "patterns/for-uses/for-uses-for-purpose.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "for-uses",
+        "for-purpose"
+      ],
+      "lessonId": "nb-for-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "for-purpose"
+    },
+    "for-uses-for-reason": {
+      "conceptId": "for-uses-for-reason",
+      "family": "for-uses",
+      "title": "THANKS FOR / SORRY FOR / FAMOUS FOR — Thanks for + -ing",
+      "alt": "Thanks so much for helping me so quickly!",
+      "src": "patterns/for-uses/for-uses-for-reason.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "for-uses",
+        "for-reason"
+      ],
+      "lessonId": "nb-for-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "for-reason"
+    },
+    "for-uses-for-verbs": {
+      "conceptId": "for-uses-for-verbs",
+      "family": "for-uses",
+      "title": "WAIT / LOOK / ASK / APPLY / PAY FOR & PRICE — wait for",
+      "alt": "I’m waiting for your email so we can move forward.",
+      "src": "patterns/for-uses/for-uses-for-verbs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "for-uses",
+        "for-verbs"
+      ],
+      "lessonId": "nb-for-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "for-verbs"
     }
   }
 }
