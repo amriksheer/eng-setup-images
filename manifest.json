@@ -7749,7 +7749,7 @@
       "conceptId": "up-to-date-overview",
       "family": "up-to-date",
       "title": "UP TO DATE",
-      "alt": "Can you bring the wiki up to date? These numbers are out of date. This is the most up-to-date version.",
+      "alt": "The docs are up to date. Can you bring the wiki up to date? These numbers are out of date. This is the most up-to-date version.",
       "src": "patterns/up-to-date/up-to-date-overview.webp",
       "roles": [
         "learning-visual",
@@ -7904,6 +7904,24 @@
       "lessonId": "nb-in-charge-of",
       "source": "ChatGPT Images",
       "sectionId": "nch-p4"
+    },
+    "up-to-date-upt-p1": {
+      "conceptId": "up-to-date-upt-p1",
+      "family": "up-to-date",
+      "title": "BE UP TO DATE — The docs + are up to date · the app / my phone + is up to date",
+      "alt": "The docs are up to date.",
+      "src": "patterns/up-to-date/up-to-date-upt-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "up-to-date",
+        "upt-p1"
+      ],
+      "lessonId": "nb-up-to-date",
+      "source": "ChatGPT Images",
+      "sectionId": "upt-p1"
     }
   }
 }
