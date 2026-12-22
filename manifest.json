@@ -8367,6 +8367,202 @@
       "lessonId": "nb-at-the-end-of-the-day",
       "source": "ChatGPT Images",
       "sectionId": "tth-p4"
+    },
+    "in-a-nutshell-overview": {
+      "conceptId": "in-a-nutshell-overview",
+      "family": "in-a-nutshell",
+      "title": "IN A NUTSHELL",
+      "alt": "In a nutshell, the holiday was great. That’s our plan in a nutshell. What happened in the meeting, in a nutshell? In a nutshell: faster pages, fewer bugs.",
+      "src": "patterns/in-a-nutshell/in-a-nutshell-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "in-a-nutshell",
+        "overview"
+      ],
+      "lessonId": "nb-in-a-nutshell",
+      "source": "ChatGPT Images"
+    },
+    "in-a-nutshell-nnt-p1": {
+      "conceptId": "in-a-nutshell-nnt-p1",
+      "family": "in-a-nutshell",
+      "title": "IN A NUTSHELL, + SENTENCE — In a nutshell, + the project is behind / the holiday was great",
+      "alt": "In a nutshell, we want bill payment to take one click.",
+      "src": "patterns/in-a-nutshell/in-a-nutshell-nnt-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "in-a-nutshell",
+        "nnt-p1"
+      ],
+      "lessonId": "nb-in-a-nutshell",
+      "source": "ChatGPT Images",
+      "sectionId": "nnt-p1"
+    },
+    "in-a-nutshell-nnt-p2": {
+      "conceptId": "in-a-nutshell-nnt-p2",
+      "family": "in-a-nutshell",
+      "title": "THAT’S + X + IN A NUTSHELL — That’s + it / our plan / the problem + in a nutshell.",
+      "alt": "That’s it in a nutshell.",
+      "src": "patterns/in-a-nutshell/in-a-nutshell-nnt-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "in-a-nutshell",
+        "nnt-p2"
+      ],
+      "lessonId": "nb-in-a-nutshell",
+      "source": "ChatGPT Images",
+      "sectionId": "nnt-p2"
+    },
+    "in-a-nutshell-nnt-p3": {
+      "conceptId": "in-a-nutshell-nnt-p3",
+      "family": "in-a-nutshell",
+      "title": "IN A NUTSHELL, WHAT …? — In a nutshell, what … ? · What …, in a nutshell?",
+      "alt": "Can you explain it in a nutshell?",
+      "src": "patterns/in-a-nutshell/in-a-nutshell-nnt-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "in-a-nutshell",
+        "nnt-p3"
+      ],
+      "lessonId": "nb-in-a-nutshell",
+      "source": "ChatGPT Images",
+      "sectionId": "nnt-p3"
+    },
+    "in-a-nutshell-nnt-p4": {
+      "conceptId": "in-a-nutshell-nnt-p4",
+      "family": "in-a-nutshell",
+      "title": "IN A NUTSHELL: + SHORT LIST — In a nutshell: + faster pages, fewer bugs",
+      "alt": "In a nutshell: faster pages, fewer bugs.",
+      "src": "patterns/in-a-nutshell/in-a-nutshell-nnt-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "in-a-nutshell",
+        "nnt-p4"
+      ],
+      "lessonId": "nb-in-a-nutshell",
+      "source": "ChatGPT Images",
+      "sectionId": "nnt-p4"
+    },
+    "shall-overview": {
+      "conceptId": "shall-overview",
+      "family": "shall",
+      "title": "SHALL",
+      "alt": "Shall I share my screen so we can check the logs together? Everyone’s here — shall we get started? Shall we say Monday at three for our next call? Shall I carry that heavy box inside for you? Under the contract, the company shall pay within thirty days.",
+      "src": "patterns/shall/shall-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "shall",
+        "overview"
+      ],
+      "lessonId": "nb-shall",
+      "source": "ChatGPT Images"
+    },
+    "shall-shl-i": {
+      "conceptId": "shall-shl-i",
+      "family": "shall",
+      "title": "SHALL I…? — Shall I + V1? (Shall I share…? / Shall I open…? / Shall I call…?)",
+      "alt": "Shall I share my screen so we can check the logs together?",
+      "src": "patterns/shall/shall-shl-i.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "shall",
+        "shl-i"
+      ],
+      "lessonId": "nb-shall",
+      "source": "ChatGPT Images",
+      "sectionId": "shl-i"
+    },
+    "shall-shl-we": {
+      "conceptId": "shall-shl-we",
+      "family": "shall",
+      "title": "SHALL WE…? & WH- + SHALL WE…? — Shall we get started?",
+      "alt": "Everyone’s here — shall we get started?",
+      "src": "patterns/shall/shall-shl-we.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "shall",
+        "shl-we"
+      ],
+      "lessonId": "nb-shall",
+      "source": "ChatGPT Images",
+      "sectionId": "shl-we"
+    },
+    "shall-shl-tag": {
+      "conceptId": "shall-shl-tag",
+      "family": "shall",
+      "title": "LET’S…, SHALL WE? & SHALL WE SAY…? — Let’s…, shall we?",
+      "alt": "Let’s take a five-minute tea break, shall we?",
+      "src": "patterns/shall/shall-shl-tag.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "shall",
+        "shl-tag"
+      ],
+      "lessonId": "nb-shall",
+      "source": "ChatGPT Images",
+      "sectionId": "shl-tag"
+    },
+    "shall-shl-chooser": {
+      "conceptId": "shall-shl-chooser",
+      "family": "shall",
+      "title": "SHALL, SHOULD, WILL OR COULD? — Shall I…? (offer)",
+      "alt": "Shall I carry that heavy box inside for you?",
+      "src": "patterns/shall/shall-shl-chooser.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "shall",
+        "shl-chooser"
+      ],
+      "lessonId": "nb-shall",
+      "source": "ChatGPT Images",
+      "sectionId": "shl-chooser"
+    },
+    "shall-shl-formal": {
+      "conceptId": "shall-shl-formal",
+      "family": "shall",
+      "title": "FORMAL & FIXED PHRASES — We shall see!",
+      "alt": "We shall see how this change performs — let’s decide tomorrow.",
+      "src": "patterns/shall/shall-shl-formal.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "shall",
+        "shl-formal"
+      ],
+      "lessonId": "nb-shall",
+      "source": "ChatGPT Images",
+      "sectionId": "shl-formal"
     }
   }
 }
