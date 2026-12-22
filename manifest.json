@@ -8991,6 +8991,667 @@
       "lessonId": "nb-for-uses",
       "source": "ChatGPT Images",
       "sectionId": "for-verbs"
+    },
+    "with-uses-overview": {
+      "conceptId": "with-uses-overview",
+      "family": "with-uses",
+      "title": "WITH",
+      "alt": "I love hot tea with ginger in winter. You can open the back door with this small key. My manager wasn’t angry with me — just worried about the deadline. I completely agree with you on that point. What’s wrong with the Wi-Fi today? It keeps dropping. With that in mind, let’s start with a small release.",
+      "src": "patterns/with-uses/with-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "with-uses",
+        "overview"
+      ],
+      "lessonId": "nb-with-uses",
+      "source": "ChatGPT Images"
+    },
+    "with-uses-with-together": {
+      "conceptId": "with-uses-with-together",
+      "family": "with-uses",
+      "title": "TOGETHER & HAVING — with me",
+      "alt": "Can you join the evening call with me?",
+      "src": "patterns/with-uses/with-uses-with-together.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "with-uses",
+        "with-together"
+      ],
+      "lessonId": "nb-with-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "with-together"
+    },
+    "with-uses-with-tool": {
+      "conceptId": "with-uses-with-tool",
+      "family": "with-uses",
+      "title": "WITH + TOOL OR MATERIAL — with this small key",
+      "alt": "You can open the back door with this small key.",
+      "src": "patterns/with-uses/with-uses-with-tool.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "with-uses",
+        "with-tool"
+      ],
+      "lessonId": "nb-with-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "with-tool"
+    },
+    "with-uses-with-feel": {
+      "conceptId": "with-uses-with-feel",
+      "family": "with-uses",
+      "title": "ANGRY / HAPPY / PLEASED / BUSY WITH — happy with + noun",
+      "alt": "The client was really happy with the new design.",
+      "src": "patterns/with-uses/with-uses-with-feel.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "with-uses",
+        "with-feel"
+      ],
+      "lessonId": "nb-with-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "with-feel"
+    },
+    "with-uses-with-verbs": {
+      "conceptId": "with-uses-with-verbs",
+      "family": "with-uses",
+      "title": "VERBS + WITH — deal with + noun",
+      "alt": "I’ll deal with this customer ticket right after the call.",
+      "src": "patterns/with-uses/with-uses-with-verbs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "with-uses",
+        "with-verbs"
+      ],
+      "lessonId": "nb-with-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "with-verbs"
+    },
+    "with-uses-with-wrong": {
+      "conceptId": "with-uses-with-wrong",
+      "family": "with-uses",
+      "title": "WRONG WITH & PROBLEM WITH — What’s wrong with…?",
+      "alt": "What’s wrong with the Wi-Fi today? It keeps dropping.",
+      "src": "patterns/with-uses/with-uses-with-wrong.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "with-uses",
+        "with-wrong"
+      ],
+      "lessonId": "nb-with-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "with-wrong"
+    },
+    "with-uses-with-without": {
+      "conceptId": "with-uses-with-without",
+      "family": "with-uses",
+      "title": "WITH VS WITHOUT — without + -ing",
+      "alt": "Don’t deploy without running all the tests first.",
+      "src": "patterns/with-uses/with-uses-with-without.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "with-uses",
+        "with-without"
+      ],
+      "lessonId": "nb-with-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "with-without"
+    },
+    "from-uses-overview": {
+      "conceptId": "from-uses-overview",
+      "family": "from-uses",
+      "title": "FROM",
+      "alt": "I work from home on Fridays to skip the long commute. We’ll test the new model from Monday to Wednesday. I just got an approval email from my manager. Your answer is completely different from mine. Backups protect us from losing data by mistake.",
+      "src": "patterns/from-uses/from-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "from-uses",
+        "overview"
+      ],
+      "lessonId": "nb-from-uses",
+      "source": "ChatGPT Images"
+    },
+    "from-uses-from-origin": {
+      "conceptId": "from-uses-from-origin",
+      "family": "from-uses",
+      "title": "FROM + PLACE OR ORIGIN — I’m from + place",
+      "alt": "I’m from Punjab, though I live near Delhi now.",
+      "src": "patterns/from-uses/from-uses-from-origin.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "from-uses",
+        "from-origin"
+      ],
+      "lessonId": "nb-from-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "from-origin"
+    },
+    "from-uses-from-time": {
+      "conceptId": "from-uses-from-time",
+      "family": "from-uses",
+      "title": "FROM … TO … — from 9 to 5",
+      "alt": "Our support team is available from nine to five.",
+      "src": "patterns/from-uses/from-uses-from-time.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "from-uses",
+        "from-time"
+      ],
+      "lessonId": "nb-from-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "from-time"
+    },
+    "from-uses-from-source": {
+      "conceptId": "from-uses-from-source",
+      "family": "from-uses",
+      "title": "HEAR FROM, EMAIL FROM & MADE FROM — hear from + person",
+      "alt": "Have you heard from the client yet?",
+      "src": "patterns/from-uses/from-uses-from-source.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "from-uses",
+        "from-source"
+      ],
+      "lessonId": "nb-from-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "from-source"
+    },
+    "from-uses-from-apart": {
+      "conceptId": "from-uses-from-apart",
+      "family": "from-uses",
+      "title": "FAR FROM, DIFFERENT FROM & APART FROM — far from",
+      "alt": "The new office isn’t far from the metro station.",
+      "src": "patterns/from-uses/from-uses-from-apart.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "from-uses",
+        "from-apart"
+      ],
+      "lessonId": "nb-from-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "from-apart"
+    },
+    "from-uses-from-block": {
+      "conceptId": "from-uses-from-block",
+      "family": "from-uses",
+      "title": "PREVENT / STOP / PROTECT FROM + -ING — prevent + X + from + -ing",
+      "alt": "The automatic check prevented the system from crashing.",
+      "src": "patterns/from-uses/from-uses-from-block.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "from-uses",
+        "from-block"
+      ],
+      "lessonId": "nb-from-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "from-block"
+    },
+    "by-uses-overview": {
+      "conceptId": "by-uses-overview",
+      "family": "by-uses",
+      "title": "BY",
+      "alt": "Please send the final report by Friday. I’ll send you the details by email. You can fix this bug by restarting the server. The design has been approved by the client. Let’s sit at the table by the window. I missed my bus by two minutes.",
+      "src": "patterns/by-uses/by-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "by-uses",
+        "overview"
+      ],
+      "lessonId": "nb-by-uses",
+      "source": "ChatGPT Images"
+    },
+    "by-uses-by-deadline": {
+      "conceptId": "by-uses-by-deadline",
+      "family": "by-uses",
+      "title": "BY + DEADLINE — by Friday",
+      "alt": "Please send the final report by Friday.",
+      "src": "patterns/by-uses/by-uses-by-deadline.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "by-uses",
+        "by-deadline"
+      ],
+      "lessonId": "nb-by-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "by-deadline"
+    },
+    "by-uses-by-method": {
+      "conceptId": "by-uses-by-method",
+      "family": "by-uses",
+      "title": "BY + TRANSPORT / METHOD — by metro",
+      "alt": "I usually go to work by metro.",
+      "src": "patterns/by-uses/by-uses-by-method.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "by-uses",
+        "by-method"
+      ],
+      "lessonId": "nb-by-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "by-method"
+    },
+    "by-uses-by-ing": {
+      "conceptId": "by-uses-by-ing",
+      "family": "by-uses",
+      "title": "BY + -ING — fix it by restarting",
+      "alt": "You can fix this bug by restarting the server.",
+      "src": "patterns/by-uses/by-uses-by-ing.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "by-uses",
+        "by-ing"
+      ],
+      "lessonId": "nb-by-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "by-ing"
+    },
+    "by-uses-by-agent": {
+      "conceptId": "by-uses-by-agent",
+      "family": "by-uses",
+      "title": "PASSIVE + BY + WHO DID IT — built by + team",
+      "alt": "This new feature was built by our core team.",
+      "src": "patterns/by-uses/by-uses-by-agent.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "by-uses",
+        "by-agent"
+      ],
+      "lessonId": "nb-by-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "by-agent"
+    },
+    "by-uses-by-near": {
+      "conceptId": "by-uses-by-near",
+      "family": "by-uses",
+      "title": "NEAR & PAST — by the window",
+      "alt": "Let’s sit at the table by the window.",
+      "src": "patterns/by-uses/by-uses-by-near.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "by-uses",
+        "by-near"
+      ],
+      "lessonId": "nb-by-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "by-near"
+    },
+    "by-uses-by-amount": {
+      "conceptId": "by-uses-by-amount",
+      "family": "by-uses",
+      "title": "BY + AMOUNT & X BY X — up by 10%",
+      "alt": "Costs went up by ten percent last month.",
+      "src": "patterns/by-uses/by-uses-by-amount.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "by-uses",
+        "by-amount"
+      ],
+      "lessonId": "nb-by-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "by-amount"
+    },
+    "by-uses-by-self": {
+      "conceptId": "by-uses-by-self",
+      "family": "by-uses",
+      "title": "BY MYSELF / YOURSELF / ITSELF — by myself",
+      "alt": "I built the whole demo by myself.",
+      "src": "patterns/by-uses/by-uses-by-self.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "by-uses",
+        "by-self"
+      ],
+      "lessonId": "nb-by-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "by-self"
+    },
+    "by-uses-by-phrases": {
+      "conceptId": "by-uses-by-phrases",
+      "family": "by-uses",
+      "title": "VERBS & FIXED PHRASES — get by",
+      "alt": "My Punjabi isn’t fluent, but I get by.",
+      "src": "patterns/by-uses/by-uses-by-phrases.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "by-uses",
+        "by-phrases"
+      ],
+      "lessonId": "nb-by-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "by-phrases"
+    },
+    "about-uses-overview": {
+      "conceptId": "about-uses-overview",
+      "family": "about-uses",
+      "title": "ABOUT",
+      "alt": "Let’s talk about Friday’s release on the call. Don’t worry about it — I’ll send this file by evening. About thirty people joined yesterday’s workshop. I’m feeling great this evening — how about you? Grab an umbrella — it’s about to rain.",
+      "src": "patterns/about-uses/about-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "about-uses",
+        "overview"
+      ],
+      "lessonId": "nb-about-uses",
+      "source": "ChatGPT Images"
+    },
+    "about-uses-about-topic": {
+      "conceptId": "about-uses-about-topic",
+      "family": "about-uses",
+      "title": "TALK / THINK / TELL ABOUT — talk about + topic",
+      "alt": "Let’s talk about Friday’s release on the call.",
+      "src": "patterns/about-uses/about-uses-about-topic.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "about-uses",
+        "about-topic"
+      ],
+      "lessonId": "nb-about-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "about-topic"
+    },
+    "about-uses-about-feel": {
+      "conceptId": "about-uses-about-feel",
+      "family": "about-uses",
+      "title": "WORRIED / EXCITED / SORRY ABOUT — Don’t worry about it.",
+      "alt": "Don’t worry about it — I’ll send this file by evening.",
+      "src": "patterns/about-uses/about-uses-about-feel.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "about-uses",
+        "about-feel"
+      ],
+      "lessonId": "nb-about-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "about-feel"
+    },
+    "about-uses-about-number": {
+      "conceptId": "about-uses-about-number",
+      "family": "about-uses",
+      "title": "ABOUT + NUMBER — about twenty minutes",
+      "alt": "It takes about twenty minutes to get to the office from here.",
+      "src": "patterns/about-uses/about-uses-about-number.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "about-uses",
+        "about-number"
+      ],
+      "lessonId": "nb-about-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "about-number"
+    },
+    "about-uses-about-suggest": {
+      "conceptId": "about-uses-about-suggest",
+      "family": "about-uses",
+      "title": "HOW ABOUT…? & WHAT ABOUT…? — How about + -ing?",
+      "alt": "How about stopping for five minutes for a cup of tea?",
+      "src": "patterns/about-uses/about-uses-about-suggest.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "about-uses",
+        "about-suggest"
+      ],
+      "lessonId": "nb-about-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "about-suggest"
+    },
+    "about-uses-about-edge": {
+      "conceptId": "about-uses-about-edge",
+      "family": "about-uses",
+      "title": "BE ABOUT TO + V1 — I’m just about to + V1",
+      "alt": "I was just about to message you when your call came in!",
+      "src": "patterns/about-uses/about-uses-about-edge.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "about-uses",
+        "about-edge"
+      ],
+      "lessonId": "nb-about-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "about-edge"
+    },
+    "up-pattern-overview": {
+      "conceptId": "up-pattern-overview",
+      "family": "up-pattern",
+      "title": "VERB + UP",
+      "alt": "Cover up the leftover food and put it in the fridge. Eat up your vegetables — don’t leave any. We’ll clean up this old code before merging. Go ahead, I’ll catch up with you after this call. This story doesn’t add up — something feels off. Cheer up — one rough demo isn’t the end of the world.",
+      "src": "patterns/up-pattern/up-pattern-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "up-pattern",
+        "overview"
+      ],
+      "lessonId": "nb-up-pattern",
+      "source": "ChatGPT Images"
+    },
+    "up-pattern-up-cover": {
+      "conceptId": "up-pattern-up-cover",
+      "family": "up-pattern",
+      "title": "COVER UP — cover up + noun",
+      "alt": "They tried to cover up the mistake before the audit.",
+      "src": "patterns/up-pattern/up-pattern-up-cover.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "up-pattern",
+        "up-cover"
+      ],
+      "lessonId": "nb-up-pattern",
+      "source": "ChatGPT Images",
+      "sectionId": "up-cover"
+    },
+    "up-pattern-up-finish": {
+      "conceptId": "up-pattern-up-finish",
+      "family": "up-pattern",
+      "title": "EAT UP / USE UP — eat up + food",
+      "alt": "Eat up your vegetables — don’t leave any.",
+      "src": "patterns/up-pattern/up-pattern-up-finish.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "up-pattern",
+        "up-finish"
+      ],
+      "lessonId": "nb-up-pattern",
+      "source": "ChatGPT Images",
+      "sectionId": "up-finish"
+    },
+    "up-pattern-up-clean": {
+      "conceptId": "up-pattern-up-clean",
+      "family": "up-pattern",
+      "title": "CLEAN UP / TIDY UP / WRAP UP — clean up + mess/code",
+      "alt": "We’ll clean up this old code before merging.",
+      "src": "patterns/up-pattern/up-pattern-up-clean.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "up-pattern",
+        "up-clean"
+      ],
+      "lessonId": "nb-up-pattern",
+      "source": "ChatGPT Images",
+      "sectionId": "up-clean"
+    },
+    "up-pattern-up-catch": {
+      "conceptId": "up-pattern-up-catch",
+      "family": "up-pattern",
+      "title": "CATCH UP — Let’s catch up soon.",
+      "alt": "It’s been ages — let’s catch up over coffee on Friday.",
+      "src": "patterns/up-pattern/up-pattern-up-catch.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "up-pattern",
+        "up-catch"
+      ],
+      "lessonId": "nb-up-pattern",
+      "source": "ChatGPT Images",
+      "sectionId": "up-catch"
+    },
+    "up-pattern-up-collect": {
+      "conceptId": "up-pattern-up-collect",
+      "family": "up-pattern",
+      "title": "SAVE UP / ADD UP / SUM UP — save up for X",
+      "alt": "He’s saving up for a new laptop.",
+      "src": "patterns/up-pattern/up-pattern-up-collect.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "up-pattern",
+        "up-collect"
+      ],
+      "lessonId": "nb-up-pattern",
+      "source": "ChatGPT Images",
+      "sectionId": "up-collect"
+    },
+    "up-pattern-up-lift": {
+      "conceptId": "up-pattern-up-lift",
+      "family": "up-pattern",
+      "title": "SPEAK UP / CHEER UP / WAKE UP / GROW UP — speak up",
+      "alt": "Sorry, could you speak up a bit? The line is weak.",
+      "src": "patterns/up-pattern/up-pattern-up-lift.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "up-pattern",
+        "up-lift"
+      ],
+      "lessonId": "nb-up-pattern",
+      "source": "ChatGPT Images",
+      "sectionId": "up-lift"
+    },
+    "up-pattern-up-end-mess": {
+      "conceptId": "up-pattern-up-end-mess",
+      "family": "up-pattern",
+      "title": "END UP / MESS UP — end up + -ing",
+      "alt": "We planned to stay five minutes, but we ended up staying two hours.",
+      "src": "patterns/up-pattern/up-pattern-up-end-mess.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "up-pattern",
+        "up-end-mess"
+      ],
+      "lessonId": "nb-up-pattern",
+      "source": "ChatGPT Images",
+      "sectionId": "up-end-mess"
+    },
+    "up-pattern-up-close-appear": {
+      "conceptId": "up-pattern-up-close-appear",
+      "family": "up-pattern",
+      "title": "LOCK UP / PACK UP / SHOW UP — lock up",
+      "alt": "Who’s locking up the office tonight?",
+      "src": "patterns/up-pattern/up-pattern-up-close-appear.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "up-pattern",
+        "up-close-appear"
+      ],
+      "lessonId": "nb-up-pattern",
+      "source": "ChatGPT Images",
+      "sectionId": "up-close-appear"
     }
   }
 }
