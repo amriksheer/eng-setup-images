@@ -6212,6 +6212,24 @@
       ],
       "lessonId": "nb-get-tenses-causative",
       "source": "ChatGPT Images"
+    },
+    "latency-overview": {
+      "conceptId": "latency-overview",
+      "family": "latency",
+      "title": "LATENCY",
+      "alt": "LATENCY — The checkout API has high latency right now. There was a sudden latency spike right after the deploy at nine. Adding a cache will cut our latency roughly in half. Because of the TV stream latency during a live match, we hear the neighbours cheer first.",
+      "src": "patterns/latency/latency-overview.jpg",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "latency",
+        "overview"
+      ],
+      "lessonId": "nb-latency",
+      "source": "Gemini",
+      "sourceUrl": "https://share.gemini.google/sqU2ZI5kDjEf"
     }
   }
 }
