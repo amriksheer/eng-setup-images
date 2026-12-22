@@ -7477,6 +7477,433 @@
       "lessonId": "nb-heads-up",
       "source": "ChatGPT Images",
       "sectionId": "hds-p4"
+    },
+    "keep-in-mind-overview": {
+      "conceptId": "keep-in-mind-overview",
+      "family": "keep-in-mind",
+      "title": "KEEP IN MIND",
+      "alt": "Keep in mind that the shop closes at six. Keep the deadline in mind. She wrote the guide with beginners in mind. I’ll keep you in mind for the next project.",
+      "src": "patterns/keep-in-mind/keep-in-mind-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "keep-in-mind",
+        "overview"
+      ],
+      "lessonId": "nb-keep-in-mind",
+      "source": "ChatGPT Images"
+    },
+    "keep-in-mind-kpn-p1": {
+      "conceptId": "keep-in-mind-kpn-p1",
+      "family": "keep-in-mind",
+      "title": "KEEP IN MIND THAT + SENTENCE — Keep in mind that + sentence",
+      "alt": "Keep in mind that many of our customers have old phones.",
+      "src": "patterns/keep-in-mind/keep-in-mind-kpn-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "keep-in-mind",
+        "kpn-p1"
+      ],
+      "lessonId": "nb-keep-in-mind",
+      "source": "ChatGPT Images",
+      "sectionId": "kpn-p1"
+    },
+    "keep-in-mind-kpn-p2": {
+      "conceptId": "keep-in-mind-kpn-p2",
+      "family": "keep-in-mind",
+      "title": "KEEP + THING + IN MIND — keep + it / that / the deadline + in mind",
+      "alt": "Thanks, I’ll keep it in mind.",
+      "src": "patterns/keep-in-mind/keep-in-mind-kpn-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "keep-in-mind",
+        "kpn-p2"
+      ],
+      "lessonId": "nb-keep-in-mind",
+      "source": "ChatGPT Images",
+      "sectionId": "kpn-p2"
+    },
+    "keep-in-mind-kpn-p3": {
+      "conceptId": "keep-in-mind-kpn-p3",
+      "family": "keep-in-mind",
+      "title": "WITH + THING + IN MIND — built / wrote / packed + with + noun + in mind",
+      "alt": "We built the app with older users in mind.",
+      "src": "patterns/keep-in-mind/keep-in-mind-kpn-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "keep-in-mind",
+        "kpn-p3"
+      ],
+      "lessonId": "nb-keep-in-mind",
+      "source": "ChatGPT Images",
+      "sectionId": "kpn-p3"
+    },
+    "keep-in-mind-kpn-p4": {
+      "conceptId": "keep-in-mind-kpn-p4",
+      "family": "keep-in-mind",
+      "title": "KEEP SOMEONE IN MIND FOR — keep + person + in mind for + chance · if + sentence",
+      "alt": "I’ll keep you in mind for the next project.",
+      "src": "patterns/keep-in-mind/keep-in-mind-kpn-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "keep-in-mind",
+        "kpn-p4"
+      ],
+      "lessonId": "nb-keep-in-mind",
+      "source": "ChatGPT Images",
+      "sectionId": "kpn-p4"
+    },
+    "on-track-overview": {
+      "conceptId": "on-track-overview",
+      "family": "on-track",
+      "title": "ON TRACK",
+      "alt": "The project is on track for Friday. Let’s get the project back on track. The meeting got off track; let’s go back to the agenda. Let’s keep the project on track.",
+      "src": "patterns/on-track/on-track-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "on-track",
+        "overview"
+      ],
+      "lessonId": "nb-on-track",
+      "source": "ChatGPT Images"
+    },
+    "on-track-ntr-p1": {
+      "conceptId": "on-track-ntr-p1",
+      "family": "on-track",
+      "title": "BE ON TRACK — We’re on track (for + date / to + V1)",
+      "alt": "We’re on track.",
+      "src": "patterns/on-track/on-track-ntr-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "on-track",
+        "ntr-p1"
+      ],
+      "lessonId": "nb-on-track",
+      "source": "ChatGPT Images",
+      "sectionId": "ntr-p1"
+    },
+    "on-track-ntr-p2": {
+      "conceptId": "on-track-ntr-p2",
+      "family": "on-track",
+      "title": "BACK ON TRACK — We’re back on track · get + thing + back on track",
+      "alt": "Ravi helped, and we were back on track.",
+      "src": "patterns/on-track/on-track-ntr-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "on-track",
+        "ntr-p2"
+      ],
+      "lessonId": "nb-on-track",
+      "source": "ChatGPT Images",
+      "sectionId": "ntr-p2"
+    },
+    "on-track-ntr-p3": {
+      "conceptId": "on-track-ntr-p3",
+      "family": "on-track",
+      "title": "OFF TRACK — go / get / be + off track",
+      "alt": "The project went off track in March.",
+      "src": "patterns/on-track/on-track-ntr-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "on-track",
+        "ntr-p3"
+      ],
+      "lessonId": "nb-on-track",
+      "source": "ChatGPT Images",
+      "sectionId": "ntr-p3"
+    },
+    "on-track-ntr-p4": {
+      "conceptId": "on-track-ntr-p4",
+      "family": "on-track",
+      "title": "KEEP / STAY ON TRACK — keep + thing + on track · stay on track",
+      "alt": "Let’s keep the project on track.",
+      "src": "patterns/on-track/on-track-ntr-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "on-track",
+        "ntr-p4"
+      ],
+      "lessonId": "nb-on-track",
+      "source": "ChatGPT Images",
+      "sectionId": "ntr-p4"
+    },
+    "out-of-scope-overview": {
+      "conceptId": "out-of-scope-overview",
+      "family": "out-of-scope",
+      "title": "OUT OF SCOPE",
+      "alt": "That’s out of scope for this project. Which features are in scope for phase one? It’s out of scope for now, but we can look at it next quarter. The client wants to widen the scope.",
+      "src": "patterns/out-of-scope/out-of-scope-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "out-of-scope",
+        "overview"
+      ],
+      "lessonId": "nb-out-of-scope",
+      "source": "ChatGPT Images"
+    },
+    "out-of-scope-out-p1": {
+      "conceptId": "out-of-scope-out-p1",
+      "family": "out-of-scope",
+      "title": "BE OUT OF SCOPE — That’s out of scope (for + project)",
+      "alt": "That’s out of scope for this project.",
+      "src": "patterns/out-of-scope/out-of-scope-out-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "out-of-scope",
+        "out-p1"
+      ],
+      "lessonId": "nb-out-of-scope",
+      "source": "ChatGPT Images",
+      "sectionId": "out-p1"
+    },
+    "out-of-scope-out-p2": {
+      "conceptId": "out-of-scope-out-p2",
+      "family": "out-of-scope",
+      "title": "BE IN SCOPE — X is in scope (for + phase)",
+      "alt": "The login page is in scope.",
+      "src": "patterns/out-of-scope/out-of-scope-out-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "out-of-scope",
+        "out-p2"
+      ],
+      "lessonId": "nb-out-of-scope",
+      "source": "ChatGPT Images",
+      "sectionId": "out-p2"
+    },
+    "out-of-scope-out-p3": {
+      "conceptId": "out-of-scope-out-p3",
+      "family": "out-of-scope",
+      "title": "OUT OF SCOPE FOR NOW — out of scope for now, but … · keep + thing + out of scope",
+      "alt": "It’s out of scope for now, but we can look at it next quarter.",
+      "src": "patterns/out-of-scope/out-of-scope-out-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "out-of-scope",
+        "out-p3"
+      ],
+      "lessonId": "nb-out-of-scope",
+      "source": "ChatGPT Images",
+      "sectionId": "out-p3"
+    },
+    "out-of-scope-out-p4": {
+      "conceptId": "out-of-scope-out-p4",
+      "family": "out-of-scope",
+      "title": "THE SCOPE OF … · CUT THE SCOPE — the scope of + project · cut / widen the scope",
+      "alt": "What is the scope of this project?",
+      "src": "patterns/out-of-scope/out-of-scope-out-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "out-of-scope",
+        "out-p4"
+      ],
+      "lessonId": "nb-out-of-scope",
+      "source": "ChatGPT Images",
+      "sectionId": "out-p4"
+    },
+    "up-to-date-overview": {
+      "conceptId": "up-to-date-overview",
+      "family": "up-to-date",
+      "title": "UP TO DATE",
+      "alt": "Can you bring the wiki up to date? These numbers are out of date. This is the most up-to-date version.",
+      "src": "patterns/up-to-date/up-to-date-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "up-to-date",
+        "overview"
+      ],
+      "lessonId": "nb-up-to-date",
+      "source": "ChatGPT Images"
+    },
+    "up-to-date-upt-p2": {
+      "conceptId": "up-to-date-upt-p2",
+      "family": "up-to-date",
+      "title": "KEEP / BRING … UP TO DATE — keep me / the team + up to date (on X) · bring the wiki + up to date",
+      "alt": "Keep me up to date on the release.",
+      "src": "patterns/up-to-date/up-to-date-upt-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "up-to-date",
+        "upt-p2"
+      ],
+      "lessonId": "nb-up-to-date",
+      "source": "ChatGPT Images",
+      "sectionId": "upt-p2"
+    },
+    "up-to-date-upt-p3": {
+      "conceptId": "up-to-date-upt-p3",
+      "family": "up-to-date",
+      "title": "OUT OF DATE — This guide / these numbers + is / are + out of date",
+      "alt": "This guide is out of date.",
+      "src": "patterns/up-to-date/up-to-date-upt-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "up-to-date",
+        "upt-p3"
+      ],
+      "lessonId": "nb-up-to-date",
+      "source": "ChatGPT Images",
+      "sectionId": "upt-p3"
+    },
+    "up-to-date-upt-p4": {
+      "conceptId": "up-to-date-upt-p4",
+      "family": "up-to-date",
+      "title": "UP-TO-DATE + NOUN — an / the most + up-to-date + list / version / numbers",
+      "alt": "We need up-to-date numbers.",
+      "src": "patterns/up-to-date/up-to-date-upt-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "up-to-date",
+        "upt-p4"
+      ],
+      "lessonId": "nb-up-to-date",
+      "source": "ChatGPT Images",
+      "sectionId": "upt-p4"
+    },
+    "in-charge-of-overview": {
+      "conceptId": "in-charge-of-overview",
+      "family": "in-charge-of",
+      "title": "IN CHARGE OF",
+      "alt": "Nina is in charge of the project. I’ll leave you in charge while I’m away. I’d like to talk to the manager in charge. Someone needs to take charge of this mess.",
+      "src": "patterns/in-charge-of/in-charge-of-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "in-charge-of",
+        "overview"
+      ],
+      "lessonId": "nb-in-charge-of",
+      "source": "ChatGPT Images"
+    },
+    "in-charge-of-nch-p1": {
+      "conceptId": "in-charge-of-nch-p1",
+      "family": "in-charge-of",
+      "title": "BE IN CHARGE OF — Nina / I + am / is + in charge of + the project / testing",
+      "alt": "Nina is in charge of the project.",
+      "src": "patterns/in-charge-of/in-charge-of-nch-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "in-charge-of",
+        "nch-p1"
+      ],
+      "lessonId": "nb-in-charge-of",
+      "source": "ChatGPT Images",
+      "sectionId": "nch-p1"
+    },
+    "in-charge-of-nch-p2": {
+      "conceptId": "in-charge-of-nch-p2",
+      "family": "in-charge-of",
+      "title": "PUT / LEAVE SOMEONE IN CHARGE — put / leave + person + in charge (of X)",
+      "alt": "They put Priya in charge of hiring.",
+      "src": "patterns/in-charge-of/in-charge-of-nch-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "in-charge-of",
+        "nch-p2"
+      ],
+      "lessonId": "nb-in-charge-of",
+      "source": "ChatGPT Images",
+      "sectionId": "nch-p2"
+    },
+    "in-charge-of-nch-p3": {
+      "conceptId": "in-charge-of-nch-p3",
+      "family": "in-charge-of",
+      "title": "BE IN CHARGE · THE PERSON IN CHARGE — Who’s in charge? · the person / manager + in charge",
+      "alt": "Who’s in charge here?",
+      "src": "patterns/in-charge-of/in-charge-of-nch-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "in-charge-of",
+        "nch-p3"
+      ],
+      "lessonId": "nb-in-charge-of",
+      "source": "ChatGPT Images",
+      "sectionId": "nch-p3"
+    },
+    "in-charge-of-nch-p4": {
+      "conceptId": "in-charge-of-nch-p4",
+      "family": "in-charge-of",
+      "title": "TAKE CHARGE — person + took / should take + charge (of X)",
+      "alt": "When the server went down, Ravi took charge.",
+      "src": "patterns/in-charge-of/in-charge-of-nch-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "in-charge-of",
+        "nch-p4"
+      ],
+      "lessonId": "nb-in-charge-of",
+      "source": "ChatGPT Images",
+      "sectionId": "nch-p4"
     }
   }
 }
