@@ -7032,6 +7032,451 @@
       "lessonId": "nb-no-worries-not-at-all-anytime",
       "source": "ChatGPT Images",
       "sectionId": "quick-switch"
+    },
+    "make-sure-overview": {
+      "conceptId": "make-sure-overview",
+      "family": "make-sure",
+      "title": "MAKE SURE",
+      "alt": "Did you make sure the backup finished? I’ll make sure it doesn’t happen again. Make sure to bring your laptop charger. I just wanted to make sure you got my email.",
+      "src": "patterns/make-sure/make-sure-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "make-sure",
+        "overview"
+      ],
+      "lessonId": "nb-make-sure",
+      "source": "ChatGPT Images"
+    },
+    "make-sure-mks-p1": {
+      "conceptId": "make-sure-mks-p1",
+      "family": "make-sure",
+      "title": "MAKE SURE + SENTENCE — Make sure (that) + sentence · Did you make sure + sentence?",
+      "alt": "Make sure the server is running.",
+      "src": "patterns/make-sure/make-sure-mks-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "make-sure",
+        "mks-p1"
+      ],
+      "lessonId": "nb-make-sure",
+      "source": "ChatGPT Images",
+      "sectionId": "mks-p1"
+    },
+    "make-sure-mks-p2": {
+      "conceptId": "make-sure-mks-p2",
+      "family": "make-sure",
+      "title": "MAKE SURE + YOU / IT + VERB — Make sure you + V1 · I’ll make sure it doesn’t + V1",
+      "alt": "Make sure you save your work.",
+      "src": "patterns/make-sure/make-sure-mks-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "make-sure",
+        "mks-p2"
+      ],
+      "lessonId": "nb-make-sure",
+      "source": "ChatGPT Images",
+      "sectionId": "mks-p2"
+    },
+    "make-sure-mks-p3": {
+      "conceptId": "make-sure-mks-p3",
+      "family": "make-sure",
+      "title": "MAKE SURE TO + VERB — Make sure to + V1",
+      "alt": "Make sure to turn off the lights when you leave.",
+      "src": "patterns/make-sure/make-sure-mks-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "make-sure",
+        "mks-p3"
+      ],
+      "lessonId": "nb-make-sure",
+      "source": "ChatGPT Images",
+      "sectionId": "mks-p3"
+    },
+    "make-sure-mks-p4": {
+      "conceptId": "make-sure-mks-p4",
+      "family": "make-sure",
+      "title": "I MADE SURE · I’LL MAKE SURE — I made sure + past · I’ll make sure + present · I just wanted to make sure …",
+      "alt": "I made sure all the tests passed.",
+      "src": "patterns/make-sure/make-sure-mks-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "make-sure",
+        "mks-p4"
+      ],
+      "lessonId": "nb-make-sure",
+      "source": "ChatGPT Images",
+      "sectionId": "mks-p4"
+    },
+    "touch-base-overview": {
+      "conceptId": "touch-base-overview",
+      "family": "touch-base",
+      "title": "TOUCH BASE",
+      "alt": "I’ll touch base with the design team. I wanted to touch base with you about the budget. I’m just touching base about last week’s chat. We touch base with our college friends every month.",
+      "src": "patterns/touch-base/touch-base-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "touch-base",
+        "overview"
+      ],
+      "lessonId": "nb-touch-base",
+      "source": "ChatGPT Images"
+    },
+    "touch-base-toc-p1": {
+      "conceptId": "touch-base-toc-p1",
+      "family": "touch-base",
+      "title": "TOUCH BASE — Let’s touch base + time · I’ll touch base with + person",
+      "alt": "Let’s touch base tomorrow morning.",
+      "src": "patterns/touch-base/touch-base-toc-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "touch-base",
+        "toc-p1"
+      ],
+      "lessonId": "nb-touch-base",
+      "source": "ChatGPT Images",
+      "sectionId": "toc-p1"
+    },
+    "touch-base-toc-p2": {
+      "conceptId": "touch-base-toc-p2",
+      "family": "touch-base",
+      "title": "TOUCH BASE ON / ABOUT + TOPIC — touch base on / about + topic",
+      "alt": "Let’s touch base on the release plan.",
+      "src": "patterns/touch-base/touch-base-toc-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "touch-base",
+        "toc-p2"
+      ],
+      "lessonId": "nb-touch-base",
+      "source": "ChatGPT Images",
+      "sectionId": "toc-p2"
+    },
+    "touch-base-toc-p3": {
+      "conceptId": "touch-base-toc-p3",
+      "family": "touch-base",
+      "title": "JUST TOUCHING BASE — Just touching base: + question · I’m just touching base about …",
+      "alt": "Just touching base: did you get the invoice?",
+      "src": "patterns/touch-base/touch-base-toc-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "touch-base",
+        "toc-p3"
+      ],
+      "lessonId": "nb-touch-base",
+      "source": "ChatGPT Images",
+      "sectionId": "toc-p3"
+    },
+    "touch-base-toc-p4": {
+      "conceptId": "touch-base-toc-p4",
+      "family": "touch-base",
+      "title": "TOUCHED BASE · TOUCH BASE EVERY WEEK — touched base with + person · touch base every + day",
+      "alt": "I touched base with the vendor this morning.",
+      "src": "patterns/touch-base/touch-base-toc-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "touch-base",
+        "toc-p4"
+      ],
+      "lessonId": "nb-touch-base",
+      "source": "ChatGPT Images",
+      "sectionId": "toc-p4"
+    },
+    "circle-back-overview": {
+      "conceptId": "circle-back-overview",
+      "family": "circle-back",
+      "title": "CIRCLE BACK",
+      "alt": "Let’s circle back to the colour later; first let’s pick the sofa. I’ll check with the legal team and circle back to you. I’ll circle back on the pricing question later. Just circling back on last week’s question.",
+      "src": "patterns/circle-back/circle-back-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "circle-back",
+        "overview"
+      ],
+      "lessonId": "nb-circle-back",
+      "source": "ChatGPT Images"
+    },
+    "circle-back-crc-p1": {
+      "conceptId": "circle-back-crc-p1",
+      "family": "circle-back",
+      "title": "CIRCLE BACK TO + TOPIC — Let’s circle back to + topic · We’ll circle back to + topic + later",
+      "alt": "Let’s circle back to this after the demo.",
+      "src": "patterns/circle-back/circle-back-crc-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "circle-back",
+        "crc-p1"
+      ],
+      "lessonId": "nb-circle-back",
+      "source": "ChatGPT Images",
+      "sectionId": "crc-p1"
+    },
+    "circle-back-crc-p2": {
+      "conceptId": "circle-back-crc-p2",
+      "family": "circle-back",
+      "title": "CIRCLE BACK TO + PERSON — I’ll circle back to you by + time · check and circle back to you",
+      "alt": "I’ll circle back to you by tomorrow.",
+      "src": "patterns/circle-back/circle-back-crc-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "circle-back",
+        "crc-p2"
+      ],
+      "lessonId": "nb-circle-back",
+      "source": "ChatGPT Images",
+      "sectionId": "crc-p2"
+    },
+    "circle-back-crc-p3": {
+      "conceptId": "circle-back-crc-p3",
+      "family": "circle-back",
+      "title": "CIRCLE BACK ON + TOPIC — I’ll circle back on + topic (+ time)",
+      "alt": "I’ll circle back on the pricing question later.",
+      "src": "patterns/circle-back/circle-back-crc-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "circle-back",
+        "crc-p3"
+      ],
+      "lessonId": "nb-circle-back",
+      "source": "ChatGPT Images",
+      "sectionId": "crc-p3"
+    },
+    "circle-back-crc-p4": {
+      "conceptId": "circle-back-crc-p4",
+      "family": "circle-back",
+      "title": "CIRCLING BACK · CIRCLED BACK — Just circling back on … · we circled back to …",
+      "alt": "As promised, I’m circling back on the budget.",
+      "src": "patterns/circle-back/circle-back-crc-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "circle-back",
+        "crc-p4"
+      ],
+      "lessonId": "nb-circle-back",
+      "source": "ChatGPT Images",
+      "sectionId": "crc-p4"
+    },
+    "loop-in-overview": {
+      "conceptId": "loop-in-overview",
+      "family": "loop-in",
+      "title": "LOOP IN",
+      "alt": "Let’s loop in the security team. Can you loop me in on the release plan? I’ll keep you in the loop on every change. I’m not in the family group chat, so I’m always out of the loop.",
+      "src": "patterns/loop-in/loop-in-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "loop-in",
+        "overview"
+      ],
+      "lessonId": "nb-loop-in",
+      "source": "ChatGPT Images"
+    },
+    "loop-in-lpn-p1": {
+      "conceptId": "loop-in-lpn-p1",
+      "family": "loop-in",
+      "title": "LOOP IN + PERSON — Let’s loop in + team · I’ll loop + name / him + in",
+      "alt": "Let’s loop in the security team.",
+      "src": "patterns/loop-in/loop-in-lpn-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "loop-in",
+        "lpn-p1"
+      ],
+      "lessonId": "nb-loop-in",
+      "source": "ChatGPT Images",
+      "sectionId": "lpn-p1"
+    },
+    "loop-in-lpn-p2": {
+      "conceptId": "loop-in-lpn-p2",
+      "family": "loop-in",
+      "title": "LOOP SOMEONE IN ON + TOPIC — Can you loop me in on + topic? · loop + person + in on + topic",
+      "alt": "Can you loop me in on the release plan?",
+      "src": "patterns/loop-in/loop-in-lpn-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "loop-in",
+        "lpn-p2"
+      ],
+      "lessonId": "nb-loop-in",
+      "source": "ChatGPT Images",
+      "sectionId": "lpn-p2"
+    },
+    "loop-in-lpn-p3": {
+      "conceptId": "loop-in-lpn-p3",
+      "family": "loop-in",
+      "title": "KEEP SOMEONE IN THE LOOP — Please keep me in the loop · I’ll keep you in the loop on …",
+      "alt": "Please keep me in the loop.",
+      "src": "patterns/loop-in/loop-in-lpn-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "loop-in",
+        "lpn-p3"
+      ],
+      "lessonId": "nb-loop-in",
+      "source": "ChatGPT Images",
+      "sectionId": "lpn-p3"
+    },
+    "loop-in-lpn-p4": {
+      "conceptId": "loop-in-lpn-p4",
+      "family": "loop-in",
+      "title": "IN THE LOOP · OUT OF THE LOOP — I’m out of the loop · She’s in the loop",
+      "alt": "I was on leave for a week, so I’m out of the loop.",
+      "src": "patterns/loop-in/loop-in-lpn-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "loop-in",
+        "lpn-p4"
+      ],
+      "lessonId": "nb-loop-in",
+      "source": "ChatGPT Images",
+      "sectionId": "lpn-p4"
+    },
+    "heads-up-overview": {
+      "conceptId": "heads-up-overview",
+      "family": "heads-up",
+      "title": "HEADS-UP",
+      "alt": "Can you give the team a heads-up about the outage? Just a heads-up: the office is closed on Friday. Thanks for the heads-up on the traffic. Can you give me a heads-up next time?",
+      "src": "patterns/heads-up/heads-up-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "heads-up",
+        "overview"
+      ],
+      "lessonId": "nb-heads-up",
+      "source": "ChatGPT Images"
+    },
+    "heads-up-hds-p1": {
+      "conceptId": "heads-up-hds-p1",
+      "family": "heads-up",
+      "title": "GIVE SOMEONE A HEADS-UP — give + person + a heads-up (about + thing)",
+      "alt": "I just wanted to give you a heads-up.",
+      "src": "patterns/heads-up/heads-up-hds-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "heads-up",
+        "hds-p1"
+      ],
+      "lessonId": "nb-heads-up",
+      "source": "ChatGPT Images",
+      "sectionId": "hds-p1"
+    },
+    "heads-up-hds-p2": {
+      "conceptId": "heads-up-hds-p2",
+      "family": "heads-up",
+      "title": "JUST A HEADS-UP: — Just a heads-up: + sentence · Quick heads-up: + sentence",
+      "alt": "Just a heads-up: we may need one more day.",
+      "src": "patterns/heads-up/heads-up-hds-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "heads-up",
+        "hds-p2"
+      ],
+      "lessonId": "nb-heads-up",
+      "source": "ChatGPT Images",
+      "sectionId": "hds-p2"
+    },
+    "heads-up-hds-p3": {
+      "conceptId": "heads-up-hds-p3",
+      "family": "heads-up",
+      "title": "THANKS FOR THE HEADS-UP · GET A HEADS-UP — Thanks for the heads-up · I got a heads-up that + sentence",
+      "alt": "Thanks for the heads-up.",
+      "src": "patterns/heads-up/heads-up-hds-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "heads-up",
+        "hds-p3"
+      ],
+      "lessonId": "nb-heads-up",
+      "source": "ChatGPT Images",
+      "sectionId": "hds-p3"
+    },
+    "heads-up-hds-p4": {
+      "conceptId": "heads-up-hds-p4",
+      "family": "heads-up",
+      "title": "GIVE ME A HEADS-UP BEFORE / WHEN / NEXT TIME — give me a heads-up before / when + sentence · next time",
+      "alt": "Can you give me a heads-up next time?",
+      "src": "patterns/heads-up/heads-up-hds-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "heads-up",
+        "hds-p4"
+      ],
+      "lessonId": "nb-heads-up",
+      "source": "ChatGPT Images",
+      "sectionId": "hds-p4"
     }
   }
 }
