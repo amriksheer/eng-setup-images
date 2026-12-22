@@ -6605,6 +6605,433 @@
       ],
       "lessonId": "nb-no-matter",
       "source": "ChatGPT Images"
+    },
+    "even-though-even-if-overview": {
+      "conceptId": "even-though-even-if-overview",
+      "family": "even-though-even-if",
+      "title": "EVEN THOUGH / EVEN IF",
+      "alt": "Even though it’s raining, I’m going for a walk. She didn’t complain, even though the task wasn’t hers. Even if you’re not sure, share your idea. Send me the draft, even if it isn’t perfect.",
+      "src": "patterns/even-though-even-if/even-though-even-if-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "even-though-even-if",
+        "overview"
+      ],
+      "lessonId": "nb-even-though-even-if",
+      "source": "ChatGPT Images"
+    },
+    "even-though-even-if-vnt-p1": {
+      "conceptId": "even-though-even-if-vnt-p1",
+      "family": "even-though-even-if",
+      "title": "EVEN THOUGH + FACT, RESULT — Even though + the meeting ran late / it’s raining, + result",
+      "alt": "Even though the meeting ran late, we finished the plan.",
+      "src": "patterns/even-though-even-if/even-though-even-if-vnt-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "even-though-even-if",
+        "vnt-p1"
+      ],
+      "lessonId": "nb-even-though-even-if",
+      "source": "ChatGPT Images",
+      "sectionId": "vnt-p1"
+    },
+    "even-though-even-if-vnt-p2": {
+      "conceptId": "even-though-even-if-vnt-p2",
+      "family": "even-though-even-if",
+      "title": "RESULT, EVEN THOUGH + FACT — We shipped on time / I bought it + , even though + fact",
+      "alt": "We shipped on time, even though two people were on leave.",
+      "src": "patterns/even-though-even-if/even-though-even-if-vnt-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "even-though-even-if",
+        "vnt-p2"
+      ],
+      "lessonId": "nb-even-though-even-if",
+      "source": "ChatGPT Images",
+      "sectionId": "vnt-p2"
+    },
+    "even-though-even-if-vnt-p3": {
+      "conceptId": "even-though-even-if-vnt-p3",
+      "family": "even-though-even-if",
+      "title": "EVEN IF + POSSIBILITY, RESULT — Even if + the client says yes / the server goes down, + result",
+      "alt": "Even if the client says yes, we can’t start before May.",
+      "src": "patterns/even-though-even-if/even-though-even-if-vnt-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "even-though-even-if",
+        "vnt-p3"
+      ],
+      "lessonId": "nb-even-though-even-if",
+      "source": "ChatGPT Images",
+      "sectionId": "vnt-p3"
+    },
+    "even-though-even-if-vnt-p4": {
+      "conceptId": "even-though-even-if-vnt-p4",
+      "family": "even-though-even-if",
+      "title": "RESULT, EVEN IF + POSSIBILITY — I’ll finish / Send it / Write a test + , even if + possibility",
+      "alt": "I’ll finish the report today, even if I have to stay late.",
+      "src": "patterns/even-though-even-if/even-though-even-if-vnt-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "even-though-even-if",
+        "vnt-p4"
+      ],
+      "lessonId": "nb-even-though-even-if",
+      "source": "ChatGPT Images",
+      "sectionId": "vnt-p4"
+    },
+    "as-well-as-overview": {
+      "conceptId": "as-well-as-overview",
+      "family": "as-well-as",
+      "title": "AS WELL AS",
+      "alt": "We need a designer as well as two developers. As well as leading the team, Ravi still writes code. The manager, as well as the team, is happy with the result. The new laptop is light as well as fast.",
+      "src": "patterns/as-well-as/as-well-as-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "as-well-as",
+        "overview"
+      ],
+      "lessonId": "nb-as-well-as",
+      "source": "ChatGPT Images"
+    },
+    "as-well-as-swl-p1": {
+      "conceptId": "as-well-as-swl-p1",
+      "family": "as-well-as",
+      "title": "X AS WELL AS Y — tests / phones / a designer + as well as + code / laptops / two developers",
+      "alt": "She writes tests as well as code.",
+      "src": "patterns/as-well-as/as-well-as-swl-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "as-well-as",
+        "swl-p1"
+      ],
+      "lessonId": "nb-as-well-as",
+      "source": "ChatGPT Images",
+      "sectionId": "swl-p1"
+    },
+    "as-well-as-swl-p2": {
+      "conceptId": "as-well-as-swl-p2",
+      "family": "as-well-as",
+      "title": "AS WELL AS + -ING — As well as + fixing / leading / cooking, + another action",
+      "alt": "As well as fixing the bug, she updated the docs.",
+      "src": "patterns/as-well-as/as-well-as-swl-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "as-well-as",
+        "swl-p2"
+      ],
+      "lessonId": "nb-as-well-as",
+      "source": "ChatGPT Images",
+      "sectionId": "swl-p2"
+    },
+    "as-well-as-swl-p3": {
+      "conceptId": "as-well-as-swl-p3",
+      "family": "as-well-as",
+      "title": "SUBJECT, AS WELL AS Y, + VERB — The manager / Priya / The API + , as well as …, + is / was / needs",
+      "alt": "The manager, as well as the team, is happy with the result.",
+      "src": "patterns/as-well-as/as-well-as-swl-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "as-well-as",
+        "swl-p3"
+      ],
+      "lessonId": "nb-as-well-as",
+      "source": "ChatGPT Images",
+      "sectionId": "swl-p3"
+    },
+    "as-well-as-swl-p4": {
+      "conceptId": "as-well-as-swl-p4",
+      "family": "as-well-as",
+      "title": "ADJECTIVE AS WELL AS ADJECTIVE — light / safe / cheap + as well as + fast / simple / clean",
+      "alt": "The new laptop is light as well as fast.",
+      "src": "patterns/as-well-as/as-well-as-swl-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "as-well-as",
+        "swl-p4"
+      ],
+      "lessonId": "nb-as-well-as",
+      "source": "ChatGPT Images",
+      "sectionId": "swl-p4"
+    },
+    "rather-than-instead-of-overview": {
+      "conceptId": "rather-than-instead-of-overview",
+      "family": "rather-than-instead-of",
+      "title": "RATHER THAN / INSTEAD OF",
+      "alt": "Priya joined the call instead of her manager. Instead of waiting for the reply, start the next task. Rather than wait for approval, we built a small prototype. The meeting room was full, so we met in the canteen instead.",
+      "src": "patterns/rather-than-instead-of/rather-than-instead-of-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rather-than-instead-of",
+        "overview"
+      ],
+      "lessonId": "nb-rather-than-instead-of",
+      "source": "ChatGPT Images"
+    },
+    "rather-than-instead-of-rth-p1": {
+      "conceptId": "rather-than-instead-of-rth-p1",
+      "family": "rather-than-instead-of",
+      "title": "INSTEAD OF + NOUN — tea / Slack / Priya + instead of + coffee / email / her manager",
+      "alt": "Can I have tea instead of coffee?",
+      "src": "patterns/rather-than-instead-of/rather-than-instead-of-rth-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rather-than-instead-of",
+        "rth-p1"
+      ],
+      "lessonId": "nb-rather-than-instead-of",
+      "source": "ChatGPT Images",
+      "sectionId": "rth-p1"
+    },
+    "rather-than-instead-of-rth-p2": {
+      "conceptId": "rather-than-instead-of-rth-p2",
+      "family": "rather-than-instead-of",
+      "title": "INSTEAD OF + -ING — Instead of + writing / waiting / watching, + do X",
+      "alt": "Instead of writing a long email, send a short summary.",
+      "src": "patterns/rather-than-instead-of/rather-than-instead-of-rth-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rather-than-instead-of",
+        "rth-p2"
+      ],
+      "lessonId": "nb-rather-than-instead-of",
+      "source": "ChatGPT Images",
+      "sectionId": "rth-p2"
+    },
+    "rather-than-instead-of-rth-p3": {
+      "conceptId": "rather-than-instead-of-rth-p3",
+      "family": "rather-than-instead-of",
+      "title": "RATHER THAN + V1 / NOUN — Rather than + wait / cook, + do X · X rather than + speed / chat",
+      "alt": "Rather than wait for approval, we built a small prototype.",
+      "src": "patterns/rather-than-instead-of/rather-than-instead-of-rth-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rather-than-instead-of",
+        "rth-p3"
+      ],
+      "lessonId": "nb-rather-than-instead-of",
+      "source": "ChatGPT Images",
+      "sectionId": "rth-p3"
+    },
+    "rather-than-instead-of-rth-p4": {
+      "conceptId": "rather-than-instead-of-rth-p4",
+      "family": "rather-than-instead-of",
+      "title": "SENTENCE + INSTEAD — … was full / closed, so we + met / bought … + instead.",
+      "alt": "The meeting room was full, so we met in the canteen instead.",
+      "src": "patterns/rather-than-instead-of/rather-than-instead-of-rth-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rather-than-instead-of",
+        "rth-p4"
+      ],
+      "lessonId": "nb-rather-than-instead-of",
+      "source": "ChatGPT Images",
+      "sectionId": "rth-p4"
+    },
+    "get-person-noun-overview": {
+      "conceptId": "get-person-noun-overview",
+      "family": "get-person-noun",
+      "title": "GET + PERSON + NOUN",
+      "alt": "Can you get me a coffee? Can you get me my charger? Hey, I’m heading to the pantry — can I get you a coffee?",
+      "src": "patterns/get-person-noun/get-person-noun-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "get-person-noun",
+        "overview"
+      ],
+      "lessonId": "nb-get-person-noun",
+      "source": "ChatGPT Images"
+    },
+    "get-person-noun-core-formulas": {
+      "conceptId": "get-person-noun-core-formulas",
+      "family": "get-person-noun",
+      "title": "GET + PERSON + NOUN — Can you get + Person + Noun?",
+      "alt": "Can you get me a coffee?",
+      "src": "patterns/get-person-noun/get-person-noun-core-formulas.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "get-person-noun",
+        "core-formulas"
+      ],
+      "lessonId": "nb-get-person-noun",
+      "source": "ChatGPT Images",
+      "sectionId": "core-formulas"
+    },
+    "get-person-noun-six-use-cases": {
+      "conceptId": "get-person-noun-six-use-cases",
+      "family": "get-person-noun",
+      "title": "GET + PERSON + NOUN — get + Person + object",
+      "alt": "Can you get me my charger?",
+      "src": "patterns/get-person-noun/get-person-noun-six-use-cases.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "get-person-noun",
+        "six-use-cases"
+      ],
+      "lessonId": "nb-get-person-noun",
+      "source": "ChatGPT Images",
+      "sectionId": "six-use-cases"
+    },
+    "get-person-noun-fluency-traps": {
+      "conceptId": "get-person-noun-fluency-traps",
+      "family": "get-person-noun",
+      "title": "GET + PERSON + NOUN — Can I get you…?",
+      "alt": "Hey, I’m heading to the pantry — can I get you a coffee?",
+      "src": "patterns/get-person-noun/get-person-noun-fluency-traps.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "get-person-noun",
+        "fluency-traps"
+      ],
+      "lessonId": "nb-get-person-noun",
+      "source": "ChatGPT Images",
+      "sectionId": "fluency-traps"
+    },
+    "no-worries-not-at-all-anytime-overview": {
+      "conceptId": "no-worries-not-at-all-anytime-overview",
+      "family": "no-worries-not-at-all-anytime",
+      "title": "NO WORRIES VS. NOT AT ALL VS. ANYTIME",
+      "alt": "No worries at all. Not at all, happy to help. Anytime! That’s what teammates are for. No worries, these things happen.",
+      "src": "patterns/no-worries-not-at-all-anytime/no-worries-not-at-all-anytime-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "no-worries-not-at-all-anytime",
+        "overview"
+      ],
+      "lessonId": "nb-no-worries-not-at-all-anytime",
+      "source": "ChatGPT Images"
+    },
+    "no-worries-not-at-all-anytime-no-worries": {
+      "conceptId": "no-worries-not-at-all-anytime-no-worries",
+      "family": "no-worries-not-at-all-anytime",
+      "title": "NO WORRIES — No worries!",
+      "alt": "No worries, happy to send it.",
+      "src": "patterns/no-worries-not-at-all-anytime/no-worries-not-at-all-anytime-no-worries.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "no-worries-not-at-all-anytime",
+        "no-worries"
+      ],
+      "lessonId": "nb-no-worries-not-at-all-anytime",
+      "source": "ChatGPT Images",
+      "sectionId": "no-worries"
+    },
+    "no-worries-not-at-all-anytime-not-at-all": {
+      "conceptId": "no-worries-not-at-all-anytime-not-at-all",
+      "family": "no-worries-not-at-all-anytime",
+      "title": "NOT AT ALL — Not at all, happy to help.",
+      "alt": "Not at all, happy to help.",
+      "src": "patterns/no-worries-not-at-all-anytime/no-worries-not-at-all-anytime-not-at-all.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "no-worries-not-at-all-anytime",
+        "not-at-all"
+      ],
+      "lessonId": "nb-no-worries-not-at-all-anytime",
+      "source": "ChatGPT Images",
+      "sectionId": "not-at-all"
+    },
+    "no-worries-not-at-all-anytime-anytime": {
+      "conceptId": "no-worries-not-at-all-anytime-anytime",
+      "family": "no-worries-not-at-all-anytime",
+      "title": "ANYTIME — Anytime!",
+      "alt": "Anytime! Ping me if you need anything else.",
+      "src": "patterns/no-worries-not-at-all-anytime/no-worries-not-at-all-anytime-anytime.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "no-worries-not-at-all-anytime",
+        "anytime"
+      ],
+      "lessonId": "nb-no-worries-not-at-all-anytime",
+      "source": "ChatGPT Images",
+      "sectionId": "anytime"
+    },
+    "no-worries-not-at-all-anytime-quick-switch": {
+      "conceptId": "no-worries-not-at-all-anytime-quick-switch",
+      "family": "no-worries-not-at-all-anytime",
+      "title": "NO WORRIES VS. NOT AT ALL VS. ANYTIME — Small sorry → No worries",
+      "alt": "No worries, these things happen.",
+      "src": "patterns/no-worries-not-at-all-anytime/no-worries-not-at-all-anytime-quick-switch.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "no-worries-not-at-all-anytime",
+        "quick-switch"
+      ],
+      "lessonId": "nb-no-worries-not-at-all-anytime",
+      "source": "ChatGPT Images",
+      "sectionId": "quick-switch"
     }
   }
 }
