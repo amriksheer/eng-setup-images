@@ -4852,6 +4852,346 @@
       "lessonId": "nb-need-word",
       "sectionId": "dative-trap",
       "source": "ChatGPT Images"
+    },
+    "want-word-overview-1": {
+      "conceptId": "want-word-overview-1",
+      "family": "want-word",
+      "title": "WANT + WORD (1/2)",
+      "alt": "WANT + WORD (1/2) — The kids want a puppy. She wanted to go home early. I want you to lead the demo. I don’t want you to worry. Do you want me to move the meeting?",
+      "src": "patterns/want-word/want-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "want-word",
+        "overview"
+      ],
+      "lessonId": "nb-want-word",
+      "source": "ChatGPT Images"
+    },
+    "want-word-overview-2": {
+      "conceptId": "want-word-overview-2",
+      "family": "want-word",
+      "title": "WANT + WORD (2/2)",
+      "alt": "WANT + WORD (2/2) — I’d like to book a table for four. I want this bug fixed today. I just wanted to say thank you. I want my money back. Would you like some more rice?",
+      "src": "patterns/want-word/want-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "want-word",
+        "overview"
+      ],
+      "lessonId": "nb-want-word",
+      "source": "ChatGPT Images"
+    },
+    "follow-word-overview-1": {
+      "conceptId": "follow-word-overview-1",
+      "family": "follow-word",
+      "title": "FOLLOW + WORD (1/2)",
+      "alt": "FOLLOW + WORD (1/2) — I’ll follow up with the vendor on Monday. Follow the doctor’s advice. Are you following me? If you make a promise, follow through on it. Stop me if you can’t follow along.",
+      "src": "patterns/follow-word/follow-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "follow-word",
+        "overview"
+      ],
+      "lessonId": "nb-follow-word",
+      "source": "ChatGPT Images"
+    },
+    "follow-word-overview-2": {
+      "conceptId": "follow-word-overview-2",
+      "family": "follow-word",
+      "title": "FOLLOW + WORD (2/2)",
+      "alt": "FOLLOW + WORD (2/2) — One company cut its prices, and the others followed suit. The following day, everything was fine. I follow cricket closely. Dinner was followed by fireworks. That issue? I’ll follow up on it tomorrow.",
+      "src": "patterns/follow-word/follow-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "follow-word",
+        "overview"
+      ],
+      "lessonId": "nb-follow-word",
+      "source": "ChatGPT Images"
+    },
+    "catch-word-overview-1": {
+      "conceptId": "catch-word-overview-1",
+      "family": "catch-word",
+      "title": "CATCH + WORD (1/2)",
+      "alt": "CATCH + WORD (1/2) — On Sundays I catch up on sleep. Let’s catch up over coffee next week. She only just caught her flight. Half the office has caught the flu. Did you catch what she said?",
+      "src": "patterns/catch-word/catch-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "catch-word",
+        "overview"
+      ],
+      "lessonId": "nb-catch-word",
+      "source": "ChatGPT Images"
+    },
+    "catch-word-overview-2": {
+      "conceptId": "catch-word-overview-2",
+      "family": "catch-word",
+      "title": "CATCH + WORD (2/2)",
+      "alt": "CATCH + WORD (2/2) — Good catch! I hadn’t seen that mistake. He got caught cheating. Sorry, I got caught in traffic. He’s new, but he catches on fast. Okay, catch you later!",
+      "src": "patterns/catch-word/catch-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "catch-word",
+        "overview"
+      ],
+      "lessonId": "nb-catch-word",
+      "source": "ChatGPT Images"
+    },
+    "think-word-overview-1": {
+      "conceptId": "think-word-overview-1",
+      "family": "think-word",
+      "title": "THINK + WORD (1/2)",
+      "alt": "THINK + WORD (1/2) — Do you think it’ll rain? I was thinking about your advice. I can’t think of his name. I’m thinking of changing jobs. Don’t rush — think it over first.",
+      "src": "patterns/think-word/think-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "think-word",
+        "overview"
+      ],
+      "lessonId": "nb-think-word",
+      "source": "ChatGPT Images"
+    },
+    "think-word-overview-2": {
+      "conceptId": "think-word-overview-2",
+      "family": "think-word",
+      "title": "THINK + WORD (2/2)",
+      "alt": "THINK + WORD (2/2) — “Will he come?” “I don’t think so.” I said yes without thinking. The kids thought up a new game by themselves. I was thinking we could do the demo on Monday. I think it’s a bad idea.",
+      "src": "patterns/think-word/think-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "think-word",
+        "overview"
+      ],
+      "lessonId": "nb-think-word",
+      "source": "ChatGPT Images"
+    },
+    "let-word-overview-1": {
+      "conceptId": "let-word-overview-1",
+      "family": "let-word",
+      "title": "LET + WORD (1/2)",
+      "alt": "LET + WORD (1/2) — Let me check — one minute. Let’s eat out, shall we? Let the child try by himself. Let me know when you get there. I don’t want to let the team down.",
+      "src": "patterns/let-word/let-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "let-word",
+        "overview"
+      ],
+      "lessonId": "nb-let-word",
+      "source": "ChatGPT Images"
+    },
+    "let-word-overview-2": {
+      "conceptId": "let-word-overview-2",
+      "family": "let-word",
+      "title": "LET + WORD (2/2)",
+      "alt": "LET + WORD (2/2) — I let the cat out by mistake. Don’t let go of the rope! I’ll let you off this time, but not again. Let me see… yes, Tuesday works. They let me go in.",
+      "src": "patterns/let-word/let-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "let-word",
+        "overview"
+      ],
+      "lessonId": "nb-let-word",
+      "source": "ChatGPT Images"
+    },
+    "work-word-overview-1": {
+      "conceptId": "work-word-overview-1",
+      "family": "work-word",
+      "title": "WORK + WORD (1/2)",
+      "alt": "WORK + WORD (1/2) — I need to work on my spoken English. Don’t worry, we’ll work it out together. I work out three times a week. My sister works in healthcare. I work with a great team of six.",
+      "src": "patterns/work-word/work-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "work-word",
+        "overview"
+      ],
+      "lessonId": "nb-work-word",
+      "source": "ChatGPT Images"
+    },
+    "work-word-overview-2": {
+      "conceptId": "work-word-overview-2",
+      "family": "work-word",
+      "title": "WORK + WORD (2/2)",
+      "alt": "WORK + WORD (2/2) — The headache tablets didn’t work. Yes, that works for me. We worked around the bug until it was fixed. We worked a lot of overtime this month. I go to work at nine.",
+      "src": "patterns/work-word/work-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "work-word",
+        "overview"
+      ],
+      "lessonId": "nb-work-word",
+      "source": "ChatGPT Images"
+    },
+    "call-word-overview-1": {
+      "conceptId": "call-word-overview-1",
+      "family": "call-word",
+      "title": "CALL + WORD (1/2)",
+      "alt": "CALL + WORD (1/2) — I’ll call you tonight. She still hasn’t called me back. If nobody comes, we’ll call it off. I called in sick this morning. This job calls for a lot of patience.",
+      "src": "patterns/call-word/call-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "call-word",
+        "overview"
+      ],
+      "lessonId": "nb-call-word",
+      "source": "ChatGPT Images"
+    },
+    "call-word-overview-2": {
+      "conceptId": "call-word-overview-2",
+      "family": "call-word",
+      "title": "CALL + WORD (2/2)",
+      "alt": "CALL + WORD (2/2) — The nurse called out my name. Everyone calls him Bittu. In the meeting, the manager called on me first. It’s six o’clock — let’s call it a day. Someone called you twice.",
+      "src": "patterns/call-word/call-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "call-word",
+        "overview"
+      ],
+      "lessonId": "nb-call-word",
+      "source": "ChatGPT Images"
+    },
+    "turn-word-overview-1": {
+      "conceptId": "turn-word-overview-1",
+      "family": "turn-word",
+      "title": "TURN + WORD (1/2)",
+      "alt": "TURN + WORD (1/2) — It’s really hot — turn on the fan. It’s cold — turn the heating up a bit. My leave request was turned down. Don’t worry, your keys will turn up. I was nervous, but everything turned out fine.",
+      "src": "patterns/turn-word/turn-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "turn-word",
+        "overview"
+      ],
+      "lessonId": "nb-turn-word",
+      "source": "ChatGPT Images"
+    },
+    "turn-word-overview-2": {
+      "conceptId": "turn-word-overview-2",
+      "family": "turn-word",
+      "title": "TURN + WORD (2/2)",
+      "alt": "TURN + WORD (2/2) — The rain turned into snow. He turned around when I called his name. Let’s turn to the budget now. It’s your turn in the stand-up now. I love this song — turn it up!",
+      "src": "patterns/turn-word/turn-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "turn-word",
+        "overview"
+      ],
+      "lessonId": "nb-turn-word",
+      "source": "ChatGPT Images"
+    },
+    "set-word-overview-1": {
+      "conceptId": "set-word-overview-1",
+      "family": "set-word",
+      "title": "SET + WORD (1/2)",
+      "alt": "SET + WORD (1/2) — IT set up my laptop on my first day. Have you set a date for the wedding? We set off early to avoid the traffic. This bug set us back a whole week. I set aside half an hour every day for English.",
+      "src": "patterns/set-word/set-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "set-word",
+        "overview"
+      ],
+      "lessonId": "nb-set-word",
+      "source": "ChatGPT Images"
+    },
+    "set-word-overview-2": {
+      "conceptId": "set-word-overview-2",
+      "family": "set-word",
+      "title": "SET + WORD (2/2)",
+      "alt": "SET + WORD (2/2) — We set out to build a simple tool. Set the table for dinner, please. She’s set on moving to Canada. Let’s get home before the sun sets. The illness set them back two months.",
+      "src": "patterns/set-word/set-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "set-word",
+        "overview"
+      ],
+      "lessonId": "nb-set-word",
+      "source": "ChatGPT Images"
+    },
+    "run-word-overview-1": {
+      "conceptId": "run-word-overview-1",
+      "family": "run-word",
+      "title": "RUN + WORD (1/2)",
+      "alt": "RUN + WORD (1/2) — My phone battery is running out. The doctor is running about half an hour behind today. I ran into Simran at the mall yesterday. This app only runs on Windows. I’ll run the plan by my manager first.",
+      "src": "patterns/run-word/run-word-overview-1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "run-word",
+        "overview"
+      ],
+      "lessonId": "nb-run-word",
+      "source": "ChatGPT Images"
+    },
+    "run-word-overview-2": {
+      "conceptId": "run-word-overview-2",
+      "family": "run-word",
+      "title": "RUN + WORD (2/2)",
+      "alt": "RUN + WORD (2/2) — Sorry, my last meeting ran over. Can you run me through the release steps? Don’t run away from problems — face them. Singing runs in our family. Sugar? Sorry, we’ve run out of it.",
+      "src": "patterns/run-word/run-word-overview-2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "run-word",
+        "overview"
+      ],
+      "lessonId": "nb-run-word",
+      "source": "ChatGPT Images"
     }
   }
 }
