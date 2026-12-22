@@ -7922,6 +7922,451 @@
       "lessonId": "nb-up-to-date",
       "source": "ChatGPT Images",
       "sectionId": "upt-p1"
+    },
+    "on-behalf-of-overview": {
+      "conceptId": "on-behalf-of-overview",
+      "family": "on-behalf-of",
+      "title": "ON BEHALF OF",
+      "alt": "She spoke on behalf of the team. On behalf of the company, I’m sorry for the delay. He accepted the award on her behalf. We’re raising money on behalf of the school.",
+      "src": "patterns/on-behalf-of/on-behalf-of-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "on-behalf-of",
+        "overview"
+      ],
+      "lessonId": "nb-on-behalf-of",
+      "source": "ChatGPT Images"
+    },
+    "on-behalf-of-nbh-p1": {
+      "conceptId": "on-behalf-of-nbh-p1",
+      "family": "on-behalf-of",
+      "title": "VERB + ON BEHALF OF + PERSON — I’m calling / she spoke + on behalf of + person",
+      "alt": "I’m calling on behalf of Karan.",
+      "src": "patterns/on-behalf-of/on-behalf-of-nbh-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "on-behalf-of",
+        "nbh-p1"
+      ],
+      "lessonId": "nb-on-behalf-of",
+      "source": "ChatGPT Images",
+      "sectionId": "nbh-p1"
+    },
+    "on-behalf-of-nbh-p2": {
+      "conceptId": "on-behalf-of-nbh-p2",
+      "family": "on-behalf-of",
+      "title": "ON BEHALF OF + GROUP, … — On behalf of + the team / the company, + thank you / sorry",
+      "alt": "On behalf of the team, thank you.",
+      "src": "patterns/on-behalf-of/on-behalf-of-nbh-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "on-behalf-of",
+        "nbh-p2"
+      ],
+      "lessonId": "nb-on-behalf-of",
+      "source": "ChatGPT Images",
+      "sectionId": "nbh-p2"
+    },
+    "on-behalf-of-nbh-p3": {
+      "conceptId": "on-behalf-of-nbh-p3",
+      "family": "on-behalf-of",
+      "title": "ON MY / HER / OUR BEHALF — verb + on + my / her / our + behalf",
+      "alt": "Can you reply on my behalf?",
+      "src": "patterns/on-behalf-of/on-behalf-of-nbh-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "on-behalf-of",
+        "nbh-p3"
+      ],
+      "lessonId": "nb-on-behalf-of",
+      "source": "ChatGPT Images",
+      "sectionId": "nbh-p3"
+    },
+    "on-behalf-of-nbh-p4": {
+      "conceptId": "on-behalf-of-nbh-p4",
+      "family": "on-behalf-of",
+      "title": "ACT / WRITE / RAISE MONEY ON BEHALF OF — act / write / raise money + on behalf of + client / school",
+      "alt": "The lawyer is acting on behalf of the company.",
+      "src": "patterns/on-behalf-of/on-behalf-of-nbh-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "on-behalf-of",
+        "nbh-p4"
+      ],
+      "lessonId": "nb-on-behalf-of",
+      "source": "ChatGPT Images",
+      "sectionId": "nbh-p4"
+    },
+    "in-terms-of-overview": {
+      "conceptId": "in-terms-of-overview",
+      "family": "in-terms-of",
+      "title": "IN TERMS OF",
+      "alt": "How do they compare in terms of speed? In terms of getting there, the metro is easiest. What are we looking at in terms of time? In real terms, salaries went down.",
+      "src": "patterns/in-terms-of/in-terms-of-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "in-terms-of",
+        "overview"
+      ],
+      "lessonId": "nb-in-terms-of",
+      "source": "ChatGPT Images"
+    },
+    "in-terms-of-ine-p1": {
+      "conceptId": "in-terms-of-ine-p1",
+      "family": "in-terms-of",
+      "title": "IN TERMS OF + NOUN — In terms of + cost / speed / space, + sentence",
+      "alt": "In terms of price, this laptop is better.",
+      "src": "patterns/in-terms-of/in-terms-of-ine-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "in-terms-of",
+        "ine-p1"
+      ],
+      "lessonId": "nb-in-terms-of",
+      "source": "ChatGPT Images",
+      "sectionId": "ine-p1"
+    },
+    "in-terms-of-ine-p2": {
+      "conceptId": "in-terms-of-ine-p2",
+      "family": "in-terms-of",
+      "title": "IN TERMS OF + -ING — In terms of + hiring / testing / getting there, + sentence",
+      "alt": "In terms of hiring, we’re a bit behind.",
+      "src": "patterns/in-terms-of/in-terms-of-ine-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "in-terms-of",
+        "ine-p2"
+      ],
+      "lessonId": "nb-in-terms-of",
+      "source": "ChatGPT Images",
+      "sectionId": "ine-p2"
+    },
+    "in-terms-of-ine-p3": {
+      "conceptId": "in-terms-of-ine-p3",
+      "family": "in-terms-of",
+      "title": "WHAT … IN TERMS OF …? — What do you need / are we looking at + in terms of + support / time?",
+      "alt": "What do you need from me in terms of support?",
+      "src": "patterns/in-terms-of/in-terms-of-ine-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "in-terms-of",
+        "ine-p3"
+      ],
+      "lessonId": "nb-in-terms-of",
+      "source": "ChatGPT Images",
+      "sectionId": "ine-p3"
+    },
+    "in-terms-of-ine-p4": {
+      "conceptId": "in-terms-of-ine-p4",
+      "family": "in-terms-of",
+      "title": "IN SIMPLE / REAL / MONEY TERMS — In simple / real / money terms, + sentence",
+      "alt": "In simple terms, the server is too slow.",
+      "src": "patterns/in-terms-of/in-terms-of-ine-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "in-terms-of",
+        "ine-p4"
+      ],
+      "lessonId": "nb-in-terms-of",
+      "source": "ChatGPT Images",
+      "sectionId": "ine-p4"
+    },
+    "as-far-as-i-know-overview": {
+      "conceptId": "as-far-as-i-know-overview",
+      "family": "as-far-as-i-know",
+      "title": "AS FAR AS I KNOW",
+      "alt": "As far as I know, the build has passed. Are there any changes? Not as far as I know. As far as I can tell, the code is fine. As far as she knows, the deadline hasn’t changed.",
+      "src": "patterns/as-far-as-i-know/as-far-as-i-know-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "as-far-as-i-know",
+        "overview"
+      ],
+      "lessonId": "nb-as-far-as-i-know",
+      "source": "ChatGPT Images"
+    },
+    "as-far-as-i-know-sfr-p1": {
+      "conceptId": "as-far-as-i-know-sfr-p1",
+      "family": "as-far-as-i-know",
+      "title": "AS FAR AS I KNOW, + SENTENCE — As far as I know, + the meeting is at ten / the build has passed",
+      "alt": "As far as I know, the meeting is at ten.",
+      "src": "patterns/as-far-as-i-know/as-far-as-i-know-sfr-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "as-far-as-i-know",
+        "sfr-p1"
+      ],
+      "lessonId": "nb-as-far-as-i-know",
+      "source": "ChatGPT Images",
+      "sectionId": "sfr-p1"
+    },
+    "as-far-as-i-know-sfr-p2": {
+      "conceptId": "as-far-as-i-know-sfr-p2",
+      "family": "as-far-as-i-know",
+      "title": "SHORT ANSWERS — Question? + As far as I know, no / Not as far as I know.",
+      "alt": "Is tomorrow a holiday? As far as I know, no.",
+      "src": "patterns/as-far-as-i-know/as-far-as-i-know-sfr-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "as-far-as-i-know",
+        "sfr-p2"
+      ],
+      "lessonId": "nb-as-far-as-i-know",
+      "source": "ChatGPT Images",
+      "sectionId": "sfr-p2"
+    },
+    "as-far-as-i-know-sfr-p3": {
+      "conceptId": "as-far-as-i-know-sfr-p3",
+      "family": "as-far-as-i-know",
+      "title": "AS FAR AS I CAN TELL / SEE / REMEMBER — As far as I can tell / can see / remember, + sentence",
+      "alt": "As far as I can tell, the code is fine.",
+      "src": "patterns/as-far-as-i-know/as-far-as-i-know-sfr-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "as-far-as-i-know",
+        "sfr-p3"
+      ],
+      "lessonId": "nb-as-far-as-i-know",
+      "source": "ChatGPT Images",
+      "sectionId": "sfr-p3"
+    },
+    "as-far-as-i-know-sfr-p4": {
+      "conceptId": "as-far-as-i-know-sfr-p4",
+      "family": "as-far-as-i-know",
+      "title": "AS FAR AS WE / SHE / THEY KNOW — As far as we know / she knows / they know, + sentence",
+      "alt": "As far as we know, no data was lost.",
+      "src": "patterns/as-far-as-i-know/as-far-as-i-know-sfr-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "as-far-as-i-know",
+        "sfr-p4"
+      ],
+      "lessonId": "nb-as-far-as-i-know",
+      "source": "ChatGPT Images",
+      "sectionId": "sfr-p4"
+    },
+    "it-depends-overview": {
+      "conceptId": "it-depends-overview",
+      "family": "it-depends",
+      "title": "IT DEPENDS",
+      "alt": "Are you coming to the wedding? It depends on the weather. It depends on what the client wants. Depending on the results, we may change the plan. Your bonus depends on your rating.",
+      "src": "patterns/it-depends/it-depends-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "it-depends",
+        "overview"
+      ],
+      "lessonId": "nb-it-depends",
+      "source": "ChatGPT Images"
+    },
+    "it-depends-tdp-p1": {
+      "conceptId": "it-depends-tdp-p1",
+      "family": "it-depends",
+      "title": "IT DEPENDS — It depends on + the traffic / the budget / the weather",
+      "alt": "How long to Delhi? It depends on the traffic.",
+      "src": "patterns/it-depends/it-depends-tdp-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "it-depends",
+        "tdp-p1"
+      ],
+      "lessonId": "nb-it-depends",
+      "source": "ChatGPT Images",
+      "sectionId": "tdp-p1"
+    },
+    "it-depends-tdp-p2": {
+      "conceptId": "it-depends-tdp-p2",
+      "family": "it-depends",
+      "title": "IT DEPENDS ON + WHAT / HOW / WHETHER … — It depends on + what the client wants / how long it takes / whether we get approval",
+      "alt": "It depends on what the client wants.",
+      "src": "patterns/it-depends/it-depends-tdp-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "it-depends",
+        "tdp-p2"
+      ],
+      "lessonId": "nb-it-depends",
+      "source": "ChatGPT Images",
+      "sectionId": "tdp-p2"
+    },
+    "it-depends-tdp-p3": {
+      "conceptId": "it-depends-tdp-p3",
+      "family": "it-depends",
+      "title": "DEPENDING ON + NOUN, … — Depending on + traffic / the results / the size, + sentence",
+      "alt": "Depending on traffic, I’ll be in the office at nine or half past nine.",
+      "src": "patterns/it-depends/it-depends-tdp-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "it-depends",
+        "tdp-p3"
+      ],
+      "lessonId": "nb-it-depends",
+      "source": "ChatGPT Images",
+      "sectionId": "tdp-p3"
+    },
+    "it-depends-tdp-p4": {
+      "conceptId": "it-depends-tdp-p4",
+      "family": "it-depends",
+      "title": "X DEPENDS ON Y — Your bonus / Our launch + depends on + noun",
+      "alt": "Your bonus depends on your rating.",
+      "src": "patterns/it-depends/it-depends-tdp-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "it-depends",
+        "tdp-p4"
+      ],
+      "lessonId": "nb-it-depends",
+      "source": "ChatGPT Images",
+      "sectionId": "tdp-p4"
+    },
+    "at-the-end-of-the-day-overview": {
+      "conceptId": "at-the-end-of-the-day-overview",
+      "family": "at-the-end-of-the-day",
+      "title": "AT THE END OF THE DAY",
+      "alt": "At the end of the day, the customer just wants an app that works. At the end of the day, what matters is that the system is safe. At the end of the day, it’s the manager’s call. It’s just a tool at the end of the day.",
+      "src": "patterns/at-the-end-of-the-day/at-the-end-of-the-day-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "at-the-end-of-the-day",
+        "overview"
+      ],
+      "lessonId": "nb-at-the-end-of-the-day",
+      "source": "ChatGPT Images"
+    },
+    "at-the-end-of-the-day-tth-p1": {
+      "conceptId": "at-the-end-of-the-day-tth-p1",
+      "family": "at-the-end-of-the-day",
+      "title": "AT THE END OF THE DAY, + SENTENCE — At the end of the day, + the customer just wants … / we’re all …",
+      "alt": "At the end of the day, the customer just wants an app that works.",
+      "src": "patterns/at-the-end-of-the-day/at-the-end-of-the-day-tth-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "at-the-end-of-the-day",
+        "tth-p1"
+      ],
+      "lessonId": "nb-at-the-end-of-the-day",
+      "source": "ChatGPT Images",
+      "sectionId": "tth-p1"
+    },
+    "at-the-end-of-the-day-tth-p2": {
+      "conceptId": "at-the-end-of-the-day-tth-p2",
+      "family": "at-the-end-of-the-day",
+      "title": "AT THE END OF THE DAY, WHAT MATTERS IS … — At the end of the day, what matters is + that the system is safe / the customer’s trust",
+      "alt": "At the end of the day, what matters is that the system is safe.",
+      "src": "patterns/at-the-end-of-the-day/at-the-end-of-the-day-tth-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "at-the-end-of-the-day",
+        "tth-p2"
+      ],
+      "lessonId": "nb-at-the-end-of-the-day",
+      "source": "ChatGPT Images",
+      "sectionId": "tth-p2"
+    },
+    "at-the-end-of-the-day-tth-p3": {
+      "conceptId": "at-the-end-of-the-day-tth-p3",
+      "family": "at-the-end-of-the-day",
+      "title": "AT THE END OF THE DAY, IT’S + SOMEONE’S CALL — At the end of the day, it’s + the manager’s call / up to the client",
+      "alt": "At the end of the day, it’s the manager’s call.",
+      "src": "patterns/at-the-end-of-the-day/at-the-end-of-the-day-tth-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "at-the-end-of-the-day",
+        "tth-p3"
+      ],
+      "lessonId": "nb-at-the-end-of-the-day",
+      "source": "ChatGPT Images",
+      "sectionId": "tth-p3"
+    },
+    "at-the-end-of-the-day-tth-p4": {
+      "conceptId": "at-the-end-of-the-day-tth-p4",
+      "family": "at-the-end-of-the-day",
+      "title": "SENTENCE + AT THE END OF THE DAY — It’s just a tool / Everyone makes mistakes + at the end of the day",
+      "alt": "Customers pay our salaries at the end of the day.",
+      "src": "patterns/at-the-end-of-the-day/at-the-end-of-the-day-tth-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "at-the-end-of-the-day",
+        "tth-p4"
+      ],
+      "lessonId": "nb-at-the-end-of-the-day",
+      "source": "ChatGPT Images",
+      "sectionId": "tth-p4"
     }
   }
 }
