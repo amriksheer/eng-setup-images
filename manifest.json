@@ -9652,6 +9652,451 @@
       "lessonId": "nb-up-pattern",
       "source": "ChatGPT Images",
       "sectionId": "up-close-appear"
+    },
+    "out-uses-overview": {
+      "conceptId": "out-uses-overview",
+      "family": "out-uses",
+      "title": "OUT",
+      "alt": "Ravi is out of the office today. We’re out of coffee. The results are out. The lights are out.",
+      "src": "patterns/out-uses/out-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "out-uses",
+        "overview"
+      ],
+      "lessonId": "nb-out-uses",
+      "source": "ChatGPT Images"
+    },
+    "out-uses-ouu-p1": {
+      "conceptId": "out-uses-ouu-p1",
+      "family": "out-uses",
+      "title": "BE OUT — be out + until / for / at … · out of the office / town",
+      "alt": "She’s out until three.",
+      "src": "patterns/out-uses/out-uses-ouu-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "out-uses",
+        "ouu-p1"
+      ],
+      "lessonId": "nb-out-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "ouu-p1"
+    },
+    "out-uses-ouu-p2": {
+      "conceptId": "out-uses-ouu-p2",
+      "family": "out-uses",
+      "title": "BE OUT OF + NOUN — We’re / It’s + out of + noun",
+      "alt": "We’re out of coffee.",
+      "src": "patterns/out-uses/out-uses-ouu-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "out-uses",
+        "ouu-p2"
+      ],
+      "lessonId": "nb-out-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "ouu-p2"
+    },
+    "out-uses-ouu-p3": {
+      "conceptId": "out-uses-ouu-p3",
+      "family": "out-uses",
+      "title": "BE OUT — The results / the new version / the sun + is / are out",
+      "alt": "The new update is out.",
+      "src": "patterns/out-uses/out-uses-ouu-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "out-uses",
+        "ouu-p3"
+      ],
+      "lessonId": "nb-out-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "ouu-p3"
+    },
+    "out-uses-ouu-p4": {
+      "conceptId": "out-uses-ouu-p4",
+      "family": "out-uses",
+      "title": "BE OUT — The lights / the power / the fire + is / are out",
+      "alt": "The lights are out.",
+      "src": "patterns/out-uses/out-uses-ouu-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "out-uses",
+        "ouu-p4"
+      ],
+      "lessonId": "nb-out-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "ouu-p4"
+    },
+    "off-uses-overview": {
+      "conceptId": "off-uses-overview",
+      "family": "off-uses",
+      "title": "OFF",
+      "alt": "Is the oven off? The cat jumped off the sofa. I have Friday off. The deal is off.",
+      "src": "patterns/off-uses/off-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "off-uses",
+        "overview"
+      ],
+      "lessonId": "nb-off-uses",
+      "source": "ChatGPT Images"
+    },
+    "off-uses-off-p1": {
+      "conceptId": "off-uses-off-p1",
+      "family": "off-uses",
+      "title": "BE OFF — The light / oven / alarm + is off",
+      "alt": "The lights are off.",
+      "src": "patterns/off-uses/off-uses-off-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "off-uses",
+        "off-p1"
+      ],
+      "lessonId": "nb-off-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "off-p1"
+    },
+    "off-uses-off-p2": {
+      "conceptId": "off-uses-off-p2",
+      "family": "off-uses",
+      "title": "OFF + SURFACE — verb + off + the table / the sofa / the bus",
+      "alt": "Keep your feet off the table.",
+      "src": "patterns/off-uses/off-uses-off-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "off-uses",
+        "off-p2"
+      ],
+      "lessonId": "nb-off-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "off-p2"
+    },
+    "off-uses-off-p3": {
+      "conceptId": "off-uses-off-p3",
+      "family": "off-uses",
+      "title": "BE OFF · A DAY OFF — I’m off on + day · I have + day + off · off sick",
+      "alt": "I’m off on Monday.",
+      "src": "patterns/off-uses/off-uses-off-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "off-uses",
+        "off-p3"
+      ],
+      "lessonId": "nb-off-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "off-p3"
+    },
+    "off-uses-off-p4": {
+      "conceptId": "off-uses-off-p4",
+      "family": "off-uses",
+      "title": "BE OFF · X% OFF — The meeting / deal is off · 20 percent off + noun",
+      "alt": "The meeting is off.",
+      "src": "patterns/off-uses/off-uses-off-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "off-uses",
+        "off-p4"
+      ],
+      "lessonId": "nb-off-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "off-p4"
+    },
+    "down-uses-overview": {
+      "conceptId": "down-uses-overview",
+      "family": "down-uses",
+      "title": "DOWN",
+      "alt": "The ball rolled down the hill. Prices are down ten percent. The website is down again. I’m feeling a bit down.",
+      "src": "patterns/down-uses/down-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "down-uses",
+        "overview"
+      ],
+      "lessonId": "nb-down-uses",
+      "source": "ChatGPT Images"
+    },
+    "down-uses-dwn-p1": {
+      "conceptId": "down-uses-dwn-p1",
+      "family": "down-uses",
+      "title": "DOWN + PLACE — walk / run / roll + down + the stairs / the hill / the road",
+      "alt": "Walk down the stairs slowly.",
+      "src": "patterns/down-uses/down-uses-dwn-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "down-uses",
+        "dwn-p1"
+      ],
+      "lessonId": "nb-down-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "dwn-p1"
+    },
+    "down-uses-dwn-p2": {
+      "conceptId": "down-uses-dwn-p2",
+      "family": "down-uses",
+      "title": "BE DOWN — prices / sales / the fever + is / are down (+ 10%)",
+      "alt": "Sales are down this month.",
+      "src": "patterns/down-uses/down-uses-dwn-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "down-uses",
+        "dwn-p2"
+      ],
+      "lessonId": "nb-down-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "dwn-p2"
+    },
+    "down-uses-dwn-p3": {
+      "conceptId": "down-uses-dwn-p3",
+      "family": "down-uses",
+      "title": "BE DOWN — The server / website / Wi-Fi + is down",
+      "alt": "The server is down.",
+      "src": "patterns/down-uses/down-uses-dwn-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "down-uses",
+        "dwn-p3"
+      ],
+      "lessonId": "nb-down-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "dwn-p3"
+    },
+    "down-uses-dwn-p4": {
+      "conceptId": "down-uses-dwn-p4",
+      "family": "down-uses",
+      "title": "FEEL DOWN — I’m feeling / she seems + (a bit) down",
+      "alt": "I’m feeling a bit down.",
+      "src": "patterns/down-uses/down-uses-dwn-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "down-uses",
+        "dwn-p4"
+      ],
+      "lessonId": "nb-down-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "dwn-p4"
+    },
+    "back-uses-overview": {
+      "conceptId": "back-uses-overview",
+      "family": "back-uses",
+      "title": "BACK",
+      "alt": "Is Priya back from her trip? I’ll call you back after the meeting. Can you get back to me by Friday? Back then, we had no laptops.",
+      "src": "patterns/back-uses/back-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "back-uses",
+        "overview"
+      ],
+      "lessonId": "nb-back-uses",
+      "source": "ChatGPT Images"
+    },
+    "back-uses-bak-p1": {
+      "conceptId": "back-uses-bak-p1",
+      "family": "back-uses",
+      "title": "BE BACK — I’ll be / she’s / it’s + back + in / from / by …",
+      "alt": "I’ll be back in ten minutes.",
+      "src": "patterns/back-uses/back-uses-bak-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "back-uses",
+        "bak-p1"
+      ],
+      "lessonId": "nb-back-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "bak-p1"
+    },
+    "back-uses-bak-p2": {
+      "conceptId": "back-uses-bak-p2",
+      "family": "back-uses",
+      "title": "VERB + BACK — give / call / pay / put + it / you + back",
+      "alt": "Give it back when you’re done.",
+      "src": "patterns/back-uses/back-uses-bak-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "back-uses",
+        "bak-p2"
+      ],
+      "lessonId": "nb-back-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "bak-p2"
+    },
+    "back-uses-bak-p3": {
+      "conceptId": "back-uses-bak-p3",
+      "family": "back-uses",
+      "title": "GET BACK TO + PERSON — get back to + person + by …",
+      "alt": "I’ll get back to you by tomorrow.",
+      "src": "patterns/back-uses/back-uses-bak-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "back-uses",
+        "bak-p3"
+      ],
+      "lessonId": "nb-back-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "bak-p3"
+    },
+    "back-uses-bak-p4": {
+      "conceptId": "back-uses-bak-p4",
+      "family": "back-uses",
+      "title": "BACK THEN · BACK IN + YEAR · LOOKING BACK — Back then / Back in 2019 / Looking back, + past tense",
+      "alt": "Back in 2019, I was still in college.",
+      "src": "patterns/back-uses/back-uses-bak-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "back-uses",
+        "bak-p4"
+      ],
+      "lessonId": "nb-back-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "bak-p4"
+    },
+    "away-uses-overview": {
+      "conceptId": "away-uses-overview",
+      "family": "away-uses",
+      "title": "AWAY",
+      "alt": "I’ll be away from my desk for an hour. The deadline is only three days away. Put your phone away during the meeting. Call me right away if the build fails.",
+      "src": "patterns/away-uses/away-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "away-uses",
+        "overview"
+      ],
+      "lessonId": "nb-away-uses",
+      "source": "ChatGPT Images"
+    },
+    "away-uses-awa-p1": {
+      "conceptId": "away-uses-awa-p1",
+      "family": "away-uses",
+      "title": "BE AWAY — He / she + is away + on holiday / from the desk / until Monday",
+      "alt": "Ravi is away this week.",
+      "src": "patterns/away-uses/away-uses-awa-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "away-uses",
+        "awa-p1"
+      ],
+      "lessonId": "nb-away-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "awa-p1"
+    },
+    "away-uses-awa-p2": {
+      "conceptId": "away-uses-awa-p2",
+      "family": "away-uses",
+      "title": "NUMBER + AWAY — X + is + 2 km / 10 minutes / 3 days + away",
+      "alt": "The station is two kilometres away.",
+      "src": "patterns/away-uses/away-uses-awa-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "away-uses",
+        "awa-p2"
+      ],
+      "lessonId": "nb-away-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "awa-p2"
+    },
+    "away-uses-awa-p3": {
+      "conceptId": "away-uses-awa-p3",
+      "family": "away-uses",
+      "title": "VERB + AWAY — throw / put / take + it + away · run away",
+      "alt": "Throw away the old files.",
+      "src": "patterns/away-uses/away-uses-awa-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "away-uses",
+        "awa-p3"
+      ],
+      "lessonId": "nb-away-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "awa-p3"
+    },
+    "away-uses-awa-p4": {
+      "conceptId": "away-uses-awa-p4",
+      "family": "away-uses",
+      "title": "RIGHT AWAY · VERB + AWAY — … right away · be + typing / chatting + away",
+      "alt": "I’ll do it right away.",
+      "src": "patterns/away-uses/away-uses-awa-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "away-uses",
+        "awa-p4"
+      ],
+      "lessonId": "nb-away-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "awa-p4"
     }
   }
 }
