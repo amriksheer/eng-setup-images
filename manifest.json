@@ -6230,6 +6230,381 @@
       "lessonId": "nb-latency",
       "source": "Gemini",
       "sourceUrl": "https://share.gemini.google/sqU2ZI5kDjEf"
+    },
+    "had-better-core-formulas": {
+      "conceptId": "had-better-core-formulas",
+      "family": "had-better",
+      "title": "BETTER — Subject + ’d better + V1",
+      "alt": "We’d better leave now.",
+      "src": "patterns/had-better/had-better-core-formulas.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "had-better",
+        "core-formulas"
+      ],
+      "lessonId": "nb-had-better",
+      "source": "ChatGPT Images",
+      "sectionId": "core-formulas"
+    },
+    "had-better-practical-uses": {
+      "conceptId": "had-better-practical-uses",
+      "family": "had-better",
+      "title": "BETTER — ’d better + V1, or / otherwise…",
+      "alt": "You’d better take some rest; you look exhausted.",
+      "src": "patterns/had-better/had-better-practical-uses.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "had-better",
+        "practical-uses"
+      ],
+      "lessonId": "nb-had-better",
+      "source": "ChatGPT Images",
+      "sectionId": "practical-uses"
+    },
+    "had-better-drills-contrast": {
+      "conceptId": "had-better-drills-contrast",
+      "family": "had-better",
+      "title": "BETTER — Should (advice)",
+      "alt": "I’d better head out now, or I’ll hit traffic.",
+      "src": "patterns/had-better/had-better-drills-contrast.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "had-better",
+        "drills-contrast"
+      ],
+      "lessonId": "nb-had-better",
+      "source": "ChatGPT Images",
+      "sectionId": "drills-contrast"
+    },
+    "have-got-to-core-contractions": {
+      "conceptId": "have-got-to-core-contractions",
+      "family": "have-got-to",
+      "title": "GOT TO — I’ve / We’ve / You’ve got to + V1",
+      "alt": "I’ve got to head out now.",
+      "src": "patterns/have-got-to/have-got-to-core-contractions.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "have-got-to",
+        "core-contractions"
+      ],
+      "lessonId": "nb-have-got-to",
+      "source": "ChatGPT Images",
+      "sectionId": "core-contractions"
+    },
+    "have-got-to-six-uses": {
+      "conceptId": "have-got-to-six-uses",
+      "family": "have-got-to",
+      "title": "GOT TO RUN — ’ve got to (urgent/persuade)",
+      "alt": "I’ve got to run — my next meeting starts in two minutes.",
+      "src": "patterns/have-got-to/have-got-to-six-uses.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "have-got-to",
+        "six-uses"
+      ],
+      "lessonId": "nb-have-got-to",
+      "source": "ChatGPT Images",
+      "sectionId": "six-uses"
+    },
+    "have-got-to-fluency-drills": {
+      "conceptId": "have-got-to-fluency-drills",
+      "family": "have-got-to",
+      "title": "OUT-LOUD FLUENCY DRILLS — I’ve got to jump on…",
+      "alt": "I’ve got to jump on a call right now.",
+      "src": "patterns/have-got-to/have-got-to-fluency-drills.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "have-got-to",
+        "fluency-drills"
+      ],
+      "lessonId": "nb-have-got-to",
+      "source": "ChatGPT Images",
+      "sectionId": "fluency-drills"
+    },
+    "be-supposed-to-bsp-p1": {
+      "conceptId": "be-supposed-to-bsp-p1",
+      "family": "be-supposed-to",
+      "title": "BE SUPPOSED TO + V1 — The train / The meeting + is supposed to + leave / start",
+      "alt": "The train is supposed to leave at eight.",
+      "src": "patterns/be-supposed-to/be-supposed-to-bsp-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "be-supposed-to",
+        "bsp-p1"
+      ],
+      "lessonId": "nb-be-supposed-to",
+      "source": "ChatGPT Images",
+      "sectionId": "bsp-p1"
+    },
+    "be-supposed-to-bsp-p2": {
+      "conceptId": "be-supposed-to-bsp-p2",
+      "family": "be-supposed-to",
+      "title": "WAS SUPPOSED TO + V1 — The build / The client + was supposed to + finish / pay",
+      "alt": "The build was supposed to finish at six, but it’s still running.",
+      "src": "patterns/be-supposed-to/be-supposed-to-bsp-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "be-supposed-to",
+        "bsp-p2"
+      ],
+      "lessonId": "nb-be-supposed-to",
+      "source": "ChatGPT Images",
+      "sectionId": "bsp-p2"
+    },
+    "be-supposed-to-bsp-p3": {
+      "conceptId": "be-supposed-to-bsp-p3",
+      "family": "be-supposed-to",
+      "title": "NOT SUPPOSED TO + V1 — We / You + are not supposed to + park / share …",
+      "alt": "We’re not supposed to push straight to the main branch.",
+      "src": "patterns/be-supposed-to/be-supposed-to-bsp-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "be-supposed-to",
+        "bsp-p3"
+      ],
+      "lessonId": "nb-be-supposed-to",
+      "source": "ChatGPT Images",
+      "sectionId": "bsp-p3"
+    },
+    "be-supposed-to-bsp-p4": {
+      "conceptId": "be-supposed-to-bsp-p4",
+      "family": "be-supposed-to",
+      "title": "AM I SUPPOSED TO …? — What / When + am I / are we + supposed to + do / arrive?",
+      "alt": "What am I supposed to do now?",
+      "src": "patterns/be-supposed-to/be-supposed-to-bsp-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "be-supposed-to",
+        "bsp-p4"
+      ],
+      "lessonId": "nb-be-supposed-to",
+      "source": "ChatGPT Images",
+      "sectionId": "bsp-p4"
+    },
+    "be-supposed-to-overview": {
+      "conceptId": "be-supposed-to-overview",
+      "family": "be-supposed-to",
+      "title": "BE SUPPOSED TO",
+      "alt": "The meeting is supposed to start at ten. I was supposed to call you yesterday. Sorry. You’re not supposed to park here; it’s the rule. Am I supposed to be in this meeting?",
+      "src": "patterns/be-supposed-to/be-supposed-to-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "be-supposed-to",
+        "overview"
+      ],
+      "lessonId": "nb-be-supposed-to",
+      "source": "ChatGPT Images"
+    },
+    "might-as-well-mgh-p1": {
+      "conceptId": "might-as-well-mgh-p1",
+      "family": "might-as-well",
+      "title": "MIGHT AS WELL + V1 — I / We + might as well + walk / go home",
+      "alt": "The bus won’t come for twenty minutes, so I might as well walk.",
+      "src": "patterns/might-as-well/might-as-well-mgh-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "might-as-well",
+        "mgh-p1"
+      ],
+      "lessonId": "nb-might-as-well",
+      "source": "ChatGPT Images",
+      "sectionId": "mgh-p1"
+    },
+    "might-as-well-mgh-p2": {
+      "conceptId": "might-as-well-mgh-p2",
+      "family": "might-as-well",
+      "title": "… ANYWAY, SO WE MIGHT AS WELL — We’re here / It’s raining + anyway, so we might as well +",
+      "alt": "We’re here anyway, so we might as well get a coffee.",
+      "src": "patterns/might-as-well/might-as-well-mgh-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "might-as-well",
+        "mgh-p2"
+      ],
+      "lessonId": "nb-might-as-well",
+      "source": "ChatGPT Images",
+      "sectionId": "mgh-p2"
+    },
+    "might-as-well-mgh-p3": {
+      "conceptId": "might-as-well-mgh-p3",
+      "family": "might-as-well",
+      "title": "MIGHT AS WELL. — Should we …? → Sure, we might as well",
+      "alt": "Might as well. There’s nothing to lose.",
+      "src": "patterns/might-as-well/might-as-well-mgh-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "might-as-well",
+        "mgh-p3"
+      ],
+      "lessonId": "nb-might-as-well",
+      "source": "ChatGPT Images",
+      "sectionId": "mgh-p3"
+    },
+    "might-as-well-mgh-p4": {
+      "conceptId": "might-as-well-mgh-p4",
+      "family": "might-as-well",
+      "title": "YOU MIGHT AS WELL + V1 — You’re already … / If you’re …, + you might as well + V1",
+      "alt": "You’re already logged in, so you might as well change the password.",
+      "src": "patterns/might-as-well/might-as-well-mgh-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "might-as-well",
+        "mgh-p4"
+      ],
+      "lessonId": "nb-might-as-well",
+      "source": "ChatGPT Images",
+      "sectionId": "mgh-p4"
+    },
+    "might-as-well-overview": {
+      "conceptId": "might-as-well-overview",
+      "family": "might-as-well",
+      "title": "MIGHT AS WELL",
+      "alt": "The meeting is cancelled, so we might as well finish the report. We have to wait anyway, so we might as well look at the next ticket. Should we release today? Yes, we might as well. The price is the same, so you might as well take the morning flight.",
+      "src": "patterns/might-as-well/might-as-well-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "might-as-well",
+        "overview"
+      ],
+      "lessonId": "nb-might-as-well",
+      "source": "ChatGPT Images"
+    },
+    "no-matter-nmt-p1": {
+      "conceptId": "no-matter-nmt-p1",
+      "family": "no-matter",
+      "title": "NO MATTER WHAT + CLAUSE — No matter what + happens / they say, + call me / don’t panic",
+      "alt": "No matter what happens, call me.",
+      "src": "patterns/no-matter/no-matter-nmt-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "no-matter",
+        "nmt-p1"
+      ],
+      "lessonId": "nb-no-matter",
+      "source": "ChatGPT Images",
+      "sectionId": "nmt-p1"
+    },
+    "no-matter-nmt-p2": {
+      "conceptId": "no-matter-nmt-p2",
+      "family": "no-matter",
+      "title": "NO MATTER HOW + ADJECTIVE — No matter how + busy / small / hard + subject + verb, …",
+      "alt": "No matter how busy you are, answer the client the same day.",
+      "src": "patterns/no-matter/no-matter-nmt-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "no-matter",
+        "nmt-p2"
+      ],
+      "lessonId": "nb-no-matter",
+      "source": "ChatGPT Images",
+      "sectionId": "nmt-p2"
+    },
+    "no-matter-nmt-p3": {
+      "conceptId": "no-matter-nmt-p3",
+      "family": "no-matter",
+      "title": "NO MATTER WHO / WHERE / WHEN — No matter who asks / where you are / when you write, …",
+      "alt": "No matter who asks, don’t give anyone this password.",
+      "src": "patterns/no-matter/no-matter-nmt-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "no-matter",
+        "nmt-p3"
+      ],
+      "lessonId": "nb-no-matter",
+      "source": "ChatGPT Images",
+      "sectionId": "nmt-p3"
+    },
+    "no-matter-nmt-p4": {
+      "conceptId": "no-matter-nmt-p4",
+      "family": "no-matter",
+      "title": "SENTENCE, NO MATTER WHAT — I’ll be there / We’re releasing on Friday + , no matter",
+      "alt": "I’ll be at your wedding, no matter what.",
+      "src": "patterns/no-matter/no-matter-nmt-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "no-matter",
+        "nmt-p4"
+      ],
+      "lessonId": "nb-no-matter",
+      "source": "ChatGPT Images",
+      "sectionId": "nmt-p4"
+    },
+    "no-matter-overview": {
+      "conceptId": "no-matter-overview",
+      "family": "no-matter",
+      "title": "NO MATTER",
+      "alt": "No matter what they say, don’t panic. No matter how small the task is, create a ticket for it. No matter where you are, you can join the stand-up. We’re releasing on Friday, no matter what.",
+      "src": "patterns/no-matter/no-matter-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "no-matter",
+        "overview"
+      ],
+      "lessonId": "nb-no-matter",
+      "source": "ChatGPT Images"
     }
   }
 }
