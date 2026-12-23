@@ -16876,6 +16876,451 @@
       "lessonId": "nb-production-environment",
       "source": "ChatGPT Images",
       "sectionId": "prd-speaking"
+    },
+    "configuration-overview": {
+      "conceptId": "configuration-overview",
+      "family": "configuration",
+      "title": "CONFIGURATION",
+      "alt": "Check the configuration for the server. There is one setting for the timeout. Restart the service after the change. I will add a check that the config matches before every deploy.",
+      "src": "patterns/configuration/configuration-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "configuration",
+        "overview"
+      ],
+      "lessonId": "nb-configuration",
+      "source": "ChatGPT Images"
+    },
+    "configuration-cof-p1": {
+      "conceptId": "configuration-cof-p1",
+      "family": "configuration",
+      "title": "CONFIGURATION — configuration",
+      "alt": "Check the configuration for the server.",
+      "src": "patterns/configuration/configuration-cof-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "configuration",
+        "cof-p1"
+      ],
+      "lessonId": "nb-configuration",
+      "source": "ChatGPT Images",
+      "sectionId": "cof-p1"
+    },
+    "configuration-cof-p2": {
+      "conceptId": "configuration-cof-p2",
+      "family": "configuration",
+      "title": "INSIDE THE CONFIG — there is one setting for the timeout",
+      "alt": "There is one setting for the timeout.",
+      "src": "patterns/configuration/configuration-cof-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "configuration",
+        "cof-p2"
+      ],
+      "lessonId": "nb-configuration",
+      "source": "ChatGPT Images",
+      "sectionId": "cof-p2"
+    },
+    "configuration-cof-p4": {
+      "conceptId": "configuration-cof-p4",
+      "family": "configuration",
+      "title": "CHANGING IT SAFELY — change the timeout to sixty seconds",
+      "alt": "Change the timeout to sixty seconds.",
+      "src": "patterns/configuration/configuration-cof-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "configuration",
+        "cof-p4"
+      ],
+      "lessonId": "nb-configuration",
+      "source": "ChatGPT Images",
+      "sectionId": "cof-p4"
+    },
+    "configuration-cof-speaking": {
+      "conceptId": "configuration-cof-speaking",
+      "family": "configuration",
+      "title": "DID NOT START — the app did not start",
+      "alt": "The app did not start.",
+      "src": "patterns/configuration/configuration-cof-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "configuration",
+        "cof-speaking"
+      ],
+      "lessonId": "nb-configuration",
+      "source": "ChatGPT Images",
+      "sectionId": "cof-speaking"
+    },
+    "endpoint-overview": {
+      "conceptId": "endpoint-overview",
+      "family": "endpoint",
+      "title": "ENDPOINT",
+      "alt": "Each endpoint does one job, like a counter at the post office. Send a GET request to /orders to read your orders. The base URL is the same for all endpoints; only the path changes. The payments endpoint has been returning 500s since midnight.",
+      "src": "patterns/endpoint/endpoint-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "endpoint",
+        "overview"
+      ],
+      "lessonId": "nb-endpoint",
+      "source": "ChatGPT Images"
+    },
+    "endpoint-ept-what": {
+      "conceptId": "endpoint-ept-what",
+      "family": "endpoint",
+      "title": "ENDPOINT RETURNS — endpoint returns",
+      "alt": "This endpoint returns the customer’s profile.",
+      "src": "patterns/endpoint/endpoint-ept-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "endpoint",
+        "ept-what"
+      ],
+      "lessonId": "nb-endpoint",
+      "source": "ChatGPT Images",
+      "sectionId": "ept-what"
+    },
+    "endpoint-ept-method": {
+      "conceptId": "endpoint-ept-method",
+      "family": "endpoint",
+      "title": "GET · POST · PUT / PATCH · DELETE — GET request to",
+      "alt": "Send a GET request to /orders to read your orders.",
+      "src": "patterns/endpoint/endpoint-ept-method.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "endpoint",
+        "ept-method"
+      ],
+      "lessonId": "nb-endpoint",
+      "source": "ChatGPT Images",
+      "sectionId": "ept-method"
+    },
+    "endpoint-ept-vs": {
+      "conceptId": "endpoint-ept-vs",
+      "family": "endpoint",
+      "title": "API HAS TWELVE ENDPOINTS — API has twelve endpoints",
+      "alt": "The payments API has twelve endpoints.",
+      "src": "patterns/endpoint/endpoint-ept-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "endpoint",
+        "ept-vs"
+      ],
+      "lessonId": "nb-endpoint",
+      "source": "ChatGPT Images",
+      "sectionId": "ept-vs"
+    },
+    "endpoint-ept-life": {
+      "conceptId": "endpoint-ept-life",
+      "family": "endpoint",
+      "title": "EXPOSED A NEW ENDPOINT — exposed a new endpoint",
+      "alt": "We exposed a new endpoint for refunds this week.",
+      "src": "patterns/endpoint/endpoint-ept-life.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "endpoint",
+        "ept-life"
+      ],
+      "lessonId": "nb-endpoint",
+      "source": "ChatGPT Images",
+      "sectionId": "ept-life"
+    },
+    "provisioning-overview": {
+      "conceptId": "provisioning-overview",
+      "family": "provisioning",
+      "title": "PROVISIONING",
+      "alt": "Like a tent house, the cloud provisions what you order and takes it back later. Provision for the peak, not for the average. First we provision the servers, then we deploy the code. When someone leaves, we deprovision their access the same day.",
+      "src": "patterns/provisioning/provisioning-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "provisioning",
+        "overview"
+      ],
+      "lessonId": "nb-provisioning",
+      "source": "ChatGPT Images"
+    },
+    "provisioning-pvn-what": {
+      "conceptId": "provisioning-pvn-what",
+      "family": "provisioning",
+      "title": "PROVISION A NEW SERVER — provision a new server",
+      "alt": "We need to provision a new server for the test team.",
+      "src": "patterns/provisioning/provisioning-pvn-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "provisioning",
+        "pvn-what"
+      ],
+      "lessonId": "nb-provisioning",
+      "source": "ChatGPT Images",
+      "sectionId": "pvn-what"
+    },
+    "provisioning-pvn-size": {
+      "conceptId": "provisioning-pvn-size",
+      "family": "provisioning",
+      "title": "UNDER-PROVISIONED — under-provisioned",
+      "alt": "The cluster is under-provisioned, so it slows down at peak time.",
+      "src": "patterns/provisioning/provisioning-pvn-size.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "provisioning",
+        "pvn-size"
+      ],
+      "lessonId": "nb-provisioning",
+      "source": "ChatGPT Images",
+      "sectionId": "pvn-size"
+    },
+    "provisioning-pvn-vs": {
+      "conceptId": "provisioning-pvn-vs",
+      "family": "provisioning",
+      "title": "THEN WE DEPLOY — then we deploy",
+      "alt": "First we provision the servers, then we deploy the code.",
+      "src": "patterns/provisioning/provisioning-pvn-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "provisioning",
+        "pvn-vs"
+      ],
+      "lessonId": "nb-provisioning",
+      "source": "ChatGPT Images",
+      "sectionId": "pvn-vs"
+    },
+    "provisioning-pvn-access": {
+      "conceptId": "provisioning-pvn-access",
+      "family": "provisioning",
+      "title": "PROVISIONS ACCOUNTS — provisions accounts",
+      "alt": "IT provisions accounts for new joiners on their first day.",
+      "src": "patterns/provisioning/provisioning-pvn-access.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "provisioning",
+        "pvn-access"
+      ],
+      "lessonId": "nb-provisioning",
+      "source": "ChatGPT Images",
+      "sectionId": "pvn-access"
+    },
+    "orchestration-overview": {
+      "conceptId": "orchestration-overview",
+      "family": "orchestration",
+      "title": "ORCHESTRATION",
+      "alt": "Orchestration means running many steps in the right order. On sale days the orchestration tool scales the checkout service up. We use orchestration for checkout, but choreography for notifications. If the email step fails, the orchestrator simply retries that step.",
+      "src": "patterns/orchestration/orchestration-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "orchestration",
+        "overview"
+      ],
+      "lessonId": "nb-orchestration",
+      "source": "ChatGPT Images"
+    },
+    "orchestration-orc-what": {
+      "conceptId": "orchestration-orc-what",
+      "family": "orchestration",
+      "title": "ORCHESTRATES THE CHECKOUT FLOW — orchestrates the checkout flow",
+      "alt": "Who orchestrates the checkout flow?",
+      "src": "patterns/orchestration/orchestration-orc-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "orchestration",
+        "orc-what"
+      ],
+      "lessonId": "nb-orchestration",
+      "source": "ChatGPT Images",
+      "sectionId": "orc-what"
+    },
+    "orchestration-orc-containers": {
+      "conceptId": "orchestration-orc-containers",
+      "family": "orchestration",
+      "title": "CONTAINER ORCHESTRATION — container orchestration",
+      "alt": "Kubernetes handles our container orchestration.",
+      "src": "patterns/orchestration/orchestration-orc-containers.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "orchestration",
+        "orc-containers"
+      ],
+      "lessonId": "nb-orchestration",
+      "source": "ChatGPT Images",
+      "sectionId": "orc-containers"
+    },
+    "orchestration-orc-vs": {
+      "conceptId": "orchestration-orc-vs",
+      "family": "orchestration",
+      "title": "ORCHESTRATION FOR CHECKOUT — orchestration for checkout",
+      "alt": "We use orchestration for checkout, but choreography for notifications.",
+      "src": "patterns/orchestration/orchestration-orc-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "orchestration",
+        "orc-vs"
+      ],
+      "lessonId": "nb-orchestration",
+      "source": "ChatGPT Images",
+      "sectionId": "orc-vs"
+    },
+    "orchestration-orc-failure": {
+      "conceptId": "orchestration-orc-failure",
+      "family": "orchestration",
+      "title": "IF THE EMAIL STEP FAILS — If the email step fails",
+      "alt": "If the email step fails, the orchestrator simply retries that step.",
+      "src": "patterns/orchestration/orchestration-orc-failure.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "orchestration",
+        "orc-failure"
+      ],
+      "lessonId": "nb-orchestration",
+      "source": "ChatGPT Images",
+      "sectionId": "orc-failure"
+    },
+    "webhook-overview": {
+      "conceptId": "webhook-overview",
+      "family": "webhook",
+      "title": "WEBHOOK",
+      "alt": "When a new order comes in, the webhook fires. The webhook is firing, but our endpoint returns an error, so the deliveries are failing. A webhook is just an ordinary request in the other direction. The same event can arrive twice, so the customer got two emails.",
+      "src": "patterns/webhook/webhook-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "webhook",
+        "overview"
+      ],
+      "lessonId": "nb-webhook",
+      "source": "ChatGPT Images"
+    },
+    "webhook-whk-what": {
+      "conceptId": "webhook-whk-what",
+      "family": "webhook",
+      "title": "SET UP A WEBHOOK FOR — set up a webhook for",
+      "alt": "We have set up a webhook for successful payments.",
+      "src": "patterns/webhook/webhook-whk-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "webhook",
+        "whk-what"
+      ],
+      "lessonId": "nb-webhook",
+      "source": "ChatGPT Images",
+      "sectionId": "whk-what"
+    },
+    "webhook-whk-delivery": {
+      "conceptId": "webhook-whk-delivery",
+      "family": "webhook",
+      "title": "HAS NOT BEEN FIRING — isn’t firing",
+      "alt": "The webhook has not been firing since this morning.",
+      "src": "patterns/webhook/webhook-whk-delivery.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "webhook",
+        "whk-delivery"
+      ],
+      "lessonId": "nb-webhook",
+      "source": "ChatGPT Images",
+      "sectionId": "whk-delivery"
+    },
+    "webhook-whk-vs": {
+      "conceptId": "webhook-whk-vs",
+      "family": "webhook",
+      "title": "INSTEAD OF POLLING — instead of polling",
+      "alt": "Use a webhook instead of polling.",
+      "src": "patterns/webhook/webhook-whk-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "webhook",
+        "whk-vs"
+      ],
+      "lessonId": "nb-webhook",
+      "source": "ChatGPT Images",
+      "sectionId": "whk-vs"
+    },
+    "webhook-whk-safe": {
+      "conceptId": "webhook-whk-safe",
+      "family": "webhook",
+      "title": "VERIFY THE SIGNATURE — verify the signature",
+      "alt": "Always verify the signature before you update any order.",
+      "src": "patterns/webhook/webhook-whk-safe.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "webhook",
+        "whk-safe"
+      ],
+      "lessonId": "nb-webhook",
+      "source": "ChatGPT Images",
+      "sectionId": "whk-safe"
     }
   }
 }
