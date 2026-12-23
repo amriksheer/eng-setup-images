@@ -11289,6 +11289,451 @@
       "lessonId": "nb-per-via-within-uses",
       "source": "ChatGPT Images",
       "sectionId": "pev-p4"
+    },
+    "throughput-overview": {
+      "conceptId": "throughput-overview",
+      "family": "throughput",
+      "title": "THROUGHPUT",
+      "alt": "We need to run a load test to measure our peak throughput. Because one worker handles everything, our pipeline throughput caps out at three hundred jobs a minute. The system is near full capacity right now, so it is hard to push throughput any higher. For background jobs, we often trade off a bit of latency for higher throughput.",
+      "src": "patterns/throughput/throughput-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "throughput",
+        "overview"
+      ],
+      "lessonId": "nb-throughput",
+      "source": "ChatGPT Images"
+    },
+    "throughput-thp-measure": {
+      "conceptId": "throughput-thp-measure",
+      "family": "throughput",
+      "title": "THROUGHPUT OF — throughput of",
+      "alt": "Our payment service can sustain a throughput of two thousand requests per second.",
+      "src": "patterns/throughput/throughput-thp-measure.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "throughput",
+        "thp-measure"
+      ],
+      "lessonId": "nb-throughput",
+      "source": "ChatGPT Images",
+      "sectionId": "thp-measure"
+    },
+    "throughput-thp-move": {
+      "conceptId": "throughput-thp-move",
+      "family": "throughput",
+      "title": "DOUBLED OUR QUEUE THROUGHPUT — double throughput",
+      "alt": "Adding a second worker node doubled our queue throughput overnight.",
+      "src": "patterns/throughput/throughput-thp-move.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "throughput",
+        "thp-move"
+      ],
+      "lessonId": "nb-throughput",
+      "source": "ChatGPT Images",
+      "sectionId": "thp-move"
+    },
+    "throughput-thp-vs": {
+      "conceptId": "throughput-thp-vs",
+      "family": "throughput",
+      "title": "OVERALL THROUGHPUT — clear the bottleneck",
+      "alt": "Writing to disk is the bottleneck limiting our overall throughput.",
+      "src": "patterns/throughput/throughput-thp-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "throughput",
+        "thp-vs"
+      ],
+      "lessonId": "nb-throughput",
+      "source": "ChatGPT Images",
+      "sectionId": "thp-vs"
+    },
+    "throughput-thp-tradeoff": {
+      "conceptId": "throughput-thp-tradeoff",
+      "family": "throughput",
+      "title": "BOOSTS OVERALL THROUGHPUT — batching boosts throughput",
+      "alt": "Batching messages in tens adds a little latency, but it boosts overall throughput.",
+      "src": "patterns/throughput/throughput-thp-tradeoff.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "throughput",
+        "thp-tradeoff"
+      ],
+      "lessonId": "nb-throughput",
+      "source": "ChatGPT Images",
+      "sectionId": "thp-tradeoff"
+    },
+    "scalability-overview": {
+      "conceptId": "scalability-overview",
+      "family": "scalability",
+      "title": "SCALABILITY",
+      "alt": "We need a more scalable architecture for our growing data. To save cloud costs, the workers scale down automatically when night traffic drops. The prototype has fast performance, but we still need to build for scalability. Our primary database hit a scaling limit at fifty thousand writes a minute.",
+      "src": "patterns/scalability/scalability-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "scalability",
+        "overview"
+      ],
+      "lessonId": "nb-scalability",
+      "source": "ChatGPT Images"
+    },
+    "scalability-scl-core": {
+      "conceptId": "scalability-scl-core",
+      "family": "scalability",
+      "title": "DESIGNED THIS NEW SERVICE FOR SCALABILITY — designed for scalability",
+      "alt": "We designed this new service for scalability from day one.",
+      "src": "patterns/scalability/scalability-scl-core.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "scalability",
+        "scl-core"
+      ],
+      "lessonId": "nb-scalability",
+      "source": "ChatGPT Images",
+      "sectionId": "scl-core"
+    },
+    "scalability-scl-ways": {
+      "conceptId": "scalability-scl-ways",
+      "family": "scalability",
+      "title": "SCALED UP — scale up (vertical)",
+      "alt": "For a quick fix, we scaled up the database server with more RAM.",
+      "src": "patterns/scalability/scalability-scl-ways.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "scalability",
+        "scl-ways"
+      ],
+      "lessonId": "nb-scalability",
+      "source": "ChatGPT Images",
+      "sectionId": "scl-ways"
+    },
+    "scalability-scl-vs": {
+      "conceptId": "scalability-scl-vs",
+      "family": "scalability",
+      "title": "BUILD FOR SCALABILITY — fast performance",
+      "alt": "The prototype has fast performance, but we still need to build for scalability.",
+      "src": "patterns/scalability/scalability-scl-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "scalability",
+        "scl-vs"
+      ],
+      "lessonId": "nb-scalability",
+      "source": "ChatGPT Images",
+      "sectionId": "scl-vs"
+    },
+    "scalability-scl-limits": {
+      "conceptId": "scalability-scl-limits",
+      "family": "scalability",
+      "title": "WON’T SCALE — that doesn’t scale",
+      "alt": "Keeping user sessions in local memory simply won’t scale.",
+      "src": "patterns/scalability/scalability-scl-limits.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "scalability",
+        "scl-limits"
+      ],
+      "lessonId": "nb-scalability",
+      "source": "ChatGPT Images",
+      "sectionId": "scl-limits"
+    },
+    "caching-overview": {
+      "conceptId": "caching-overview",
+      "family": "caching",
+      "title": "CACHING",
+      "alt": "We can cache the list of countries for five minutes because it rarely changes. Better cache keys raised our cache hit rate from seventy to ninety per cent. After the schema change, the team ran a command to flush the cache. We use Redis caching for speed, while real invoices always live in persistent storage.",
+      "src": "patterns/caching/caching-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "caching",
+        "overview"
+      ],
+      "lessonId": "nb-caching",
+      "source": "ChatGPT Images"
+    },
+    "caching-cch-core": {
+      "conceptId": "caching-cch-core",
+      "family": "caching",
+      "title": "CACHING DASHBOARD RESULTS — in-memory caching",
+      "alt": "We are caching dashboard results in memory so we don’t recompute them every time.",
+      "src": "patterns/caching/caching-cch-core.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "caching",
+        "cch-core"
+      ],
+      "lessonId": "nb-caching",
+      "source": "ChatGPT Images",
+      "sectionId": "cch-core"
+    },
+    "caching-cch-hit": {
+      "conceptId": "caching-cch-hit",
+      "family": "caching",
+      "title": "CACHE MISSES — cache miss",
+      "alt": "On the fresh server everything was empty, so we saw lots of cache misses.",
+      "src": "patterns/caching/caching-cch-hit.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "caching",
+        "cch-hit"
+      ],
+      "lessonId": "nb-caching",
+      "source": "ChatGPT Images",
+      "sectionId": "cch-hit"
+    },
+    "caching-cch-stale": {
+      "conceptId": "caching-cch-stale",
+      "family": "caching",
+      "title": "STALE CACHE — stale cache",
+      "alt": "Customers still see old prices because of a stale cache.",
+      "src": "patterns/caching/caching-cch-stale.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "caching",
+        "cch-stale"
+      ],
+      "lessonId": "nb-caching",
+      "source": "ChatGPT Images",
+      "sectionId": "cch-stale"
+    },
+    "caching-cch-vs": {
+      "conceptId": "caching-cch-vs",
+      "family": "caching",
+      "title": "KEEPS BUFFERING — video buffering",
+      "alt": "Because mobile signal is weak, the live match keeps buffering.",
+      "src": "patterns/caching/caching-cch-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "caching",
+        "cch-vs"
+      ],
+      "lessonId": "nb-caching",
+      "source": "ChatGPT Images",
+      "sectionId": "cch-vs"
+    },
+    "payload-overview": {
+      "conceptId": "payload-overview",
+      "family": "payload",
+      "title": "PAYLOAD",
+      "alt": "The response payload is three megabytes because it includes the full history. The API could not parse the malformed payload and returned a 400 error. Our attachment exceeded the gateway’s ten-megabyte payload size limit. Don’t put the auth token in the payload — send it in the request headers.",
+      "src": "patterns/payload/payload-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "payload",
+        "overview"
+      ],
+      "lessonId": "nb-payload",
+      "source": "ChatGPT Images"
+    },
+    "payload-pyl-core": {
+      "conceptId": "payload-pyl-core",
+      "family": "payload",
+      "title": "REQUEST PAYLOAD — a request payload",
+      "alt": "Please log the request payload so we can see what the client sent.",
+      "src": "patterns/payload/payload-pyl-core.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "payload",
+        "pyl-core"
+      ],
+      "lessonId": "nb-payload",
+      "source": "ChatGPT Images",
+      "sectionId": "pyl-core"
+    },
+    "payload-pyl-verbs": {
+      "conceptId": "payload-pyl-verbs",
+      "family": "payload",
+      "title": "VALIDATE EVERY REQUEST PAYLOAD — validate the payload",
+      "alt": "We should validate every request payload before it reaches the controller.",
+      "src": "patterns/payload/payload-pyl-verbs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "payload",
+        "pyl-verbs"
+      ],
+      "lessonId": "nb-payload",
+      "source": "ChatGPT Images",
+      "sectionId": "pyl-verbs"
+    },
+    "payload-pyl-size": {
+      "conceptId": "payload-pyl-size",
+      "family": "payload",
+      "title": "TRIMMING DOWN THE PAYLOAD — trim down the payload",
+      "alt": "Trimming down the payload by removing unused fields made the mobile page twice as fast.",
+      "src": "patterns/payload/payload-pyl-size.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "payload",
+        "pyl-size"
+      ],
+      "lessonId": "nb-payload",
+      "source": "ChatGPT Images",
+      "sectionId": "pyl-size"
+    },
+    "payload-pyl-vs": {
+      "conceptId": "payload-pyl-vs",
+      "family": "payload",
+      "title": "REQUEST HEADERS — in the headers",
+      "alt": "Don’t put the auth token in the payload — send it in the request headers.",
+      "src": "patterns/payload/payload-pyl-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "payload",
+        "pyl-vs"
+      ],
+      "lessonId": "nb-payload",
+      "source": "ChatGPT Images",
+      "sectionId": "pyl-vs"
+    },
+    "bandwidth-overview": {
+      "conceptId": "bandwidth-overview",
+      "family": "bandwidth",
+      "title": "BANDWIDTH",
+      "alt": "Video calls use the most bandwidth. The team will have more bandwidth after the launch. A wide pipe does not mean fast water — bandwidth is not the same as speed. I would love to help, but I do not have the bandwidth until Friday — would Monday work?",
+      "src": "patterns/bandwidth/bandwidth-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bandwidth",
+        "overview"
+      ],
+      "lessonId": "nb-bandwidth",
+      "source": "ChatGPT Images"
+    },
+    "bandwidth-bdw-net": {
+      "conceptId": "bandwidth-bdw-net",
+      "family": "bandwidth",
+      "title": "A BANDWIDTH OF — a bandwidth of 100 Mbps",
+      "alt": "Our office internet has a bandwidth of a hundred megabits per second.",
+      "src": "patterns/bandwidth/bandwidth-bdw-net.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bandwidth",
+        "bdw-net"
+      ],
+      "lessonId": "nb-bandwidth",
+      "source": "ChatGPT Images",
+      "sectionId": "bdw-net"
+    },
+    "bandwidth-bdw-person": {
+      "conceptId": "bandwidth-bdw-person",
+      "family": "bandwidth",
+      "title": "HAVE THE BANDWIDTH — the bandwidth to take on X",
+      "alt": "I do not have the bandwidth to take on a new project this week.",
+      "src": "patterns/bandwidth/bandwidth-bdw-person.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bandwidth",
+        "bdw-person"
+      ],
+      "lessonId": "nb-bandwidth",
+      "source": "ChatGPT Images",
+      "sectionId": "bdw-person"
+    },
+    "bandwidth-bdw-vs": {
+      "conceptId": "bandwidth-bdw-vs",
+      "family": "bandwidth",
+      "title": "PLENTY OF BANDWIDTH — plenty of bandwidth",
+      "alt": "We have plenty of bandwidth, but the distant server means high latency.",
+      "src": "patterns/bandwidth/bandwidth-bdw-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bandwidth",
+        "bdw-vs"
+      ],
+      "lessonId": "nb-bandwidth",
+      "source": "ChatGPT Images",
+      "sectionId": "bdw-vs"
+    },
+    "bandwidth-bdw-mental": {
+      "conceptId": "bandwidth-bdw-mental",
+      "family": "bandwidth",
+      "title": "NO MENTAL BANDWIDTH — no mental bandwidth",
+      "alt": "During moving week I had no mental bandwidth at all.",
+      "src": "patterns/bandwidth/bandwidth-bdw-mental.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bandwidth",
+        "bdw-mental"
+      ],
+      "lessonId": "nb-bandwidth",
+      "source": "ChatGPT Images",
+      "sectionId": "bdw-mental"
     }
   }
 }
