@@ -17321,6 +17321,451 @@
       "lessonId": "nb-webhook",
       "source": "ChatGPT Images",
       "sectionId": "whk-safe"
+    },
+    "sandbox-overview": {
+      "conceptId": "sandbox-overview",
+      "family": "sandbox",
+      "title": "SANDBOX",
+      "alt": "The sandbox API keys are different from the live keys. The browser runs each tab in its own sandbox. The sandbox is not production — the data there is fake. The sandbox behaves differently from production, so do not rely on it completely.",
+      "src": "patterns/sandbox/sandbox-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sandbox",
+        "overview"
+      ],
+      "lessonId": "nb-sandbox",
+      "source": "ChatGPT Images"
+    },
+    "sandbox-sbx-what": {
+      "conceptId": "sandbox-sbx-what",
+      "family": "sandbox",
+      "title": "USE THE SANDBOX — Use the sandbox",
+      "alt": "Not on real orders — use the sandbox.",
+      "src": "patterns/sandbox/sandbox-sbx-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sandbox",
+        "sbx-what"
+      ],
+      "lessonId": "nb-sandbox",
+      "source": "ChatGPT Images",
+      "sectionId": "sbx-what"
+    },
+    "sandbox-sbx-security": {
+      "conceptId": "sandbox-sbx-security",
+      "family": "sandbox",
+      "title": "RUN SANDBOXED — run sandboxed",
+      "alt": "Customer scripts run sandboxed, so they cannot read our files.",
+      "src": "patterns/sandbox/sandbox-sbx-security.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sandbox",
+        "sbx-security"
+      ],
+      "lessonId": "nb-sandbox",
+      "source": "ChatGPT Images",
+      "sectionId": "sbx-security"
+    },
+    "sandbox-sbx-vs": {
+      "conceptId": "sandbox-sbx-vs",
+      "family": "sandbox",
+      "title": "WORKS IN THE SANDBOX — works in the sandbox",
+      "alt": "It works in the sandbox, but it fails on staging.",
+      "src": "patterns/sandbox/sandbox-sbx-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sandbox",
+        "sbx-vs"
+      ],
+      "lessonId": "nb-sandbox",
+      "source": "ChatGPT Images",
+      "sectionId": "sbx-vs"
+    },
+    "sandbox-sbx-limits": {
+      "conceptId": "sandbox-sbx-limits",
+      "family": "sandbox",
+      "title": "BEHAVES DIFFERENTLY FROM PRODUCTION — behaves differently from production",
+      "alt": "The sandbox behaves differently from production, so do not rely on it completely.",
+      "src": "patterns/sandbox/sandbox-sbx-limits.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sandbox",
+        "sbx-limits"
+      ],
+      "lessonId": "nb-sandbox",
+      "source": "ChatGPT Images",
+      "sectionId": "sbx-limits"
+    },
+    "idempotency-overview": {
+      "conceptId": "idempotency-overview",
+      "family": "idempotency",
+      "title": "IDEMPOTENCY",
+      "alt": "We need to make the endpoint idempotent this sprint. If the server sees the same key again, it returns the first result. DELETE is idempotent but not safe — it changes data. “Set the price to 500” is idempotent — after five runs it is still 500.",
+      "src": "patterns/idempotency/idempotency-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "idempotency",
+        "overview"
+      ],
+      "lessonId": "nb-idempotency",
+      "source": "ChatGPT Images"
+    },
+    "idempotency-idm-what": {
+      "conceptId": "idempotency-idm-what",
+      "family": "idempotency",
+      "title": "IS NOT IDEMPOTENT — isn’t idempotent",
+      "alt": "Our payment endpoint is not idempotent.",
+      "src": "patterns/idempotency/idempotency-idm-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "idempotency",
+        "idm-what"
+      ],
+      "lessonId": "nb-idempotency",
+      "source": "ChatGPT Images",
+      "sectionId": "idm-what"
+    },
+    "idempotency-idm-key": {
+      "conceptId": "idempotency-idm-key",
+      "family": "idempotency",
+      "title": "AN IDEMPOTENCY KEY WITH — an idempotency key with",
+      "alt": "Send an idempotency key with every payment.",
+      "src": "patterns/idempotency/idempotency-idm-key.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "idempotency",
+        "idm-key"
+      ],
+      "lessonId": "nb-idempotency",
+      "source": "ChatGPT Images",
+      "sectionId": "idm-key"
+    },
+    "idempotency-idm-vs": {
+      "conceptId": "idempotency-idm-vs",
+      "family": "idempotency",
+      "title": "IDEMPOTENT BUT NOT SAFE — idempotent but not safe",
+      "alt": "DELETE is idempotent but not safe — it changes data.",
+      "src": "patterns/idempotency/idempotency-idm-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "idempotency",
+        "idm-vs"
+      ],
+      "lessonId": "nb-idempotency",
+      "source": "ChatGPT Images",
+      "sectionId": "idm-vs"
+    },
+    "idempotency-idm-methods": {
+      "conceptId": "idempotency-idm-methods",
+      "family": "idempotency",
+      "title": "ARE IDEMPOTENT — are idempotent",
+      "alt": "GET, PUT and DELETE are idempotent.",
+      "src": "patterns/idempotency/idempotency-idm-methods.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "idempotency",
+        "idm-methods"
+      ],
+      "lessonId": "nb-idempotency",
+      "source": "ChatGPT Images",
+      "sectionId": "idm-methods"
+    },
+    "observability-overview": {
+      "conceptId": "observability-overview",
+      "family": "observability",
+      "title": "OBSERVABILITY",
+      "alt": "We should be able to answer new questions without shipping new code. The trace shows the request spent three seconds in the tax service. Monitoring tells us that something broke; observability helps us find out why. Let’s instrument the tax service before the next release.",
+      "src": "patterns/observability/observability-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "observability",
+        "overview"
+      ],
+      "lessonId": "nb-observability",
+      "source": "ChatGPT Images"
+    },
+    "observability-obs-what": {
+      "conceptId": "observability-obs-what",
+      "family": "observability",
+      "title": "OBSERVABILITY INTO — observability into",
+      "alt": "We have very little observability into the payment queue right now.",
+      "src": "patterns/observability/observability-obs-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "observability",
+        "obs-what"
+      ],
+      "lessonId": "nb-observability",
+      "source": "ChatGPT Images",
+      "sectionId": "obs-what"
+    },
+    "observability-obs-pillars": {
+      "conceptId": "observability-obs-pillars",
+      "family": "observability",
+      "title": "LOGS · METRICS · TRACES — The logs show",
+      "alt": "The logs show that the error started at two o’clock.",
+      "src": "patterns/observability/observability-obs-pillars.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "observability",
+        "obs-pillars"
+      ],
+      "lessonId": "nb-observability",
+      "source": "ChatGPT Images",
+      "sectionId": "obs-pillars"
+    },
+    "observability-obs-vs": {
+      "conceptId": "observability-obs-vs",
+      "family": "observability",
+      "title": "OBSERVABILITY HELPS US FIND OUT WHY — find out why",
+      "alt": "Monitoring tells us that something broke; observability helps us find out why.",
+      "src": "patterns/observability/observability-obs-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "observability",
+        "obs-vs"
+      ],
+      "lessonId": "nb-observability",
+      "source": "ChatGPT Images",
+      "sectionId": "obs-vs"
+    },
+    "observability-obs-instrument": {
+      "conceptId": "observability-obs-instrument",
+      "family": "observability",
+      "title": "INSTRUMENT THE TAX SERVICE — instrument the tax service",
+      "alt": "Let’s instrument the tax service before the next release.",
+      "src": "patterns/observability/observability-obs-instrument.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "observability",
+        "obs-instrument"
+      ],
+      "lessonId": "nb-observability",
+      "source": "ChatGPT Images",
+      "sectionId": "obs-instrument"
+    },
+    "telemetry-overview": {
+      "conceptId": "telemetry-overview",
+      "family": "telemetry",
+      "title": "TELEMETRY",
+      "alt": "According to the telemetry, the home screen takes four seconds to load. We aren’t collecting any telemetry from the settings screen yet. This new data gives us better observability into the payment service. Strip personal data from the events before you send them.",
+      "src": "patterns/telemetry/telemetry-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "telemetry",
+        "overview"
+      ],
+      "lessonId": "nb-telemetry",
+      "source": "ChatGPT Images"
+    },
+    "telemetry-tlm-what": {
+      "conceptId": "telemetry-tlm-what",
+      "family": "telemetry",
+      "title": "TELEMETRY SHOWS THAT — telemetry shows that",
+      "alt": "Our crash telemetry shows that most crashes happen on old phones.",
+      "src": "patterns/telemetry/telemetry-tlm-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "telemetry",
+        "tlm-what"
+      ],
+      "lessonId": "nb-telemetry",
+      "source": "ChatGPT Images",
+      "sectionId": "tlm-what"
+    },
+    "telemetry-tlm-collect": {
+      "conceptId": "telemetry-tlm-collect",
+      "family": "telemetry",
+      "title": "COLLECTING ANY TELEMETRY FROM — collecting any telemetry from",
+      "alt": "We aren’t collecting any telemetry from the settings screen yet.",
+      "src": "patterns/telemetry/telemetry-tlm-collect.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "telemetry",
+        "tlm-collect"
+      ],
+      "lessonId": "nb-telemetry",
+      "source": "ChatGPT Images",
+      "sectionId": "tlm-collect"
+    },
+    "telemetry-tlm-vs": {
+      "conceptId": "telemetry-tlm-vs",
+      "family": "telemetry",
+      "title": "TELEMETRY FEEDS — telemetry feeds",
+      "alt": "The telemetry feeds our health dashboard.",
+      "src": "patterns/telemetry/telemetry-tlm-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "telemetry",
+        "tlm-vs"
+      ],
+      "lessonId": "nb-telemetry",
+      "source": "ChatGPT Images",
+      "sectionId": "tlm-vs"
+    },
+    "telemetry-tlm-privacy": {
+      "conceptId": "telemetry-tlm-privacy",
+      "family": "telemetry",
+      "title": "OPT OUT OF — opt out of",
+      "alt": "Users can opt out of telemetry in the privacy settings.",
+      "src": "patterns/telemetry/telemetry-tlm-privacy.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "telemetry",
+        "tlm-privacy"
+      ],
+      "lessonId": "nb-telemetry",
+      "source": "ChatGPT Images",
+      "sectionId": "tlm-privacy"
+    },
+    "eventual-consistency-overview": {
+      "conceptId": "eventual-consistency-overview",
+      "family": "eventual-consistency",
+      "title": "EVENTUAL CONSISTENCY",
+      "alt": "Updates can take a few seconds to show up in other countries. The replica hasn’t caught up with the main database yet. The bank balance needs strong consistency. The news feed can tolerate stale reads, but checkout can’t.",
+      "src": "patterns/eventual-consistency/eventual-consistency-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "eventual-consistency",
+        "overview"
+      ],
+      "lessonId": "nb-eventual-consistency",
+      "source": "ChatGPT Images"
+    },
+    "eventual-consistency-evc-what": {
+      "conceptId": "eventual-consistency-evc-what",
+      "family": "eventual-consistency",
+      "title": "IS EVENTUALLY CONSISTENT — is eventually consistent",
+      "alt": "The profile service is eventually consistent.",
+      "src": "patterns/eventual-consistency/eventual-consistency-evc-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "eventual-consistency",
+        "evc-what"
+      ],
+      "lessonId": "nb-eventual-consistency",
+      "source": "ChatGPT Images",
+      "sectionId": "evc-what"
+    },
+    "eventual-consistency-evc-lag": {
+      "conceptId": "eventual-consistency-evc-lag",
+      "family": "eventual-consistency",
+      "title": "HASN’T CAUGHT UP WITH — hasn’t caught up with",
+      "alt": "The replica hasn’t caught up with the main database yet.",
+      "src": "patterns/eventual-consistency/eventual-consistency-evc-lag.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "eventual-consistency",
+        "evc-lag"
+      ],
+      "lessonId": "nb-eventual-consistency",
+      "source": "ChatGPT Images",
+      "sectionId": "evc-lag"
+    },
+    "eventual-consistency-evc-vs": {
+      "conceptId": "eventual-consistency-evc-vs",
+      "family": "eventual-consistency",
+      "title": "USES EVENTUAL CONSISTENCY — uses eventual consistency",
+      "alt": "The like count uses eventual consistency — a few seconds old is fine.",
+      "src": "patterns/eventual-consistency/eventual-consistency-evc-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "eventual-consistency",
+        "evc-vs"
+      ],
+      "lessonId": "nb-eventual-consistency",
+      "source": "ChatGPT Images",
+      "sectionId": "evc-vs"
+    },
+    "eventual-consistency-evc-design": {
+      "conceptId": "eventual-consistency-evc-design",
+      "family": "eventual-consistency",
+      "title": "TRADE A LITTLE CONSISTENCY FOR — trade a little consistency for",
+      "alt": "We trade a little consistency for speed.",
+      "src": "patterns/eventual-consistency/eventual-consistency-evc-design.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "eventual-consistency",
+        "evc-design"
+      ],
+      "lessonId": "nb-eventual-consistency",
+      "source": "ChatGPT Images",
+      "sectionId": "evc-design"
     }
   }
 }
