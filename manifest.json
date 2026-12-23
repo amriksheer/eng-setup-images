@@ -15150,6 +15150,451 @@
       "lessonId": "nb-edge-case",
       "source": "ChatGPT Images",
       "sectionId": "edg-judge"
+    },
+    "hardcoded-overview": {
+      "conceptId": "hardcoded-overview",
+      "family": "hardcoded",
+      "title": "HARDCODED",
+      "alt": "Someone hardcoded the tax rate at twenty per cent. Never hardcode passwords in the code — it is a security risk. Move the hardcoded country code into the config file. It is hardcoded for now for the demo; next week we will make it configurable.",
+      "src": "patterns/hardcoded/hardcoded-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hardcoded",
+        "overview"
+      ],
+      "lessonId": "nb-hardcoded",
+      "source": "ChatGPT Images"
+    },
+    "hardcoded-hcd-what": {
+      "conceptId": "hardcoded-hcd-what",
+      "family": "hardcoded",
+      "title": "IS HARDCODED — X is hardcoded",
+      "alt": "The API URL is hardcoded.",
+      "src": "patterns/hardcoded/hardcoded-hcd-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hardcoded",
+        "hcd-what"
+      ],
+      "lessonId": "nb-hardcoded",
+      "source": "ChatGPT Images",
+      "sectionId": "hcd-what"
+    },
+    "hardcoded-hcd-why": {
+      "conceptId": "hardcoded-hcd-why",
+      "family": "hardcoded",
+      "title": "BECAUSE IT IS HARDCODED — …because it is hardcoded",
+      "alt": "Changing the price needs a new deploy every time, because it is hardcoded.",
+      "src": "patterns/hardcoded/hardcoded-hcd-why.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hardcoded",
+        "hcd-why"
+      ],
+      "lessonId": "nb-hardcoded",
+      "source": "ChatGPT Images",
+      "sectionId": "hcd-why"
+    },
+    "hardcoded-hcd-vs": {
+      "conceptId": "hardcoded-hcd-vs",
+      "family": "hardcoded",
+      "title": "CONFIGURABLE — make X configurable",
+      "alt": "Make the timeout configurable so each customer can set their own.",
+      "src": "patterns/hardcoded/hardcoded-hcd-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hardcoded",
+        "hcd-vs"
+      ],
+      "lessonId": "nb-hardcoded",
+      "source": "ChatGPT Images",
+      "sectionId": "hcd-vs"
+    },
+    "hardcoded-hcd-fix": {
+      "conceptId": "hardcoded-hcd-fix",
+      "family": "hardcoded",
+      "title": "HARDCODED URLS OUT — pull X out into config",
+      "alt": "I pulled all the hardcoded URLs out into one config file.",
+      "src": "patterns/hardcoded/hardcoded-hcd-fix.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hardcoded",
+        "hcd-fix"
+      ],
+      "lessonId": "nb-hardcoded",
+      "source": "ChatGPT Images",
+      "sectionId": "hcd-fix"
+    },
+    "boilerplate-overview": {
+      "conceptId": "boilerplate-overview",
+      "family": "boilerplate",
+      "title": "BOILERPLATE",
+      "alt": "Half the file is just boilerplate — the real logic is only ten lines. Our code has more boilerplate than real logic. Use the company template for the new project — it already has all the structure. Keep the boilerplate in your report short and put the real findings first.",
+      "src": "patterns/boilerplate/boilerplate-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "boilerplate",
+        "overview"
+      ],
+      "lessonId": "nb-boilerplate",
+      "source": "ChatGPT Images"
+    },
+    "boilerplate-blp-what": {
+      "conceptId": "boilerplate-blp-what",
+      "family": "boilerplate",
+      "title": "A LOT OF BOILERPLATE — a lot of boilerplate",
+      "alt": "Starting a new service needs a lot of boilerplate.",
+      "src": "patterns/boilerplate/boilerplate-blp-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "boilerplate",
+        "blp-what"
+      ],
+      "lessonId": "nb-boilerplate",
+      "source": "ChatGPT Images",
+      "sectionId": "blp-what"
+    },
+    "boilerplate-blp-cut": {
+      "conceptId": "boilerplate-blp-cut",
+      "family": "boilerplate",
+      "title": "CUTS THE BOILERPLATE — cut the boilerplate",
+      "alt": "The new helper function cuts the boilerplate in every API call.",
+      "src": "patterns/boilerplate/boilerplate-blp-cut.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "boilerplate",
+        "blp-cut"
+      ],
+      "lessonId": "nb-boilerplate",
+      "source": "ChatGPT Images",
+      "sectionId": "blp-cut"
+    },
+    "boilerplate-blp-vs": {
+      "conceptId": "boilerplate-blp-vs",
+      "family": "boilerplate",
+      "title": "COMPANY TEMPLATE — use the template",
+      "alt": "Use the company template for the new project — it already has all the structure.",
+      "src": "patterns/boilerplate/boilerplate-blp-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "boilerplate",
+        "blp-vs"
+      ],
+      "lessonId": "nb-boilerplate",
+      "source": "ChatGPT Images",
+      "sectionId": "blp-vs"
+    },
+    "boilerplate-blp-text": {
+      "conceptId": "boilerplate-blp-text",
+      "family": "boilerplate",
+      "title": "A BOILERPLATE REPLY — a boilerplate reply",
+      "alt": "I only got a boilerplate reply from the support team.",
+      "src": "patterns/boilerplate/boilerplate-blp-text.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "boilerplate",
+        "blp-text"
+      ],
+      "lessonId": "nb-boilerplate",
+      "source": "ChatGPT Images",
+      "sectionId": "blp-text"
+    },
+    "deterministic-overview": {
+      "conceptId": "deterministic-overview",
+      "family": "deterministic",
+      "title": "DETERMINISTIC",
+      "alt": "The same input always gives the same output. The results vary between runs. The winner is picked at random. We fixed the random seed for the tests.",
+      "src": "patterns/deterministic/deterministic-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deterministic",
+        "overview"
+      ],
+      "lessonId": "nb-deterministic",
+      "source": "ChatGPT Images"
+    },
+    "deterministic-dtr-what": {
+      "conceptId": "deterministic-dtr-what",
+      "family": "deterministic",
+      "title": "IS DETERMINISTIC — X is deterministic",
+      "alt": "The tax function is deterministic.",
+      "src": "patterns/deterministic/deterministic-dtr-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deterministic",
+        "dtr-what"
+      ],
+      "lessonId": "nb-deterministic",
+      "source": "ChatGPT Images",
+      "sectionId": "dtr-what"
+    },
+    "deterministic-dtr-non": {
+      "conceptId": "deterministic-dtr-non",
+      "family": "deterministic",
+      "title": "NON-DETERMINISTIC BY DEFAULT — X is non-deterministic by default",
+      "alt": "The model is non-deterministic by default.",
+      "src": "patterns/deterministic/deterministic-dtr-non.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deterministic",
+        "dtr-non"
+      ],
+      "lessonId": "nb-deterministic",
+      "source": "ChatGPT Images",
+      "sectionId": "dtr-non"
+    },
+    "deterministic-dtr-vs": {
+      "conceptId": "deterministic-dtr-vs",
+      "family": "deterministic",
+      "title": "IS DETERMINISTIC — X is deterministic",
+      "alt": "The pricing logic is deterministic.",
+      "src": "patterns/deterministic/deterministic-dtr-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deterministic",
+        "dtr-vs"
+      ],
+      "lessonId": "nb-deterministic",
+      "source": "ChatGPT Images",
+      "sectionId": "dtr-vs"
+    },
+    "deterministic-dtr-make": {
+      "conceptId": "deterministic-dtr-make",
+      "family": "deterministic",
+      "title": "FIXED THE RANDOM SEED — fix the random seed",
+      "alt": "We fixed the random seed for the tests.",
+      "src": "patterns/deterministic/deterministic-dtr-make.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deterministic",
+        "dtr-make"
+      ],
+      "lessonId": "nb-deterministic",
+      "source": "ChatGPT Images",
+      "sectionId": "dtr-make"
+    },
+    "heuristic-overview": {
+      "conceptId": "heuristic-overview",
+      "family": "heuristic",
+      "title": "HEURISTIC",
+      "alt": "We use a simple heuristic to detect the language. It works most of the time. The algorithm finds the exact answer, but it’s slow. We should measure how often it’s wrong.",
+      "src": "patterns/heuristic/heuristic-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "heuristic",
+        "overview"
+      ],
+      "lessonId": "nb-heuristic",
+      "source": "ChatGPT Images"
+    },
+    "heuristic-hrs-what": {
+      "conceptId": "heuristic-hrs-what",
+      "family": "heuristic",
+      "title": "USE A SIMPLE HEURISTIC — we use a heuristic to + verb",
+      "alt": "We use a simple heuristic to detect the language.",
+      "src": "patterns/heuristic/heuristic-hrs-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "heuristic",
+        "hrs-what"
+      ],
+      "lessonId": "nb-heuristic",
+      "source": "ChatGPT Images",
+      "sectionId": "hrs-what"
+    },
+    "heuristic-hrs-limits": {
+      "conceptId": "heuristic-hrs-limits",
+      "family": "heuristic",
+      "title": "NOT A GUARANTEE — X is a heuristic, not a guarantee",
+      "alt": "That’s a heuristic, not a guarantee.",
+      "src": "patterns/heuristic/heuristic-hrs-limits.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "heuristic",
+        "hrs-limits"
+      ],
+      "lessonId": "nb-heuristic",
+      "source": "ChatGPT Images",
+      "sectionId": "hrs-limits"
+    },
+    "heuristic-hrs-vs": {
+      "conceptId": "heuristic-hrs-vs",
+      "family": "heuristic",
+      "title": "USE A HEURISTIC — we use a heuristic for X",
+      "alt": "We use a heuristic for that.",
+      "src": "patterns/heuristic/heuristic-hrs-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "heuristic",
+        "hrs-vs"
+      ],
+      "lessonId": "nb-heuristic",
+      "source": "ChatGPT Images",
+      "sectionId": "hrs-vs"
+    },
+    "heuristic-hrs-tune": {
+      "conceptId": "heuristic-hrs-tune",
+      "family": "heuristic",
+      "title": "A LOT OF FALSE POSITIVES — we’re getting false positives",
+      "alt": "We’re getting a lot of false positives.",
+      "src": "patterns/heuristic/heuristic-hrs-tune.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "heuristic",
+        "hrs-tune"
+      ],
+      "lessonId": "nb-heuristic",
+      "source": "ChatGPT Images",
+      "sectionId": "hrs-tune"
+    },
+    "deprecation-path-overview": {
+      "conceptId": "deprecation-path-overview",
+      "family": "deprecation-path",
+      "title": "DEPRECATION PATH",
+      "alt": "The deprecation path has three stages. We’ll announce the deprecation in March. The old code was removed last week. We’ll support both versions until June.",
+      "src": "patterns/deprecation-path/deprecation-path-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deprecation-path",
+        "overview"
+      ],
+      "lessonId": "nb-deprecation-path",
+      "source": "ChatGPT Images"
+    },
+    "deprecation-path-dpp-what": {
+      "conceptId": "deprecation-path-dpp-what",
+      "family": "deprecation-path",
+      "title": "DEPRECATION PATH FOR — What’s the deprecation path for X?",
+      "alt": "What’s the deprecation path for the old API?",
+      "src": "patterns/deprecation-path/deprecation-path-dpp-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deprecation-path",
+        "dpp-what"
+      ],
+      "lessonId": "nb-deprecation-path",
+      "source": "ChatGPT Images",
+      "sectionId": "dpp-what"
+    },
+    "deprecation-path-dpp-stages": {
+      "conceptId": "deprecation-path-dpp-stages",
+      "family": "deprecation-path",
+      "title": "ANNOUNCE THE DEPRECATION — we’ll announce the deprecation in MONTH",
+      "alt": "We’ll announce the deprecation in March.",
+      "src": "patterns/deprecation-path/deprecation-path-dpp-stages.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deprecation-path",
+        "dpp-stages"
+      ],
+      "lessonId": "nb-deprecation-path",
+      "source": "ChatGPT Images",
+      "sectionId": "dpp-stages"
+    },
+    "deprecation-path-dpp-vs": {
+      "conceptId": "deprecation-path-dpp-vs",
+      "family": "deprecation-path",
+      "title": "DEPRECATED THE OLD ENDPOINT — we’ve deprecated X",
+      "alt": "We’ve deprecated the old endpoint.",
+      "src": "patterns/deprecation-path/deprecation-path-dpp-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deprecation-path",
+        "dpp-vs"
+      ],
+      "lessonId": "nb-deprecation-path",
+      "source": "ChatGPT Images",
+      "sectionId": "dpp-vs"
+    },
+    "deprecation-path-dpp-timeline": {
+      "conceptId": "deprecation-path-dpp-timeline",
+      "family": "deprecation-path",
+      "title": "BOTH VERSIONS UNTIL JUNE — we’ll support both versions until MONTH",
+      "alt": "We’ll support both versions until June.",
+      "src": "patterns/deprecation-path/deprecation-path-dpp-timeline.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deprecation-path",
+        "dpp-timeline"
+      ],
+      "lessonId": "nb-deprecation-path",
+      "source": "ChatGPT Images",
+      "sectionId": "dpp-timeline"
     }
   }
 }
