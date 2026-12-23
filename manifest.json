@@ -17766,6 +17766,379 @@
       "lessonId": "nb-eventual-consistency",
       "source": "ChatGPT Images",
       "sectionId": "evc-design"
+    },
+    "ingestion-overview": {
+      "conceptId": "ingestion-overview",
+      "family": "ingestion",
+      "title": "INGESTION",
+      "alt": "We’re ingesting the data into the warehouse. The payment data streams in real time. The customer uploads a photo in the app. We validate every record at the gate.",
+      "src": "patterns/ingestion/ingestion-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ingestion",
+        "overview"
+      ],
+      "lessonId": "nb-ingestion",
+      "source": "ChatGPT Images"
+    },
+    "ingestion-ing-what": {
+      "conceptId": "ingestion-ing-what",
+      "family": "ingestion",
+      "title": "INGEST DATA FROM — ingest data from",
+      "alt": "We ingest data from three banks.",
+      "src": "patterns/ingestion/ingestion-ing-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ingestion",
+        "ing-what"
+      ],
+      "lessonId": "nb-ingestion",
+      "source": "ChatGPT Images",
+      "sectionId": "ing-what"
+    },
+    "ingestion-ing-mode": {
+      "conceptId": "ingestion-ing-mode",
+      "family": "ingestion",
+      "title": "IN NIGHTLY BATCHES — in nightly batches",
+      "alt": "It runs in nightly batches.",
+      "src": "patterns/ingestion/ingestion-ing-mode.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ingestion",
+        "ing-mode"
+      ],
+      "lessonId": "nb-ingestion",
+      "source": "ChatGPT Images",
+      "sectionId": "ing-mode"
+    },
+    "ingestion-ing-vs": {
+      "conceptId": "ingestion-ing-vs",
+      "family": "ingestion",
+      "title": "INGEST THE LOGS — ingest the logs",
+      "alt": "We ingest the logs every minute.",
+      "src": "patterns/ingestion/ingestion-ing-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ingestion",
+        "ing-vs"
+      ],
+      "lessonId": "nb-ingestion",
+      "source": "ChatGPT Images",
+      "sectionId": "ing-vs"
+    },
+    "ingestion-ing-check": {
+      "conceptId": "ingestion-ing-check",
+      "family": "ingestion",
+      "title": "ARE MALFORMED — are malformed",
+      "alt": "Some records are malformed.",
+      "src": "patterns/ingestion/ingestion-ing-check.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ingestion",
+        "ing-check"
+      ],
+      "lessonId": "nb-ingestion",
+      "source": "ChatGPT Images",
+      "sectionId": "ing-check"
+    },
+    "migration-overview": {
+      "conceptId": "migration-overview",
+      "family": "migration",
+      "title": "MIGRATION",
+      "alt": "The migration to the cloud took three months. Don’t switch off the old system until the counts match. Don’t forget to run the migrations after you pull the branch.",
+      "src": "patterns/migration/migration-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "migration",
+        "overview"
+      ],
+      "lessonId": "nb-migration",
+      "source": "ChatGPT Images"
+    },
+    "migration-mgr-p1": {
+      "conceptId": "migration-mgr-p1",
+      "family": "migration",
+      "title": "MIGRATE — migrate from X to Y",
+      "alt": "We’ll migrate the data to the new database next month.",
+      "src": "patterns/migration/migration-mgr-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "migration",
+        "mgr-p1"
+      ],
+      "lessonId": "nb-migration",
+      "source": "ChatGPT Images",
+      "sectionId": "mgr-p1"
+    },
+    "migration-mgr-p2": {
+      "conceptId": "migration-mgr-p2",
+      "family": "migration",
+      "title": "TEST MIGRATION — do a test migration",
+      "alt": "Let’s do a test migration with a small part first.",
+      "src": "patterns/migration/migration-mgr-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "migration",
+        "mgr-p2"
+      ],
+      "lessonId": "nb-migration",
+      "source": "ChatGPT Images",
+      "sectionId": "mgr-p2"
+    },
+    "migration-mgr-p4": {
+      "conceptId": "migration-mgr-p4",
+      "family": "migration",
+      "title": "MIGRATION — write a migration",
+      "alt": "I’ve written a migration to add the new column.",
+      "src": "patterns/migration/migration-mgr-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "migration",
+        "mgr-p4"
+      ],
+      "lessonId": "nb-migration",
+      "source": "ChatGPT Images",
+      "sectionId": "mgr-p4"
+    },
+    "breaking-change-overview": {
+      "conceptId": "breaking-change-overview",
+      "family": "breaking-change",
+      "title": "BREAKING CHANGE",
+      "alt": "This is a breaking change for the mobile app. Put the breaking changes at the top of the release notes. The new password rule broke the Wi-Fi for the whole house.",
+      "src": "patterns/breaking-change/breaking-change-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "breaking-change",
+        "overview"
+      ],
+      "lessonId": "nb-breaking-change",
+      "source": "ChatGPT Images"
+    },
+    "breaking-change-brk-p1": {
+      "conceptId": "breaking-change-brk-p1",
+      "family": "breaking-change",
+      "title": "BREAKING CHANGE — this is a breaking change",
+      "alt": "Renaming this field is a breaking change.",
+      "src": "patterns/breaking-change/breaking-change-brk-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "breaking-change",
+        "brk-p1"
+      ],
+      "lessonId": "nb-breaking-change",
+      "source": "ChatGPT Images",
+      "sectionId": "brk-p1"
+    },
+    "breaking-change-brk-p2": {
+      "conceptId": "breaking-change-brk-p2",
+      "family": "breaking-change",
+      "title": "BREAKING CHANGE — announce it two weeks ahead",
+      "alt": "We announce every breaking change two weeks ahead.",
+      "src": "patterns/breaking-change/breaking-change-brk-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "breaking-change",
+        "brk-p2"
+      ],
+      "lessonId": "nb-breaking-change",
+      "source": "ChatGPT Images",
+      "sectionId": "brk-p2"
+    },
+    "breaking-change-brk-p4": {
+      "conceptId": "breaking-change-brk-p4",
+      "family": "breaking-change",
+      "title": "BREAKING CHANGE — X breaks Y",
+      "alt": "This change will break existing clients.",
+      "src": "patterns/breaking-change/breaking-change-brk-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "breaking-change",
+        "brk-p4"
+      ],
+      "lessonId": "nb-breaking-change",
+      "source": "ChatGPT Images",
+      "sectionId": "brk-p4"
+    },
+    "backward-compatible-overview": {
+      "conceptId": "backward-compatible-overview",
+      "family": "backward-compatible",
+      "title": "BACKWARD COMPATIBLE",
+      "alt": "Version 4.1 is fully backward compatible with 4.0. Keep the old field for backward compatibility. Before we break backward compatibility, we have to tell our customers.",
+      "src": "patterns/backward-compatible/backward-compatible-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "backward-compatible",
+        "overview"
+      ],
+      "lessonId": "nb-backward-compatible",
+      "source": "ChatGPT Images"
+    },
+    "backward-compatible-bac-p1": {
+      "conceptId": "backward-compatible-bac-p1",
+      "family": "backward-compatible",
+      "title": "BACKWARD COMPATIBLE — X is backward compatible with Y",
+      "alt": "The new version is backward compatible with the old one.",
+      "src": "patterns/backward-compatible/backward-compatible-bac-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "backward-compatible",
+        "bac-p1"
+      ],
+      "lessonId": "nb-backward-compatible",
+      "source": "ChatGPT Images",
+      "sectionId": "bac-p1"
+    },
+    "backward-compatible-bac-p2": {
+      "conceptId": "backward-compatible-bac-p2",
+      "family": "backward-compatible",
+      "title": "BACKWARD COMPATIBILITY — keep X for backward compatibility",
+      "alt": "Keep the old field for backward compatibility.",
+      "src": "patterns/backward-compatible/backward-compatible-bac-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "backward-compatible",
+        "bac-p2"
+      ],
+      "lessonId": "nb-backward-compatible",
+      "source": "ChatGPT Images",
+      "sectionId": "bac-p2"
+    },
+    "backward-compatible-bac-p4": {
+      "conceptId": "backward-compatible-bac-p4",
+      "family": "backward-compatible",
+      "title": "BACKWARD COMPATIBILITY — keep backward compatibility",
+      "alt": "We have to keep backward compatibility until next year.",
+      "src": "patterns/backward-compatible/backward-compatible-bac-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "backward-compatible",
+        "bac-p4"
+      ],
+      "lessonId": "nb-backward-compatible",
+      "source": "ChatGPT Images",
+      "sectionId": "bac-p4"
+    },
+    "data-pipeline-overview": {
+      "conceptId": "data-pipeline-overview",
+      "family": "data-pipeline",
+      "title": "DATA PIPELINE",
+      "alt": "Our data pipeline runs every night at two. The pump pulls water from the canal, and the filter cleans it. One source upstream was down.",
+      "src": "patterns/data-pipeline/data-pipeline-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "data-pipeline",
+        "overview"
+      ],
+      "lessonId": "nb-data-pipeline",
+      "source": "ChatGPT Images"
+    },
+    "data-pipeline-dtp-p1": {
+      "conceptId": "data-pipeline-dtp-p1",
+      "family": "data-pipeline",
+      "title": "DATA PIPELINE — X built a data pipeline",
+      "alt": "Ravi built a data pipeline for the sales report.",
+      "src": "patterns/data-pipeline/data-pipeline-dtp-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "data-pipeline",
+        "dtp-p1"
+      ],
+      "lessonId": "nb-data-pipeline",
+      "source": "ChatGPT Images",
+      "sectionId": "dtp-p1"
+    },
+    "data-pipeline-dtp-p2": {
+      "conceptId": "data-pipeline-dtp-p2",
+      "family": "data-pipeline",
+      "title": "PULLS ORDERS FROM — it pulls X from A, cleans it and loads it into B",
+      "alt": "The pipeline pulls orders from three systems.",
+      "src": "patterns/data-pipeline/data-pipeline-dtp-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "data-pipeline",
+        "dtp-p2"
+      ],
+      "lessonId": "nb-data-pipeline",
+      "source": "ChatGPT Images",
+      "sectionId": "dtp-p2"
+    },
+    "data-pipeline-dtp-p4": {
+      "conceptId": "data-pipeline-dtp-p4",
+      "family": "data-pipeline",
+      "title": "UPSTREAM — a source upstream was down",
+      "alt": "One source upstream was down.",
+      "src": "patterns/data-pipeline/data-pipeline-dtp-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "data-pipeline",
+        "dtp-p4"
+      ],
+      "lessonId": "nb-data-pipeline",
+      "source": "ChatGPT Images",
+      "sectionId": "dtp-p4"
     }
   }
 }
