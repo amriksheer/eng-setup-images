@@ -12606,6 +12606,433 @@
       "lessonId": "nb-post-mortem",
       "source": "ChatGPT Images",
       "sectionId": "pmt-blameless"
+    },
+    "blast-radius-overview": {
+      "conceptId": "blast-radius-overview",
+      "family": "blast-radius",
+      "title": "BLAST RADIUS",
+      "alt": "What’s the blast radius if this goes wrong? Start with one region to limit the blast radius. The probability of failure is low, but the blast radius is large. Give each service only the access it needs.",
+      "src": "patterns/blast-radius/blast-radius-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "blast-radius",
+        "overview"
+      ],
+      "lessonId": "nb-blast-radius",
+      "source": "ChatGPT Images"
+    },
+    "blast-radius-blr-what": {
+      "conceptId": "blast-radius-blr-what",
+      "family": "blast-radius",
+      "title": "THE BLAST RADIUS — What’s the blast radius",
+      "alt": "What’s the blast radius if this goes wrong?",
+      "src": "patterns/blast-radius/blast-radius-blr-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "blast-radius",
+        "blr-what"
+      ],
+      "lessonId": "nb-blast-radius",
+      "source": "ChatGPT Images",
+      "sectionId": "blr-what"
+    },
+    "blast-radius-blr-limit": {
+      "conceptId": "blast-radius-blr-limit",
+      "family": "blast-radius",
+      "title": "LIMIT THE BLAST RADIUS — limit the blast radius",
+      "alt": "Start with one region to limit the blast radius.",
+      "src": "patterns/blast-radius/blast-radius-blr-limit.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "blast-radius",
+        "blr-limit"
+      ],
+      "lessonId": "nb-blast-radius",
+      "source": "ChatGPT Images",
+      "sectionId": "blr-limit"
+    },
+    "blast-radius-blr-vs": {
+      "conceptId": "blast-radius-blr-vs",
+      "family": "blast-radius",
+      "title": "THE BLAST RADIUS IS — The blast radius is",
+      "alt": "The blast radius is just one region.",
+      "src": "patterns/blast-radius/blast-radius-blr-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "blast-radius",
+        "blr-vs"
+      ],
+      "lessonId": "nb-blast-radius",
+      "source": "ChatGPT Images",
+      "sectionId": "blr-vs"
+    },
+    "blast-radius-blr-design": {
+      "conceptId": "blast-radius-blr-design",
+      "family": "blast-radius",
+      "title": "SPLIT IT INTO CELLS — split it into cells",
+      "alt": "We should split it into cells.",
+      "src": "patterns/blast-radius/blast-radius-blr-design.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "blast-radius",
+        "blr-design"
+      ],
+      "lessonId": "nb-blast-radius",
+      "source": "ChatGPT Images",
+      "sectionId": "blr-design"
+    },
+    "mitigation-overview": {
+      "conceptId": "mitigation-overview",
+      "family": "mitigation",
+      "title": "MITIGATION",
+      "alt": "The mitigation is to switch off the feature. Let’s stop the bleeding first. The fix is in the next release. The root cause is still open.",
+      "src": "patterns/mitigation/mitigation-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mitigation",
+        "overview"
+      ],
+      "lessonId": "nb-mitigation",
+      "source": "ChatGPT Images"
+    },
+    "mitigation-mtg-what": {
+      "conceptId": "mitigation-mtg-what",
+      "family": "mitigation",
+      "title": "MITIGATED IT BY — mitigated it by",
+      "alt": "We’ve mitigated it by rolling back.",
+      "src": "patterns/mitigation/mitigation-mtg-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mitigation",
+        "mtg-what"
+      ],
+      "lessonId": "nb-mitigation",
+      "source": "ChatGPT Images",
+      "sectionId": "mtg-what"
+    },
+    "mitigation-mtg-first": {
+      "conceptId": "mitigation-mtg-first",
+      "family": "mitigation",
+      "title": "INVESTIGATE LATER — Mitigate first, investigate later",
+      "alt": "Mitigate first, investigate later.",
+      "src": "patterns/mitigation/mitigation-mtg-first.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mitigation",
+        "mtg-first"
+      ],
+      "lessonId": "nb-mitigation",
+      "source": "ChatGPT Images",
+      "sectionId": "mtg-first"
+    },
+    "mitigation-mtg-vs": {
+      "conceptId": "mitigation-mtg-vs",
+      "family": "mitigation",
+      "title": "THE MITIGATION WAS — The mitigation was",
+      "alt": "The mitigation was a rollback.",
+      "src": "patterns/mitigation/mitigation-mtg-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mitigation",
+        "mtg-vs"
+      ],
+      "lessonId": "nb-mitigation",
+      "source": "ChatGPT Images",
+      "sectionId": "mtg-vs"
+    },
+    "mitigation-mtg-status": {
+      "conceptId": "mitigation-mtg-status",
+      "family": "mitigation",
+      "title": "MITIGATED, NOT RESOLVED — mitigated, not resolved",
+      "alt": "It’s mitigated, not resolved.",
+      "src": "patterns/mitigation/mitigation-mtg-status.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mitigation",
+        "mtg-status"
+      ],
+      "lessonId": "nb-mitigation",
+      "source": "ChatGPT Images",
+      "sectionId": "mtg-status"
+    },
+    "transient-error-overview": {
+      "conceptId": "transient-error-overview",
+      "family": "transient-error",
+      "title": "TRANSIENT ERROR",
+      "alt": "It went away after a retry. Retry transient errors, not permanent ones. The failures are intermittent. Retry with exponential backoff.",
+      "src": "patterns/transient-error/transient-error-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "transient-error",
+        "overview"
+      ],
+      "lessonId": "nb-transient-error",
+      "source": "ChatGPT Images"
+    },
+    "transient-error-tre-what": {
+      "conceptId": "transient-error-tre-what",
+      "family": "transient-error",
+      "title": "A TRANSIENT ERROR — a transient error",
+      "alt": "It was a transient error.",
+      "src": "patterns/transient-error/transient-error-tre-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "transient-error",
+        "tre-what"
+      ],
+      "lessonId": "nb-transient-error",
+      "source": "ChatGPT Images",
+      "sectionId": "tre-what"
+    },
+    "transient-error-tre-retry": {
+      "conceptId": "transient-error-tre-retry",
+      "family": "transient-error",
+      "title": "NOT PERMANENT ONES — not permanent ones",
+      "alt": "Retry transient errors, not permanent ones.",
+      "src": "patterns/transient-error/transient-error-tre-retry.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "transient-error",
+        "tre-retry"
+      ],
+      "lessonId": "nb-transient-error",
+      "source": "ChatGPT Images",
+      "sectionId": "tre-retry"
+    },
+    "transient-error-tre-vs": {
+      "conceptId": "transient-error-tre-vs",
+      "family": "transient-error",
+      "title": "A TRANSIENT ERROR — a transient error",
+      "alt": "It was a transient error that passed.",
+      "src": "patterns/transient-error/transient-error-tre-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "transient-error",
+        "tre-vs"
+      ],
+      "lessonId": "nb-transient-error",
+      "source": "ChatGPT Images",
+      "sectionId": "tre-vs"
+    },
+    "transient-error-tre-handle": {
+      "conceptId": "transient-error-tre-handle",
+      "family": "transient-error",
+      "title": "UP TO THREE TIMES — up to three times",
+      "alt": "Retry up to three times.",
+      "src": "patterns/transient-error/transient-error-tre-handle.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "transient-error",
+        "tre-handle"
+      ],
+      "lessonId": "nb-transient-error",
+      "source": "ChatGPT Images",
+      "sectionId": "tre-handle"
+    },
+    "blameless-post-mortem-overview": {
+      "conceptId": "blameless-post-mortem-overview",
+      "family": "blameless-post-mortem",
+      "title": "BLAMELESS POST-MORTEM",
+      "alt": "We focus on the system, not the person. How did it make sense at the time? Each team is accountable for its fixes. The step was missed.",
+      "src": "patterns/blameless-post-mortem/blameless-post-mortem-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "blameless-post-mortem",
+        "overview"
+      ],
+      "lessonId": "nb-blameless-post-mortem",
+      "source": "ChatGPT Images"
+    },
+    "blameless-post-mortem-bpm-what": {
+      "conceptId": "blameless-post-mortem-bpm-what",
+      "family": "blameless-post-mortem",
+      "title": "BLAMELESS POST-MORTEMS — blameless post-mortems",
+      "alt": "We run blameless post-mortems.",
+      "src": "patterns/blameless-post-mortem/blameless-post-mortem-bpm-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "blameless-post-mortem",
+        "bpm-what"
+      ],
+      "lessonId": "nb-blameless-post-mortem",
+      "source": "ChatGPT Images",
+      "sectionId": "bpm-what"
+    },
+    "blameless-post-mortem-bpm-ask": {
+      "conceptId": "blameless-post-mortem-bpm-ask",
+      "family": "blameless-post-mortem",
+      "title": "EASY TO GET WRONG — easy to get wrong",
+      "alt": "What made this easy to get wrong?",
+      "src": "patterns/blameless-post-mortem/blameless-post-mortem-bpm-ask.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "blameless-post-mortem",
+        "bpm-ask"
+      ],
+      "lessonId": "nb-blameless-post-mortem",
+      "source": "ChatGPT Images",
+      "sectionId": "bpm-ask"
+    },
+    "blameless-post-mortem-bpm-vs": {
+      "conceptId": "blameless-post-mortem-bpm-vs",
+      "family": "blameless-post-mortem",
+      "title": "FULLY BLAMELESS — fully blameless",
+      "alt": "The review was fully blameless.",
+      "src": "patterns/blameless-post-mortem/blameless-post-mortem-bpm-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "blameless-post-mortem",
+        "bpm-vs"
+      ],
+      "lessonId": "nb-blameless-post-mortem",
+      "source": "ChatGPT Images",
+      "sectionId": "bpm-vs"
+    },
+    "blameless-post-mortem-bpm-words": {
+      "conceptId": "blameless-post-mortem-bpm-words",
+      "family": "blameless-post-mortem",
+      "title": "INSTEAD OF “WHO DID THIS?” — instead of “who did this?”",
+      "alt": "Ask “what happened?” instead of “who did this?”",
+      "src": "patterns/blameless-post-mortem/blameless-post-mortem-bpm-words.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "blameless-post-mortem",
+        "bpm-words"
+      ],
+      "lessonId": "nb-blameless-post-mortem",
+      "source": "ChatGPT Images",
+      "sectionId": "bpm-words"
+    },
+    "rollback-overview": {
+      "conceptId": "rollback-overview",
+      "family": "rollback",
+      "title": "ROLLBACK",
+      "alt": "When logins started failing, we rolled back. This change looks risky — roll it back. This change is code only, so it’s safe to roll back.",
+      "src": "patterns/rollback/rollback-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rollback",
+        "overview"
+      ],
+      "lessonId": "nb-rollback",
+      "source": "ChatGPT Images"
+    },
+    "rollback-rll-p1": {
+      "conceptId": "rollback-rll-p1",
+      "family": "rollback",
+      "title": "ROLLBACK — a / the rollback",
+      "alt": "The rollback took only five minutes.",
+      "src": "patterns/rollback/rollback-rll-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rollback",
+        "rll-p1"
+      ],
+      "lessonId": "nb-rollback",
+      "source": "ChatGPT Images",
+      "sectionId": "rll-p1"
+    },
+    "rollback-rll-p2": {
+      "conceptId": "rollback-rll-p2",
+      "family": "rollback",
+      "title": "ROLL BACK — roll back + release / deploy / change",
+      "alt": "Roll back this morning’s release.",
+      "src": "patterns/rollback/rollback-rll-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rollback",
+        "rll-p2"
+      ],
+      "lessonId": "nb-rollback",
+      "source": "ChatGPT Images",
+      "sectionId": "rll-p2"
+    },
+    "rollback-rll-p4": {
+      "conceptId": "rollback-rll-p4",
+      "family": "rollback",
+      "title": "ROLLBACK PLAN — a rollback plan",
+      "alt": "We need a clear rollback plan before we deploy.",
+      "src": "patterns/rollback/rollback-rll-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rollback",
+        "rll-p4"
+      ],
+      "lessonId": "nb-rollback",
+      "source": "ChatGPT Images",
+      "sectionId": "rll-p4"
     }
   }
 }
