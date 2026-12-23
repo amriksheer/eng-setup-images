@@ -13033,6 +13033,379 @@
       "lessonId": "nb-rollback",
       "source": "ChatGPT Images",
       "sectionId": "rll-p4"
+    },
+    "on-call-overview": {
+      "conceptId": "on-call-overview",
+      "family": "on-call",
+      "title": "ON-CALL",
+      "alt": "Who’s on call tonight? Check the on-call rota; next week is Karan’s. In the morning the night doctor handed over to the day doctor.",
+      "src": "patterns/on-call/on-call-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "on-call",
+        "overview"
+      ],
+      "lessonId": "nb-on-call",
+      "source": "ChatGPT Images"
+    },
+    "on-call-ncl-p1": {
+      "conceptId": "on-call-ncl-p1",
+      "family": "on-call",
+      "title": "ON CALL — I’m on call this week",
+      "alt": "This week Ravi was on call.",
+      "src": "patterns/on-call/on-call-ncl-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "on-call",
+        "ncl-p1"
+      ],
+      "lessonId": "nb-on-call",
+      "source": "ChatGPT Images",
+      "sectionId": "ncl-p1"
+    },
+    "on-call-ncl-p2": {
+      "conceptId": "on-call-ncl-p2",
+      "family": "on-call",
+      "title": "ON-CALL ENGINEER — the on-call engineer",
+      "alt": "Message the on-call engineer.",
+      "src": "patterns/on-call/on-call-ncl-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "on-call",
+        "ncl-p2"
+      ],
+      "lessonId": "nb-on-call",
+      "source": "ChatGPT Images",
+      "sectionId": "ncl-p2"
+    },
+    "on-call-ncl-p4": {
+      "conceptId": "on-call-ncl-p4",
+      "family": "on-call",
+      "title": "PAGED — I got paged at…",
+      "alt": "I got paged at two in the morning.",
+      "src": "patterns/on-call/on-call-ncl-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "on-call",
+        "ncl-p4"
+      ],
+      "lessonId": "nb-on-call",
+      "source": "ChatGPT Images",
+      "sectionId": "ncl-p4"
+    },
+    "incident-overview": {
+      "conceptId": "incident-overview",
+      "family": "incident",
+      "title": "INCIDENT",
+      "alt": "There’s an incident with payments; I’m handling it. Two of us were on the incident, so the sprint is a bit behind. The same day the incident report went to the whole team.",
+      "src": "patterns/incident/incident-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "incident",
+        "overview"
+      ],
+      "lessonId": "nb-incident",
+      "source": "ChatGPT Images"
+    },
+    "incident-ncd-p1": {
+      "conceptId": "incident-ncd-p1",
+      "family": "incident",
+      "title": "INCIDENT — there’s an incident with X",
+      "alt": "There’s an incident with payments; I’m handling it.",
+      "src": "patterns/incident/incident-ncd-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "incident",
+        "ncd-p1"
+      ],
+      "lessonId": "nb-incident",
+      "source": "ChatGPT Images",
+      "sectionId": "ncd-p1"
+    },
+    "incident-ncd-p2": {
+      "conceptId": "incident-ncd-p2",
+      "family": "incident",
+      "title": "PAUSED — paused the emails",
+      "alt": "Ravi paused the emails first.",
+      "src": "patterns/incident/incident-ncd-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "incident",
+        "ncd-p2"
+      ],
+      "lessonId": "nb-incident",
+      "source": "ChatGPT Images",
+      "sectionId": "ncd-p2"
+    },
+    "incident-ncd-p4": {
+      "conceptId": "incident-ncd-p4",
+      "family": "incident",
+      "title": "RESOLVED — the incident is resolved",
+      "alt": "Nina wrote, “The incident is resolved.”",
+      "src": "patterns/incident/incident-ncd-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "incident",
+        "ncd-p4"
+      ],
+      "lessonId": "nb-incident",
+      "source": "ChatGPT Images",
+      "sectionId": "ncd-p4"
+    },
+    "alerting-overview": {
+      "conceptId": "alerting-overview",
+      "family": "alerting",
+      "title": "ALERTING",
+      "alt": "The toast burnt and the kitchen smoke alarm went off. It alerts the on-call engineer automatically. This alert is too noisy; let’s raise the threshold.",
+      "src": "patterns/alerting/alerting-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "alerting",
+        "overview"
+      ],
+      "lessonId": "nb-alerting",
+      "source": "ChatGPT Images"
+    },
+    "alerting-lrt-p1": {
+      "conceptId": "alerting-lrt-p1",
+      "family": "alerting",
+      "title": "ALERTING — I got an alert at…",
+      "alt": "I got an alert at three in the morning.",
+      "src": "patterns/alerting/alerting-lrt-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "alerting",
+        "lrt-p1"
+      ],
+      "lessonId": "nb-alerting",
+      "source": "ChatGPT Images",
+      "sectionId": "lrt-p1"
+    },
+    "alerting-lrt-p2": {
+      "conceptId": "alerting-lrt-p2",
+      "family": "alerting",
+      "title": "SET UP ALERTING — set up alerting for X",
+      "alt": "Before we launch, let’s set up alerting for the payment service.",
+      "src": "patterns/alerting/alerting-lrt-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "alerting",
+        "lrt-p2"
+      ],
+      "lessonId": "nb-alerting",
+      "source": "ChatGPT Images",
+      "sectionId": "lrt-p2"
+    },
+    "alerting-lrt-p4": {
+      "conceptId": "alerting-lrt-p4",
+      "family": "alerting",
+      "title": "THRESHOLD — this alert is too noisy",
+      "alt": "This alert is too noisy; let’s raise the threshold.",
+      "src": "patterns/alerting/alerting-lrt-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "alerting",
+        "lrt-p4"
+      ],
+      "lessonId": "nb-alerting",
+      "source": "ChatGPT Images",
+      "sectionId": "lrt-p4"
+    },
+    "monitoring-overview": {
+      "conceptId": "monitoring-overview",
+      "family": "monitoring",
+      "title": "MONITORING",
+      "alt": "I’m keeping an eye on the error rate after yesterday’s release. After we cleared the logs, the line came back down. At this rate, the disk will be full in a week.",
+      "src": "patterns/monitoring/monitoring-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "monitoring",
+        "overview"
+      ],
+      "lessonId": "nb-monitoring",
+      "source": "ChatGPT Images"
+    },
+    "monitoring-mon-p1": {
+      "conceptId": "monitoring-mon-p1",
+      "family": "monitoring",
+      "title": "MONITORING — I’m monitoring X",
+      "alt": "I’m monitoring the database.",
+      "src": "patterns/monitoring/monitoring-mon-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "monitoring",
+        "mon-p1"
+      ],
+      "lessonId": "nb-monitoring",
+      "source": "ChatGPT Images",
+      "sectionId": "mon-p1"
+    },
+    "monitoring-mon-p2": {
+      "conceptId": "monitoring-mon-p2",
+      "family": "monitoring",
+      "title": "DASHBOARD — the dashboard shows X",
+      "alt": "The dashboard shows every service’s speed and errors.",
+      "src": "patterns/monitoring/monitoring-mon-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "monitoring",
+        "mon-p2"
+      ],
+      "lessonId": "nb-monitoring",
+      "source": "ChatGPT Images",
+      "sectionId": "mon-p2"
+    },
+    "monitoring-mon-p4": {
+      "conceptId": "monitoring-mon-p4",
+      "family": "monitoring",
+      "title": "AT THIS RATE — At this rate",
+      "alt": "At this rate, the disk will be full in a week.",
+      "src": "patterns/monitoring/monitoring-mon-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "monitoring",
+        "mon-p4"
+      ],
+      "lessonId": "nb-monitoring",
+      "source": "ChatGPT Images",
+      "sectionId": "mon-p4"
+    },
+    "logging-overview": {
+      "conceptId": "logging-overview",
+      "family": "logging",
+      "title": "LOGGING",
+      "alt": "The logs show the job stopped at midnight. Set the log level to error in production. Trace the request through all three services. I now log each stage with the customer ID and a timestamp.",
+      "src": "patterns/logging/logging-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "logging",
+        "overview"
+      ],
+      "lessonId": "nb-logging",
+      "source": "ChatGPT Images"
+    },
+    "logging-lgg-p1": {
+      "conceptId": "logging-lgg-p1",
+      "family": "logging",
+      "title": "LOGGING — there was no logging around that step",
+      "alt": "There was no logging around that step.",
+      "src": "patterns/logging/logging-lgg-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "logging",
+        "lgg-p1"
+      ],
+      "lessonId": "nb-logging",
+      "source": "ChatGPT Images",
+      "sectionId": "lgg-p1"
+    },
+    "logging-lgg-p2": {
+      "conceptId": "logging-lgg-p2",
+      "family": "logging",
+      "title": "A GOOD LOG LINE — every line has a timestamp",
+      "alt": "Every line has a timestamp.",
+      "src": "patterns/logging/logging-lgg-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "logging",
+        "lgg-p2"
+      ],
+      "lessonId": "nb-logging",
+      "source": "ChatGPT Images",
+      "sectionId": "lgg-p2"
+    },
+    "logging-lgg-p4": {
+      "conceptId": "logging-lgg-p4",
+      "family": "logging",
+      "title": "USING THE LOGS — search the logs for the order ID",
+      "alt": "Search the logs for the order ID.",
+      "src": "patterns/logging/logging-lgg-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "logging",
+        "lgg-p4"
+      ],
+      "lessonId": "nb-logging",
+      "source": "ChatGPT Images",
+      "sectionId": "lgg-p4"
+    },
+    "logging-lgg-speaking": {
+      "conceptId": "logging-lgg-speaking",
+      "family": "logging",
+      "title": "NO IDEA — we had no idea why it failed",
+      "alt": "We had no idea why it failed.",
+      "src": "patterns/logging/logging-lgg-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "logging",
+        "lgg-speaking"
+      ],
+      "lessonId": "nb-logging",
+      "source": "ChatGPT Images",
+      "sectionId": "lgg-speaking"
     }
   }
 }
