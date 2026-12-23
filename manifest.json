@@ -14705,6 +14705,451 @@
       "lessonId": "nb-threshold",
       "source": "ChatGPT Images",
       "sectionId": "the-speaking"
+    },
+    "technical-debt-overview": {
+      "conceptId": "technical-debt-overview",
+      "family": "technical-debt",
+      "title": "TECHNICAL DEBT",
+      "alt": "This service has built up a lot of technical debt over three years. Every small change now takes a week — that is the interest on our technical debt. It is not a bug — the code works, but it is hard to change; that is technical debt. We set aside twenty per cent of every sprint to pay down technical debt.",
+      "src": "patterns/technical-debt/technical-debt-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "technical-debt",
+        "overview"
+      ],
+      "lessonId": "nb-technical-debt",
+      "source": "ChatGPT Images"
+    },
+    "technical-debt-tdb-take": {
+      "conceptId": "technical-debt-tdb-take",
+      "family": "technical-debt",
+      "title": "TOOK ON SOME TECHNICAL DEBT — take on technical debt",
+      "alt": "We took on some technical debt on purpose to meet the deadline.",
+      "src": "patterns/technical-debt/technical-debt-tdb-take.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "technical-debt",
+        "tdb-take"
+      ],
+      "lessonId": "nb-technical-debt",
+      "source": "ChatGPT Images",
+      "sectionId": "tdb-take"
+    },
+    "technical-debt-tdb-interest": {
+      "conceptId": "technical-debt-tdb-interest",
+      "family": "technical-debt",
+      "title": "THE INTEREST ON OUR TECHNICAL DEBT — the interest on our technical debt",
+      "alt": "Every small change now takes a week — that is the interest on our technical debt.",
+      "src": "patterns/technical-debt/technical-debt-tdb-interest.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "technical-debt",
+        "tdb-interest"
+      ],
+      "lessonId": "nb-technical-debt",
+      "source": "ChatGPT Images",
+      "sectionId": "tdb-interest"
+    },
+    "technical-debt-tdb-vs": {
+      "conceptId": "technical-debt-tdb-vs",
+      "family": "technical-debt",
+      "title": "THAT IS TECHNICAL DEBT — not a bug — technical debt",
+      "alt": "It is not a bug — the code works, but it is hard to change; that is technical debt.",
+      "src": "patterns/technical-debt/technical-debt-tdb-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "technical-debt",
+        "tdb-vs"
+      ],
+      "lessonId": "nb-technical-debt",
+      "source": "ChatGPT Images",
+      "sectionId": "tdb-vs"
+    },
+    "technical-debt-tdb-repay": {
+      "conceptId": "technical-debt-tdb-repay",
+      "family": "technical-debt",
+      "title": "PAY DOWN TECHNICAL DEBT — set aside time to pay down debt",
+      "alt": "We set aside twenty per cent of every sprint to pay down technical debt.",
+      "src": "patterns/technical-debt/technical-debt-tdb-repay.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "technical-debt",
+        "tdb-repay"
+      ],
+      "lessonId": "nb-technical-debt",
+      "source": "ChatGPT Images",
+      "sectionId": "tdb-repay"
+    },
+    "refactoring-overview": {
+      "conceptId": "refactoring-overview",
+      "family": "refactoring",
+      "title": "REFACTORING",
+      "alt": "The refactoring did not change what the app does; it only made the code easier to read. Write tests before you refactor, so you know the behaviour stays the same. Please clean up the code a bit by removing the extra logs before you merge. The refactor did not make the page faster, but the next changes now take half the time.",
+      "src": "patterns/refactoring/refactoring-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "refactoring",
+        "overview"
+      ],
+      "lessonId": "nb-refactoring",
+      "source": "ChatGPT Images"
+    },
+    "refactoring-rfc-what": {
+      "conceptId": "refactoring-rfc-what",
+      "family": "refactoring",
+      "title": "AM REFACTORING — refactor + [code]",
+      "alt": "I am refactoring the payment module before adding the new feature.",
+      "src": "patterns/refactoring/refactoring-rfc-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "refactoring",
+        "rfc-what"
+      ],
+      "lessonId": "nb-refactoring",
+      "source": "ChatGPT Images",
+      "sectionId": "rfc-what"
+    },
+    "refactoring-rfc-safe": {
+      "conceptId": "refactoring-rfc-safe",
+      "family": "refactoring",
+      "title": "BEFORE YOU REFACTOR — tests before you refactor",
+      "alt": "Write tests before you refactor, so you know the behaviour stays the same.",
+      "src": "patterns/refactoring/refactoring-rfc-safe.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "refactoring",
+        "rfc-safe"
+      ],
+      "lessonId": "nb-refactoring",
+      "source": "ChatGPT Images",
+      "sectionId": "rfc-safe"
+    },
+    "refactoring-rfc-vs": {
+      "conceptId": "refactoring-rfc-vs",
+      "family": "refactoring",
+      "title": "A BIT OF REFACTORING — a bit of refactoring, not a rewrite",
+      "alt": "We do not need to rewrite it; a bit of refactoring is enough.",
+      "src": "patterns/refactoring/refactoring-rfc-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "refactoring",
+        "rfc-vs"
+      ],
+      "lessonId": "nb-refactoring",
+      "source": "ChatGPT Images",
+      "sectionId": "rfc-vs"
+    },
+    "refactoring-rfc-why": {
+      "conceptId": "refactoring-rfc-why",
+      "family": "refactoring",
+      "title": "WHY REFACTOR — after the refactoring",
+      "alt": "After the refactoring, the same code lives in one place instead of five.",
+      "src": "patterns/refactoring/refactoring-rfc-why.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "refactoring",
+        "rfc-why"
+      ],
+      "lessonId": "nb-refactoring",
+      "source": "ChatGPT Images",
+      "sectionId": "rfc-why"
+    },
+    "legacy-code-overview": {
+      "conceptId": "legacy-code-overview",
+      "family": "legacy-code",
+      "title": "LEGACY CODE",
+      "alt": "We inherited a lot of legacy code from the previous team. This old module has no tests, so nobody wants to touch it. This module is both old and hard to change — legacy code and technical debt at once. Before touching it, write tests that capture what the code does today.",
+      "src": "patterns/legacy-code/legacy-code-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "legacy-code",
+        "overview"
+      ],
+      "lessonId": "nb-legacy-code",
+      "source": "ChatGPT Images"
+    },
+    "legacy-code-lgc-what": {
+      "conceptId": "legacy-code-lgc-what",
+      "family": "legacy-code",
+      "title": "INHERITED A LOT OF LEGACY CODE — inherit legacy code",
+      "alt": "We inherited a lot of legacy code from the previous team.",
+      "src": "patterns/legacy-code/legacy-code-lgc-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "legacy-code",
+        "lgc-what"
+      ],
+      "lessonId": "nb-legacy-code",
+      "source": "ChatGPT Images",
+      "sectionId": "lgc-what"
+    },
+    "legacy-code-lgc-fear": {
+      "conceptId": "legacy-code-lgc-fear",
+      "family": "legacy-code",
+      "title": "NOBODY WANTS TO TOUCH IT — nobody wants to touch it",
+      "alt": "This old module has no tests, so nobody wants to touch it.",
+      "src": "patterns/legacy-code/legacy-code-lgc-fear.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "legacy-code",
+        "lgc-fear"
+      ],
+      "lessonId": "nb-legacy-code",
+      "source": "ChatGPT Images",
+      "sectionId": "lgc-fear"
+    },
+    "legacy-code-lgc-vs": {
+      "conceptId": "legacy-code-lgc-vs",
+      "family": "legacy-code",
+      "title": "LEGACY CODE IS NOT AUTOMATICALLY BAD — legacy is not automatically bad",
+      "alt": "Legacy code is not automatically bad — it has been making money for years.",
+      "src": "patterns/legacy-code/legacy-code-lgc-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "legacy-code",
+        "lgc-vs"
+      ],
+      "lessonId": "nb-legacy-code",
+      "source": "ChatGPT Images",
+      "sectionId": "lgc-vs"
+    },
+    "legacy-code-lgc-modern": {
+      "conceptId": "legacy-code-lgc-modern",
+      "family": "legacy-code",
+      "title": "MIGRATING OFF — migrate off X onto Y",
+      "alt": "We are migrating off the legacy billing system onto a new service.",
+      "src": "patterns/legacy-code/legacy-code-lgc-modern.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "legacy-code",
+        "lgc-modern"
+      ],
+      "lessonId": "nb-legacy-code",
+      "source": "ChatGPT Images",
+      "sectionId": "lgc-modern"
+    },
+    "deprecation-overview": {
+      "conceptId": "deprecation-overview",
+      "family": "deprecation",
+      "title": "DEPRECATION",
+      "alt": "The old login API has been deprecated in favour of the new one. This method was deprecated in version 3 and will be removed in version 4. This feature was deprecated, and now it has been removed from the new version. Everyone likes her self-deprecating humour.",
+      "src": "patterns/deprecation/deprecation-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deprecation",
+        "overview"
+      ],
+      "lessonId": "nb-deprecation",
+      "source": "ChatGPT Images"
+    },
+    "deprecation-dpr-is": {
+      "conceptId": "deprecation-dpr-is",
+      "family": "deprecation",
+      "title": "IS DEPRECATED — X is deprecated",
+      "alt": "This function is deprecated — use the new one instead.",
+      "src": "patterns/deprecation/deprecation-dpr-is.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deprecation",
+        "dpr-is"
+      ],
+      "lessonId": "nb-deprecation",
+      "source": "ChatGPT Images",
+      "sectionId": "dpr-is"
+    },
+    "deprecation-dpr-life": {
+      "conceptId": "deprecation-dpr-life",
+      "family": "deprecation",
+      "title": "WILL BE REMOVED — deprecated in v3, removed in v4",
+      "alt": "This method was deprecated in version 3 and will be removed in version 4.",
+      "src": "patterns/deprecation/deprecation-dpr-life.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deprecation",
+        "dpr-life"
+      ],
+      "lessonId": "nb-deprecation",
+      "source": "ChatGPT Images",
+      "sectionId": "dpr-life"
+    },
+    "deprecation-dpr-vs": {
+      "conceptId": "deprecation-dpr-vs",
+      "family": "deprecation",
+      "title": "HAS BEEN REMOVED — deprecated, then removed",
+      "alt": "This feature was deprecated, and now it has been removed from the new version.",
+      "src": "patterns/deprecation/deprecation-dpr-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deprecation",
+        "dpr-vs"
+      ],
+      "lessonId": "nb-deprecation",
+      "source": "ChatGPT Images",
+      "sectionId": "dpr-vs"
+    },
+    "deprecation-dpr-trap": {
+      "conceptId": "deprecation-dpr-trap",
+      "family": "deprecation",
+      "title": "DEPRECIATES — X depreciates (loses value)",
+      "alt": "A new car depreciates a lot in the first year.",
+      "src": "patterns/deprecation/deprecation-dpr-trap.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deprecation",
+        "dpr-trap"
+      ],
+      "lessonId": "nb-deprecation",
+      "source": "ChatGPT Images",
+      "sectionId": "dpr-trap"
+    },
+    "edge-case-overview": {
+      "conceptId": "edge-case-overview",
+      "family": "edge-case",
+      "title": "EDGE CASE",
+      "alt": "The ball landed right on the boundary rope — a real edge case for the rules. When the clocks went back, one hour appeared twice in the logs. The happy path works fine — the problems are in the edge cases. For every edge case, ask: how often will it happen, and how bad is it if it does?",
+      "src": "patterns/edge-case/edge-case-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "edge-case",
+        "overview"
+      ],
+      "lessonId": "nb-edge-case",
+      "source": "ChatGPT Images"
+    },
+    "edge-case-edg-what": {
+      "conceptId": "edge-case-edg-what",
+      "family": "edge-case",
+      "title": "IS AN EDGE CASE — X is an edge case",
+      "alt": "Checking out with an empty basket is an edge case — what should happen?",
+      "src": "patterns/edge-case/edge-case-edg-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "edge-case",
+        "edg-what"
+      ],
+      "lessonId": "nb-edge-case",
+      "source": "ChatGPT Images",
+      "sectionId": "edg-what"
+    },
+    "edge-case-edg-kinds": {
+      "conceptId": "edge-case-edg-kinds",
+      "family": "edge-case",
+      "title": "A COMPLETELY EMPTY LIST — what happens if… (empty input)",
+      "alt": "What happens if the user sends a completely empty list?",
+      "src": "patterns/edge-case/edge-case-edg-kinds.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "edge-case",
+        "edg-kinds"
+      ],
+      "lessonId": "nb-edge-case",
+      "source": "ChatGPT Images",
+      "sectionId": "edg-kinds"
+    },
+    "edge-case-edg-vs": {
+      "conceptId": "edge-case-edg-vs",
+      "family": "edge-case",
+      "title": "THE HAPPY PATH — the happy path vs the edge cases",
+      "alt": "The happy path works fine — the problems are in the edge cases.",
+      "src": "patterns/edge-case/edge-case-edg-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "edge-case",
+        "edg-vs"
+      ],
+      "lessonId": "nb-edge-case",
+      "source": "ChatGPT Images",
+      "sectionId": "edg-vs"
+    },
+    "edge-case-edg-judge": {
+      "conceptId": "edge-case-edg-judge",
+      "family": "edge-case",
+      "title": "JUST AN EDGE CASE — brush it off as “just an edge case”",
+      "alt": "Don’t brush it off as “just an edge case” — if money goes wrong, it matters.",
+      "src": "patterns/edge-case/edge-case-edg-judge.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "edge-case",
+        "edg-judge"
+      ],
+      "lessonId": "nb-edge-case",
+      "source": "ChatGPT Images",
+      "sectionId": "edg-judge"
     }
   }
 }
