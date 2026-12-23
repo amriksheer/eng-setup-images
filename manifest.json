@@ -13851,6 +13851,433 @@
       "lessonId": "nb-graceful-degradation",
       "source": "ChatGPT Images",
       "sectionId": "gdg-plan"
+    },
+    "canary-release-overview": {
+      "conceptId": "canary-release-overview",
+      "family": "canary-release",
+      "title": "CANARY RELEASE",
+      "alt": "Everyone else stays on the old version. The canary looks healthy. We switched from blue to green. Roll back the canary.",
+      "src": "patterns/canary-release/canary-release-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "canary-release",
+        "overview"
+      ],
+      "lessonId": "nb-canary-release",
+      "source": "ChatGPT Images"
+    },
+    "canary-release-cnr-what": {
+      "conceptId": "canary-release-cnr-what",
+      "family": "canary-release",
+      "title": "CANARY IT — we’ll canary X",
+      "alt": "We’ll canary it before the full release.",
+      "src": "patterns/canary-release/canary-release-cnr-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "canary-release",
+        "cnr-what"
+      ],
+      "lessonId": "nb-canary-release",
+      "source": "ChatGPT Images",
+      "sectionId": "cnr-what"
+    },
+    "canary-release-cnr-watch": {
+      "conceptId": "canary-release-cnr-watch",
+      "family": "canary-release",
+      "title": "LOOKS HEALTHY — the canary looks healthy",
+      "alt": "The canary looks healthy.",
+      "src": "patterns/canary-release/canary-release-cnr-watch.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "canary-release",
+        "cnr-watch"
+      ],
+      "lessonId": "nb-canary-release",
+      "source": "ChatGPT Images",
+      "sectionId": "cnr-watch"
+    },
+    "canary-release-cnr-vs": {
+      "conceptId": "canary-release-cnr-vs",
+      "family": "canary-release",
+      "title": "RUNNING A CANARY — we’re running a canary at N percent",
+      "alt": "We’re running a canary at five percent.",
+      "src": "patterns/canary-release/canary-release-cnr-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "canary-release",
+        "cnr-vs"
+      ],
+      "lessonId": "nb-canary-release",
+      "source": "ChatGPT Images",
+      "sectionId": "cnr-vs"
+    },
+    "canary-release-cnr-decide": {
+      "conceptId": "canary-release-cnr-decide",
+      "family": "canary-release",
+      "title": "PROMOTE THE CANARY — let’s promote the canary",
+      "alt": "It all looks good; let’s promote the canary.",
+      "src": "patterns/canary-release/canary-release-cnr-decide.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "canary-release",
+        "cnr-decide"
+      ],
+      "lessonId": "nb-canary-release",
+      "source": "ChatGPT Images",
+      "sectionId": "cnr-decide"
+    },
+    "single-point-of-failure-overview": {
+      "conceptId": "single-point-of-failure-overview",
+      "family": "single-point-of-failure",
+      "title": "SINGLE POINT OF FAILURE",
+      "alt": "This database is a single point of failure. The certificate is a hidden single point of failure. The router is a single point of failure; if it breaks, everything stops. We need to remove the single point of failure.",
+      "src": "patterns/single-point-of-failure/single-point-of-failure-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "single-point-of-failure",
+        "overview"
+      ],
+      "lessonId": "nb-single-point-of-failure",
+      "source": "ChatGPT Images"
+    },
+    "single-point-of-failure-spf-what": {
+      "conceptId": "single-point-of-failure-spf-what",
+      "family": "single-point-of-failure",
+      "title": "IS A SINGLE POINT OF FAILURE — X is a single point of failure",
+      "alt": "This database is a single point of failure.",
+      "src": "patterns/single-point-of-failure/single-point-of-failure-spf-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "single-point-of-failure",
+        "spf-what"
+      ],
+      "lessonId": "nb-single-point-of-failure",
+      "source": "ChatGPT Images",
+      "sectionId": "spf-what"
+    },
+    "single-point-of-failure-spf-find": {
+      "conceptId": "single-point-of-failure-spf-find",
+      "family": "single-point-of-failure",
+      "title": "FIND IT — What happens if X disappears?",
+      "alt": "What happens if this disappears right now?",
+      "src": "patterns/single-point-of-failure/single-point-of-failure-spf-find.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "single-point-of-failure",
+        "spf-find"
+      ],
+      "lessonId": "nb-single-point-of-failure",
+      "source": "ChatGPT Images",
+      "sectionId": "spf-find"
+    },
+    "single-point-of-failure-spf-vs": {
+      "conceptId": "single-point-of-failure-spf-vs",
+      "family": "single-point-of-failure",
+      "title": "A SINGLE POINT OF FAILURE — X is a single point of failure",
+      "alt": "The router is a single point of failure; if it breaks, everything stops.",
+      "src": "patterns/single-point-of-failure/single-point-of-failure-spf-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "single-point-of-failure",
+        "spf-vs"
+      ],
+      "lessonId": "nb-single-point-of-failure",
+      "source": "ChatGPT Images",
+      "sectionId": "spf-vs"
+    },
+    "single-point-of-failure-spf-fix": {
+      "conceptId": "single-point-of-failure-spf-fix",
+      "family": "single-point-of-failure",
+      "title": "REMOVE THE SINGLE POINT OF FAILURE — remove the single point of failure",
+      "alt": "We need to remove the single point of failure.",
+      "src": "patterns/single-point-of-failure/single-point-of-failure-spf-fix.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "single-point-of-failure",
+        "spf-fix"
+      ],
+      "lessonId": "nb-single-point-of-failure",
+      "source": "ChatGPT Images",
+      "sectionId": "spf-fix"
+    },
+    "cascading-failure-overview": {
+      "conceptId": "cascading-failure-overview",
+      "family": "cascading-failure",
+      "title": "CASCADING FAILURE",
+      "alt": "It took down the whole site. The load shifted to the other servers, and they fell over too. The database is a single point of failure. To stop the cascade, fail fast.",
+      "src": "patterns/cascading-failure/cascading-failure-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "cascading-failure",
+        "overview"
+      ],
+      "lessonId": "nb-cascading-failure",
+      "source": "ChatGPT Images"
+    },
+    "cascading-failure-csf-what": {
+      "conceptId": "cascading-failure-csf-what",
+      "family": "cascading-failure",
+      "title": "CAUSED A CASCADING FAILURE — X caused a cascading failure",
+      "alt": "One slow service caused a cascading failure.",
+      "src": "patterns/cascading-failure/cascading-failure-csf-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "cascading-failure",
+        "csf-what"
+      ],
+      "lessonId": "nb-cascading-failure",
+      "source": "ChatGPT Images",
+      "sectionId": "csf-what"
+    },
+    "cascading-failure-csf-how": {
+      "conceptId": "cascading-failure-csf-how",
+      "family": "cascading-failure",
+      "title": "RETRIED AT ONCE — everyone retried at once",
+      "alt": "Everyone retried at once.",
+      "src": "patterns/cascading-failure/cascading-failure-csf-how.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "cascading-failure",
+        "csf-how"
+      ],
+      "lessonId": "nb-cascading-failure",
+      "source": "ChatGPT Images",
+      "sectionId": "csf-how"
+    },
+    "cascading-failure-csf-vs": {
+      "conceptId": "cascading-failure-csf-vs",
+      "family": "cascading-failure",
+      "title": "A CASCADING FAILURE — it was a cascading failure",
+      "alt": "It was a cascading failure.",
+      "src": "patterns/cascading-failure/cascading-failure-csf-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "cascading-failure",
+        "csf-vs"
+      ],
+      "lessonId": "nb-cascading-failure",
+      "source": "ChatGPT Images",
+      "sectionId": "csf-vs"
+    },
+    "cascading-failure-csf-stop": {
+      "conceptId": "cascading-failure-csf-stop",
+      "family": "cascading-failure",
+      "title": "TO STOP THE CASCADE — To stop the cascade, fail fast.",
+      "alt": "To stop the cascade, fail fast.",
+      "src": "patterns/cascading-failure/cascading-failure-csf-stop.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "cascading-failure",
+        "csf-stop"
+      ],
+      "lessonId": "nb-cascading-failure",
+      "source": "ChatGPT Images",
+      "sectionId": "csf-stop"
+    },
+    "sla-slo-overview": {
+      "conceptId": "sla-slo-overview",
+      "family": "sla-slo",
+      "title": "SLA / SLO",
+      "alt": "We owe them service credits. We set the SLO tighter than the SLA. The SLI this week is 99.97%. We’ve used half our error budget.",
+      "src": "patterns/sla-slo/sla-slo-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sla-slo",
+        "overview"
+      ],
+      "lessonId": "nb-sla-slo",
+      "source": "ChatGPT Images"
+    },
+    "sla-slo-sla-agreement": {
+      "conceptId": "sla-slo-sla-agreement",
+      "family": "sla-slo",
+      "title": "UPTIME SLA WITH THEM — we have a X uptime SLA with Y",
+      "alt": "We have a 99.9% uptime SLA with them.",
+      "src": "patterns/sla-slo/sla-slo-sla-agreement.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sla-slo",
+        "sla-agreement"
+      ],
+      "lessonId": "nb-sla-slo",
+      "source": "ChatGPT Images",
+      "sectionId": "sla-agreement"
+    },
+    "sla-slo-sla-objective": {
+      "conceptId": "sla-slo-sla-objective",
+      "family": "sla-slo",
+      "title": "OUR SLO IS — our SLO is + number",
+      "alt": "Our SLO is 99.95%.",
+      "src": "patterns/sla-slo/sla-slo-sla-objective.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sla-slo",
+        "sla-objective"
+      ],
+      "lessonId": "nb-sla-slo",
+      "source": "ChatGPT Images",
+      "sectionId": "sla-objective"
+    },
+    "sla-slo-sla-vs": {
+      "conceptId": "sla-slo-sla-vs",
+      "family": "sla-slo",
+      "title": "THE SLA GUARANTEES — the SLA guarantees + number",
+      "alt": "The SLA guarantees 99.9%.",
+      "src": "patterns/sla-slo/sla-slo-sla-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sla-slo",
+        "sla-vs"
+      ],
+      "lessonId": "nb-sla-slo",
+      "source": "ChatGPT Images",
+      "sectionId": "sla-vs"
+    },
+    "sla-slo-sla-budget": {
+      "conceptId": "sla-slo-sla-budget",
+      "family": "sla-slo",
+      "title": "USED HALF OUR ERROR BUDGET — we’ve used half our error budget",
+      "alt": "We’ve used half our error budget.",
+      "src": "patterns/sla-slo/sla-slo-sla-budget.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sla-slo",
+        "sla-budget"
+      ],
+      "lessonId": "nb-sla-slo",
+      "source": "ChatGPT Images",
+      "sectionId": "sla-budget"
+    },
+    "feature-flag-overview": {
+      "conceptId": "feature-flag-overview",
+      "family": "feature-flag",
+      "title": "FEATURE FLAG",
+      "alt": "Ship it today behind a flag. Search is getting slow — turn the flag off. The flag has been on for everyone for a month, so remove it now.",
+      "src": "patterns/feature-flag/feature-flag-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "feature-flag",
+        "overview"
+      ],
+      "lessonId": "nb-feature-flag",
+      "source": "ChatGPT Images"
+    },
+    "feature-flag-fea-p1": {
+      "conceptId": "feature-flag-fea-p1",
+      "family": "feature-flag",
+      "title": "A FEATURE FLAG · BEHIND A FLAG — behind a feature flag",
+      "alt": "The new dashboard is behind a feature flag.",
+      "src": "patterns/feature-flag/feature-flag-fea-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "feature-flag",
+        "fea-p1"
+      ],
+      "lessonId": "nb-feature-flag",
+      "source": "ChatGPT Images",
+      "sectionId": "fea-p1"
+    },
+    "feature-flag-fea-p2": {
+      "conceptId": "feature-flag-fea-p2",
+      "family": "feature-flag",
+      "title": "FEATURE FLAG — turn the flag on for + group",
+      "alt": "Turn the flag on for our own team first.",
+      "src": "patterns/feature-flag/feature-flag-fea-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "feature-flag",
+        "fea-p2"
+      ],
+      "lessonId": "nb-feature-flag",
+      "source": "ChatGPT Images",
+      "sectionId": "fea-p2"
+    },
+    "feature-flag-fea-p4": {
+      "conceptId": "feature-flag-fea-p4",
+      "family": "feature-flag",
+      "title": "FEATURE FLAG — remove a flag",
+      "alt": "The flag has been on for everyone for a month, so remove it now.",
+      "src": "patterns/feature-flag/feature-flag-fea-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "feature-flag",
+        "fea-p4"
+      ],
+      "lessonId": "nb-feature-flag",
+      "source": "ChatGPT Images",
+      "sectionId": "fea-p4"
     }
   }
 }
