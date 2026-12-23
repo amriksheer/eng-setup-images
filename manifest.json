@@ -10435,6 +10435,433 @@
       "lessonId": "nb-across-along-uses",
       "source": "ChatGPT Images",
       "sectionId": "acr-p4"
+    },
+    "before-uses-overview": {
+      "conceptId": "before-uses-overview",
+      "family": "before-uses",
+      "title": "BEFORE",
+      "alt": "I booked these tickets five days ago, right before the weekend. Don’t forget to switch off the lights and gas before leaving the house. Let’s have tea and head home before it gets dark. I’ve never seen a bug quite like this in the app before.",
+      "src": "patterns/before-uses/before-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "before-uses",
+        "overview"
+      ],
+      "lessonId": "nb-before-uses",
+      "source": "ChatGPT Images"
+    },
+    "before-uses-before-time": {
+      "conceptId": "before-uses-before-time",
+      "family": "before-uses",
+      "title": "BEFORE NOON — before noon",
+      "alt": "This file needs to go in before noon today.",
+      "src": "patterns/before-uses/before-uses-before-time.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "before-uses",
+        "before-time"
+      ],
+      "lessonId": "nb-before-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "before-time"
+    },
+    "before-uses-before-ing": {
+      "conceptId": "before-uses-before-ing",
+      "family": "before-uses",
+      "title": "BEFORE + -ING — before leaving",
+      "alt": "Don’t forget to switch off the lights and gas before leaving the house.",
+      "src": "patterns/before-uses/before-uses-before-ing.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "before-uses",
+        "before-ing"
+      ],
+      "lessonId": "nb-before-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "before-ing"
+    },
+    "before-uses-before-clause": {
+      "conceptId": "before-uses-before-clause",
+      "family": "before-uses",
+      "title": "BEFORE I LEAVE — before I leave",
+      "alt": "I’ll send you the final report before I leave the office tonight.",
+      "src": "patterns/before-uses/before-uses-before-clause.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "before-uses",
+        "before-clause"
+      ],
+      "lessonId": "nb-before-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "before-clause"
+    },
+    "before-uses-before-chunks": {
+      "conceptId": "before-uses-before-chunks",
+      "family": "before-uses",
+      "title": "BEFORE LONG / NEVER BEFORE / BEFORE YOU GO — before long",
+      "alt": "The fog is lifting — the sun should be out before long.",
+      "src": "patterns/before-uses/before-uses-before-chunks.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "before-uses",
+        "before-chunks"
+      ],
+      "lessonId": "nb-before-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "before-chunks"
+    },
+    "after-uses-overview": {
+      "conceptId": "after-uses-overview",
+      "family": "after-uses",
+      "title": "AFTER",
+      "alt": "I’ll send you the meeting notes right after the call. After we finish testing, we’ll head home for the evening. This street in our village was named after my grandfather.",
+      "src": "patterns/after-uses/after-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "after-uses",
+        "overview"
+      ],
+      "lessonId": "nb-after-uses",
+      "source": "ChatGPT Images"
+    },
+    "after-uses-after-time": {
+      "conceptId": "after-uses-after-time",
+      "family": "after-uses",
+      "title": "AFTER + EVENT OR TIME — after lunch",
+      "alt": "I’ll check this ticket after lunch.",
+      "src": "patterns/after-uses/after-uses-after-time.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "after-uses",
+        "after-time"
+      ],
+      "lessonId": "nb-after-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "after-time"
+    },
+    "after-uses-after-ing": {
+      "conceptId": "after-uses-after-ing",
+      "family": "after-uses",
+      "title": "AFTER + -ING & AFTER + CLAUSE — After + -ing, …",
+      "alt": "After checking the files, please update everyone.",
+      "src": "patterns/after-uses/after-uses-after-ing.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "after-uses",
+        "after-ing"
+      ],
+      "lessonId": "nb-after-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "after-ing"
+    },
+    "after-uses-after-phrasal": {
+      "conceptId": "after-uses-after-phrasal",
+      "family": "after-uses",
+      "title": "LOOK AFTER, TAKE AFTER, NAMED AFTER, RUN AFTER — look after",
+      "alt": "My brother looks after my plants whenever I’m away.",
+      "src": "patterns/after-uses/after-uses-after-phrasal.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "after-uses",
+        "after-phrasal"
+      ],
+      "lessonId": "nb-after-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "after-phrasal"
+    },
+    "since-during-uses-overview": {
+      "conceptId": "since-during-uses-overview",
+      "family": "since-during-uses",
+      "title": "SINCE / DURING",
+      "alt": "We have been working on this project since 2022. We haven’t spoken since then. The backup runs by itself during the night. Since you’re already here, let’s start the demo.",
+      "src": "patterns/since-during-uses/since-during-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "since-during-uses",
+        "overview"
+      ],
+      "lessonId": "nb-since-during-uses",
+      "source": "ChatGPT Images"
+    },
+    "since-during-uses-snc-p1": {
+      "conceptId": "since-during-uses-snc-p1",
+      "family": "since-during-uses",
+      "title": "SINCE + A START POINT — have been + since + Monday · have been working + since + 2022",
+      "alt": "I have been ill since Monday.",
+      "src": "patterns/since-during-uses/since-during-uses-snc-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "since-during-uses",
+        "snc-p1"
+      ],
+      "lessonId": "nb-since-during-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "snc-p1"
+    },
+    "since-during-uses-snc-p2": {
+      "conceptId": "since-during-uses-snc-p2",
+      "family": "since-during-uses",
+      "title": "SINCE I JOINED — have learned + since + I joined · haven’t spoken + since then · ever since + clause",
+      "alt": "I’ve learned a lot since I joined this team.",
+      "src": "patterns/since-during-uses/since-during-uses-snc-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "since-during-uses",
+        "snc-p2"
+      ],
+      "lessonId": "nb-since-during-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "snc-p2"
+    },
+    "since-during-uses-snc-p3": {
+      "conceptId": "since-during-uses-snc-p3",
+      "family": "since-during-uses",
+      "title": "DURING + AN EVENT OR PERIOD — during + the call · during + the night · during + the holidays",
+      "alt": "Keep your mic on mute during the call.",
+      "src": "patterns/since-during-uses/since-during-uses-snc-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "since-during-uses",
+        "snc-p3"
+      ],
+      "lessonId": "nb-since-during-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "snc-p3"
+    },
+    "since-during-uses-snc-p4": {
+      "conceptId": "since-during-uses-snc-p4",
+      "family": "since-during-uses",
+      "title": "SINCE + CLAUSE = BECAUSE — Since + it’s raining, + let’s … · Since + you’re here, + let’s …",
+      "alt": "Since it’s raining, let’s eat inside.",
+      "src": "patterns/since-during-uses/since-during-uses-snc-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "since-during-uses",
+        "snc-p4"
+      ],
+      "lessonId": "nb-since-during-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "snc-p4"
+    },
+    "until-uses-overview": {
+      "conceptId": "until-uses-overview",
+      "family": "until-uses",
+      "title": "UNTIL",
+      "alt": "Please wait here until five if you can. I’ll wait until five, so please let me know by five at the latest. That café doesn’t open until ten in the morning, so let’s go later. Don’t shut the laptop down until the backup has finished.",
+      "src": "patterns/until-uses/until-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "until-uses",
+        "overview"
+      ],
+      "lessonId": "nb-until-uses",
+      "source": "ChatGPT Images"
+    },
+    "until-uses-until-time": {
+      "conceptId": "until-uses-until-time",
+      "family": "until-uses",
+      "title": "WAIT / OPEN / STAY UNTIL 5 PM — stay until Friday",
+      "alt": "I’m staying in the city until Friday, so we can easily meet on Thursday.",
+      "src": "patterns/until-uses/until-uses-until-time.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "until-uses",
+        "until-time"
+      ],
+      "lessonId": "nb-until-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "until-time"
+    },
+    "until-uses-until-by": {
+      "conceptId": "until-uses-until-by",
+      "family": "until-uses",
+      "title": "UNTIL VS BY — wait UNTIL 5",
+      "alt": "I’ll wait until five, so please let me know by five at the latest.",
+      "src": "patterns/until-uses/until-uses-until-by.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "until-uses",
+        "until-by"
+      ],
+      "lessonId": "nb-until-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "until-by"
+    },
+    "until-uses-until-not": {
+      "conceptId": "until-uses-until-not",
+      "family": "until-uses",
+      "title": "NOT … UNTIL — doesn’t open until 10",
+      "alt": "That café doesn’t open until ten in the morning, so let’s go later.",
+      "src": "patterns/until-uses/until-uses-until-not.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "until-uses",
+        "until-not"
+      ],
+      "lessonId": "nb-until-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "until-not"
+    },
+    "until-uses-until-clause": {
+      "conceptId": "until-uses-until-clause",
+      "family": "until-uses",
+      "title": "UNTIL + SUBJECT + V1 / IS DONE — until it stops",
+      "alt": "Let’s stay inside and grab tea until the rain stops.",
+      "src": "patterns/until-uses/until-uses-until-clause.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "until-uses",
+        "until-clause"
+      ],
+      "lessonId": "nb-until-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "until-clause"
+    },
+    "between-uses-overview": {
+      "conceptId": "between-uses-overview",
+      "family": "between-uses",
+      "title": "BETWEEN",
+      "alt": "The new bakery is right between the bank and the pharmacy. This meeting room costs between five and seven hundred rupees an hour. I find it hard to choose between hot tea and filter coffee. If you read between the lines of her email, she isn’t happy with the delay.",
+      "src": "patterns/between-uses/between-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "between-uses",
+        "overview"
+      ],
+      "lessonId": "nb-between-uses",
+      "source": "ChatGPT Images"
+    },
+    "between-uses-between-space": {
+      "conceptId": "between-uses-between-space",
+      "family": "between-uses",
+      "title": "BETWEEN A AND B — between A and B",
+      "alt": "The new bakery is right between the bank and the pharmacy.",
+      "src": "patterns/between-uses/between-uses-between-space.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "between-uses",
+        "between-space"
+      ],
+      "lessonId": "nb-between-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "between-space"
+    },
+    "between-uses-between-range": {
+      "conceptId": "between-uses-between-range",
+      "family": "between-uses",
+      "title": "BETWEEN 2 AND 4 — between 2 AND 4",
+      "alt": "The courier should arrive between two and four this afternoon.",
+      "src": "patterns/between-uses/between-uses-between-range.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "between-uses",
+        "between-range"
+      ],
+      "lessonId": "nb-between-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "between-range"
+    },
+    "between-uses-between-compare": {
+      "conceptId": "between-uses-between-compare",
+      "family": "between-uses",
+      "title": "DIFFERENCE / CHOOSE / DIVIDE BETWEEN — difference between A and B",
+      "alt": "What is the real difference between these two patterns?",
+      "src": "patterns/between-uses/between-uses-between-compare.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "between-uses",
+        "between-compare"
+      ],
+      "lessonId": "nb-between-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "between-compare"
+    },
+    "between-uses-between-crowd": {
+      "conceptId": "between-uses-between-crowd",
+      "family": "between-uses",
+      "title": "BETWEEN YOU AND ME VS AMONG FRIENDS — between you and ME",
+      "alt": "Just between you and me, the new app launches next month.",
+      "src": "patterns/between-uses/between-uses-between-crowd.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "between-uses",
+        "between-crowd"
+      ],
+      "lessonId": "nb-between-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "between-crowd"
     }
   }
 }
