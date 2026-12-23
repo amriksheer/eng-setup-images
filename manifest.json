@@ -13406,6 +13406,451 @@
       "lessonId": "nb-logging",
       "source": "ChatGPT Images",
       "sectionId": "lgg-speaking"
+    },
+    "metrics-overview": {
+      "conceptId": "metrics-overview",
+      "family": "metrics",
+      "title": "METRICS",
+      "alt": "The metrics show the page actually got faster. The trend in memory use is slowly going up. Compare the speed before and after the update. Load time is down ten percent, but one image spiked.",
+      "src": "patterns/metrics/metrics-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "metrics",
+        "overview"
+      ],
+      "lessonId": "nb-metrics",
+      "source": "ChatGPT Images"
+    },
+    "metrics-met-p1": {
+      "conceptId": "metrics-met-p1",
+      "family": "metrics",
+      "title": "A METRIC · THE METRICS · TRACK — we need a metric for checkout errors",
+      "alt": "We need a metric for checkout errors.",
+      "src": "patterns/metrics/metrics-met-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "metrics",
+        "met-p1"
+      ],
+      "lessonId": "nb-metrics",
+      "source": "ChatGPT Images",
+      "sectionId": "met-p1"
+    },
+    "metrics-met-p2": {
+      "conceptId": "metrics-met-p2",
+      "family": "metrics",
+      "title": "READING THE GRAPH — there was a spike in errors at nine",
+      "alt": "There was a spike in errors at nine.",
+      "src": "patterns/metrics/metrics-met-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "metrics",
+        "met-p2"
+      ],
+      "lessonId": "nb-metrics",
+      "source": "ChatGPT Images",
+      "sectionId": "met-p2"
+    },
+    "metrics-met-p4": {
+      "conceptId": "metrics-met-p4",
+      "family": "metrics",
+      "title": "USING METRICS — put this metric on the team dashboard",
+      "alt": "Put this metric on the team dashboard.",
+      "src": "patterns/metrics/metrics-met-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "metrics",
+        "met-p4"
+      ],
+      "lessonId": "nb-metrics",
+      "source": "ChatGPT Images",
+      "sectionId": "met-p4"
+    },
+    "metrics-met-speaking": {
+      "conceptId": "metrics-met-speaking",
+      "family": "metrics",
+      "title": "FEELS SLOWER — it feels slower",
+      "alt": "The site feels slower after the update.",
+      "src": "patterns/metrics/metrics-met-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "metrics",
+        "met-speaking"
+      ],
+      "lessonId": "nb-metrics",
+      "source": "ChatGPT Images",
+      "sectionId": "met-speaking"
+    },
+    "redundancy-overview": {
+      "conceptId": "redundancy-overview",
+      "family": "redundancy",
+      "title": "REDUNDANCY",
+      "alt": "This cloud database comes with built-in redundancy. Every rack in the data centre has redundant power supplies. Redundancy gives us a backup server, whereas failover sends traffic there when needed. We run active-active redundancy across two regions so there is no single point of failure.",
+      "src": "patterns/redundancy/redundancy-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "redundancy",
+        "overview"
+      ],
+      "lessonId": "nb-redundancy",
+      "source": "ChatGPT Images"
+    },
+    "redundancy-rdn-tech": {
+      "conceptId": "redundancy-rdn-tech",
+      "family": "redundancy",
+      "title": "NEEDS REDUNDANCY — needs redundancy",
+      "alt": "Every critical payment service needs redundancy across two regions.",
+      "src": "patterns/redundancy/redundancy-rdn-tech.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "redundancy",
+        "rdn-tech"
+      ],
+      "lessonId": "nb-redundancy",
+      "source": "ChatGPT Images",
+      "sectionId": "rdn-tech"
+    },
+    "redundancy-rdn-adj": {
+      "conceptId": "redundancy-rdn-adj",
+      "family": "redundancy",
+      "title": "REDUNDANT POWER SUPPLIES — redundant power supplies",
+      "alt": "Every rack in the data centre has redundant power supplies.",
+      "src": "patterns/redundancy/redundancy-rdn-adj.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "redundancy",
+        "rdn-adj"
+      ],
+      "lessonId": "nb-redundancy",
+      "source": "ChatGPT Images",
+      "sectionId": "rdn-adj"
+    },
+    "redundancy-rdn-vs": {
+      "conceptId": "redundancy-rdn-vs",
+      "family": "redundancy",
+      "title": "REDUNDANCY GIVES US — live redundancy",
+      "alt": "Redundancy gives us a backup server, whereas failover sends traffic there when needed.",
+      "src": "patterns/redundancy/redundancy-rdn-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "redundancy",
+        "rdn-vs"
+      ],
+      "lessonId": "nb-redundancy",
+      "source": "ChatGPT Images",
+      "sectionId": "rdn-vs"
+    },
+    "redundancy-rdn-cost": {
+      "conceptId": "redundancy-rdn-cost",
+      "family": "redundancy",
+      "title": "ACTIVE-ACTIVE REDUNDANCY — no single point of failure",
+      "alt": "We run active-active redundancy across two regions so there is no single point of failure.",
+      "src": "patterns/redundancy/redundancy-rdn-cost.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "redundancy",
+        "rdn-cost"
+      ],
+      "lessonId": "nb-redundancy",
+      "source": "ChatGPT Images",
+      "sectionId": "rdn-cost"
+    },
+    "failover-overview": {
+      "conceptId": "failover-overview",
+      "family": "failover",
+      "title": "FAILOVER",
+      "alt": "We run a failover drill every quarter to be sure it works before a real outage. If this region loses power, traffic will fail over to the secondary region in seconds. Because bad code caused the errors, the team did a rollback rather than a failover. We need to test failover on staging before we go live with customers.",
+      "src": "patterns/failover/failover-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "failover",
+        "overview"
+      ],
+      "lessonId": "nb-failover",
+      "source": "ChatGPT Images"
+    },
+    "failover-flv-noun": {
+      "conceptId": "failover-flv-noun",
+      "family": "failover",
+      "title": "AUTOMATIC FAILOVER — automatic failover",
+      "alt": "Our production database supports automatic failover in under twenty seconds.",
+      "src": "patterns/failover/failover-flv-noun.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "failover",
+        "flv-noun"
+      ],
+      "lessonId": "nb-failover",
+      "source": "ChatGPT Images",
+      "sectionId": "flv-noun"
+    },
+    "failover-flv-verb": {
+      "conceptId": "failover-flv-verb",
+      "family": "failover",
+      "title": "FAILED OVER TO — fail over to + backup",
+      "alt": "As soon as the primary server went down, the service failed over to the backup node.",
+      "src": "patterns/failover/failover-flv-verb.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "failover",
+        "flv-verb"
+      ],
+      "lessonId": "nb-failover",
+      "source": "ChatGPT Images",
+      "sectionId": "flv-verb"
+    },
+    "failover-flv-vs": {
+      "conceptId": "failover-flv-vs",
+      "family": "failover",
+      "title": "AS A FALLBACK — as a fallback",
+      "alt": "If the live recommendations service fails, show popular items as a fallback.",
+      "src": "patterns/failover/failover-flv-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "failover",
+        "flv-vs"
+      ],
+      "lessonId": "nb-failover",
+      "source": "ChatGPT Images",
+      "sectionId": "flv-vs"
+    },
+    "failover-flv-test": {
+      "conceptId": "failover-flv-test",
+      "family": "failover",
+      "title": "TEST FAILOVER — test failover",
+      "alt": "We need to test failover on staging before we go live with customers.",
+      "src": "patterns/failover/failover-flv-test.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "failover",
+        "flv-test"
+      ],
+      "lessonId": "nb-failover",
+      "source": "ChatGPT Images",
+      "sectionId": "flv-test"
+    },
+    "circuit-breaker-overview": {
+      "conceptId": "circuit-breaker-overview",
+      "family": "circuit-breaker",
+      "title": "CIRCUIT BREAKER",
+      "alt": "The breaker stops calling the failing service for a while. The breaker closed again after the test call worked. We retry twice, and then the breaker takes over. It trips after five failures in a row.",
+      "src": "patterns/circuit-breaker/circuit-breaker-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "circuit-breaker",
+        "overview"
+      ],
+      "lessonId": "nb-circuit-breaker",
+      "source": "ChatGPT Images"
+    },
+    "circuit-breaker-cbr-what": {
+      "conceptId": "circuit-breaker-cbr-what",
+      "family": "circuit-breaker",
+      "title": "A CIRCUIT BREAKER AROUND — a circuit breaker around",
+      "alt": "We need a circuit breaker around the calls to the shipping service.",
+      "src": "patterns/circuit-breaker/circuit-breaker-cbr-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "circuit-breaker",
+        "cbr-what"
+      ],
+      "lessonId": "nb-circuit-breaker",
+      "source": "ChatGPT Images",
+      "sectionId": "cbr-what"
+    },
+    "circuit-breaker-cbr-states": {
+      "conceptId": "circuit-breaker-cbr-states",
+      "family": "circuit-breaker",
+      "title": "THE BREAKER TRIPPED — The breaker tripped",
+      "alt": "The breaker tripped at ten in the morning.",
+      "src": "patterns/circuit-breaker/circuit-breaker-cbr-states.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "circuit-breaker",
+        "cbr-states"
+      ],
+      "lessonId": "nb-circuit-breaker",
+      "source": "ChatGPT Images",
+      "sectionId": "cbr-states"
+    },
+    "circuit-breaker-cbr-vs": {
+      "conceptId": "circuit-breaker-cbr-vs",
+      "family": "circuit-breaker",
+      "title": "THE BREAKER TAKES OVER — then the breaker takes over",
+      "alt": "We retry twice, and then the breaker takes over.",
+      "src": "patterns/circuit-breaker/circuit-breaker-cbr-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "circuit-breaker",
+        "cbr-vs"
+      ],
+      "lessonId": "nb-circuit-breaker",
+      "source": "ChatGPT Images",
+      "sectionId": "cbr-vs"
+    },
+    "circuit-breaker-cbr-config": {
+      "conceptId": "circuit-breaker-cbr-config",
+      "family": "circuit-breaker",
+      "title": "TRIPS AFTER FIVE FAILURES IN A ROW — trips after five failures in a row",
+      "alt": "It trips after five failures in a row.",
+      "src": "patterns/circuit-breaker/circuit-breaker-cbr-config.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "circuit-breaker",
+        "cbr-config"
+      ],
+      "lessonId": "nb-circuit-breaker",
+      "source": "ChatGPT Images",
+      "sectionId": "cbr-config"
+    },
+    "graceful-degradation-overview": {
+      "conceptId": "graceful-degradation-overview",
+      "family": "graceful-degradation",
+      "title": "GRACEFUL DEGRADATION",
+      "alt": "We switch off the extras but keep the core working. If the pricing service is down, we fall back to cached data. The database failed over to the Mumbai region, and nobody noticed. Search and payment are essential; reviews are nice-to-have.",
+      "src": "patterns/graceful-degradation/graceful-degradation-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "graceful-degradation",
+        "overview"
+      ],
+      "lessonId": "nb-graceful-degradation",
+      "source": "ChatGPT Images"
+    },
+    "graceful-degradation-gdg-what": {
+      "conceptId": "graceful-degradation-gdg-what",
+      "family": "graceful-degradation",
+      "title": "DEGRADE GRACEFULLY — degrade gracefully",
+      "alt": "If the recommendations service fails, the page should degrade gracefully.",
+      "src": "patterns/graceful-degradation/graceful-degradation-gdg-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "graceful-degradation",
+        "gdg-what"
+      ],
+      "lessonId": "nb-graceful-degradation",
+      "source": "ChatGPT Images",
+      "sectionId": "gdg-what"
+    },
+    "graceful-degradation-gdg-how": {
+      "conceptId": "graceful-degradation-gdg-how",
+      "family": "graceful-degradation",
+      "title": "HIDE THE SECTION IF — hide the section if",
+      "alt": "We hide the section if the recommendations don’t load.",
+      "src": "patterns/graceful-degradation/graceful-degradation-gdg-how.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "graceful-degradation",
+        "gdg-how"
+      ],
+      "lessonId": "nb-graceful-degradation",
+      "source": "ChatGPT Images",
+      "sectionId": "gdg-how"
+    },
+    "graceful-degradation-gdg-vs": {
+      "conceptId": "graceful-degradation-gdg-vs",
+      "family": "graceful-degradation",
+      "title": "DEGRADED, NOT DOWN — degraded, not down",
+      "alt": "Search was degraded, not down.",
+      "src": "patterns/graceful-degradation/graceful-degradation-gdg-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "graceful-degradation",
+        "gdg-vs"
+      ],
+      "lessonId": "nb-graceful-degradation",
+      "source": "ChatGPT Images",
+      "sectionId": "gdg-vs"
+    },
+    "graceful-degradation-gdg-plan": {
+      "conceptId": "graceful-degradation-gdg-plan",
+      "family": "graceful-degradation",
+      "title": "ARE ESSENTIAL; REVIEWS ARE NICE-TO-HAVE — are essential; reviews are nice-to-have",
+      "alt": "Search and payment are essential; reviews are nice-to-have.",
+      "src": "patterns/graceful-degradation/graceful-degradation-gdg-plan.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "graceful-degradation",
+        "gdg-plan"
+      ],
+      "lessonId": "nb-graceful-degradation",
+      "source": "ChatGPT Images",
+      "sectionId": "gdg-plan"
     }
   }
 }
