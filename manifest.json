@@ -12161,6 +12161,451 @@
       "lessonId": "nb-benchmark",
       "source": "ChatGPT Images",
       "sectionId": "bnc-p4"
+    },
+    "load-balancer-overview": {
+      "conceptId": "load-balancer-overview",
+      "family": "load-balancer",
+      "title": "LOAD BALANCER",
+      "alt": "Before the sale, let’s add two servers behind the load balancer. It sends each request to the least busy server. One server failed its health check, so the load balancer took it out. So we’ll put a load balancer in front of four servers, with health checks every ten seconds.",
+      "src": "patterns/load-balancer/load-balancer-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "load-balancer",
+        "overview"
+      ],
+      "lessonId": "nb-load-balancer",
+      "source": "ChatGPT Images"
+    },
+    "load-balancer-ldb-p1": {
+      "conceptId": "load-balancer-ldb-p1",
+      "family": "load-balancer",
+      "title": "IN FRONT OF — put a load balancer in front of X",
+      "alt": "We’ll put a load balancer in front of the four servers.",
+      "src": "patterns/load-balancer/load-balancer-ldb-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "load-balancer",
+        "ldb-p1"
+      ],
+      "lessonId": "nb-load-balancer",
+      "source": "ChatGPT Images",
+      "sectionId": "ldb-p1"
+    },
+    "load-balancer-ldb-p2": {
+      "conceptId": "load-balancer-ldb-p2",
+      "family": "load-balancer",
+      "title": "ACROSS — it spreads the requests across X servers",
+      "alt": "It spreads the requests across four servers.",
+      "src": "patterns/load-balancer/load-balancer-ldb-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "load-balancer",
+        "ldb-p2"
+      ],
+      "lessonId": "nb-load-balancer",
+      "source": "ChatGPT Images",
+      "sectionId": "ldb-p2"
+    },
+    "load-balancer-ldb-p4": {
+      "conceptId": "load-balancer-ldb-p4",
+      "family": "load-balancer",
+      "title": "TOOK IT OUT — the load balancer took it out",
+      "alt": "One server failed its health check, so the load balancer took it out.",
+      "src": "patterns/load-balancer/load-balancer-ldb-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "load-balancer",
+        "ldb-p4"
+      ],
+      "lessonId": "nb-load-balancer",
+      "source": "ChatGPT Images",
+      "sectionId": "ldb-p4"
+    },
+    "load-balancer-ldb-speaking": {
+      "conceptId": "load-balancer-ldb-speaking",
+      "family": "load-balancer",
+      "title": "CAN’T TAKE — one server can’t take X",
+      "alt": "One server can’t take the sale traffic.",
+      "src": "patterns/load-balancer/load-balancer-ldb-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "load-balancer",
+        "ldb-speaking"
+      ],
+      "lessonId": "nb-load-balancer",
+      "source": "ChatGPT Images",
+      "sectionId": "ldb-speaking"
+    },
+    "downtime-overview": {
+      "conceptId": "downtime-overview",
+      "family": "downtime",
+      "title": "DOWNTIME",
+      "alt": "Our total downtime last month was just forty-five minutes. We have scheduled the server upgrade for the Saturday morning maintenance window. We had three outages this year, but total downtime was under two hours. Children need some downtime after school too, not tuition all the time.",
+      "src": "patterns/downtime/downtime-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "downtime",
+        "overview"
+      ],
+      "lessonId": "nb-downtime",
+      "source": "ChatGPT Images"
+    },
+    "downtime-dtm-amount": {
+      "conceptId": "downtime-dtm-amount",
+      "family": "downtime",
+      "title": "TEN MINUTES OF DOWNTIME — ten minutes of downtime",
+      "alt": "The database migration caused about ten minutes of downtime.",
+      "src": "patterns/downtime/downtime-dtm-amount.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "downtime",
+        "dtm-amount"
+      ],
+      "lessonId": "nb-downtime",
+      "source": "ChatGPT Images",
+      "sectionId": "dtm-amount"
+    },
+    "downtime-dtm-plan": {
+      "conceptId": "downtime-dtm-plan",
+      "family": "downtime",
+      "title": "PLANNED DOWNTIME — planned downtime",
+      "alt": "There will be an hour of planned downtime on Sunday night.",
+      "src": "patterns/downtime/downtime-dtm-plan.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "downtime",
+        "dtm-plan"
+      ],
+      "lessonId": "nb-downtime",
+      "source": "ChatGPT Images",
+      "sectionId": "dtm-plan"
+    },
+    "downtime-dtm-vs": {
+      "conceptId": "downtime-dtm-vs",
+      "family": "downtime",
+      "title": "TOTAL DOWNTIME — total downtime",
+      "alt": "We had three outages this year, but total downtime was under two hours.",
+      "src": "patterns/downtime/downtime-dtm-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "downtime",
+        "dtm-vs"
+      ],
+      "lessonId": "nb-downtime",
+      "source": "ChatGPT Images",
+      "sectionId": "dtm-vs"
+    },
+    "downtime-dtm-rest": {
+      "conceptId": "downtime-dtm-rest",
+      "family": "downtime",
+      "title": "I NEED SOME DOWNTIME — I need some downtime",
+      "alt": "After such a busy week, I need some downtime.",
+      "src": "patterns/downtime/downtime-dtm-rest.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "downtime",
+        "dtm-rest"
+      ],
+      "lessonId": "nb-downtime",
+      "source": "ChatGPT Images",
+      "sectionId": "dtm-rest"
+    },
+    "hotfix-overview": {
+      "conceptId": "hotfix-overview",
+      "family": "hotfix",
+      "title": "HOTFIX",
+      "alt": "We need to push a hotfix tonight — it cannot wait for the next release. This small typo does not need a hotfix — we will fix it in the next release. The hotfix was not ready, so we rolled back to the previous version. Don’t forget to merge the hotfix back into main, or the bug will come back.",
+      "src": "patterns/hotfix/hotfix-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hotfix",
+        "overview"
+      ],
+      "lessonId": "nb-hotfix",
+      "source": "ChatGPT Images"
+    },
+    "hotfix-htf-ship": {
+      "conceptId": "hotfix-htf-ship",
+      "family": "hotfix",
+      "title": "SHIPPED A HOTFIX — ship a hotfix",
+      "alt": "We have shipped a hotfix for the checkout bug.",
+      "src": "patterns/hotfix/hotfix-htf-ship.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hotfix",
+        "htf-ship"
+      ],
+      "lessonId": "nb-hotfix",
+      "source": "ChatGPT Images",
+      "sectionId": "htf-ship"
+    },
+    "hotfix-htf-urgent": {
+      "conceptId": "hotfix-htf-urgent",
+      "family": "hotfix",
+      "title": "DOES NOT NEED A HOTFIX — in the next release",
+      "alt": "This small typo does not need a hotfix — we will fix it in the next release.",
+      "src": "patterns/hotfix/hotfix-htf-urgent.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hotfix",
+        "htf-urgent"
+      ],
+      "lessonId": "nb-hotfix",
+      "source": "ChatGPT Images",
+      "sectionId": "htf-urgent"
+    },
+    "hotfix-htf-vs": {
+      "conceptId": "hotfix-htf-vs",
+      "family": "hotfix",
+      "title": "AS A WORKAROUND — as a workaround",
+      "alt": "The real fix comes on Monday; until then, customers can use the old link as a workaround.",
+      "src": "patterns/hotfix/hotfix-htf-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hotfix",
+        "htf-vs"
+      ],
+      "lessonId": "nb-hotfix",
+      "source": "ChatGPT Images",
+      "sectionId": "htf-vs"
+    },
+    "hotfix-htf-risk": {
+      "conceptId": "hotfix-htf-risk",
+      "family": "hotfix",
+      "title": "MERGE THE HOTFIX BACK — merge the hotfix back into main",
+      "alt": "Don’t forget to merge the hotfix back into main, or the bug will come back.",
+      "src": "patterns/hotfix/hotfix-htf-risk.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hotfix",
+        "htf-risk"
+      ],
+      "lessonId": "nb-hotfix",
+      "source": "ChatGPT Images",
+      "sectionId": "htf-risk"
+    },
+    "regression-overview": {
+      "conceptId": "regression-overview",
+      "family": "regression",
+      "title": "REGRESSION",
+      "alt": "Yesterday’s release introduced a regression in login — it used to work fine. Regression testing caught the bug before it reached customers. This test fails at random now and then — it is flaky, not a regression. The data team used linear regression to predict house prices.",
+      "src": "patterns/regression/regression-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "regression",
+        "overview"
+      ],
+      "lessonId": "nb-regression",
+      "source": "ChatGPT Images"
+    },
+    "regression-rgr-what": {
+      "conceptId": "regression-rgr-what",
+      "family": "regression",
+      "title": "INTRODUCED A REGRESSION — introduced a regression",
+      "alt": "Yesterday’s release introduced a regression in login — it used to work fine.",
+      "src": "patterns/regression/regression-rgr-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "regression",
+        "rgr-what"
+      ],
+      "lessonId": "nb-regression",
+      "source": "ChatGPT Images",
+      "sectionId": "rgr-what"
+    },
+    "regression-rgr-test": {
+      "conceptId": "regression-rgr-test",
+      "family": "regression",
+      "title": "REGRESSION SUITE — run the regression suite",
+      "alt": "We run the full regression suite before every release.",
+      "src": "patterns/regression/regression-rgr-test.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "regression",
+        "rgr-test"
+      ],
+      "lessonId": "nb-regression",
+      "source": "ChatGPT Images",
+      "sectionId": "rgr-test"
+    },
+    "regression-rgr-vs": {
+      "conceptId": "regression-rgr-vs",
+      "family": "regression",
+      "title": "NOT A REGRESSION — not a regression",
+      "alt": "It is not a regression — the new filter has never worked properly from day one.",
+      "src": "patterns/regression/regression-rgr-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "regression",
+        "rgr-vs"
+      ],
+      "lessonId": "nb-regression",
+      "source": "ChatGPT Images",
+      "sectionId": "rgr-vs"
+    },
+    "regression-rgr-kinds": {
+      "conceptId": "regression-rgr-kinds",
+      "family": "regression",
+      "title": "A PERFORMANCE REGRESSION — a performance regression",
+      "alt": "The home page is twice as slow in the new version — that is a performance regression.",
+      "src": "patterns/regression/regression-rgr-kinds.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "regression",
+        "rgr-kinds"
+      ],
+      "lessonId": "nb-regression",
+      "source": "ChatGPT Images",
+      "sectionId": "rgr-kinds"
+    },
+    "post-mortem-overview": {
+      "conceptId": "post-mortem-overview",
+      "family": "post-mortem",
+      "title": "POST-MORTEM",
+      "alt": "After the defeat, the coach held a full post-mortem in the dressing room. The alert fired at 9:02, and by 9:15 we had rolled back the change. We need a proper root cause analysis, not just the symptoms. What went well, what went wrong, and what will we do differently next time?",
+      "src": "patterns/post-mortem/post-mortem-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "post-mortem",
+        "overview"
+      ],
+      "lessonId": "nb-post-mortem",
+      "source": "ChatGPT Images"
+    },
+    "post-mortem-pmt-hold": {
+      "conceptId": "post-mortem-pmt-hold",
+      "family": "post-mortem",
+      "title": "RUN A POST-MORTEM — run a post-mortem for X",
+      "alt": "We will run a post-mortem for yesterday’s outage on Friday.",
+      "src": "patterns/post-mortem/post-mortem-pmt-hold.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "post-mortem",
+        "pmt-hold"
+      ],
+      "lessonId": "nb-post-mortem",
+      "source": "ChatGPT Images",
+      "sectionId": "pmt-hold"
+    },
+    "post-mortem-pmt-parts": {
+      "conceptId": "post-mortem-pmt-parts",
+      "family": "post-mortem",
+      "title": "HAD ROLLED BACK — by 9:15 we had rolled back",
+      "alt": "The alert fired at 9:02, and by 9:15 we had rolled back the change.",
+      "src": "patterns/post-mortem/post-mortem-pmt-parts.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "post-mortem",
+        "pmt-parts"
+      ],
+      "lessonId": "nb-post-mortem",
+      "source": "ChatGPT Images",
+      "sectionId": "pmt-parts"
+    },
+    "post-mortem-pmt-vs": {
+      "conceptId": "post-mortem-pmt-vs",
+      "family": "post-mortem",
+      "title": "SPRINT RETROSPECTIVE — a sprint retrospective",
+      "alt": "A post-mortem is about one incident; a sprint retrospective happens every two weeks.",
+      "src": "patterns/post-mortem/post-mortem-pmt-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "post-mortem",
+        "pmt-vs"
+      ],
+      "lessonId": "nb-post-mortem",
+      "source": "ChatGPT Images",
+      "sectionId": "pmt-vs"
+    },
+    "post-mortem-pmt-blameless": {
+      "conceptId": "post-mortem-pmt-blameless",
+      "family": "post-mortem",
+      "title": "ARE BLAMELESS — blameless",
+      "alt": "Our post-mortems are blameless — we fix the process instead of blaming the person.",
+      "src": "patterns/post-mortem/post-mortem-pmt-blameless.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "post-mortem",
+        "pmt-blameless"
+      ],
+      "lessonId": "nb-post-mortem",
+      "source": "ChatGPT Images",
+      "sectionId": "pmt-blameless"
     }
   }
 }
