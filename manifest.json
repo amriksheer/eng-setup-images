@@ -10862,6 +10862,433 @@
       "lessonId": "nb-between-uses",
       "source": "ChatGPT Images",
       "sectionId": "between-crowd"
+    },
+    "around-uses-overview": {
+      "conceptId": "around-uses-overview",
+      "family": "around-uses",
+      "title": "AROUND",
+      "alt": "It takes around forty minutes to drive there. The end of the year is right around the corner — let’s clear the tickets. Look around a bit before buying — there are plenty of options.",
+      "src": "patterns/around-uses/around-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "around-uses",
+        "overview"
+      ],
+      "lessonId": "nb-around-uses",
+      "source": "ChatGPT Images"
+    },
+    "around-uses-around-approx": {
+      "conceptId": "around-uses-around-approx",
+      "family": "around-uses",
+      "title": "AROUND + TIME OR NUMBER — around five",
+      "alt": "I’ll stop by your desk around five this evening.",
+      "src": "patterns/around-uses/around-uses-around-approx.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "around-uses",
+        "around-approx"
+      ],
+      "lessonId": "nb-around-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "around-approx"
+    },
+    "around-uses-around-near": {
+      "conceptId": "around-uses-around-near",
+      "family": "around-uses",
+      "title": "AROUND HERE & AROUND THE CORNER — around here",
+      "alt": "Is there a good place for lunch around here?",
+      "src": "patterns/around-uses/around-uses-around-near.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "around-uses",
+        "around-near"
+      ],
+      "lessonId": "nb-around-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "around-near"
+    },
+    "around-uses-around-move": {
+      "conceptId": "around-uses-around-move",
+      "family": "around-uses",
+      "title": "WALK / TRAVEL / LOOK / TURN AROUND — travel around + place",
+      "alt": "We’re planning to travel around Punjab for two weeks in winter.",
+      "src": "patterns/around-uses/around-uses-around-move.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "around-uses",
+        "around-move"
+      ],
+      "lessonId": "nb-around-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "around-move"
+    },
+    "against-uses-overview": {
+      "conceptId": "against-uses-overview",
+      "family": "against-uses",
+      "title": "AGAINST",
+      "alt": "Push the sofa against the window wall. Most of the team voted against the change. Check the invoice against the order. This jacket protects you well against the cold.",
+      "src": "patterns/against-uses/against-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "against-uses",
+        "overview"
+      ],
+      "lessonId": "nb-against-uses",
+      "source": "ChatGPT Images"
+    },
+    "against-uses-gns-p1": {
+      "conceptId": "against-uses-gns-p1",
+      "family": "against-uses",
+      "title": "AGAINST — lean against + the wall · put + the sofa + against + the wall",
+      "alt": "Lean the ladder against the wall.",
+      "src": "patterns/against-uses/against-uses-gns-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "against-uses",
+        "gns-p1"
+      ],
+      "lessonId": "nb-against-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "gns-p1"
+    },
+    "against-uses-gns-p2": {
+      "conceptId": "against-uses-gns-p2",
+      "family": "against-uses",
+      "title": "AGAINST — vote against + the change · be against + the rules · decide against + -ing",
+      "alt": "Most of the team voted against the change.",
+      "src": "patterns/against-uses/against-uses-gns-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "against-uses",
+        "gns-p2"
+      ],
+      "lessonId": "nb-against-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "gns-p2"
+    },
+    "against-uses-gns-p3": {
+      "conceptId": "against-uses-gns-p3",
+      "family": "against-uses",
+      "title": "TEST / CHECK + AGAINST — check + the invoice + against + the order · test + it + against + live data",
+      "alt": "Check the invoice against the order.",
+      "src": "patterns/against-uses/against-uses-gns-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "against-uses",
+        "gns-p3"
+      ],
+      "lessonId": "nb-against-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "gns-p3"
+    },
+    "against-uses-gns-p4": {
+      "conceptId": "against-uses-gns-p4",
+      "family": "against-uses",
+      "title": "GUARD / PROTECT / ADVISE + AGAINST — guard against + data loss · protect + you + against + the cold · advise against + -ing",
+      "alt": "Take daily backups to guard against data loss.",
+      "src": "patterns/against-uses/against-uses-gns-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "against-uses",
+        "gns-p4"
+      ],
+      "lessonId": "nb-against-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "gns-p4"
+    },
+    "without-uses-overview": {
+      "conceptId": "without-uses-overview",
+      "family": "without-uses",
+      "title": "WITHOUT",
+      "alt": "I drink my morning tea without sugar and with just a drop of milk. She agreed without even thinking twice. Without a doubt, this is the cleanest fix we’ve seen all week. I can skip most things, though I really can’t do without morning coffee.",
+      "src": "patterns/without-uses/without-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "without-uses",
+        "overview"
+      ],
+      "lessonId": "nb-without-uses",
+      "source": "ChatGPT Images"
+    },
+    "without-uses-without-thing": {
+      "conceptId": "without-uses-without-thing",
+      "family": "without-uses",
+      "title": "WITHOUT + NOUN — without sugar",
+      "alt": "I drink my morning tea without sugar and with just a drop of milk.",
+      "src": "patterns/without-uses/without-uses-without-thing.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "without-uses",
+        "without-thing"
+      ],
+      "lessonId": "nb-without-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "without-thing"
+    },
+    "without-uses-without-ing": {
+      "conceptId": "without-uses-without-ing",
+      "family": "without-uses",
+      "title": "WITHOUT + -ING — without + V-ing",
+      "alt": "Please don’t merge the code without running all the tests.",
+      "src": "patterns/without-uses/without-uses-without-ing.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "without-uses",
+        "without-ing"
+      ],
+      "lessonId": "nb-without-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "without-ing"
+    },
+    "without-uses-without-chunks": {
+      "conceptId": "without-uses-without-chunks",
+      "family": "without-uses",
+      "title": "WITHOUT FAIL / DELAY / A DOUBT — without fail",
+      "alt": "I’ll send the update before five in the evening without fail.",
+      "src": "patterns/without-uses/without-uses-without-chunks.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "without-uses",
+        "without-chunks"
+      ],
+      "lessonId": "nb-without-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "without-chunks"
+    },
+    "without-uses-without-cope": {
+      "conceptId": "without-uses-without-cope",
+      "family": "without-uses",
+      "title": "MANAGE / DO / GO WITHOUT — manage without",
+      "alt": "If the designer is off today, we’ll manage without him.",
+      "src": "patterns/without-uses/without-uses-without-cope.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "without-uses",
+        "without-cope"
+      ],
+      "lessonId": "nb-without-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "without-cope"
+    },
+    "like-as-uses-overview": {
+      "conceptId": "like-as-uses-overview",
+      "family": "like-as-uses",
+      "title": "LIKE / AS",
+      "alt": "On the phone, you sound like Ravi. As the team lead, Nina makes the final call. Change the setting as shown in the screenshot. We need tools like Jira and Slack.",
+      "src": "patterns/like-as-uses/like-as-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "like-as-uses",
+        "overview"
+      ],
+      "lessonId": "nb-like-as-uses",
+      "source": "ChatGPT Images"
+    },
+    "like-as-uses-lks-p1": {
+      "conceptId": "like-as-uses-lks-p1",
+      "family": "like-as-uses",
+      "title": "LIKE + NOUN — look like + noun · sound like + person · work like + a charm",
+      "alt": "This logo looks like a leaf.",
+      "src": "patterns/like-as-uses/like-as-uses-lks-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "like-as-uses",
+        "lks-p1"
+      ],
+      "lessonId": "nb-like-as-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "lks-p1"
+    },
+    "like-as-uses-lks-p2": {
+      "conceptId": "like-as-uses-lks-p2",
+      "family": "like-as-uses",
+      "title": "AS + ROLE — work as + a developer · As + the team lead, + … · use + X + as + Y",
+      "alt": "I work as a developer at a bank.",
+      "src": "patterns/like-as-uses/like-as-uses-lks-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "like-as-uses",
+        "lks-p2"
+      ],
+      "lessonId": "nb-like-as-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "lks-p2"
+    },
+    "like-as-uses-lks-p3": {
+      "conceptId": "like-as-uses-lks-p3",
+      "family": "like-as-uses",
+      "title": "AS + CLAUSE · AS USUAL · AS SHOWN — As + we agreed, + … · do it + as shown · as usual",
+      "alt": "As we agreed, I’ve sent the report.",
+      "src": "patterns/like-as-uses/like-as-uses-lks-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "like-as-uses",
+        "lks-p3"
+      ],
+      "lessonId": "nb-like-as-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "lks-p3"
+    },
+    "like-as-uses-lks-p4": {
+      "conceptId": "like-as-uses-lks-p4",
+      "family": "like-as-uses",
+      "title": "LIKE JIRA — tools like + Jira · feel like + -ing · do it + like this",
+      "alt": "We need tools like Jira and Slack.",
+      "src": "patterns/like-as-uses/like-as-uses-lks-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "like-as-uses",
+        "lks-p4"
+      ],
+      "lessonId": "nb-like-as-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "lks-p4"
+    },
+    "per-via-within-uses-overview": {
+      "conceptId": "per-via-within-uses-overview",
+      "family": "per-via-within-uses",
+      "title": "PER / VIA / WITHIN",
+      "alt": "We meet twice per week. We flew to Toronto via Dubai. The refund will arrive within five working days. The office is within walking distance of the station.",
+      "src": "patterns/per-via-within-uses/per-via-within-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "per-via-within-uses",
+        "overview"
+      ],
+      "lessonId": "nb-per-via-within-uses",
+      "source": "ChatGPT Images"
+    },
+    "per-via-within-uses-pev-p1": {
+      "conceptId": "per-via-within-uses-pev-p1",
+      "family": "per-via-within-uses",
+      "title": "PER — price + per + user · twice + per + week · requests + per + second",
+      "alt": "This plan is ten dollars per user.",
+      "src": "patterns/per-via-within-uses/per-via-within-uses-pev-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "per-via-within-uses",
+        "pev-p1"
+      ],
+      "lessonId": "nb-per-via-within-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "pev-p1"
+    },
+    "per-via-within-uses-pev-p2": {
+      "conceptId": "per-via-within-uses-pev-p2",
+      "family": "per-via-within-uses",
+      "title": "VIA — send + it + via + email · fly + to Toronto + via + Dubai",
+      "alt": "I’ll send you the file via email.",
+      "src": "patterns/per-via-within-uses/per-via-within-uses-pev-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "per-via-within-uses",
+        "pev-p2"
+      ],
+      "lessonId": "nb-per-via-within-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "pev-p2"
+    },
+    "per-via-within-uses-pev-p3": {
+      "conceptId": "per-via-within-uses-pev-p3",
+      "family": "per-via-within-uses",
+      "title": "WITHIN + TIME — reply + within + an hour · arrive + within + five days",
+      "alt": "Please reply within an hour.",
+      "src": "patterns/per-via-within-uses/per-via-within-uses-pev-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "per-via-within-uses",
+        "pev-p3"
+      ],
+      "lessonId": "nb-per-via-within-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "pev-p3"
+    },
+    "per-via-within-uses-pev-p4": {
+      "conceptId": "per-via-within-uses-pev-p4",
+      "family": "per-via-within-uses",
+      "title": "WITHIN + A LIMIT — finish + within + budget · within + walking distance + of … · within + reach",
+      "alt": "We finished the project within budget.",
+      "src": "patterns/per-via-within-uses/per-via-within-uses-pev-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "per-via-within-uses",
+        "pev-p4"
+      ],
+      "lessonId": "nb-per-via-within-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "pev-p4"
     }
   }
 }
