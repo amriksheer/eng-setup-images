@@ -10097,6 +10097,344 @@
       "lessonId": "nb-away-uses",
       "source": "ChatGPT Images",
       "sectionId": "awa-p4"
+    },
+    "into-onto-uses-overview": {
+      "conceptId": "into-onto-uses-overview",
+      "family": "into-onto-uses",
+      "title": "INTO / ONTO",
+      "alt": "Copy the logs into a new folder. Drag the file onto the desktop. Please translate this message into Punjabi. We ran into a problem with the payment system.",
+      "src": "patterns/into-onto-uses/into-onto-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "into-onto-uses",
+        "overview"
+      ],
+      "lessonId": "nb-into-onto-uses",
+      "source": "ChatGPT Images"
+    },
+    "into-onto-uses-ntn-p1": {
+      "conceptId": "into-onto-uses-ntn-p1",
+      "family": "into-onto-uses",
+      "title": "INTO — walk into + room · put X into + bag · copy X into + folder",
+      "alt": "Ravi walked into the meeting room late.",
+      "src": "patterns/into-onto-uses/into-onto-uses-ntn-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "into-onto-uses",
+        "ntn-p1"
+      ],
+      "lessonId": "nb-into-onto-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "ntn-p1"
+    },
+    "into-onto-uses-ntn-p2": {
+      "conceptId": "into-onto-uses-ntn-p2",
+      "family": "into-onto-uses",
+      "title": "ONTO — step onto + stage · upload X onto + server · drag X onto + desktop",
+      "alt": "Simran stepped onto the stage for the demo.",
+      "src": "patterns/into-onto-uses/into-onto-uses-ntn-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "into-onto-uses",
+        "ntn-p2"
+      ],
+      "lessonId": "nb-into-onto-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "ntn-p2"
+    },
+    "into-onto-uses-ntn-p3": {
+      "conceptId": "into-onto-uses-ntn-p3",
+      "family": "into-onto-uses",
+      "title": "TURN INTO · TRANSLATE INTO · SPLIT INTO — turn X into Y · translate X into Punjabi · split X into three parts",
+      "alt": "We turned the messy script into a clean tool.",
+      "src": "patterns/into-onto-uses/into-onto-uses-ntn-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "into-onto-uses",
+        "ntn-p3"
+      ],
+      "lessonId": "nb-into-onto-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "ntn-p3"
+    },
+    "into-onto-uses-ntn-p4": {
+      "conceptId": "into-onto-uses-ntn-p4",
+      "family": "into-onto-uses",
+      "title": "LOOK INTO · RUN INTO · BE INTO — look into + the bug · run into + a problem · bump into + a friend · be into + a hobby",
+      "alt": "Nina is looking into the login bug.",
+      "src": "patterns/into-onto-uses/into-onto-uses-ntn-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "into-onto-uses",
+        "ntn-p4"
+      ],
+      "lessonId": "nb-into-onto-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "ntn-p4"
+    },
+    "under-uses-overview": {
+      "conceptId": "under-uses-overview",
+      "family": "under-uses",
+      "title": "UNDER",
+      "alt": "At night in the hills, the temperature dropped below zero. Thankfully, we came in comfortably under budget this quarter. We cleared the logs — the system is back under control now. The app looks simple on top, though a lot happens under the hood.",
+      "src": "patterns/under-uses/under-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "under-uses",
+        "overview"
+      ],
+      "lessonId": "nb-under-uses",
+      "source": "ChatGPT Images"
+    },
+    "under-uses-under-place": {
+      "conceptId": "under-uses-under-place",
+      "family": "under-uses",
+      "title": "UNDER THE DESK / BRIDGE / TREE — under the desk",
+      "alt": "I tucked the bag under the meeting table so nobody trips over it.",
+      "src": "patterns/under-uses/under-uses-under-place.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "under-uses",
+        "under-place"
+      ],
+      "lessonId": "nb-under-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "under-place"
+    },
+    "under-uses-under-less": {
+      "conceptId": "under-uses-under-less",
+      "family": "under-uses",
+      "title": "UNDER 18 / UNDER 10 MINS / UNDER BUDGET — under 10 mins",
+      "alt": "The whole deployment finished in under ten minutes.",
+      "src": "patterns/under-uses/under-uses-under-less.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "under-uses",
+        "under-less"
+      ],
+      "lessonId": "nb-under-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "under-less"
+    },
+    "under-uses-under-state": {
+      "conceptId": "under-uses-under-state",
+      "family": "under-uses",
+      "title": "UNDER PRESSURE / CONTROL / CONSTRUCTION — under pressure",
+      "alt": "The whole team was working under heavy pressure before the release.",
+      "src": "patterns/under-uses/under-uses-under-state.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "under-uses",
+        "under-state"
+      ],
+      "lessonId": "nb-under-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "under-state"
+    },
+    "under-uses-under-rule": {
+      "conceptId": "under-uses-under-rule",
+      "family": "under-uses",
+      "title": "UNDER THE RULE / UNDER MY NAME — under the new rule",
+      "alt": "Under the new company policy, everyone can work from home twice a week.",
+      "src": "patterns/under-uses/under-uses-under-rule.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "under-uses",
+        "under-rule"
+      ],
+      "lessonId": "nb-under-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "under-rule"
+    },
+    "through-uses-overview": {
+      "conceptId": "through-uses-overview",
+      "family": "through-uses",
+      "title": "THROUGH",
+      "alt": "We drive through a long tunnel every day on the way to the station. She got the job through a referral from an old teammate. Read through the whole contract carefully before signing.",
+      "src": "patterns/through-uses/through-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "through-uses",
+        "overview"
+      ],
+      "lessonId": "nb-through-uses",
+      "source": "ChatGPT Images"
+    },
+    "through-uses-through-space": {
+      "conceptId": "through-uses-through-space",
+      "family": "through-uses",
+      "title": "THROUGH + 3D SPACE — drive through the tunnel",
+      "alt": "We drive through a long tunnel every day on the way to the station.",
+      "src": "patterns/through-uses/through-uses-through-space.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "through-uses",
+        "through-space"
+      ],
+      "lessonId": "nb-through-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "through-space"
+    },
+    "through-uses-through-via": {
+      "conceptId": "through-uses-through-via",
+      "family": "through-uses",
+      "title": "THROUGH A FRIEND / THROUGH AN APP — met through a friend",
+      "alt": "We met two years ago through a mutual friend.",
+      "src": "patterns/through-uses/through-uses-through-via.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "through-uses",
+        "through-via"
+      ],
+      "lessonId": "nb-through-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "through-via"
+    },
+    "through-uses-through-start-end": {
+      "conceptId": "through-uses-through-start-end",
+      "family": "through-uses",
+      "title": "WALK THROUGH / READ THROUGH / CHECK THROUGH — walk me through + X",
+      "alt": "Could you walk me through how this bug happens?",
+      "src": "patterns/through-uses/through-uses-through-start-end.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "through-uses",
+        "through-start-end"
+      ],
+      "lessonId": "nb-through-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "through-start-end"
+    },
+    "across-along-uses-overview": {
+      "conceptId": "across-along-uses-overview",
+      "family": "across-along-uses",
+      "title": "ACROSS / ALONG",
+      "alt": "The bank is just across the street. Our family is spread across three cities. There are cafés all along the main road. Ravi gets along well with the new manager.",
+      "src": "patterns/across-along-uses/across-along-uses-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "across-along-uses",
+        "overview"
+      ],
+      "lessonId": "nb-across-along-uses",
+      "source": "ChatGPT Images"
+    },
+    "across-along-uses-acr-p1": {
+      "conceptId": "across-along-uses-acr-p1",
+      "family": "across-along-uses",
+      "title": "ACROSS — walk across + the road · be across + the street",
+      "alt": "We walked across the road to the café.",
+      "src": "patterns/across-along-uses/across-along-uses-acr-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "across-along-uses",
+        "acr-p1"
+      ],
+      "lessonId": "nb-across-along-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "acr-p1"
+    },
+    "across-along-uses-acr-p2": {
+      "conceptId": "across-along-uses-acr-p2",
+      "family": "across-along-uses",
+      "title": "ACROSS + ALL / THE WHOLE — across + all teams · across + the country · spread across + three cities",
+      "alt": "The new rule applies across all our offices.",
+      "src": "patterns/across-along-uses/across-along-uses-acr-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "across-along-uses",
+        "acr-p2"
+      ],
+      "lessonId": "nb-across-along-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "acr-p2"
+    },
+    "across-along-uses-acr-p3": {
+      "conceptId": "across-along-uses-acr-p3",
+      "family": "across-along-uses",
+      "title": "ALONG — walk along + the corridor · all along + the main road",
+      "alt": "Walk along this corridor to the lift.",
+      "src": "patterns/across-along-uses/across-along-uses-acr-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "across-along-uses",
+        "acr-p3"
+      ],
+      "lessonId": "nb-across-along-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "acr-p3"
+    },
+    "across-along-uses-acr-p4": {
+      "conceptId": "across-along-uses-acr-p4",
+      "family": "across-along-uses",
+      "title": "BRING ALONG · COME ALONG · GET ALONG · ALONG WITH — bring + someone + along · come along · get along with + person · along with + thing",
+      "alt": "Can I bring a colleague along to the meeting?",
+      "src": "patterns/across-along-uses/across-along-uses-acr-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "across-along-uses",
+        "acr-p4"
+      ],
+      "lessonId": "nb-across-along-uses",
+      "source": "ChatGPT Images",
+      "sectionId": "acr-p4"
     }
   }
 }
