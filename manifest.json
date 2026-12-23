@@ -14278,6 +14278,433 @@
       "lessonId": "nb-feature-flag",
       "source": "ChatGPT Images",
       "sectionId": "fea-p4"
+    },
+    "rollout-overview": {
+      "conceptId": "rollout-overview",
+      "family": "rollout",
+      "title": "ROLLOUT",
+      "alt": "The rollout of the new login starts next week. We’ll roll it out to five percent of users first. We’ll resume the rollout after the fix goes in.",
+      "src": "patterns/rollout/rollout-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rollout",
+        "overview"
+      ],
+      "lessonId": "nb-rollout",
+      "source": "ChatGPT Images"
+    },
+    "rollout-rol-p1": {
+      "conceptId": "rollout-rol-p1",
+      "family": "rollout",
+      "title": "ROLL OUT — roll out (verb)",
+      "alt": "We’ll roll out the new feature on Monday.",
+      "src": "patterns/rollout/rollout-rol-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rollout",
+        "rol-p1"
+      ],
+      "lessonId": "nb-rollout",
+      "source": "ChatGPT Images",
+      "sectionId": "rol-p1"
+    },
+    "rollout-rol-p2": {
+      "conceptId": "rollout-rol-p2",
+      "family": "rollout",
+      "title": "ROLL IT OUT — roll it out to 5%",
+      "alt": "We’ll roll it out to five percent of users first.",
+      "src": "patterns/rollout/rollout-rol-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rollout",
+        "rol-p2"
+      ],
+      "lessonId": "nb-rollout",
+      "source": "ChatGPT Images",
+      "sectionId": "rol-p2"
+    },
+    "rollout-rol-p4": {
+      "conceptId": "rollout-rol-p4",
+      "family": "rollout",
+      "title": "ROLLOUT — pause the rollout",
+      "alt": "Payments got slower, so we paused the rollout.",
+      "src": "patterns/rollout/rollout-rol-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rollout",
+        "rol-p4"
+      ],
+      "lessonId": "nb-rollout",
+      "source": "ChatGPT Images",
+      "sectionId": "rol-p4"
+    },
+    "uptime-overview": {
+      "conceptId": "uptime-overview",
+      "family": "uptime",
+      "title": "UPTIME",
+      "alt": "Our uptime last year was 99.9 percent. The site went down for ten minutes at six, and it’s back up now. We promise three nines, and last quarter we hit 99.95%. We can offer three nines in the SLA.",
+      "src": "patterns/uptime/uptime-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "uptime",
+        "overview"
+      ],
+      "lessonId": "nb-uptime",
+      "source": "ChatGPT Images"
+    },
+    "uptime-ptm-p1": {
+      "conceptId": "uptime-ptm-p1",
+      "family": "uptime",
+      "title": "UPTIME — our uptime was X%",
+      "alt": "Our uptime last year was 99.9 percent.",
+      "src": "patterns/uptime/uptime-ptm-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "uptime",
+        "ptm-p1"
+      ],
+      "lessonId": "nb-uptime",
+      "source": "ChatGPT Images",
+      "sectionId": "ptm-p1"
+    },
+    "uptime-ptm-p2": {
+      "conceptId": "uptime-ptm-p2",
+      "family": "uptime",
+      "title": "BACK UP — went down · back up",
+      "alt": "The site went down for ten minutes at six, and it’s back up now.",
+      "src": "patterns/uptime/uptime-ptm-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "uptime",
+        "ptm-p2"
+      ],
+      "lessonId": "nb-uptime",
+      "source": "ChatGPT Images",
+      "sectionId": "ptm-p2"
+    },
+    "uptime-ptm-p4": {
+      "conceptId": "uptime-ptm-p4",
+      "family": "uptime",
+      "title": "HIT — promise · hit X%",
+      "alt": "We promise three nines, and last quarter we hit 99.95%.",
+      "src": "patterns/uptime/uptime-ptm-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "uptime",
+        "ptm-p4"
+      ],
+      "lessonId": "nb-uptime",
+      "source": "ChatGPT Images",
+      "sectionId": "ptm-p4"
+    },
+    "uptime-ptm-speaking": {
+      "conceptId": "uptime-ptm-speaking",
+      "family": "uptime",
+      "title": "DOWNTIME — what it means: X of downtime",
+      "alt": "That’s about nine hours of downtime, mostly at night.",
+      "src": "patterns/uptime/uptime-ptm-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "uptime",
+        "ptm-speaking"
+      ],
+      "lessonId": "nb-uptime",
+      "source": "ChatGPT Images",
+      "sectionId": "ptm-speaking"
+    },
+    "fallback-overview": {
+      "conceptId": "fallback-overview",
+      "family": "fallback",
+      "title": "FALLBACK",
+      "alt": "If the API fails, we fall back to the cache. The app degrades gracefully when maps fail. It switches back when the main one recovers. What happens if the payment API is down?",
+      "src": "patterns/fallback/fallback-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fallback",
+        "overview"
+      ],
+      "lessonId": "nb-fallback",
+      "source": "ChatGPT Images"
+    },
+    "fallback-fll-p1": {
+      "conceptId": "fallback-fll-p1",
+      "family": "fallback",
+      "title": "AS A FALLBACK — as a fallback",
+      "alt": "We use the old gateway as a fallback.",
+      "src": "patterns/fallback/fallback-fll-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fallback",
+        "fll-p1"
+      ],
+      "lessonId": "nb-fallback",
+      "source": "ChatGPT Images",
+      "sectionId": "fll-p1"
+    },
+    "fallback-fll-p2": {
+      "conceptId": "fallback-fll-p2",
+      "family": "fallback",
+      "title": "IN THE CODE — default value",
+      "alt": "Use a default value if the name is missing.",
+      "src": "patterns/fallback/fallback-fll-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fallback",
+        "fll-p2"
+      ],
+      "lessonId": "nb-fallback",
+      "source": "ChatGPT Images",
+      "sectionId": "fll-p2"
+    },
+    "fallback-fll-p4": {
+      "conceptId": "fallback-fll-p4",
+      "family": "fallback",
+      "title": "THE SWITCH — timeout",
+      "alt": "The timeout is three seconds.",
+      "src": "patterns/fallback/fallback-fll-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fallback",
+        "fll-p4"
+      ],
+      "lessonId": "nb-fallback",
+      "source": "ChatGPT Images",
+      "sectionId": "fll-p4"
+    },
+    "fallback-fll-speaking": {
+      "conceptId": "fallback-fll-speaking",
+      "family": "fallback",
+      "title": "IS DOWN — what if: is down",
+      "alt": "What happens if the payment API is down?",
+      "src": "patterns/fallback/fallback-fll-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fallback",
+        "fll-speaking"
+      ],
+      "lessonId": "nb-fallback",
+      "source": "ChatGPT Images",
+      "sectionId": "fll-speaking"
+    },
+    "contingency-plan-overview": {
+      "conceptId": "contingency-plan-overview",
+      "family": "contingency-plan",
+      "title": "CONTINGENCY PLAN",
+      "alt": "We had a contingency plan in place before launch. The trigger is an error rate above five percent. We did a dry run of the plan last month. What is our contingency plan?",
+      "src": "patterns/contingency-plan/contingency-plan-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "contingency-plan",
+        "overview"
+      ],
+      "lessonId": "nb-contingency-plan",
+      "source": "ChatGPT Images"
+    },
+    "contingency-plan-coi-p1": {
+      "conceptId": "contingency-plan-coi-p1",
+      "family": "contingency-plan",
+      "title": "CONTINGENCY PLAN — contingency plan",
+      "alt": "We have a contingency plan.",
+      "src": "patterns/contingency-plan/contingency-plan-coi-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "contingency-plan",
+        "coi-p1"
+      ],
+      "lessonId": "nb-contingency-plan",
+      "source": "ChatGPT Images",
+      "sectionId": "coi-p1"
+    },
+    "contingency-plan-coi-p2": {
+      "conceptId": "contingency-plan-coi-p2",
+      "family": "contingency-plan",
+      "title": "WHAT GOES IN IT — trigger",
+      "alt": "The trigger is an error rate above five percent.",
+      "src": "patterns/contingency-plan/contingency-plan-coi-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "contingency-plan",
+        "coi-p2"
+      ],
+      "lessonId": "nb-contingency-plan",
+      "source": "ChatGPT Images",
+      "sectionId": "coi-p2"
+    },
+    "contingency-plan-coi-p4": {
+      "conceptId": "contingency-plan-coi-p4",
+      "family": "contingency-plan",
+      "title": "USING IT — dry run",
+      "alt": "We did a dry run of the plan last month.",
+      "src": "patterns/contingency-plan/contingency-plan-coi-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "contingency-plan",
+        "coi-p4"
+      ],
+      "lessonId": "nb-contingency-plan",
+      "source": "ChatGPT Images",
+      "sectionId": "coi-p4"
+    },
+    "contingency-plan-coi-speaking": {
+      "conceptId": "contingency-plan-coi-speaking",
+      "family": "contingency-plan",
+      "title": "WHAT IF — basic: what if",
+      "alt": "What if the vendor is late?",
+      "src": "patterns/contingency-plan/contingency-plan-coi-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "contingency-plan",
+        "coi-speaking"
+      ],
+      "lessonId": "nb-contingency-plan",
+      "source": "ChatGPT Images",
+      "sectionId": "coi-speaking"
+    },
+    "threshold-overview": {
+      "conceptId": "threshold-overview",
+      "family": "threshold",
+      "title": "THRESHOLD",
+      "alt": "The alert threshold is eighty percent. The threshold was so high that we missed a real problem. Alert only if usage stays above the threshold for five minutes. I raised it from fifty to eighty percent, held for five minutes.",
+      "src": "patterns/threshold/threshold-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "threshold",
+        "overview"
+      ],
+      "lessonId": "nb-threshold",
+      "source": "ChatGPT Images"
+    },
+    "threshold-the-p1": {
+      "conceptId": "threshold-the-p1",
+      "family": "threshold",
+      "title": "THRESHOLD — threshold",
+      "alt": "The alert threshold is eighty percent.",
+      "src": "patterns/threshold/threshold-the-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "threshold",
+        "the-p1"
+      ],
+      "lessonId": "nb-threshold",
+      "source": "ChatGPT Images",
+      "sectionId": "the-p1"
+    },
+    "threshold-the-p2": {
+      "conceptId": "threshold-the-p2",
+      "family": "threshold",
+      "title": "WHERE TO DRAW THE LINE — too low",
+      "alt": "This threshold is set too low.",
+      "src": "patterns/threshold/threshold-the-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "threshold",
+        "the-p2"
+      ],
+      "lessonId": "nb-threshold",
+      "source": "ChatGPT Images",
+      "sectionId": "the-p2"
+    },
+    "threshold-the-p4": {
+      "conceptId": "threshold-the-p4",
+      "family": "threshold",
+      "title": "TUNING ALERTS — warning and critical",
+      "alt": "Use a warning threshold at seventy and a critical one at ninety.",
+      "src": "patterns/threshold/threshold-the-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "threshold",
+        "the-p4"
+      ],
+      "lessonId": "nb-threshold",
+      "source": "ChatGPT Images",
+      "sectionId": "the-p4"
+    },
+    "threshold-the-speaking": {
+      "conceptId": "threshold-the-speaking",
+      "family": "threshold",
+      "title": "TOO MANY ALERTS — basic: too many alerts",
+      "alt": "We get too many alerts at night.",
+      "src": "patterns/threshold/threshold-the-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "threshold",
+        "the-speaking"
+      ],
+      "lessonId": "nb-threshold",
+      "source": "ChatGPT Images",
+      "sectionId": "the-speaking"
     }
   }
 }
