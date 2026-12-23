@@ -15986,6 +15986,451 @@
       "lessonId": "nb-best-practice",
       "source": "ChatGPT Images",
       "sectionId": "bst-speaking"
+    },
+    "flaky-test-overview": {
+      "conceptId": "flaky-test-overview",
+      "family": "flaky-test",
+      "title": "FLAKY TEST",
+      "alt": "I reran it without changing anything, and it passed. The test uses the real clock, so it breaks at midnight. Find the root cause and fix that. It uses the real clock and fails near midnight.",
+      "src": "patterns/flaky-test/flaky-test-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "flaky-test",
+        "overview"
+      ],
+      "lessonId": "nb-flaky-test",
+      "source": "ChatGPT Images"
+    },
+    "flaky-test-flk-p1": {
+      "conceptId": "flaky-test-flk-p1",
+      "family": "flaky-test",
+      "title": "FLAKY TEST — flaky test",
+      "alt": "That is a flaky test.",
+      "src": "patterns/flaky-test/flaky-test-flk-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "flaky-test",
+        "flk-p1"
+      ],
+      "lessonId": "nb-flaky-test",
+      "source": "ChatGPT Images",
+      "sectionId": "flk-p1"
+    },
+    "flaky-test-flk-p2": {
+      "conceptId": "flaky-test-flk-p2",
+      "family": "flaky-test",
+      "title": "COMMON CAUSES — it is a timing issue: sometimes the data arrives late",
+      "alt": "It is a timing issue: sometimes the data arrives late.",
+      "src": "patterns/flaky-test/flaky-test-flk-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "flaky-test",
+        "flk-p2"
+      ],
+      "lessonId": "nb-flaky-test",
+      "source": "ChatGPT Images",
+      "sectionId": "flk-p2"
+    },
+    "flaky-test-flk-p4": {
+      "conceptId": "flaky-test-flk-p4",
+      "family": "flaky-test",
+      "title": "DEALING WITH IT — quarantine this test until it is fixed",
+      "alt": "Quarantine this test until it is fixed.",
+      "src": "patterns/flaky-test/flaky-test-flk-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "flaky-test",
+        "flk-p4"
+      ],
+      "lessonId": "nb-flaky-test",
+      "source": "ChatGPT Images",
+      "sectionId": "flk-p4"
+    },
+    "flaky-test-flk-speaking": {
+      "conceptId": "flaky-test-flk-speaking",
+      "family": "flaky-test",
+      "title": "BROKEN SOMETIMES — one test is broken sometimes",
+      "alt": "One test in the pipeline is broken sometimes.",
+      "src": "patterns/flaky-test/flaky-test-flk-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "flaky-test",
+        "flk-speaking"
+      ],
+      "lessonId": "nb-flaky-test",
+      "source": "ChatGPT Images",
+      "sectionId": "flk-speaking"
+    },
+    "test-coverage-overview": {
+      "conceptId": "test-coverage-overview",
+      "family": "test-coverage",
+      "title": "TEST COVERAGE",
+      "alt": "The login code is covered by tests. The report showed a gap in the error-handling code. Cover the edge cases, like an empty cart. The app is at eighty percent, but refunds are at zero.",
+      "src": "patterns/test-coverage/test-coverage-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "test-coverage",
+        "overview"
+      ],
+      "lessonId": "nb-test-coverage",
+      "source": "ChatGPT Images"
+    },
+    "test-coverage-tst-p1": {
+      "conceptId": "test-coverage-tst-p1",
+      "family": "test-coverage",
+      "title": "TEST COVERAGE — test coverage",
+      "alt": "Our test coverage is eighty percent.",
+      "src": "patterns/test-coverage/test-coverage-tst-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "test-coverage",
+        "tst-p1"
+      ],
+      "lessonId": "nb-test-coverage",
+      "source": "ChatGPT Images",
+      "sectionId": "tst-p1"
+    },
+    "test-coverage-tst-p2": {
+      "conceptId": "test-coverage-tst-p2",
+      "family": "test-coverage",
+      "title": "READING THE REPORT — I ran the coverage report",
+      "alt": "I ran the coverage report.",
+      "src": "patterns/test-coverage/test-coverage-tst-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "test-coverage",
+        "tst-p2"
+      ],
+      "lessonId": "nb-test-coverage",
+      "source": "ChatGPT Images",
+      "sectionId": "tst-p2"
+    },
+    "test-coverage-tst-p4": {
+      "conceptId": "test-coverage-tst-p4",
+      "family": "test-coverage",
+      "title": "RAISING IT — add tests for refunds first",
+      "alt": "Add tests for refunds first.",
+      "src": "patterns/test-coverage/test-coverage-tst-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "test-coverage",
+        "tst-p4"
+      ],
+      "lessonId": "nb-test-coverage",
+      "source": "ChatGPT Images",
+      "sectionId": "tst-p4"
+    },
+    "test-coverage-tst-speaking": {
+      "conceptId": "test-coverage-tst-speaking",
+      "family": "test-coverage",
+      "title": "KEEP BREAKING — refunds keep breaking",
+      "alt": "Refunds keep breaking every month.",
+      "src": "patterns/test-coverage/test-coverage-tst-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "test-coverage",
+        "tst-speaking"
+      ],
+      "lessonId": "nb-test-coverage",
+      "source": "ChatGPT Images",
+      "sectionId": "tst-speaking"
+    },
+    "code-smell-overview": {
+      "conceptId": "code-smell-overview",
+      "family": "code-smell",
+      "title": "CODE SMELL",
+      "alt": "It works, but the structure is wrong. The same logic is duplicated in three places. Split the big function into three small helpers. The same discount rule is copied in three places.",
+      "src": "patterns/code-smell/code-smell-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "code-smell",
+        "overview"
+      ],
+      "lessonId": "nb-code-smell",
+      "source": "ChatGPT Images"
+    },
+    "code-smell-cds-p1": {
+      "conceptId": "code-smell-cds-p1",
+      "family": "code-smell",
+      "title": "CODE SMELL — code smell",
+      "alt": "A five-hundred-line function is a code smell.",
+      "src": "patterns/code-smell/code-smell-cds-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "code-smell",
+        "cds-p1"
+      ],
+      "lessonId": "nb-code-smell",
+      "source": "ChatGPT Images",
+      "sectionId": "cds-p1"
+    },
+    "code-smell-cds-p2": {
+      "conceptId": "code-smell-cds-p2",
+      "family": "code-smell",
+      "title": "COMMON SMELLS — this function is too long; split it up",
+      "alt": "This function is too long; split it up.",
+      "src": "patterns/code-smell/code-smell-cds-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "code-smell",
+        "cds-p2"
+      ],
+      "lessonId": "nb-code-smell",
+      "source": "ChatGPT Images",
+      "sectionId": "cds-p2"
+    },
+    "code-smell-cds-p4": {
+      "conceptId": "code-smell-cds-p4",
+      "family": "code-smell",
+      "title": "DEALING WITH IT — I spotted the smell during code review",
+      "alt": "I spotted the smell during code review.",
+      "src": "patterns/code-smell/code-smell-cds-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "code-smell",
+        "cds-p4"
+      ],
+      "lessonId": "nb-code-smell",
+      "source": "ChatGPT Images",
+      "sectionId": "cds-p4"
+    },
+    "code-smell-cds-speaking": {
+      "conceptId": "code-smell-cds-speaking",
+      "family": "code-smell",
+      "title": "UGLY — this code is ugly",
+      "alt": "This code is ugly.",
+      "src": "patterns/code-smell/code-smell-cds-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "code-smell",
+        "cds-speaking"
+      ],
+      "lessonId": "nb-code-smell",
+      "source": "ChatGPT Images",
+      "sectionId": "cds-speaking"
+    },
+    "tech-stack-overview": {
+      "conceptId": "tech-stack-overview",
+      "family": "tech-stack",
+      "title": "TECH STACK",
+      "alt": "Our tech stack is React, Node, and Postgres. Python handles the work on the back end. We added Redis to the stack for caching. We use React on the front end and Python on the back end.",
+      "src": "patterns/tech-stack/tech-stack-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "tech-stack",
+        "overview"
+      ],
+      "lessonId": "nb-tech-stack",
+      "source": "ChatGPT Images"
+    },
+    "tech-stack-teh-p1": {
+      "conceptId": "tech-stack-teh-p1",
+      "family": "tech-stack",
+      "title": "TECH STACK — tech stack",
+      "alt": "Our tech stack is React, Node, and Postgres.",
+      "src": "patterns/tech-stack/tech-stack-teh-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "tech-stack",
+        "teh-p1"
+      ],
+      "lessonId": "nb-tech-stack",
+      "source": "ChatGPT Images",
+      "sectionId": "teh-p1"
+    },
+    "tech-stack-teh-p2": {
+      "conceptId": "tech-stack-teh-p2",
+      "family": "tech-stack",
+      "title": "ITS LAYERS — we use React on the front end",
+      "alt": "We use React on the front end.",
+      "src": "patterns/tech-stack/tech-stack-teh-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "tech-stack",
+        "teh-p2"
+      ],
+      "lessonId": "nb-tech-stack",
+      "source": "ChatGPT Images",
+      "sectionId": "teh-p2"
+    },
+    "tech-stack-teh-p4": {
+      "conceptId": "tech-stack-teh-p4",
+      "family": "tech-stack",
+      "title": "CHANGING IT — we switched from MySQL to Postgres",
+      "alt": "Last year we switched from MySQL to Postgres.",
+      "src": "patterns/tech-stack/tech-stack-teh-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "tech-stack",
+        "teh-p4"
+      ],
+      "lessonId": "nb-tech-stack",
+      "source": "ChatGPT Images",
+      "sectionId": "teh-p4"
+    },
+    "tech-stack-teh-speaking": {
+      "conceptId": "tech-stack-teh-speaking",
+      "family": "tech-stack",
+      "title": "MANY THINGS — we use many things",
+      "alt": "We use many things.",
+      "src": "patterns/tech-stack/tech-stack-teh-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "tech-stack",
+        "teh-speaking"
+      ],
+      "lessonId": "nb-tech-stack",
+      "source": "ChatGPT Images",
+      "sectionId": "teh-speaking"
+    },
+    "open-source-overview": {
+      "conceptId": "open-source-overview",
+      "family": "open-source",
+      "title": "OPEN SOURCE",
+      "alt": "Karan contributes to the project every month. We forked the project to add Punjabi months. I reported an issue about the date format. It’s well maintained and the licence is MIT.",
+      "src": "patterns/open-source/open-source-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "open-source",
+        "overview"
+      ],
+      "lessonId": "nb-open-source",
+      "source": "ChatGPT Images"
+    },
+    "open-source-pns-p1": {
+      "conceptId": "open-source-pns-p1",
+      "family": "open-source",
+      "title": "OPEN SOURCE — open source",
+      "alt": "Postgres is open source.",
+      "src": "patterns/open-source/open-source-pns-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "open-source",
+        "pns-p1"
+      ],
+      "lessonId": "nb-open-source",
+      "source": "ChatGPT Images",
+      "sectionId": "pns-p1"
+    },
+    "open-source-pns-p2": {
+      "conceptId": "open-source-pns-p2",
+      "family": "open-source",
+      "title": "THE PEOPLE AND RULES — the maintainers reviewed our fix",
+      "alt": "The maintainers reviewed our fix.",
+      "src": "patterns/open-source/open-source-pns-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "open-source",
+        "pns-p2"
+      ],
+      "lessonId": "nb-open-source",
+      "source": "ChatGPT Images",
+      "sectionId": "pns-p2"
+    },
+    "open-source-pns-p4": {
+      "conceptId": "open-source-pns-p4",
+      "family": "open-source",
+      "title": "GIVING BACK — I reported an issue about the date format",
+      "alt": "I reported an issue about the date format.",
+      "src": "patterns/open-source/open-source-pns-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "open-source",
+        "pns-p4"
+      ],
+      "lessonId": "nb-open-source",
+      "source": "ChatGPT Images",
+      "sectionId": "pns-p4"
+    },
+    "open-source-pns-speaking": {
+      "conceptId": "open-source-pns-speaking",
+      "family": "open-source",
+      "title": "FREE CODE — there is free code for this",
+      "alt": "There is free code for this.",
+      "src": "patterns/open-source/open-source-pns-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "open-source",
+        "pns-speaking"
+      ],
+      "lessonId": "nb-open-source",
+      "source": "ChatGPT Images",
+      "sectionId": "pns-speaking"
     }
   }
 }
