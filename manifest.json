@@ -18975,6 +18975,96 @@
       "lessonId": "nb-hallucination",
       "source": "ChatGPT Images",
       "sectionId": "hal-reduce"
+    },
+    "fasten-word-overview": {
+      "conceptId": "fasten-word-overview",
+      "family": "fasten-word",
+      "title": "Fasten + Word — overview",
+      "alt": "Fasten + Word overview: fasten your coat, fasten the server rack to the floor, fasten down the tarpaulin, and do not unfasten your seatbelt until the plane has stopped.",
+      "src": "patterns/fasten-word/fasten-word-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "fasten-word",
+        "overview"
+      ],
+      "lessonId": "nb-fasten-word",
+      "source": "Antigravity"
+    },
+    "fasten-word-fst-p1": {
+      "conceptId": "fasten-word-fst-p1",
+      "family": "fasten-word",
+      "title": "FASTEN + SEATBELT / COAT — fasten + your seatbelt · fasten + your coat",
+      "alt": "Please fasten your seatbelts; we are about to land.",
+      "src": "patterns/fasten-word/fasten-word-fst-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fasten-word",
+        "fst-p1"
+      ],
+      "lessonId": "nb-fasten-word",
+      "source": "Antigravity",
+      "sectionId": "fst-p1"
+    },
+    "fasten-word-fst-p2": {
+      "conceptId": "fasten-word-fst-p2",
+      "family": "fasten-word",
+      "title": "FASTEN + A + TO / ONTO + B — fasten + the shelf + to + the wall · must be fastened to + the floor",
+      "alt": "I fastened the shelf to the wall with screws.",
+      "src": "patterns/fasten-word/fasten-word-fst-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fasten-word",
+        "fst-p2"
+      ],
+      "lessonId": "nb-fasten-word",
+      "source": "Antigravity",
+      "sectionId": "fst-p2"
+    },
+    "fasten-word-fst-p3": {
+      "conceptId": "fasten-word-fst-p3",
+      "family": "fasten-word",
+      "title": "FASTEN TOGETHER / FASTEN DOWN — fasten + the pages + together · fasten + the cables + down",
+      "alt": "Fasten the pages together with a clip.",
+      "src": "patterns/fasten-word/fasten-word-fst-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fasten-word",
+        "fst-p3"
+      ],
+      "lessonId": "nb-fasten-word",
+      "source": "Antigravity",
+      "sectionId": "fst-p3"
+    },
+    "fasten-word-fst-p4": {
+      "conceptId": "fasten-word-fst-p4",
+      "family": "fasten-word",
+      "title": "UNFASTEN · COME UNFASTENED — don’t unfasten + your seatbelt · the strap + came unfastened",
+      "alt": "Don’t unfasten your seatbelt until the plane has stopped.",
+      "src": "patterns/fasten-word/fasten-word-fst-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fasten-word",
+        "fst-p4"
+      ],
+      "lessonId": "nb-fasten-word",
+      "source": "Antigravity",
+      "sectionId": "fst-p4"
     }
   }
 }
