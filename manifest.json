@@ -18548,6 +18548,433 @@
       "lessonId": "nb-vulnerability",
       "source": "ChatGPT Images",
       "sectionId": "vln-speaking"
+    },
+    "patch-overview": {
+      "conceptId": "patch-overview",
+      "family": "patch",
+      "title": "PATCH",
+      "alt": "A security patch came out for our servers’ operating system. One at a time, so the site never went down. Three of our servers are still unpatched.",
+      "src": "patterns/patch/patch-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "patch",
+        "overview"
+      ],
+      "lessonId": "nb-patch",
+      "source": "ChatGPT Images"
+    },
+    "patch-ptc-p1": {
+      "conceptId": "patch-ptc-p1",
+      "family": "patch",
+      "title": "SECURITY PATCH — a patch for X came out",
+      "alt": "A security patch came out for our servers’ operating system.",
+      "src": "patterns/patch/patch-ptc-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "patch",
+        "ptc-p1"
+      ],
+      "lessonId": "nb-patch",
+      "source": "ChatGPT Images",
+      "sectionId": "ptc-p1"
+    },
+    "patch-ptc-p2": {
+      "conceptId": "patch-ptc-p2",
+      "family": "patch",
+      "title": "INSTALLED — install it on X first",
+      "alt": "Karan installed it on the test server first.",
+      "src": "patterns/patch/patch-ptc-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "patch",
+        "ptc-p2"
+      ],
+      "lessonId": "nb-patch",
+      "source": "ChatGPT Images",
+      "sectionId": "ptc-p2"
+    },
+    "patch-ptc-p4": {
+      "conceptId": "patch-ptc-p4",
+      "family": "patch",
+      "title": "UNPATCHED — X are still unpatched",
+      "alt": "Three of our servers are still unpatched.",
+      "src": "patterns/patch/patch-ptc-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "patch",
+        "ptc-p4"
+      ],
+      "lessonId": "nb-patch",
+      "source": "ChatGPT Images",
+      "sectionId": "ptc-p4"
+    },
+    "audit-trail-overview": {
+      "conceptId": "audit-trail-overview",
+      "family": "audit-trail",
+      "title": "AUDIT TRAIL",
+      "alt": "Without the audit trail, we would have suspected each other all day. It shows who changed the price and when. The auditor asked for all the changes from March. The audit trail showed that a script had changed the price.",
+      "src": "patterns/audit-trail/audit-trail-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "audit-trail",
+        "overview"
+      ],
+      "lessonId": "nb-audit-trail",
+      "source": "ChatGPT Images"
+    },
+    "audit-trail-dtt-p1": {
+      "conceptId": "audit-trail-dtt-p1",
+      "family": "audit-trail",
+      "title": "AUDIT TRAIL — I checked the audit trail",
+      "alt": "Simran opened the audit trail.",
+      "src": "patterns/audit-trail/audit-trail-dtt-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "audit-trail",
+        "dtt-p1"
+      ],
+      "lessonId": "nb-audit-trail",
+      "source": "ChatGPT Images",
+      "sectionId": "dtt-p1"
+    },
+    "audit-trail-dtt-p2": {
+      "conceptId": "audit-trail-dtt-p2",
+      "family": "audit-trail",
+      "title": "LOGGED — every change is logged",
+      "alt": "Every change is logged.",
+      "src": "patterns/audit-trail/audit-trail-dtt-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "audit-trail",
+        "dtt-p2"
+      ],
+      "lessonId": "nb-audit-trail",
+      "source": "ChatGPT Images",
+      "sectionId": "dtt-p2"
+    },
+    "audit-trail-dtt-p4": {
+      "conceptId": "audit-trail-dtt-p4",
+      "family": "audit-trail",
+      "title": "EDITED OR DELETED — it can’t be edited or deleted",
+      "alt": "This record can’t be edited or deleted.",
+      "src": "patterns/audit-trail/audit-trail-dtt-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "audit-trail",
+        "dtt-p4"
+      ],
+      "lessonId": "nb-audit-trail",
+      "source": "ChatGPT Images",
+      "sectionId": "dtt-p4"
+    },
+    "audit-trail-dtt-speaking": {
+      "conceptId": "audit-trail-dtt-speaking",
+      "family": "audit-trail",
+      "title": "SHOWED THAT — the audit trail showed (that)…",
+      "alt": "The audit trail showed that a script had changed the price.",
+      "src": "patterns/audit-trail/audit-trail-dtt-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "audit-trail",
+        "dtt-speaking"
+      ],
+      "lessonId": "nb-audit-trail",
+      "source": "ChatGPT Images",
+      "sectionId": "dtt-speaking"
+    },
+    "compliance-overview": {
+      "conceptId": "compliance-overview",
+      "family": "compliance",
+      "title": "COMPLIANCE",
+      "alt": "Our app is compliant with the new data law. We meet all the bank’s requirements. I can send the evidence today. I’ll send you the evidence the same day.",
+      "src": "patterns/compliance/compliance-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "compliance",
+        "overview"
+      ],
+      "lessonId": "nb-compliance",
+      "source": "ChatGPT Images"
+    },
+    "compliance-com-p1": {
+      "conceptId": "compliance-com-p1",
+      "family": "compliance",
+      "title": "FULLY COMPLIANT — we’re (fully) compliant with X",
+      "alt": "You’re fully compliant.",
+      "src": "patterns/compliance/compliance-com-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "compliance",
+        "com-p1"
+      ],
+      "lessonId": "nb-compliance",
+      "source": "ChatGPT Images",
+      "sectionId": "com-p1"
+    },
+    "compliance-com-p2": {
+      "conceptId": "compliance-com-p2",
+      "family": "compliance",
+      "title": "COMPLY WITH — X has to comply with Y by Z",
+      "alt": "This feature has to comply with the new law by March.",
+      "src": "patterns/compliance/compliance-com-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "compliance",
+        "com-p2"
+      ],
+      "lessonId": "nb-compliance",
+      "source": "ChatGPT Images",
+      "sectionId": "com-p2"
+    },
+    "compliance-com-p4": {
+      "conceptId": "compliance-com-p4",
+      "family": "compliance",
+      "title": "EVIDENCE — I can send the evidence today",
+      "alt": "I can send the evidence today.",
+      "src": "patterns/compliance/compliance-com-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "compliance",
+        "com-p4"
+      ],
+      "lessonId": "nb-compliance",
+      "source": "ChatGPT Images",
+      "sectionId": "com-p4"
+    },
+    "compliance-com-speaking": {
+      "conceptId": "compliance-com-speaking",
+      "family": "compliance",
+      "title": "DATA POLICY — we’re compliant with X",
+      "alt": "We’re compliant with your data policy.",
+      "src": "patterns/compliance/compliance-com-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "compliance",
+        "com-speaking"
+      ],
+      "lessonId": "nb-compliance",
+      "source": "ChatGPT Images",
+      "sectionId": "com-speaking"
+    },
+    "credentials-overview": {
+      "conceptId": "credentials-overview",
+      "family": "credentials",
+      "title": "CREDENTIALS",
+      "alt": "Who has the credentials for the payment system? We rotate the keys every ninety days. Generate new credentials and update the config. I made new ones and put them in the vault, and sending is back.",
+      "src": "patterns/credentials/credentials-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "credentials",
+        "overview"
+      ],
+      "lessonId": "nb-credentials",
+      "source": "ChatGPT Images"
+    },
+    "credentials-cre-p1": {
+      "conceptId": "credentials-cre-p1",
+      "family": "credentials",
+      "title": "CREDENTIALS — who has the credentials for the payment API?",
+      "alt": "Who has the credentials for the payment system?",
+      "src": "patterns/credentials/credentials-cre-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "credentials",
+        "cre-p1"
+      ],
+      "lessonId": "nb-credentials",
+      "source": "ChatGPT Images",
+      "sectionId": "cre-p1"
+    },
+    "credentials-cre-p2": {
+      "conceptId": "credentials-cre-p2",
+      "family": "credentials",
+      "title": "KEEPING THEM SAFE — store the credentials in the vault",
+      "alt": "Store the credentials in the vault.",
+      "src": "patterns/credentials/credentials-cre-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "credentials",
+        "cre-p2"
+      ],
+      "lessonId": "nb-credentials",
+      "source": "ChatGPT Images",
+      "sectionId": "cre-p2"
+    },
+    "credentials-cre-p4": {
+      "conceptId": "credentials-cre-p4",
+      "family": "credentials",
+      "title": "WHEN THEY STOP WORKING — the API credentials expired overnight",
+      "alt": "The API credentials expired overnight.",
+      "src": "patterns/credentials/credentials-cre-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "credentials",
+        "cre-p4"
+      ],
+      "lessonId": "nb-credentials",
+      "source": "ChatGPT Images",
+      "sectionId": "cre-p4"
+    },
+    "credentials-cre-speaking": {
+      "conceptId": "credentials-cre-speaking",
+      "family": "credentials",
+      "title": "STOPPED GOING OUT — emails stopped this morning",
+      "alt": "Emails stopped going out this morning.",
+      "src": "patterns/credentials/credentials-cre-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "credentials",
+        "cre-speaking"
+      ],
+      "lessonId": "nb-credentials",
+      "source": "ChatGPT Images",
+      "sectionId": "cre-speaking"
+    },
+    "hallucination-overview": {
+      "conceptId": "hallucination-overview",
+      "family": "hallucination",
+      "title": "HALLUCINATION",
+      "alt": "It sounds confident, but it’s wrong. Verify every number against the source. That’s not the model; it’s a bug in our parser. Ground the answers in our own documents.",
+      "src": "patterns/hallucination/hallucination-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hallucination",
+        "overview"
+      ],
+      "lessonId": "nb-hallucination",
+      "source": "ChatGPT Images"
+    },
+    "hallucination-hal-what": {
+      "conceptId": "hallucination-hal-what",
+      "family": "hallucination",
+      "title": "HALLUCINATED A FUNCTION — hallucinated a function",
+      "alt": "The model hallucinated a function that doesn’t exist.",
+      "src": "patterns/hallucination/hallucination-hal-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hallucination",
+        "hal-what"
+      ],
+      "lessonId": "nb-hallucination",
+      "source": "ChatGPT Images",
+      "sectionId": "hal-what"
+    },
+    "hallucination-hal-check": {
+      "conceptId": "hallucination-hal-check",
+      "family": "hallucination",
+      "title": "AGAINST THE SOURCE — Verify every number against the source",
+      "alt": "Verify every number against the source.",
+      "src": "patterns/hallucination/hallucination-hal-check.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hallucination",
+        "hal-check"
+      ],
+      "lessonId": "nb-hallucination",
+      "source": "ChatGPT Images",
+      "sectionId": "hal-check"
+    },
+    "hallucination-hal-vs": {
+      "conceptId": "hallucination-hal-vs",
+      "family": "hallucination",
+      "title": "IS A HALLUCINATION — is a hallucination",
+      "alt": "That quote is a hallucination.",
+      "src": "patterns/hallucination/hallucination-hal-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hallucination",
+        "hal-vs"
+      ],
+      "lessonId": "nb-hallucination",
+      "source": "ChatGPT Images",
+      "sectionId": "hal-vs"
+    },
+    "hallucination-hal-reduce": {
+      "conceptId": "hallucination-hal-reduce",
+      "family": "hallucination",
+      "title": "IN OUR OWN DOCUMENTS — ground the answers in our own documents",
+      "alt": "Ground the answers in our own documents.",
+      "src": "patterns/hallucination/hallucination-hal-reduce.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hallucination",
+        "hal-reduce"
+      ],
+      "lessonId": "nb-hallucination",
+      "source": "ChatGPT Images",
+      "sectionId": "hal-reduce"
     }
   }
 }
