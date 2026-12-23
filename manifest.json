@@ -11734,6 +11734,433 @@
       "lessonId": "nb-bandwidth",
       "source": "ChatGPT Images",
       "sectionId": "bdw-mental"
+    },
+    "rate-limiting-overview": {
+      "conceptId": "rate-limiting-overview",
+      "family": "rate-limiting",
+      "title": "RATE LIMITING",
+      "alt": "The limit is per API key, not per user. The limit resets every minute, so the calls work again. A rate limit rejects extra requests; throttling only slows them down. We asked the vendor to raise our limit before the sale.",
+      "src": "patterns/rate-limiting/rate-limiting-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rate-limiting",
+        "overview"
+      ],
+      "lessonId": "nb-rate-limiting",
+      "source": "ChatGPT Images"
+    },
+    "rate-limiting-rtl-what": {
+      "conceptId": "rate-limiting-rtl-what",
+      "family": "rate-limiting",
+      "title": "RATE LIMIT OF — rate limit of",
+      "alt": "The API has a rate limit of a hundred requests per minute.",
+      "src": "patterns/rate-limiting/rate-limiting-rtl-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rate-limiting",
+        "rtl-what"
+      ],
+      "lessonId": "nb-rate-limiting",
+      "source": "ChatGPT Images",
+      "sectionId": "rtl-what"
+    },
+    "rate-limiting-rtl-level": {
+      "conceptId": "rate-limiting-rtl-level",
+      "family": "rate-limiting",
+      "title": "WELL UNDER THE LIMIT — well under the limit",
+      "alt": "We are well under the limit, at about twenty requests a minute.",
+      "src": "patterns/rate-limiting/rate-limiting-rtl-level.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rate-limiting",
+        "rtl-level"
+      ],
+      "lessonId": "nb-rate-limiting",
+      "source": "ChatGPT Images",
+      "sectionId": "rtl-level"
+    },
+    "rate-limiting-rtl-vs": {
+      "conceptId": "rate-limiting-rtl-vs",
+      "family": "rate-limiting",
+      "title": "MONTHLY QUOTA — monthly quota",
+      "alt": "Our monthly quota is a million calls, and we have used half.",
+      "src": "patterns/rate-limiting/rate-limiting-rtl-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rate-limiting",
+        "rtl-vs"
+      ],
+      "lessonId": "nb-rate-limiting",
+      "source": "ChatGPT Images",
+      "sectionId": "rtl-vs"
+    },
+    "rate-limiting-rtl-why": {
+      "conceptId": "rate-limiting-rtl-why",
+      "family": "rate-limiting",
+      "title": "PROTECTS THE DATABASE — protects the database",
+      "alt": "Rate limiting protects the database during a traffic spike.",
+      "src": "patterns/rate-limiting/rate-limiting-rtl-why.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rate-limiting",
+        "rtl-why"
+      ],
+      "lessonId": "nb-rate-limiting",
+      "source": "ChatGPT Images",
+      "sectionId": "rtl-why"
+    },
+    "sharding-overview": {
+      "conceptId": "sharding-overview",
+      "family": "sharding",
+      "title": "SHARDING",
+      "alt": "Each shard holds only part of the data. Rows with the same key land on the same shard. Replication keeps three full copies of every row. If we shard by city, Delhi will become a hot shard.",
+      "src": "patterns/sharding/sharding-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sharding",
+        "overview"
+      ],
+      "lessonId": "nb-sharding",
+      "source": "ChatGPT Images"
+    },
+    "sharding-shd-what": {
+      "conceptId": "sharding-shd-what",
+      "family": "sharding",
+      "title": "SHARD THE ORDERS TABLE BY — shard the orders table by",
+      "alt": "Let’s shard the orders table by customer ID.",
+      "src": "patterns/sharding/sharding-shd-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sharding",
+        "shd-what"
+      ],
+      "lessonId": "nb-sharding",
+      "source": "ChatGPT Images",
+      "sectionId": "shd-what"
+    },
+    "sharding-shd-key": {
+      "conceptId": "sharding-shd-key",
+      "family": "sharding",
+      "title": "THE SHARD KEY IS — The shard key is",
+      "alt": "The shard key is the customer ID.",
+      "src": "patterns/sharding/sharding-shd-key.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sharding",
+        "shd-key"
+      ],
+      "lessonId": "nb-sharding",
+      "source": "ChatGPT Images",
+      "sectionId": "shd-key"
+    },
+    "sharding-shd-vs": {
+      "conceptId": "sharding-shd-vs",
+      "family": "sharding",
+      "title": "IS REPLICATED THREE TIMES — is replicated three times",
+      "alt": "Each shard is replicated three times.",
+      "src": "patterns/sharding/sharding-shd-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sharding",
+        "shd-vs"
+      ],
+      "lessonId": "nb-sharding",
+      "source": "ChatGPT Images",
+      "sectionId": "shd-vs"
+    },
+    "sharding-shd-problems": {
+      "conceptId": "sharding-shd-problems",
+      "family": "sharding",
+      "title": "BECOME A HOT SHARD — become a hot shard",
+      "alt": "If we shard by city, Delhi will become a hot shard.",
+      "src": "patterns/sharding/sharding-shd-problems.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sharding",
+        "shd-problems"
+      ],
+      "lessonId": "nb-sharding",
+      "source": "ChatGPT Images",
+      "sectionId": "shd-problems"
+    },
+    "multi-tenancy-overview": {
+      "conceptId": "multi-tenancy-overview",
+      "family": "multi-tenancy",
+      "title": "MULTI-TENANCY",
+      "alt": "All the tenants share the same servers and the same code. The tenants’ data is fully isolated from each other. The old version was single-tenant. A data leak between tenants would be the worst thing.",
+      "src": "patterns/multi-tenancy/multi-tenancy-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "multi-tenancy",
+        "overview"
+      ],
+      "lessonId": "nb-multi-tenancy",
+      "source": "ChatGPT Images"
+    },
+    "multi-tenancy-mtn-what": {
+      "conceptId": "multi-tenancy-mtn-what",
+      "family": "multi-tenancy",
+      "title": "SERVE ALL OUR SCHOOLS FROM ONE PLATFORM — serve all our schools from one platform",
+      "alt": "We serve all our schools from one platform.",
+      "src": "patterns/multi-tenancy/multi-tenancy-mtn-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "multi-tenancy",
+        "mtn-what"
+      ],
+      "lessonId": "nb-multi-tenancy",
+      "source": "ChatGPT Images",
+      "sectionId": "mtn-what"
+    },
+    "multi-tenancy-mtn-isolation": {
+      "conceptId": "multi-tenancy-mtn-isolation",
+      "family": "multi-tenancy",
+      "title": "ISOLATED FROM EACH OTHER — isolated from each other",
+      "alt": "The tenants’ data is fully isolated from each other.",
+      "src": "patterns/multi-tenancy/multi-tenancy-mtn-isolation.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "multi-tenancy",
+        "mtn-isolation"
+      ],
+      "lessonId": "nb-multi-tenancy",
+      "source": "ChatGPT Images",
+      "sectionId": "mtn-isolation"
+    },
+    "multi-tenancy-mtn-vs": {
+      "conceptId": "multi-tenancy-mtn-vs",
+      "family": "multi-tenancy",
+      "title": "IS MULTI-TENANT — is multi-tenant",
+      "alt": "Our app is multi-tenant.",
+      "src": "patterns/multi-tenancy/multi-tenancy-mtn-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "multi-tenancy",
+        "mtn-vs"
+      ],
+      "lessonId": "nb-multi-tenancy",
+      "source": "ChatGPT Images",
+      "sectionId": "mtn-vs"
+    },
+    "multi-tenancy-mtn-problems": {
+      "conceptId": "multi-tenancy-mtn-problems",
+      "family": "multi-tenancy",
+      "title": "IS A NOISY NEIGHBOUR — is a noisy neighbour",
+      "alt": "That big school is a noisy neighbour — everyone else slows down.",
+      "src": "patterns/multi-tenancy/multi-tenancy-mtn-problems.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "multi-tenancy",
+        "mtn-problems"
+      ],
+      "lessonId": "nb-multi-tenancy",
+      "source": "ChatGPT Images",
+      "sectionId": "mtn-problems"
+    },
+    "throttling-overview": {
+      "conceptId": "throttling-overview",
+      "family": "throttling",
+      "title": "THROTTLING",
+      "alt": "We’re being throttled by their API. We throttle the job ourselves now. The rate limit is a hundred a second. We hit the throttle limit.",
+      "src": "patterns/throttling/throttling-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "throttling",
+        "overview"
+      ],
+      "lessonId": "nb-throttling",
+      "source": "ChatGPT Images"
+    },
+    "throttling-thl-what": {
+      "conceptId": "throttling-thl-what",
+      "family": "throttling",
+      "title": "BEING THROTTLED BY — being throttled by",
+      "alt": "We’re being throttled by their API.",
+      "src": "patterns/throttling/throttling-thl-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "throttling",
+        "thl-what"
+      ],
+      "lessonId": "nb-throttling",
+      "source": "ChatGPT Images",
+      "sectionId": "thl-what"
+    },
+    "throttling-thl-why": {
+      "conceptId": "throttling-thl-why",
+      "family": "throttling",
+      "title": "THE JOB OURSELVES — throttle the job ourselves",
+      "alt": "We throttle the job ourselves now.",
+      "src": "patterns/throttling/throttling-thl-why.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "throttling",
+        "thl-why"
+      ],
+      "lessonId": "nb-throttling",
+      "source": "ChatGPT Images",
+      "sectionId": "thl-why"
+    },
+    "throttling-thl-vs": {
+      "conceptId": "throttling-thl-vs",
+      "family": "throttling",
+      "title": "THROTTLING OUR REQUESTS — throttling our requests",
+      "alt": "They’re throttling our requests.",
+      "src": "patterns/throttling/throttling-thl-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "throttling",
+        "thl-vs"
+      ],
+      "lessonId": "nb-throttling",
+      "source": "ChatGPT Images",
+      "sectionId": "thl-vs"
+    },
+    "throttling-thl-handle": {
+      "conceptId": "throttling-thl-handle",
+      "family": "throttling",
+      "title": "WHEN YOU GET A 429 — when you get a 429",
+      "alt": "Slow down when you get a 429.",
+      "src": "patterns/throttling/throttling-thl-handle.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "throttling",
+        "thl-handle"
+      ],
+      "lessonId": "nb-throttling",
+      "source": "ChatGPT Images",
+      "sectionId": "thl-handle"
+    },
+    "benchmark-overview": {
+      "conceptId": "benchmark-overview",
+      "family": "benchmark",
+      "title": "BENCHMARK",
+      "alt": "I ran a benchmark on both databases. The same machine, the same data, the same time of day. The new database turned out to be only ten percent faster.",
+      "src": "patterns/benchmark/benchmark-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "benchmark",
+        "overview"
+      ],
+      "lessonId": "nb-benchmark",
+      "source": "ChatGPT Images"
+    },
+    "benchmark-bnc-p1": {
+      "conceptId": "benchmark-bnc-p1",
+      "family": "benchmark",
+      "title": "BENCHMARK — I ran a benchmark on X",
+      "alt": "I ran a benchmark on both databases.",
+      "src": "patterns/benchmark/benchmark-bnc-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "benchmark",
+        "bnc-p1"
+      ],
+      "lessonId": "nb-benchmark",
+      "source": "ChatGPT Images",
+      "sectionId": "bnc-p1"
+    },
+    "benchmark-bnc-p2": {
+      "conceptId": "benchmark-bnc-p2",
+      "family": "benchmark",
+      "title": "HOW MUCH FASTER — How much faster?",
+      "alt": "How much faster? Measure it.",
+      "src": "patterns/benchmark/benchmark-bnc-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "benchmark",
+        "bnc-p2"
+      ],
+      "lessonId": "nb-benchmark",
+      "source": "ChatGPT Images",
+      "sectionId": "bnc-p2"
+    },
+    "benchmark-bnc-p4": {
+      "conceptId": "benchmark-bnc-p4",
+      "family": "benchmark",
+      "title": "TURNED OUT — X is N percent faster than Y",
+      "alt": "The new database turned out to be only ten percent faster.",
+      "src": "patterns/benchmark/benchmark-bnc-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "benchmark",
+        "bnc-p4"
+      ],
+      "lessonId": "nb-benchmark",
+      "source": "ChatGPT Images",
+      "sectionId": "bnc-p4"
     }
   }
 }
