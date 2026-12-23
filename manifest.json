@@ -15595,6 +15595,397 @@
       "lessonId": "nb-deprecation-path",
       "source": "ChatGPT Images",
       "sectionId": "dpp-timeline"
+    },
+    "race-condition-overview": {
+      "conceptId": "race-condition-overview",
+      "family": "race-condition",
+      "title": "RACE CONDITION",
+      "alt": "The result depends on which one gets there first. It only happens under load. Both processes are stuck waiting for each other — that’s a deadlock. Make the check and the write one atomic step.",
+      "src": "patterns/race-condition/race-condition-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "race-condition",
+        "overview"
+      ],
+      "lessonId": "nb-race-condition",
+      "source": "ChatGPT Images"
+    },
+    "race-condition-rcn-what": {
+      "conceptId": "race-condition-rcn-what",
+      "family": "race-condition",
+      "title": "A RACE CONDITION — a race condition",
+      "alt": "It’s a race condition.",
+      "src": "patterns/race-condition/race-condition-rcn-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "race-condition",
+        "rcn-what"
+      ],
+      "lessonId": "nb-race-condition",
+      "source": "ChatGPT Images",
+      "sectionId": "rcn-what"
+    },
+    "race-condition-rcn-symptoms": {
+      "conceptId": "race-condition-rcn-symptoms",
+      "family": "race-condition",
+      "title": "ONLY HAPPENS UNDER LOAD — only happens under load",
+      "alt": "It only happens under load.",
+      "src": "patterns/race-condition/race-condition-rcn-symptoms.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "race-condition",
+        "rcn-symptoms"
+      ],
+      "lessonId": "nb-race-condition",
+      "source": "ChatGPT Images",
+      "sectionId": "rcn-symptoms"
+    },
+    "race-condition-rcn-vs": {
+      "conceptId": "race-condition-rcn-vs",
+      "family": "race-condition",
+      "title": "SO IT’S A RACE CONDITION — so it’s a race condition",
+      "alt": "The two writes collide, so it’s a race condition.",
+      "src": "patterns/race-condition/race-condition-rcn-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "race-condition",
+        "rcn-vs"
+      ],
+      "lessonId": "nb-race-condition",
+      "source": "ChatGPT Images",
+      "sectionId": "rcn-vs"
+    },
+    "race-condition-rcn-fix": {
+      "conceptId": "race-condition-rcn-fix",
+      "family": "race-condition",
+      "title": "ADDED A LOCK AROUND THE UPDATE — added a lock around the update",
+      "alt": "We added a lock around the update.",
+      "src": "patterns/race-condition/race-condition-rcn-fix.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "race-condition",
+        "rcn-fix"
+      ],
+      "lessonId": "nb-race-condition",
+      "source": "ChatGPT Images",
+      "sectionId": "rcn-fix"
+    },
+    "merge-conflict-overview": {
+      "conceptId": "merge-conflict-overview",
+      "family": "merge-conflict",
+      "title": "MERGE CONFLICT",
+      "alt": "I got a merge conflict when I merged my branch. After you resolve the conflict, run all the tests again. Keep your branch up to date with main to avoid merge conflicts.",
+      "src": "patterns/merge-conflict/merge-conflict-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "merge-conflict",
+        "overview"
+      ],
+      "lessonId": "nb-merge-conflict",
+      "source": "ChatGPT Images"
+    },
+    "merge-conflict-mrg-p1": {
+      "conceptId": "merge-conflict-mrg-p1",
+      "family": "merge-conflict",
+      "title": "MERGE CONFLICT — I got a merge conflict",
+      "alt": "I got a merge conflict when I merged my branch.",
+      "src": "patterns/merge-conflict/merge-conflict-mrg-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "merge-conflict",
+        "mrg-p1"
+      ],
+      "lessonId": "nb-merge-conflict",
+      "source": "ChatGPT Images",
+      "sectionId": "mrg-p1"
+    },
+    "merge-conflict-mrg-p2": {
+      "conceptId": "merge-conflict-mrg-p2",
+      "family": "merge-conflict",
+      "title": "MERGE CONFLICT — resolve the conflict",
+      "alt": "I’ve resolved the merge conflict and pushed the branch again.",
+      "src": "patterns/merge-conflict/merge-conflict-mrg-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "merge-conflict",
+        "mrg-p2"
+      ],
+      "lessonId": "nb-merge-conflict",
+      "source": "ChatGPT Images",
+      "sectionId": "mrg-p2"
+    },
+    "merge-conflict-mrg-p4": {
+      "conceptId": "merge-conflict-mrg-p4",
+      "family": "merge-conflict",
+      "title": "MERGE CONFLICTS — avoid merge conflicts",
+      "alt": "Keep your branch up to date with main to avoid merge conflicts.",
+      "src": "patterns/merge-conflict/merge-conflict-mrg-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "merge-conflict",
+        "mrg-p4"
+      ],
+      "lessonId": "nb-merge-conflict",
+      "source": "ChatGPT Images",
+      "sectionId": "mrg-p4"
+    },
+    "unit-test-overview": {
+      "conceptId": "unit-test-overview",
+      "family": "unit-test",
+      "title": "UNIT TEST",
+      "alt": "Can you add a unit test for the empty list? A unit test is failing on main; who made the last change? The unit tests in this folder only cover sixty percent of the code.",
+      "src": "patterns/unit-test/unit-test-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "unit-test",
+        "overview"
+      ],
+      "lessonId": "nb-unit-test",
+      "source": "ChatGPT Images"
+    },
+    "unit-test-ntt-p1": {
+      "conceptId": "unit-test-ntt-p1",
+      "family": "unit-test",
+      "title": "UNIT TESTS — write a unit test for X",
+      "alt": "I wrote five unit tests for the discount function.",
+      "src": "patterns/unit-test/unit-test-ntt-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "unit-test",
+        "ntt-p1"
+      ],
+      "lessonId": "nb-unit-test",
+      "source": "ChatGPT Images",
+      "sectionId": "ntt-p1"
+    },
+    "unit-test-ntt-p2": {
+      "conceptId": "unit-test-ntt-p2",
+      "family": "unit-test",
+      "title": "UNIT TEST — the test failed",
+      "alt": "The unit test with a zero price failed.",
+      "src": "patterns/unit-test/unit-test-ntt-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "unit-test",
+        "ntt-p2"
+      ],
+      "lessonId": "nb-unit-test",
+      "source": "ChatGPT Images",
+      "sectionId": "ntt-p2"
+    },
+    "unit-test-ntt-p4": {
+      "conceptId": "unit-test-ntt-p4",
+      "family": "unit-test",
+      "title": "UNIT TESTS — cover the edge cases",
+      "alt": "Cover zero and empty in the unit tests too.",
+      "src": "patterns/unit-test/unit-test-ntt-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "unit-test",
+        "ntt-p4"
+      ],
+      "lessonId": "nb-unit-test",
+      "source": "ChatGPT Images",
+      "sectionId": "ntt-p4"
+    },
+    "integration-test-overview": {
+      "conceptId": "integration-test-overview",
+      "family": "integration-test",
+      "title": "INTEGRATION TEST",
+      "alt": "The integration tests run on staging at night. The integration test caught a problem between our code and the database. Run the integration tests against a test database, not the real one.",
+      "src": "patterns/integration-test/integration-test-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "integration-test",
+        "overview"
+      ],
+      "lessonId": "nb-integration-test",
+      "source": "ChatGPT Images"
+    },
+    "integration-test-ntg-p1": {
+      "conceptId": "integration-test-ntg-p1",
+      "family": "integration-test",
+      "title": "INTEGRATION TEST — write an integration test for X",
+      "alt": "Simran wrote an integration test for a whole order.",
+      "src": "patterns/integration-test/integration-test-ntg-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "integration-test",
+        "ntg-p1"
+      ],
+      "lessonId": "nb-integration-test",
+      "source": "ChatGPT Images",
+      "sectionId": "ntg-p1"
+    },
+    "integration-test-ntg-p2": {
+      "conceptId": "integration-test-ntg-p2",
+      "family": "integration-test",
+      "title": "WORK TOGETHER — check that X and Y work together",
+      "alt": "This test checks that our code and the payment service work together.",
+      "src": "patterns/integration-test/integration-test-ntg-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "integration-test",
+        "ntg-p2"
+      ],
+      "lessonId": "nb-integration-test",
+      "source": "ChatGPT Images",
+      "sectionId": "ntg-p2"
+    },
+    "integration-test-ntg-p4": {
+      "conceptId": "integration-test-ntg-p4",
+      "family": "integration-test",
+      "title": "INTEGRATION TEST — before every release",
+      "alt": "Since that day, this integration test runs before every release.",
+      "src": "patterns/integration-test/integration-test-ntg-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "integration-test",
+        "ntg-p4"
+      ],
+      "lessonId": "nb-integration-test",
+      "source": "ChatGPT Images",
+      "sectionId": "ntg-p4"
+    },
+    "best-practice-overview": {
+      "conceptId": "best-practice-overview",
+      "family": "best-practice",
+      "title": "BEST PRACTICE",
+      "alt": "We follow industry best practice for backups. Nina wrote it down in our checklist. We deviated from it because of the deadline. Best practice is to keep secrets in a vault.",
+      "src": "patterns/best-practice/best-practice-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "best-practice",
+        "overview"
+      ],
+      "lessonId": "nb-best-practice",
+      "source": "ChatGPT Images"
+    },
+    "best-practice-bst-p1": {
+      "conceptId": "best-practice-bst-p1",
+      "family": "best-practice",
+      "title": "BEST PRACTICE — best practice is to keep secrets in a vault",
+      "alt": "Best practice is to keep passwords in a vault.",
+      "src": "patterns/best-practice/best-practice-bst-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "best-practice",
+        "bst-p1"
+      ],
+      "lessonId": "nb-best-practice",
+      "source": "ChatGPT Images",
+      "sectionId": "bst-p1"
+    },
+    "best-practice-bst-p2": {
+      "conceptId": "best-practice-bst-p2",
+      "family": "best-practice",
+      "title": "WHY PEOPLE TRUST IT — it is a proven approach",
+      "alt": "It is a proven approach.",
+      "src": "patterns/best-practice/best-practice-bst-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "best-practice",
+        "bst-p2"
+      ],
+      "lessonId": "nb-best-practice",
+      "source": "ChatGPT Images",
+      "sectionId": "bst-p2"
+    },
+    "best-practice-bst-p4": {
+      "conceptId": "best-practice-bst-p4",
+      "family": "best-practice",
+      "title": "MAKING IT STICK — document it in the wiki",
+      "alt": "Document it in the wiki.",
+      "src": "patterns/best-practice/best-practice-bst-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "best-practice",
+        "bst-p4"
+      ],
+      "lessonId": "nb-best-practice",
+      "source": "ChatGPT Images",
+      "sectionId": "bst-p4"
+    },
+    "best-practice-bst-speaking": {
+      "conceptId": "best-practice-bst-speaking",
+      "family": "best-practice",
+      "title": "LIKE THAT — please do not do it like that",
+      "alt": "Please do not do it like that.",
+      "src": "patterns/best-practice/best-practice-bst-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "best-practice",
+        "bst-speaking"
+      ],
+      "lessonId": "nb-best-practice",
+      "source": "ChatGPT Images",
+      "sectionId": "bst-speaking"
     }
   }
 }
