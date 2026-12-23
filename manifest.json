@@ -16431,6 +16431,451 @@
       "lessonId": "nb-open-source",
       "source": "ChatGPT Images",
       "sectionId": "pns-speaking"
+    },
+    "vendor-lock-in-overview": {
+      "conceptId": "vendor-lock-in-overview",
+      "family": "vendor-lock-in",
+      "title": "VENDOR LOCK-IN",
+      "alt": "We have vendor lock-in with this cloud. This feature only works on their cloud. We have an exit plan for every vendor. Only their queue supports this, and moving later could take months.",
+      "src": "patterns/vendor-lock-in/vendor-lock-in-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "vendor-lock-in",
+        "overview"
+      ],
+      "lessonId": "nb-vendor-lock-in",
+      "source": "ChatGPT Images"
+    },
+    "vendor-lock-in-vnd-p1": {
+      "conceptId": "vendor-lock-in-vnd-p1",
+      "family": "vendor-lock-in",
+      "title": "VENDOR LOCK-IN — vendor lock-in",
+      "alt": "We have vendor lock-in with this cloud.",
+      "src": "patterns/vendor-lock-in/vendor-lock-in-vnd-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "vendor-lock-in",
+        "vnd-p1"
+      ],
+      "lessonId": "nb-vendor-lock-in",
+      "source": "ChatGPT Images",
+      "sectionId": "vnd-p1"
+    },
+    "vendor-lock-in-vnd-p2": {
+      "conceptId": "vendor-lock-in-vnd-p2",
+      "family": "vendor-lock-in",
+      "title": "HOW IT HAPPENS — it uses a proprietary query language",
+      "alt": "It uses a proprietary query language.",
+      "src": "patterns/vendor-lock-in/vendor-lock-in-vnd-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "vendor-lock-in",
+        "vnd-p2"
+      ],
+      "lessonId": "nb-vendor-lock-in",
+      "source": "ChatGPT Images",
+      "sectionId": "vnd-p2"
+    },
+    "vendor-lock-in-vnd-p4": {
+      "conceptId": "vendor-lock-in-vnd-p4",
+      "family": "vendor-lock-in",
+      "title": "AVOIDING IT — we use standard tools to avoid lock-in",
+      "alt": "We use standard tools to avoid lock-in.",
+      "src": "patterns/vendor-lock-in/vendor-lock-in-vnd-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "vendor-lock-in",
+        "vnd-p4"
+      ],
+      "lessonId": "nb-vendor-lock-in",
+      "source": "ChatGPT Images",
+      "sectionId": "vnd-p4"
+    },
+    "vendor-lock-in-vnd-speaking": {
+      "conceptId": "vendor-lock-in-vnd-speaking",
+      "family": "vendor-lock-in",
+      "title": "RISKY — this is risky",
+      "alt": "This is risky.",
+      "src": "patterns/vendor-lock-in/vendor-lock-in-vnd-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "vendor-lock-in",
+        "vnd-speaking"
+      ],
+      "lessonId": "nb-vendor-lock-in",
+      "source": "ChatGPT Images",
+      "sectionId": "vnd-speaking"
+    },
+    "repository-overview": {
+      "conceptId": "repository-overview",
+      "family": "repository",
+      "title": "REPOSITORY",
+      "alt": "The payment code is in the main repository. Check the history to see who changed this line. Push your changes before you log off. Every file and every past change is in that repository.",
+      "src": "patterns/repository/repository-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "repository",
+        "overview"
+      ],
+      "lessonId": "nb-repository",
+      "source": "ChatGPT Images"
+    },
+    "repository-reo-p1": {
+      "conceptId": "repository-reo-p1",
+      "family": "repository",
+      "title": "MAIN REPOSITORY — the code is in the main repository",
+      "alt": "The payment code is in the main repository.",
+      "src": "patterns/repository/repository-reo-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "repository",
+        "reo-p1"
+      ],
+      "lessonId": "nb-repository",
+      "source": "ChatGPT Images",
+      "sectionId": "reo-p1"
+    },
+    "repository-reo-p2": {
+      "conceptId": "repository-reo-p2",
+      "family": "repository",
+      "title": "INSIDE THE REPO — commit your changes to the repo",
+      "alt": "Commit your changes to the repo.",
+      "src": "patterns/repository/repository-reo-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "repository",
+        "reo-p2"
+      ],
+      "lessonId": "nb-repository",
+      "source": "ChatGPT Images",
+      "sectionId": "reo-p2"
+    },
+    "repository-reo-p4": {
+      "conceptId": "repository-reo-p4",
+      "family": "repository",
+      "title": "WORKING WITH THE REPO — pull the latest from main",
+      "alt": "Pull the latest from main before you start.",
+      "src": "patterns/repository/repository-reo-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "repository",
+        "reo-p4"
+      ],
+      "lessonId": "nb-repository",
+      "source": "ChatGPT Images",
+      "sectionId": "reo-p4"
+    },
+    "repository-reo-speaking": {
+      "conceptId": "repository-reo-speaking",
+      "family": "repository",
+      "title": "ONLINE — the code is online",
+      "alt": "The code is online.",
+      "src": "patterns/repository/repository-reo-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "repository",
+        "reo-speaking"
+      ],
+      "lessonId": "nb-repository",
+      "source": "ChatGPT Images",
+      "sectionId": "reo-speaking"
+    },
+    "pull-request-overview": {
+      "conceptId": "pull-request-overview",
+      "family": "pull-request",
+      "title": "PULL REQUEST",
+      "alt": "I opened a pull request for the login fix. She left a comment on line twelve. I updated the PR with the fix. It is a small PR that only touches the login page.",
+      "src": "patterns/pull-request/pull-request-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pull-request",
+        "overview"
+      ],
+      "lessonId": "nb-pull-request",
+      "source": "ChatGPT Images"
+    },
+    "pull-request-pll-p1": {
+      "conceptId": "pull-request-pll-p1",
+      "family": "pull-request",
+      "title": "OPENED A PULL REQUEST — I opened a pull request for the login fix",
+      "alt": "I opened a pull request for the login fix.",
+      "src": "patterns/pull-request/pull-request-pll-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pull-request",
+        "pll-p1"
+      ],
+      "lessonId": "nb-pull-request",
+      "source": "ChatGPT Images",
+      "sectionId": "pll-p1"
+    },
+    "pull-request-pll-p2": {
+      "conceptId": "pull-request-pll-p2",
+      "family": "pull-request",
+      "title": "TAGGED NINA — I tagged Nina on the PR",
+      "alt": "I tagged Nina on the PR.",
+      "src": "patterns/pull-request/pull-request-pll-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pull-request",
+        "pll-p2"
+      ],
+      "lessonId": "nb-pull-request",
+      "source": "ChatGPT Images",
+      "sectionId": "pll-p2"
+    },
+    "pull-request-pll-p4": {
+      "conceptId": "pull-request-pll-p4",
+      "family": "pull-request",
+      "title": "GETTING IT MERGED — I have addressed all the comments",
+      "alt": "I have addressed all the comments.",
+      "src": "patterns/pull-request/pull-request-pll-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pull-request",
+        "pll-p4"
+      ],
+      "lessonId": "nb-pull-request",
+      "source": "ChatGPT Images",
+      "sectionId": "pll-p4"
+    },
+    "pull-request-pll-speaking": {
+      "conceptId": "pull-request-pll-speaking",
+      "family": "pull-request",
+      "title": "CHECK MY CODE — can you check my code?",
+      "alt": "Can you check my code?",
+      "src": "patterns/pull-request/pull-request-pll-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pull-request",
+        "pll-speaking"
+      ],
+      "lessonId": "nb-pull-request",
+      "source": "ChatGPT Images",
+      "sectionId": "pll-speaking"
+    },
+    "staging-overview": {
+      "conceptId": "staging-overview",
+      "family": "staging",
+      "title": "STAGING",
+      "alt": "The staging server looks just like the live site. Use dummy accounts, not real ones. Keep staging in sync with production. I placed a full test order on staging and the tax is correct now.",
+      "src": "patterns/staging/staging-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "staging",
+        "overview"
+      ],
+      "lessonId": "nb-staging",
+      "source": "ChatGPT Images"
+    },
+    "staging-stg-p1": {
+      "conceptId": "staging-stg-p1",
+      "family": "staging",
+      "title": "STAGING SERVER — the staging server looks like the live site",
+      "alt": "The staging server looks just like the live site.",
+      "src": "patterns/staging/staging-stg-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "staging",
+        "stg-p1"
+      ],
+      "lessonId": "nb-staging",
+      "source": "ChatGPT Images",
+      "sectionId": "stg-p1"
+    },
+    "staging-stg-p2": {
+      "conceptId": "staging-stg-p2",
+      "family": "staging",
+      "title": "TESTING ON STAGING — place a test order with a dummy card",
+      "alt": "Place a test order with a dummy card.",
+      "src": "patterns/staging/staging-stg-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "staging",
+        "stg-p2"
+      ],
+      "lessonId": "nb-staging",
+      "source": "ChatGPT Images",
+      "sectionId": "stg-p2"
+    },
+    "staging-stg-p4": {
+      "conceptId": "staging-stg-p4",
+      "family": "staging",
+      "title": "FROM STAGING TO LIVE — QA signed off on staging",
+      "alt": "The test team signed off on staging.",
+      "src": "patterns/staging/staging-stg-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "staging",
+        "stg-p4"
+      ],
+      "lessonId": "nb-staging",
+      "source": "ChatGPT Images",
+      "sectionId": "stg-p4"
+    },
+    "staging-stg-speaking": {
+      "conceptId": "staging-stg-speaking",
+      "family": "staging",
+      "title": "TESTED — I tested it",
+      "alt": "I tested it.",
+      "src": "patterns/staging/staging-stg-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "staging",
+        "stg-speaking"
+      ],
+      "lessonId": "nb-staging",
+      "source": "ChatGPT Images",
+      "sectionId": "stg-speaking"
+    },
+    "production-environment-overview": {
+      "conceptId": "production-environment-overview",
+      "family": "production-environment",
+      "title": "PRODUCTION ENVIRONMENT",
+      "alt": "The production environment is the system customers use every day. Every change goes through the pipeline. We will ship a hotfix to production this afternoon. Let’s run it on staging first and deploy it tonight.",
+      "src": "patterns/production-environment/production-environment-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "production-environment",
+        "overview"
+      ],
+      "lessonId": "nb-production-environment",
+      "source": "ChatGPT Images"
+    },
+    "production-environment-prd-p1": {
+      "conceptId": "production-environment-prd-p1",
+      "family": "production-environment",
+      "title": "PRODUCTION ENVIRONMENT — production environment",
+      "alt": "The production environment is the system customers use every day.",
+      "src": "patterns/production-environment/production-environment-prd-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "production-environment",
+        "prd-p1"
+      ],
+      "lessonId": "nb-production-environment",
+      "source": "ChatGPT Images",
+      "sectionId": "prd-p1"
+    },
+    "production-environment-prd-p2": {
+      "conceptId": "production-environment-prd-p2",
+      "family": "production-environment",
+      "title": "RULES FOR PROD — never edit prod by hand",
+      "alt": "Never edit prod by hand.",
+      "src": "patterns/production-environment/production-environment-prd-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "production-environment",
+        "prd-p2"
+      ],
+      "lessonId": "nb-production-environment",
+      "source": "ChatGPT Images",
+      "sectionId": "prd-p2"
+    },
+    "production-environment-prd-p4": {
+      "conceptId": "production-environment-prd-p4",
+      "family": "production-environment",
+      "title": "WHEN PROD BREAKS — roll back the release now",
+      "alt": "Roll back the release now.",
+      "src": "patterns/production-environment/production-environment-prd-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "production-environment",
+        "prd-p4"
+      ],
+      "lessonId": "nb-production-environment",
+      "source": "ChatGPT Images",
+      "sectionId": "prd-p4"
+    },
+    "production-environment-prd-speaking": {
+      "conceptId": "production-environment-prd-speaking",
+      "family": "production-environment",
+      "title": "WAIT — wait, do not do that",
+      "alt": "Wait, do not do that.",
+      "src": "patterns/production-environment/production-environment-prd-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "production-environment",
+        "prd-speaking"
+      ],
+      "lessonId": "nb-production-environment",
+      "source": "ChatGPT Images",
+      "sectionId": "prd-speaking"
     }
   }
 }
