@@ -18139,6 +18139,415 @@
       "lessonId": "nb-data-pipeline",
       "source": "ChatGPT Images",
       "sectionId": "dtp-p4"
+    },
+    "schema-overview": {
+      "conceptId": "schema-overview",
+      "family": "schema",
+      "title": "SCHEMA",
+      "alt": "Let’s check the database schema first. The phone field only accepts digits. Half the rows don’t match the schema. It’s optional, so existing rows won’t break.",
+      "src": "patterns/schema/schema-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "schema",
+        "overview"
+      ],
+      "lessonId": "nb-schema",
+      "source": "ChatGPT Images"
+    },
+    "schema-sce-p1": {
+      "conceptId": "schema-sce-p1",
+      "family": "schema",
+      "title": "A SCHEMA · THE DATABASE SCHEMA — let’s check the schema",
+      "alt": "Let’s check the database schema first.",
+      "src": "patterns/schema/schema-sce-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "schema",
+        "sce-p1"
+      ],
+      "lessonId": "nb-schema",
+      "source": "ChatGPT Images",
+      "sectionId": "sce-p1"
+    },
+    "schema-sce-p2": {
+      "conceptId": "schema-sce-p2",
+      "family": "schema",
+      "title": "TEXT FIELD — X is a text field",
+      "alt": "They made it a text field.",
+      "src": "patterns/schema/schema-sce-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "schema",
+        "sce-p2"
+      ],
+      "lessonId": "nb-schema",
+      "source": "ChatGPT Images",
+      "sectionId": "sce-p2"
+    },
+    "schema-sce-p4": {
+      "conceptId": "schema-sce-p4",
+      "family": "schema",
+      "title": "CHANGE THE SCHEMA — we need to change the schema",
+      "alt": "We need to change the schema.",
+      "src": "patterns/schema/schema-sce-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "schema",
+        "sce-p4"
+      ],
+      "lessonId": "nb-schema",
+      "source": "ChatGPT Images",
+      "sectionId": "sce-p4"
+    },
+    "schema-sce-speaking": {
+      "conceptId": "schema-sce-speaking",
+      "family": "schema",
+      "title": "FAILS FOR — X fails for Y because…",
+      "alt": "Sign-up fails for UK numbers because the phone field only accepts digits.",
+      "src": "patterns/schema/schema-sce-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "schema",
+        "sce-speaking"
+      ],
+      "lessonId": "nb-schema",
+      "source": "ChatGPT Images",
+      "sectionId": "sce-speaking"
+    },
+    "encryption-overview": {
+      "conceptId": "encryption-overview",
+      "family": "encryption",
+      "title": "ENCRYPTION",
+      "alt": "The backups weren’t encrypted, so I turned on encryption for them. The app decrypts the data with the key. All your data is encrypted at rest and in transit. The keys are kept in a separate key vault, not with the data.",
+      "src": "patterns/encryption/encryption-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "encryption",
+        "overview"
+      ],
+      "lessonId": "nb-encryption",
+      "source": "ChatGPT Images"
+    },
+    "encryption-ncr-p1": {
+      "conceptId": "encryption-ncr-p1",
+      "family": "encryption",
+      "title": "ENCRYPTED — we encrypt X",
+      "alt": "Don’t worry, the whole disk is encrypted.",
+      "src": "patterns/encryption/encryption-ncr-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "encryption",
+        "ncr-p1"
+      ],
+      "lessonId": "nb-encryption",
+      "source": "ChatGPT Images",
+      "sectionId": "ncr-p1"
+    },
+    "encryption-ncr-p2": {
+      "conceptId": "encryption-ncr-p2",
+      "family": "encryption",
+      "title": "WITHOUT — decrypt it with the key",
+      "alt": "Without the password, anyone will see only meaningless characters.",
+      "src": "patterns/encryption/encryption-ncr-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "encryption",
+        "ncr-p2"
+      ],
+      "lessonId": "nb-encryption",
+      "source": "ChatGPT Images",
+      "sectionId": "ncr-p2"
+    },
+    "encryption-ncr-p4": {
+      "conceptId": "encryption-ncr-p4",
+      "family": "encryption",
+      "title": "AT REST — all your data is encrypted at rest and in transit",
+      "alt": "All your data is encrypted at rest and in transit.",
+      "src": "patterns/encryption/encryption-ncr-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "encryption",
+        "ncr-p4"
+      ],
+      "lessonId": "nb-encryption",
+      "source": "ChatGPT Images",
+      "sectionId": "ncr-p4"
+    },
+    "encryption-ncr-speaking": {
+      "conceptId": "encryption-ncr-speaking",
+      "family": "encryption",
+      "title": "ENCRYPTED — it’s encrypted at rest and in transit",
+      "alt": "Yes, your data is encrypted at rest and in transit.",
+      "src": "patterns/encryption/encryption-ncr-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "encryption",
+        "ncr-speaking"
+      ],
+      "lessonId": "nb-encryption",
+      "source": "ChatGPT Images",
+      "sectionId": "ncr-speaking"
+    },
+    "authentication-overview": {
+      "conceptId": "authentication-overview",
+      "family": "authentication",
+      "title": "AUTHENTICATION",
+      "alt": "The authentication service has been timing out since the release. After the password, the system also asked for the code on Nina’s phone. You were locked out after five failed logins; I’ve unlocked your account.",
+      "src": "patterns/authentication/authentication-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "authentication",
+        "overview"
+      ],
+      "lessonId": "nb-authentication",
+      "source": "ChatGPT Images"
+    },
+    "authentication-thn-p1": {
+      "conceptId": "authentication-thn-p1",
+      "family": "authentication",
+      "title": "LOG IN — I can’t log in to X",
+      "alt": "I can’t log in.",
+      "src": "patterns/authentication/authentication-thn-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "authentication",
+        "thn-p1"
+      ],
+      "lessonId": "nb-authentication",
+      "source": "ChatGPT Images",
+      "sectionId": "thn-p1"
+    },
+    "authentication-thn-p2": {
+      "conceptId": "authentication-thn-p2",
+      "family": "authentication",
+      "title": "CODE — it asked for the code on my phone",
+      "alt": "After the password, the system also asked for the code on Nina’s phone.",
+      "src": "patterns/authentication/authentication-thn-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "authentication",
+        "thn-p2"
+      ],
+      "lessonId": "nb-authentication",
+      "source": "ChatGPT Images",
+      "sectionId": "thn-p2"
+    },
+    "authentication-thn-p4": {
+      "conceptId": "authentication-thn-p4",
+      "family": "authentication",
+      "title": "CREDENTIALS — the login failed",
+      "alt": "He entered the wrong credentials.",
+      "src": "patterns/authentication/authentication-thn-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "authentication",
+        "thn-p4"
+      ],
+      "lessonId": "nb-authentication",
+      "source": "ChatGPT Images",
+      "sectionId": "thn-p4"
+    },
+    "authorization-overview": {
+      "conceptId": "authorization-overview",
+      "family": "authorization",
+      "title": "AUTHORIZATION",
+      "alt": "The problem wasn’t authentication; it was authorization. Every new account was getting the admin role. Could you give me access to the billing repo? Read-only is fine.",
+      "src": "patterns/authorization/authorization-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "authorization",
+        "overview"
+      ],
+      "lessonId": "nb-authorization",
+      "source": "ChatGPT Images"
+    },
+    "authorization-aut-p1": {
+      "conceptId": "authorization-aut-p1",
+      "family": "authorization",
+      "title": "AUTHORIZATION — X is authorized to Y",
+      "alt": "The problem wasn’t authentication; it was authorization.",
+      "src": "patterns/authorization/authorization-aut-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "authorization",
+        "aut-p1"
+      ],
+      "lessonId": "nb-authorization",
+      "source": "ChatGPT Images",
+      "sectionId": "aut-p1"
+    },
+    "authorization-aut-p2": {
+      "conceptId": "authorization-aut-p2",
+      "family": "authorization",
+      "title": "ACCESS TO — I don’t have access to X",
+      "alt": "I don’t have access to the billing repo.",
+      "src": "patterns/authorization/authorization-aut-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "authorization",
+        "aut-p2"
+      ],
+      "lessonId": "nb-authorization",
+      "source": "ChatGPT Images",
+      "sectionId": "aut-p2"
+    },
+    "authorization-aut-p4": {
+      "conceptId": "authorization-aut-p4",
+      "family": "authorization",
+      "title": "GIVE ME ACCESS — could you give me access to X?",
+      "alt": "Could you give me access to the billing repo? Read-only is fine.",
+      "src": "patterns/authorization/authorization-aut-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "authorization",
+        "aut-p4"
+      ],
+      "lessonId": "nb-authorization",
+      "source": "ChatGPT Images",
+      "sectionId": "aut-p4"
+    },
+    "vulnerability-overview": {
+      "conceptId": "vulnerability-overview",
+      "family": "vulnerability",
+      "title": "VULNERABILITY",
+      "alt": "There’s a serious vulnerability in the logging library. Nobody had exploited it yet. Ravi upgraded the library to the new version. We now scan our libraries every day.",
+      "src": "patterns/vulnerability/vulnerability-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "vulnerability",
+        "overview"
+      ],
+      "lessonId": "nb-vulnerability",
+      "source": "ChatGPT Images"
+    },
+    "vulnerability-vln-p1": {
+      "conceptId": "vulnerability-vln-p1",
+      "family": "vulnerability",
+      "title": "VULNERABILITY — there’s a vulnerability in X",
+      "alt": "On Monday news came that a vulnerability had been found in a popular library.",
+      "src": "patterns/vulnerability/vulnerability-vln-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "vulnerability",
+        "vln-p1"
+      ],
+      "lessonId": "nb-vulnerability",
+      "source": "ChatGPT Images",
+      "sectionId": "vln-p1"
+    },
+    "vulnerability-vln-p2": {
+      "conceptId": "vulnerability-vln-p2",
+      "family": "vulnerability",
+      "title": "VULNERABLE TO — X is vulnerable to Y",
+      "alt": "This form is vulnerable to SQL injection.",
+      "src": "patterns/vulnerability/vulnerability-vln-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "vulnerability",
+        "vln-p2"
+      ],
+      "lessonId": "nb-vulnerability",
+      "source": "ChatGPT Images",
+      "sectionId": "vln-p2"
+    },
+    "vulnerability-vln-p4": {
+      "conceptId": "vulnerability-vln-p4",
+      "family": "vulnerability",
+      "title": "CRITICAL — a critical vulnerability",
+      "alt": "It’s a critical vulnerability, so other work waits.",
+      "src": "patterns/vulnerability/vulnerability-vln-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "vulnerability",
+        "vln-p4"
+      ],
+      "lessonId": "nb-vulnerability",
+      "source": "ChatGPT Images",
+      "sectionId": "vln-p4"
+    },
+    "vulnerability-vln-speaking": {
+      "conceptId": "vulnerability-vln-speaking",
+      "family": "vulnerability",
+      "title": "FOUND A VULNERABILITY — we found a vulnerability in X",
+      "alt": "We found a vulnerability in a library we use.",
+      "src": "patterns/vulnerability/vulnerability-vln-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "vulnerability",
+        "vln-speaking"
+      ],
+      "lessonId": "nb-vulnerability",
+      "source": "ChatGPT Images",
+      "sectionId": "vln-speaking"
     }
   }
 }
