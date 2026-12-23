@@ -19065,6 +19065,78 @@
       "lessonId": "nb-fasten-word",
       "source": "Antigravity",
       "sectionId": "fst-p4"
+    },
+    "housework-do-make-overview": {
+      "conceptId": "housework-do-make-overview",
+      "family": "housework-do-make",
+      "title": "Housework pairs: “Do” vs. “Make” — overview",
+      "alt": "Housework pairs overview: make a shopping list and make room on the table, I did the dishes last night, and Have you done the laundry yet?",
+      "src": "patterns/housework-do-make/housework-do-make-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "housework-do-make",
+        "overview"
+      ],
+      "lessonId": "nb-housework-do-make",
+      "source": "Antigravity"
+    },
+    "housework-do-make-present-chunks": {
+      "conceptId": "housework-do-make-present-chunks",
+      "family": "housework-do-make",
+      "title": "PRESENT CHUNKS — do the dishes / laundry / ironing / shopping",
+      "alt": "I do the dishes every night.",
+      "src": "patterns/housework-do-make/housework-do-make-present-chunks.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "housework-do-make",
+        "present-chunks"
+      ],
+      "lessonId": "nb-housework-do-make",
+      "source": "Antigravity",
+      "sectionId": "present-chunks"
+    },
+    "housework-do-make-completed-past": {
+      "conceptId": "housework-do-make-completed-past",
+      "family": "housework-do-make",
+      "title": "DID THE DISHES — Subject + did / made … (last night, yesterday)",
+      "alt": "I did the dishes last night.",
+      "src": "patterns/housework-do-make/housework-do-make-completed-past.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "housework-do-make",
+        "completed-past"
+      ],
+      "lessonId": "nb-housework-do-make",
+      "source": "Antigravity",
+      "sectionId": "completed-past"
+    },
+    "housework-do-make-result-visible-now": {
+      "conceptId": "housework-do-make-result-visible-now",
+      "family": "housework-do-make",
+      "title": "DONE THE DISHES — have / has + done",
+      "alt": "I’ve done the dishes.",
+      "src": "patterns/housework-do-make/housework-do-make-result-visible-now.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "housework-do-make",
+        "result-visible-now"
+      ],
+      "lessonId": "nb-housework-do-make",
+      "source": "Antigravity",
+      "sectionId": "result-visible-now"
     }
   }
 }
