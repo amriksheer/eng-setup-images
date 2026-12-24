@@ -20009,6 +20009,433 @@
       "lessonId": "nb-fine-tuning",
       "source": "ChatGPT Images",
       "sectionId": "fnt-speaking"
+    },
+    "embedding-overview": {
+      "conceptId": "embedding-overview",
+      "family": "embedding",
+      "title": "EMBEDDING",
+      "alt": "Ravi created an embedding for every message. Now all three messages sit close together in numbers. The new search works by meaning, not by words. Keyword rules miss half the messages, so let’s use embeddings.",
+      "src": "patterns/embedding/embedding-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "embedding",
+        "overview"
+      ],
+      "lessonId": "nb-embedding",
+      "source": "ChatGPT Images"
+    },
+    "embedding-mbd-p1": {
+      "conceptId": "embedding-mbd-p1",
+      "family": "embedding",
+      "title": "AN EMBEDDING FOR — we create an embedding for every X",
+      "alt": "Ravi created an embedding for every message.",
+      "src": "patterns/embedding/embedding-mbd-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "embedding",
+        "mbd-p1"
+      ],
+      "lessonId": "nb-embedding",
+      "source": "ChatGPT Images",
+      "sectionId": "mbd-p1"
+    },
+    "embedding-mbd-p2": {
+      "conceptId": "embedding-mbd-p2",
+      "family": "embedding",
+      "title": "CLOSE TOGETHER — X and Y share no words, but their embeddings are close together",
+      "alt": "Now all three messages sit close together in numbers.",
+      "src": "patterns/embedding/embedding-mbd-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "embedding",
+        "mbd-p2"
+      ],
+      "lessonId": "nb-embedding",
+      "source": "ChatGPT Images",
+      "sectionId": "mbd-p2"
+    },
+    "embedding-mbd-p4": {
+      "conceptId": "embedding-mbd-p4",
+      "family": "embedding",
+      "title": "BY MEANING — it searches by meaning, not by words",
+      "alt": "The new search works by meaning, not by words.",
+      "src": "patterns/embedding/embedding-mbd-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "embedding",
+        "mbd-p4"
+      ],
+      "lessonId": "nb-embedding",
+      "source": "ChatGPT Images",
+      "sectionId": "mbd-p4"
+    },
+    "embedding-mbd-speaking": {
+      "conceptId": "embedding-mbd-speaking",
+      "family": "embedding",
+      "title": "MISS HALF — keyword rules miss half the X, so let’s use embeddings",
+      "alt": "Keyword rules miss half the messages, so let’s use embeddings.",
+      "src": "patterns/embedding/embedding-mbd-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "embedding",
+        "mbd-speaking"
+      ],
+      "lessonId": "nb-embedding",
+      "source": "ChatGPT Images",
+      "sectionId": "mbd-speaking"
+    },
+    "retrieval-overview": {
+      "conceptId": "retrieval-overview",
+      "family": "retrieval",
+      "title": "RETRIEVAL",
+      "alt": "Nina added a retrieval step. Then it answers from that page, with a link to it. We split each document into small chunks. The bot guesses, so let’s retrieve the policy first.",
+      "src": "patterns/retrieval/retrieval-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "retrieval",
+        "overview"
+      ],
+      "lessonId": "nb-retrieval",
+      "source": "ChatGPT Images"
+    },
+    "retrieval-ret-p1": {
+      "conceptId": "retrieval-ret-p1",
+      "family": "retrieval",
+      "title": "RETRIEVAL STEP — we added a retrieval step",
+      "alt": "Nina added a retrieval step.",
+      "src": "patterns/retrieval/retrieval-ret-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "retrieval",
+        "ret-p1"
+      ],
+      "lessonId": "nb-retrieval",
+      "source": "ChatGPT Images",
+      "sectionId": "ret-p1"
+    },
+    "retrieval-ret-p2": {
+      "conceptId": "retrieval-ret-p2",
+      "family": "retrieval",
+      "title": "ANSWERS FROM THAT PAGE — it answers only from the retrieved pages",
+      "alt": "Then it answers from that page, with a link to it.",
+      "src": "patterns/retrieval/retrieval-ret-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "retrieval",
+        "ret-p2"
+      ],
+      "lessonId": "nb-retrieval",
+      "source": "ChatGPT Images",
+      "sectionId": "ret-p2"
+    },
+    "retrieval-ret-p4": {
+      "conceptId": "retrieval-ret-p4",
+      "family": "retrieval",
+      "title": "INTO SMALL CHUNKS — we split each document into chunks",
+      "alt": "We split each document into small chunks.",
+      "src": "patterns/retrieval/retrieval-ret-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "retrieval",
+        "ret-p4"
+      ],
+      "lessonId": "nb-retrieval",
+      "source": "ChatGPT Images",
+      "sectionId": "ret-p4"
+    },
+    "retrieval-ret-speaking": {
+      "conceptId": "retrieval-ret-speaking",
+      "family": "retrieval",
+      "title": "RETRIEVE THE POLICY FIRST — the bot guesses, so let’s retrieve X first",
+      "alt": "The bot guesses, so let’s retrieve the policy first.",
+      "src": "patterns/retrieval/retrieval-ret-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "retrieval",
+        "ret-speaking"
+      ],
+      "lessonId": "nb-retrieval",
+      "source": "ChatGPT Images",
+      "sectionId": "ret-speaking"
+    },
+    "evaluation-overview": {
+      "conceptId": "evaluation-overview",
+      "family": "evaluation",
+      "title": "EVALUATION",
+      "alt": "Let’s run our evaluation first. The new model got 180 right; the old one got 185. Compared with the baseline of 185, it went up to 192. They say it’s better, but on our eval it’s a little weaker.",
+      "src": "patterns/evaluation/evaluation-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "evaluation",
+        "overview"
+      ],
+      "lessonId": "nb-evaluation",
+      "source": "ChatGPT Images"
+    },
+    "evaluation-vlt-p1": {
+      "conceptId": "evaluation-vlt-p1",
+      "family": "evaluation",
+      "title": "RUN OUR EVALUATION — let’s run our eval first",
+      "alt": "Let’s run our evaluation first.",
+      "src": "patterns/evaluation/evaluation-vlt-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "evaluation",
+        "vlt-p1"
+      ],
+      "lessonId": "nb-evaluation",
+      "source": "ChatGPT Images",
+      "sectionId": "vlt-p1"
+    },
+    "evaluation-vlt-p2": {
+      "conceptId": "evaluation-vlt-p2",
+      "family": "evaluation",
+      "title": "180 RIGHT — it got 180 right; the old one got 185",
+      "alt": "The new model got 180 right; the old one got 185.",
+      "src": "patterns/evaluation/evaluation-vlt-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "evaluation",
+        "vlt-p2"
+      ],
+      "lessonId": "nb-evaluation",
+      "source": "ChatGPT Images",
+      "sectionId": "vlt-p2"
+    },
+    "evaluation-vlt-p4": {
+      "conceptId": "evaluation-vlt-p4",
+      "family": "evaluation",
+      "title": "THE BASELINE — up from 185, compared with the baseline",
+      "alt": "Compared with the baseline of 185, it went up to 192.",
+      "src": "patterns/evaluation/evaluation-vlt-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "evaluation",
+        "vlt-p4"
+      ],
+      "lessonId": "nb-evaluation",
+      "source": "ChatGPT Images",
+      "sectionId": "vlt-p4"
+    },
+    "evaluation-vlt-speaking": {
+      "conceptId": "evaluation-vlt-speaking",
+      "family": "evaluation",
+      "title": "ON OUR EVAL — they say it’s better, but on our eval it’s weaker",
+      "alt": "They say it’s better, but on our eval it’s a little weaker.",
+      "src": "patterns/evaluation/evaluation-vlt-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "evaluation",
+        "vlt-speaking"
+      ],
+      "lessonId": "nb-evaluation",
+      "source": "ChatGPT Images",
+      "sectionId": "vlt-speaking"
+    },
+    "agent-overview": {
+      "conceptId": "agent-overview",
+      "family": "agent",
+      "title": "AGENT",
+      "alt": "Simran asked a coding agent to fix the test. The agent ran the test and read the error. It has read access to the repo, not write access.",
+      "src": "patterns/agent/agent-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "agent",
+        "overview"
+      ],
+      "lessonId": "nb-agent",
+      "source": "ChatGPT Images"
+    },
+    "agent-gnt-p1": {
+      "conceptId": "agent-gnt-p1",
+      "family": "agent",
+      "title": "ASKED A CODING AGENT TO — I asked the agent to fix X",
+      "alt": "Simran asked a coding agent to fix the test.",
+      "src": "patterns/agent/agent-gnt-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "agent",
+        "gnt-p1"
+      ],
+      "lessonId": "nb-agent",
+      "source": "ChatGPT Images",
+      "sectionId": "gnt-p1"
+    },
+    "agent-gnt-p2": {
+      "conceptId": "agent-gnt-p2",
+      "family": "agent",
+      "title": "READ THE ERROR — it ran the test and read the error",
+      "alt": "The agent ran the test and read the error.",
+      "src": "patterns/agent/agent-gnt-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "agent",
+        "gnt-p2"
+      ],
+      "lessonId": "nb-agent",
+      "source": "ChatGPT Images",
+      "sectionId": "gnt-p2"
+    },
+    "agent-gnt-p4": {
+      "conceptId": "agent-gnt-p4",
+      "family": "agent",
+      "title": "READ ACCESS TO — it has read access to the repo",
+      "alt": "It has read access to the repo, not write access.",
+      "src": "patterns/agent/agent-gnt-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "agent",
+        "gnt-p4"
+      ],
+      "lessonId": "nb-agent",
+      "source": "ChatGPT Images",
+      "sectionId": "gnt-p4"
+    },
+    "token-overview": {
+      "conceptId": "token-overview",
+      "family": "token",
+      "title": "TOKEN",
+      "alt": "Every question came to thirty thousand tokens. Most of the bill is input tokens. Nina capped the replies at three hundred tokens. The bill doubled because we were sending the whole manual.",
+      "src": "patterns/token/token-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "token",
+        "overview"
+      ],
+      "lessonId": "nb-token",
+      "source": "ChatGPT Images"
+    },
+    "token-tkn-p1": {
+      "conceptId": "token-tkn-p1",
+      "family": "token",
+      "title": "CAME TO — each question comes to N tokens",
+      "alt": "Every question came to thirty thousand tokens.",
+      "src": "patterns/token/token-tkn-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "token",
+        "tkn-p1"
+      ],
+      "lessonId": "nb-token",
+      "source": "ChatGPT Images",
+      "sectionId": "tkn-p1"
+    },
+    "token-tkn-p2": {
+      "conceptId": "token-tkn-p2",
+      "family": "token",
+      "title": "INPUT TOKENS — most of the bill is input tokens",
+      "alt": "Most of the bill is input tokens.",
+      "src": "patterns/token/token-tkn-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "token",
+        "tkn-p2"
+      ],
+      "lessonId": "nb-token",
+      "source": "ChatGPT Images",
+      "sectionId": "tkn-p2"
+    },
+    "token-tkn-p4": {
+      "conceptId": "token-tkn-p4",
+      "family": "token",
+      "title": "CAPPED THE REPLIES AT — we capped the reply at N tokens",
+      "alt": "Nina capped the replies at three hundred tokens.",
+      "src": "patterns/token/token-tkn-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "token",
+        "tkn-p4"
+      ],
+      "lessonId": "nb-token",
+      "source": "ChatGPT Images",
+      "sectionId": "tkn-p4"
+    },
+    "token-tkn-speaking": {
+      "conceptId": "token-tkn-speaking",
+      "family": "token",
+      "title": "WE WERE SENDING — the bill doubled because we were sending X",
+      "alt": "The bill doubled because we were sending the whole manual.",
+      "src": "patterns/token/token-tkn-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "token",
+        "tkn-speaking"
+      ],
+      "lessonId": "nb-token",
+      "source": "ChatGPT Images",
+      "sectionId": "tkn-speaking"
     }
   }
 }
