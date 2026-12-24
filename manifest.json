@@ -19582,6 +19582,433 @@
       "lessonId": "nb-north-star",
       "source": "ChatGPT Images",
       "sectionId": "nst-no"
+    },
+    "dogfooding-overview": {
+      "conceptId": "dogfooding-overview",
+      "family": "dogfooding",
+      "title": "DOGFOODING",
+      "alt": "We dogfood our own app. We caught it while dogfooding. We’re dogfooding it this month. Let’s roll it out internally first.",
+      "src": "patterns/dogfooding/dogfooding-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dogfooding",
+        "overview"
+      ],
+      "lessonId": "nb-dogfooding",
+      "source": "ChatGPT Images"
+    },
+    "dogfooding-dgf-what": {
+      "conceptId": "dogfooding-dgf-what",
+      "family": "dogfooding",
+      "title": "DOGFOOD OUR OWN APP — dogfood our own app",
+      "alt": "We dogfood our own app.",
+      "src": "patterns/dogfooding/dogfooding-dgf-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dogfooding",
+        "dgf-what"
+      ],
+      "lessonId": "nb-dogfooding",
+      "source": "ChatGPT Images",
+      "sectionId": "dgf-what"
+    },
+    "dogfooding-dgf-catch": {
+      "conceptId": "dogfooding-dgf-catch",
+      "family": "dogfooding",
+      "title": "WHILE DOGFOODING — caught it while dogfooding",
+      "alt": "We caught it while dogfooding.",
+      "src": "patterns/dogfooding/dogfooding-dgf-catch.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dogfooding",
+        "dgf-catch"
+      ],
+      "lessonId": "nb-dogfooding",
+      "source": "ChatGPT Images",
+      "sectionId": "dgf-catch"
+    },
+    "dogfooding-dgf-vs": {
+      "conceptId": "dogfooding-dgf-vs",
+      "family": "dogfooding",
+      "title": "DOGFOODING IT THIS MONTH — dogfooding it this month",
+      "alt": "We’re dogfooding it this month.",
+      "src": "patterns/dogfooding/dogfooding-dgf-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dogfooding",
+        "dgf-vs"
+      ],
+      "lessonId": "nb-dogfooding",
+      "source": "ChatGPT Images",
+      "sectionId": "dgf-vs"
+    },
+    "dogfooding-dgf-rollout": {
+      "conceptId": "dogfooding-dgf-rollout",
+      "family": "dogfooding",
+      "title": "INTERNALLY FIRST — internally first",
+      "alt": "Let’s roll it out internally first.",
+      "src": "patterns/dogfooding/dogfooding-dgf-rollout.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dogfooding",
+        "dgf-rollout"
+      ],
+      "lessonId": "nb-dogfooding",
+      "source": "ChatGPT Images",
+      "sectionId": "dgf-rollout"
+    },
+    "proof-of-concept-overview": {
+      "conceptId": "proof-of-concept-overview",
+      "family": "proof-of-concept",
+      "title": "PROOF OF CONCEPT",
+      "alt": "Let’s build a quick proof of concept first. It’s just a proof of concept, so the code is rough. We need a proof of concept to see if it’s even possible. The POC worked, so we can go ahead.",
+      "src": "patterns/proof-of-concept/proof-of-concept-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "proof-of-concept",
+        "overview"
+      ],
+      "lessonId": "nb-proof-of-concept",
+      "source": "ChatGPT Images"
+    },
+    "proof-of-concept-poc-what": {
+      "conceptId": "proof-of-concept-poc-what",
+      "family": "proof-of-concept",
+      "title": "A QUICK PROOF OF CONCEPT — a quick proof of concept",
+      "alt": "Let’s build a quick proof of concept first.",
+      "src": "patterns/proof-of-concept/proof-of-concept-poc-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "proof-of-concept",
+        "poc-what"
+      ],
+      "lessonId": "nb-proof-of-concept",
+      "source": "ChatGPT Images",
+      "sectionId": "poc-what"
+    },
+    "proof-of-concept-poc-rough": {
+      "conceptId": "proof-of-concept-poc-rough",
+      "family": "proof-of-concept",
+      "title": "JUST A PROOF OF CONCEPT — just a proof of concept",
+      "alt": "It’s just a proof of concept, so the code is rough.",
+      "src": "patterns/proof-of-concept/proof-of-concept-poc-rough.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "proof-of-concept",
+        "poc-rough"
+      ],
+      "lessonId": "nb-proof-of-concept",
+      "source": "ChatGPT Images",
+      "sectionId": "poc-rough"
+    },
+    "proof-of-concept-poc-vs": {
+      "conceptId": "proof-of-concept-poc-vs",
+      "family": "proof-of-concept",
+      "title": "A PROOF OF CONCEPT TO SEE IF — a proof of concept to see if",
+      "alt": "We need a proof of concept to see if it’s even possible.",
+      "src": "patterns/proof-of-concept/proof-of-concept-poc-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "proof-of-concept",
+        "poc-vs"
+      ],
+      "lessonId": "nb-proof-of-concept",
+      "source": "ChatGPT Images",
+      "sectionId": "poc-vs"
+    },
+    "proof-of-concept-poc-result": {
+      "conceptId": "proof-of-concept-poc-result",
+      "family": "proof-of-concept",
+      "title": "SO WE CAN GO AHEAD — worked, so we can go ahead",
+      "alt": "The POC worked, so we can go ahead.",
+      "src": "patterns/proof-of-concept/proof-of-concept-poc-result.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "proof-of-concept",
+        "poc-result"
+      ],
+      "lessonId": "nb-proof-of-concept",
+      "source": "ChatGPT Images",
+      "sectionId": "poc-result"
+    },
+    "prompt-overview": {
+      "conceptId": "prompt-overview",
+      "family": "prompt",
+      "title": "PROMPT",
+      "alt": "Ravi typed to the AI: “Write an email to the client.” Your prompt is too vague. I tweaked the prompt and added two examples.",
+      "src": "patterns/prompt/prompt-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "prompt",
+        "overview"
+      ],
+      "lessonId": "nb-prompt",
+      "source": "ChatGPT Images"
+    },
+    "prompt-pro-p1": {
+      "conceptId": "prompt-pro-p1",
+      "family": "prompt",
+      "title": "TYPED — I wrote a prompt for X",
+      "alt": "Ravi typed to the AI: “Write an email to the client.”",
+      "src": "patterns/prompt/prompt-pro-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "prompt",
+        "pro-p1"
+      ],
+      "lessonId": "nb-prompt",
+      "source": "ChatGPT Images",
+      "sectionId": "pro-p1"
+    },
+    "prompt-pro-p2": {
+      "conceptId": "prompt-pro-p2",
+      "family": "prompt",
+      "title": "TOO VAGUE — your prompt is too vague",
+      "alt": "Your prompt is too vague.",
+      "src": "patterns/prompt/prompt-pro-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "prompt",
+        "pro-p2"
+      ],
+      "lessonId": "nb-prompt",
+      "source": "ChatGPT Images",
+      "sectionId": "pro-p2"
+    },
+    "prompt-pro-p4": {
+      "conceptId": "prompt-pro-p4",
+      "family": "prompt",
+      "title": "TWEAKED THE PROMPT — I tweaked the prompt and…",
+      "alt": "I tweaked the prompt and added two examples.",
+      "src": "patterns/prompt/prompt-pro-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "prompt",
+        "pro-p4"
+      ],
+      "lessonId": "nb-prompt",
+      "source": "ChatGPT Images",
+      "sectionId": "pro-p4"
+    },
+    "context-window-overview": {
+      "conceptId": "context-window-overview",
+      "family": "context-window",
+      "title": "CONTEXT WINDOW",
+      "alt": "That was more than its context window. This model has a 200,000-token context window. Next time Nina gave it only the five files it needed. In long chats, the bot forgets the customer’s name.",
+      "src": "patterns/context-window/context-window-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "context-window",
+        "overview"
+      ],
+      "lessonId": "nb-context-window",
+      "source": "ChatGPT Images"
+    },
+    "context-window-con-p1": {
+      "conceptId": "context-window-con-p1",
+      "family": "context-window",
+      "title": "CONTEXT WINDOW — X won’t fit in the context window",
+      "alt": "That was more than its context window.",
+      "src": "patterns/context-window/context-window-con-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "context-window",
+        "con-p1"
+      ],
+      "lessonId": "nb-context-window",
+      "source": "ChatGPT Images",
+      "sectionId": "con-p1"
+    },
+    "context-window-con-p2": {
+      "conceptId": "context-window-con-p2",
+      "family": "context-window",
+      "title": "200,000-TOKEN — it has a X-token context window",
+      "alt": "This model has a 200,000-token context window.",
+      "src": "patterns/context-window/context-window-con-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "context-window",
+        "con-p2"
+      ],
+      "lessonId": "nb-context-window",
+      "source": "ChatGPT Images",
+      "sectionId": "con-p2"
+    },
+    "context-window-con-p4": {
+      "conceptId": "context-window-con-p4",
+      "family": "context-window",
+      "title": "ONLY THE FIVE FILES — give it only the files it needs",
+      "alt": "Next time Nina gave it only the five files it needed.",
+      "src": "patterns/context-window/context-window-con-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "context-window",
+        "con-p4"
+      ],
+      "lessonId": "nb-context-window",
+      "source": "ChatGPT Images",
+      "sectionId": "con-p4"
+    },
+    "context-window-con-speaking": {
+      "conceptId": "context-window-con-speaking",
+      "family": "context-window",
+      "title": "CUSTOMER’S NAME — in long chats the bot forgets X, because…",
+      "alt": "In long chats, the bot forgets the customer’s name.",
+      "src": "patterns/context-window/context-window-con-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "context-window",
+        "con-speaking"
+      ],
+      "lessonId": "nb-context-window",
+      "source": "ChatGPT Images",
+      "sectionId": "con-speaking"
+    },
+    "fine-tuning-overview": {
+      "conceptId": "fine-tuning-overview",
+      "family": "fine-tuning",
+      "title": "FINE-TUNING",
+      "alt": "The model was fine-tuned on them. Fine-tuning is for style, not for new facts. Before we fine-tune, let’s run the evaluation on the base model. Prompting got us most of the way, so we fine-tuned on our best replies.",
+      "src": "patterns/fine-tuning/fine-tuning-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fine-tuning",
+        "overview"
+      ],
+      "lessonId": "nb-fine-tuning",
+      "source": "ChatGPT Images"
+    },
+    "fine-tuning-fnt-p1": {
+      "conceptId": "fine-tuning-fnt-p1",
+      "family": "fine-tuning",
+      "title": "FINE-TUNED ON — we fine-tuned the model on X",
+      "alt": "The model was fine-tuned on them.",
+      "src": "patterns/fine-tuning/fine-tuning-fnt-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fine-tuning",
+        "fnt-p1"
+      ],
+      "lessonId": "nb-fine-tuning",
+      "source": "ChatGPT Images",
+      "sectionId": "fnt-p1"
+    },
+    "fine-tuning-fnt-p2": {
+      "conceptId": "fine-tuning-fnt-p2",
+      "family": "fine-tuning",
+      "title": "NOT FOR NEW FACTS — fine-tuning is for X, not for Y",
+      "alt": "Fine-tuning is for style, not for new facts.",
+      "src": "patterns/fine-tuning/fine-tuning-fnt-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fine-tuning",
+        "fnt-p2"
+      ],
+      "lessonId": "nb-fine-tuning",
+      "source": "ChatGPT Images",
+      "sectionId": "fnt-p2"
+    },
+    "fine-tuning-fnt-p4": {
+      "conceptId": "fine-tuning-fnt-p4",
+      "family": "fine-tuning",
+      "title": "BASE MODEL — before we fine-tune, let’s test the base model",
+      "alt": "Before we fine-tune, let’s run the evaluation on the base model.",
+      "src": "patterns/fine-tuning/fine-tuning-fnt-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fine-tuning",
+        "fnt-p4"
+      ],
+      "lessonId": "nb-fine-tuning",
+      "source": "ChatGPT Images",
+      "sectionId": "fnt-p4"
+    },
+    "fine-tuning-fnt-speaking": {
+      "conceptId": "fine-tuning-fnt-speaking",
+      "family": "fine-tuning",
+      "title": "MOST OF THE WAY — prompting got us most of the way, so we fine-tuned on X",
+      "alt": "Prompting got us most of the way, so we fine-tuned on our best replies.",
+      "src": "patterns/fine-tuning/fine-tuning-fnt-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fine-tuning",
+        "fnt-speaking"
+      ],
+      "lessonId": "nb-fine-tuning",
+      "source": "ChatGPT Images",
+      "sectionId": "fnt-speaking"
     }
   }
 }
