@@ -20971,6 +20971,1804 @@
       "lessonId": "nb-renovation",
       "sectionId": "rnv-speaking",
       "sourceUrl": "https://share.gemini.google/K1PuePPIajh8"
+    },
+    "comprehensive-overview": {
+      "conceptId": "comprehensive-overview",
+      "family": "comprehensive",
+      "title": "COMPREHENSIVE",
+      "alt": "We need a comprehensive review of the code before the release. We have comprehensive test coverage for the login flow. He is very thorough; he checks every line twice. My mother had a comprehensive health check-up last week.",
+      "src": "patterns/comprehensive/comprehensive-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "comprehensive",
+        "overview"
+      ],
+      "lessonId": "nb-comprehensive",
+      "source": "ChatGPT Images"
+    },
+    "comprehensive-cop-p1": {
+      "conceptId": "comprehensive-cop-p1",
+      "family": "comprehensive",
+      "title": "A COMPREHENSIVE REVIEW OF — a comprehensive + noun (of + thing)",
+      "alt": "We need a comprehensive review of the code before the release.",
+      "src": "patterns/comprehensive/comprehensive-cop-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "comprehensive",
+        "cop-p1"
+      ],
+      "lessonId": "nb-comprehensive",
+      "source": "ChatGPT Images",
+      "sectionId": "cop-p1"
+    },
+    "comprehensive-cop-p2": {
+      "conceptId": "comprehensive-cop-p2",
+      "family": "comprehensive",
+      "title": "COMPREHENSIVE TESTS AND DOCS — comprehensive test coverage",
+      "alt": "We have comprehensive test coverage for the login flow.",
+      "src": "patterns/comprehensive/comprehensive-cop-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "comprehensive",
+        "cop-p2"
+      ],
+      "lessonId": "nb-comprehensive",
+      "source": "ChatGPT Images",
+      "sectionId": "cop-p2"
+    },
+    "comprehensive-cop-p3": {
+      "conceptId": "comprehensive-cop-p3",
+      "family": "comprehensive",
+      "title": "VERY THOROUGH — very thorough",
+      "alt": "He is very thorough; he checks every line twice.",
+      "src": "patterns/comprehensive/comprehensive-cop-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "comprehensive",
+        "cop-p3"
+      ],
+      "lessonId": "nb-comprehensive",
+      "source": "ChatGPT Images",
+      "sectionId": "cop-p3"
+    },
+    "comprehensive-cop-p4": {
+      "conceptId": "comprehensive-cop-p4",
+      "family": "comprehensive",
+      "title": "COMPREHENSIVE IN EVERYDAY LIFE — a comprehensive check-up",
+      "alt": "My mother had a comprehensive health check-up last week.",
+      "src": "patterns/comprehensive/comprehensive-cop-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "comprehensive",
+        "cop-p4"
+      ],
+      "lessonId": "nb-comprehensive",
+      "source": "ChatGPT Images",
+      "sectionId": "cop-p4"
+    },
+    "eta-overview": {
+      "conceptId": "eta-overview",
+      "family": "eta",
+      "title": "ETA",
+      "alt": "What is the ETA on the fix? We do not have an ETA yet — we are still investigating. The deadline is Friday, but our ETA is Wednesday, so we have two days of buffer. If the ETA changes, flag it early.",
+      "src": "patterns/eta/eta-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "eta",
+        "overview"
+      ],
+      "lessonId": "nb-eta",
+      "source": "ChatGPT Images"
+    },
+    "eta-eta-what": {
+      "conceptId": "eta-eta-what",
+      "family": "eta",
+      "title": "THE ETA ON — the ETA on the fix",
+      "alt": "What is the ETA on the fix?",
+      "src": "patterns/eta/eta-eta-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "eta",
+        "eta-what"
+      ],
+      "lessonId": "nb-eta",
+      "source": "ChatGPT Images",
+      "sectionId": "eta-what"
+    },
+    "eta-eta-change": {
+      "conceptId": "eta-eta-change",
+      "family": "eta",
+      "title": "AN ETA YET — an ETA yet",
+      "alt": "We do not have an ETA yet — we are still investigating.",
+      "src": "patterns/eta/eta-eta-change.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "eta",
+        "eta-change"
+      ],
+      "lessonId": "nb-eta",
+      "source": "ChatGPT Images",
+      "sectionId": "eta-change"
+    },
+    "eta-eta-vs": {
+      "conceptId": "eta-eta-vs",
+      "family": "eta",
+      "title": "OUR ETA — our ETA",
+      "alt": "The deadline is Friday, but our ETA is Wednesday, so we have two days of buffer.",
+      "src": "patterns/eta/eta-eta-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "eta",
+        "eta-vs"
+      ],
+      "lessonId": "nb-eta",
+      "source": "ChatGPT Images",
+      "sectionId": "eta-vs"
+    },
+    "eta-eta-share": {
+      "conceptId": "eta-eta-share",
+      "family": "eta",
+      "title": "FLAG IT EARLY — flag it early",
+      "alt": "If the ETA changes, flag it early.",
+      "src": "patterns/eta/eta-eta-share.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "eta",
+        "eta-share"
+      ],
+      "lessonId": "nb-eta",
+      "source": "ChatGPT Images",
+      "sectionId": "eta-share"
+    },
+    "sync-up-overview": {
+      "conceptId": "sync-up-overview",
+      "family": "sync-up",
+      "title": "SYNC UP",
+      "alt": "Let’s sync up after lunch. We synced up yesterday, so we are on the same page. Let’s catch up over coffee — I have not seen you for ages. Let’s set up a quick sync to unblock the release.",
+      "src": "patterns/sync-up/sync-up-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sync-up",
+        "overview"
+      ],
+      "lessonId": "nb-sync-up",
+      "source": "ChatGPT Images"
+    },
+    "sync-up-syn-what": {
+      "conceptId": "sync-up-syn-what",
+      "family": "sync-up",
+      "title": "SYNC UP — sync up",
+      "alt": "Let’s sync up after lunch.",
+      "src": "patterns/sync-up/sync-up-syn-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sync-up",
+        "syn-what"
+      ],
+      "lessonId": "nb-sync-up",
+      "source": "ChatGPT Images",
+      "sectionId": "syn-what"
+    },
+    "sync-up-syn-time": {
+      "conceptId": "sync-up-syn-time",
+      "family": "sync-up",
+      "title": "SYNCED UP — synced up",
+      "alt": "We synced up yesterday, so we are on the same page.",
+      "src": "patterns/sync-up/sync-up-syn-time.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sync-up",
+        "syn-time"
+      ],
+      "lessonId": "nb-sync-up",
+      "source": "ChatGPT Images",
+      "sectionId": "syn-time"
+    },
+    "sync-up-syn-vs": {
+      "conceptId": "sync-up-syn-vs",
+      "family": "sync-up",
+      "title": "CATCH UP — catch up",
+      "alt": "Let’s catch up over coffee — I have not seen you for ages.",
+      "src": "patterns/sync-up/sync-up-syn-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sync-up",
+        "syn-vs"
+      ],
+      "lessonId": "nb-sync-up",
+      "source": "ChatGPT Images",
+      "sectionId": "syn-vs"
+    },
+    "sync-up-syn-good": {
+      "conceptId": "sync-up-syn-good",
+      "family": "sync-up",
+      "title": "SET UP A QUICK SYNC — set up a quick sync",
+      "alt": "Let’s set up a quick sync to unblock the release.",
+      "src": "patterns/sync-up/sync-up-syn-good.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sync-up",
+        "syn-good"
+      ],
+      "lessonId": "nb-sync-up",
+      "source": "ChatGPT Images",
+      "sectionId": "syn-good"
+    },
+    "trade-off-overview": {
+      "conceptId": "trade-off-overview",
+      "family": "trade-off",
+      "title": "TRADE-OFF",
+      "alt": "There’s a trade-off between speed and cost. Let’s weigh the trade-offs. The trade-off is speed versus cost. If we cache it, we gain speed but lose freshness.",
+      "src": "patterns/trade-off/trade-off-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "trade-off",
+        "overview"
+      ],
+      "lessonId": "nb-trade-off",
+      "source": "ChatGPT Images"
+    },
+    "trade-off-tro-what": {
+      "conceptId": "trade-off-tro-what",
+      "family": "trade-off",
+      "title": "A TRADE-OFF BETWEEN — a trade-off between",
+      "alt": "There’s a trade-off between speed and cost.",
+      "src": "patterns/trade-off/trade-off-tro-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "trade-off",
+        "tro-what"
+      ],
+      "lessonId": "nb-trade-off",
+      "source": "ChatGPT Images",
+      "sectionId": "tro-what"
+    },
+    "trade-off-tro-decide": {
+      "conceptId": "trade-off-tro-decide",
+      "family": "trade-off",
+      "title": "WEIGH THE TRADE-OFFS — weigh the trade-offs",
+      "alt": "Let’s weigh the trade-offs.",
+      "src": "patterns/trade-off/trade-off-tro-decide.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "trade-off",
+        "tro-decide"
+      ],
+      "lessonId": "nb-trade-off",
+      "source": "ChatGPT Images",
+      "sectionId": "tro-decide"
+    },
+    "trade-off-tro-vs": {
+      "conceptId": "trade-off-tro-vs",
+      "family": "trade-off",
+      "title": "SPEED VERSUS COST — The trade-off is",
+      "alt": "The trade-off is speed versus cost.",
+      "src": "patterns/trade-off/trade-off-tro-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "trade-off",
+        "tro-vs"
+      ],
+      "lessonId": "nb-trade-off",
+      "source": "ChatGPT Images",
+      "sectionId": "tro-vs"
+    },
+    "trade-off-tro-explain": {
+      "conceptId": "trade-off-tro-explain",
+      "family": "trade-off",
+      "title": "GAIN SPEED BUT LOSE — gain speed but lose",
+      "alt": "If we cache it, we gain speed but lose freshness.",
+      "src": "patterns/trade-off/trade-off-tro-explain.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "trade-off",
+        "tro-explain"
+      ],
+      "lessonId": "nb-trade-off",
+      "source": "ChatGPT Images",
+      "sectionId": "tro-explain"
+    },
+    "critical-path-overview": {
+      "conceptId": "critical-path-overview",
+      "family": "critical-path",
+      "title": "CRITICAL PATH",
+      "alt": "The API is on the critical path. We have a week of slack on testing. Testing is on the critical path. Let’s take it off the critical path.",
+      "src": "patterns/critical-path/critical-path-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "critical-path",
+        "overview"
+      ],
+      "lessonId": "nb-critical-path",
+      "source": "ChatGPT Images"
+    },
+    "critical-path-crp-what": {
+      "conceptId": "critical-path-crp-what",
+      "family": "critical-path",
+      "title": "ON THE CRITICAL PATH — on the critical path",
+      "alt": "The API is on the critical path.",
+      "src": "patterns/critical-path/critical-path-crp-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "critical-path",
+        "crp-what"
+      ],
+      "lessonId": "nb-critical-path",
+      "source": "ChatGPT Images",
+      "sectionId": "crp-what"
+    },
+    "critical-path-crp-slack": {
+      "conceptId": "critical-path-crp-slack",
+      "family": "critical-path",
+      "title": "A WEEK OF SLACK — a week of slack",
+      "alt": "We have a week of slack on testing.",
+      "src": "patterns/critical-path/critical-path-crp-slack.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "critical-path",
+        "crp-slack"
+      ],
+      "lessonId": "nb-critical-path",
+      "source": "ChatGPT Images",
+      "sectionId": "crp-slack"
+    },
+    "critical-path-crp-vs": {
+      "conceptId": "critical-path-crp-vs",
+      "family": "critical-path",
+      "title": "ON THE CRITICAL PATH — is on the critical path",
+      "alt": "Testing is on the critical path.",
+      "src": "patterns/critical-path/critical-path-crp-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "critical-path",
+        "crp-vs"
+      ],
+      "lessonId": "nb-critical-path",
+      "source": "ChatGPT Images",
+      "sectionId": "crp-vs"
+    },
+    "critical-path-crp-manage": {
+      "conceptId": "critical-path-crp-manage",
+      "family": "critical-path",
+      "title": "OFF THE CRITICAL PATH — take it off the critical path",
+      "alt": "Let’s take it off the critical path.",
+      "src": "patterns/critical-path/critical-path-crp-manage.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "critical-path",
+        "crp-manage"
+      ],
+      "lessonId": "nb-critical-path",
+      "source": "ChatGPT Images",
+      "sectionId": "crp-manage"
+    },
+    "buy-in-overview": {
+      "conceptId": "buy-in-overview",
+      "family": "buy-in",
+      "title": "BUY-IN",
+      "alt": "We need buy-in from the security team. Let’s socialise the idea first. We have the team’s buy-in. There’s no buy-in from leadership.",
+      "src": "patterns/buy-in/buy-in-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "buy-in",
+        "overview"
+      ],
+      "lessonId": "nb-buy-in",
+      "source": "ChatGPT Images"
+    },
+    "buy-in-byn-what": {
+      "conceptId": "buy-in-byn-what",
+      "family": "buy-in",
+      "title": "BUY-IN FROM — buy-in from",
+      "alt": "We need buy-in from the security team.",
+      "src": "patterns/buy-in/buy-in-byn-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "buy-in",
+        "byn-what"
+      ],
+      "lessonId": "nb-buy-in",
+      "source": "ChatGPT Images",
+      "sectionId": "byn-what"
+    },
+    "buy-in-byn-get": {
+      "conceptId": "buy-in-byn-get",
+      "family": "buy-in",
+      "title": "SOCIALISE THE IDEA FIRST — socialise the idea first",
+      "alt": "Let’s socialise the idea first.",
+      "src": "patterns/buy-in/buy-in-byn-get.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "buy-in",
+        "byn-get"
+      ],
+      "lessonId": "nb-buy-in",
+      "source": "ChatGPT Images",
+      "sectionId": "byn-get"
+    },
+    "buy-in-byn-vs": {
+      "conceptId": "buy-in-byn-vs",
+      "family": "buy-in",
+      "title": "THE TEAM’S BUY-IN — the team’s buy-in",
+      "alt": "We have the team’s buy-in.",
+      "src": "patterns/buy-in/buy-in-byn-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "buy-in",
+        "byn-vs"
+      ],
+      "lessonId": "nb-buy-in",
+      "source": "ChatGPT Images",
+      "sectionId": "byn-vs"
+    },
+    "buy-in-byn-lacking": {
+      "conceptId": "buy-in-byn-lacking",
+      "family": "buy-in",
+      "title": "NO BUY-IN FROM — no buy-in from",
+      "alt": "There’s no buy-in from leadership.",
+      "src": "patterns/buy-in/buy-in-byn-lacking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "buy-in",
+        "byn-lacking"
+      ],
+      "lessonId": "nb-buy-in",
+      "source": "ChatGPT Images",
+      "sectionId": "byn-lacking"
+    },
+    "bikeshedding-overview": {
+      "conceptId": "bikeshedding-overview",
+      "family": "bikeshedding",
+      "title": "BIKESHEDDING",
+      "alt": "I think we’re bikeshedding. Let’s take this offline. We’re bikeshedding the button text. Either is fine — let’s just pick one.",
+      "src": "patterns/bikeshedding/bikeshedding-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bikeshedding",
+        "overview"
+      ],
+      "lessonId": "nb-bikeshedding",
+      "source": "ChatGPT Images"
+    },
+    "bikeshedding-bks-what": {
+      "conceptId": "bikeshedding-bks-what",
+      "family": "bikeshedding",
+      "title": "WE’RE BIKESHEDDING — we’re bikeshedding",
+      "alt": "I think we’re bikeshedding.",
+      "src": "patterns/bikeshedding/bikeshedding-bks-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bikeshedding",
+        "bks-what"
+      ],
+      "lessonId": "nb-bikeshedding",
+      "source": "ChatGPT Images",
+      "sectionId": "bks-what"
+    },
+    "bikeshedding-bks-stop": {
+      "conceptId": "bikeshedding-bks-stop",
+      "family": "bikeshedding",
+      "title": "TAKE THIS OFFLINE — take this offline",
+      "alt": "Let’s take this offline.",
+      "src": "patterns/bikeshedding/bikeshedding-bks-stop.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bikeshedding",
+        "bks-stop"
+      ],
+      "lessonId": "nb-bikeshedding",
+      "source": "ChatGPT Images",
+      "sectionId": "bks-stop"
+    },
+    "bikeshedding-bks-vs": {
+      "conceptId": "bikeshedding-bks-vs",
+      "family": "bikeshedding",
+      "title": "BIKESHEDDING THE BUTTON TEXT — bikeshedding the button text",
+      "alt": "We’re bikeshedding the button text.",
+      "src": "patterns/bikeshedding/bikeshedding-bks-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bikeshedding",
+        "bks-vs"
+      ],
+      "lessonId": "nb-bikeshedding",
+      "source": "ChatGPT Images",
+      "sectionId": "bks-vs"
+    },
+    "bikeshedding-bks-decide": {
+      "conceptId": "bikeshedding-bks-decide",
+      "family": "bikeshedding",
+      "title": "JUST PICK ONE — just pick one",
+      "alt": "Either is fine — let’s just pick one.",
+      "src": "patterns/bikeshedding/bikeshedding-bks-decide.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bikeshedding",
+        "bks-decide"
+      ],
+      "lessonId": "nb-bikeshedding",
+      "source": "ChatGPT Images",
+      "sectionId": "bks-decide"
+    },
+    "ownership-overview": {
+      "conceptId": "ownership-overview",
+      "family": "ownership",
+      "title": "OWNERSHIP",
+      "alt": "I’ll take ownership of the release. That was my mistake, and I own it. Dev has ownership of the database migration. Who owns this ticket?",
+      "src": "patterns/ownership/ownership-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ownership",
+        "overview"
+      ],
+      "lessonId": "nb-ownership",
+      "source": "ChatGPT Images"
+    },
+    "ownership-own-what": {
+      "conceptId": "ownership-own-what",
+      "family": "ownership",
+      "title": "TAKE OWNERSHIP OF THE RELEASE — take ownership of the release",
+      "alt": "I’ll take ownership of the release.",
+      "src": "patterns/ownership/ownership-own-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ownership",
+        "own-what"
+      ],
+      "lessonId": "nb-ownership",
+      "source": "ChatGPT Images",
+      "sectionId": "own-what"
+    },
+    "ownership-own-mistake": {
+      "conceptId": "ownership-own-mistake",
+      "family": "ownership",
+      "title": "MY MISTAKE, AND I OWN IT — my mistake, and I own it",
+      "alt": "That was my mistake, and I own it.",
+      "src": "patterns/ownership/ownership-own-mistake.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ownership",
+        "own-mistake"
+      ],
+      "lessonId": "nb-ownership",
+      "source": "ChatGPT Images",
+      "sectionId": "own-mistake"
+    },
+    "ownership-own-vs": {
+      "conceptId": "ownership-own-vs",
+      "family": "ownership",
+      "title": "HAS OWNERSHIP OF THE DATABASE MIGRATION — has ownership of the database migration",
+      "alt": "Dev has ownership of the database migration.",
+      "src": "patterns/ownership/ownership-own-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ownership",
+        "own-vs"
+      ],
+      "lessonId": "nb-ownership",
+      "source": "ChatGPT Images",
+      "sectionId": "own-vs"
+    },
+    "ownership-own-clear": {
+      "conceptId": "ownership-own-clear",
+      "family": "ownership",
+      "title": "OWNS THIS TICKET — who owns this ticket",
+      "alt": "Who owns this ticket?",
+      "src": "patterns/ownership/ownership-own-clear.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ownership",
+        "own-clear"
+      ],
+      "lessonId": "nb-ownership",
+      "source": "ChatGPT Images",
+      "sectionId": "own-clear"
+    },
+    "backlog-overview": {
+      "conceptId": "backlog-overview",
+      "family": "backlog",
+      "title": "BACKLOG",
+      "alt": "We don’t have time now — add it to the backlog. The login bug is at the top of the backlog. Requests keep coming in, and our backlog keeps growing.",
+      "src": "patterns/backlog/backlog-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "backlog",
+        "overview"
+      ],
+      "lessonId": "nb-backlog",
+      "source": "ChatGPT Images"
+    },
+    "backlog-bck-p1": {
+      "conceptId": "backlog-bck-p1",
+      "family": "backlog",
+      "title": "BACKLOG — the backlog",
+      "alt": "We don’t have time now — add it to the backlog.",
+      "src": "patterns/backlog/backlog-bck-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "backlog",
+        "bck-p1"
+      ],
+      "lessonId": "nb-backlog",
+      "source": "ChatGPT Images",
+      "sectionId": "bck-p1"
+    },
+    "backlog-bck-p2": {
+      "conceptId": "backlog-bck-p2",
+      "family": "backlog",
+      "title": "BACKLOG — at the top of the backlog",
+      "alt": "The login bug is at the top of the backlog.",
+      "src": "patterns/backlog/backlog-bck-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "backlog",
+        "bck-p2"
+      ],
+      "lessonId": "nb-backlog",
+      "source": "ChatGPT Images",
+      "sectionId": "bck-p2"
+    },
+    "backlog-bck-p4": {
+      "conceptId": "backlog-bck-p4",
+      "family": "backlog",
+      "title": "BACKLOG — a growing backlog",
+      "alt": "Requests keep coming in, and our backlog keeps growing.",
+      "src": "patterns/backlog/backlog-bck-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "backlog",
+        "bck-p4"
+      ],
+      "lessonId": "nb-backlog",
+      "source": "ChatGPT Images",
+      "sectionId": "bck-p4"
+    },
+    "sprint-overview": {
+      "conceptId": "sprint-overview",
+      "family": "sprint",
+      "title": "SPRINT",
+      "alt": "We’ll finish it in this sprint. Sprint planning is on Monday at ten. The report task will carry over to the next sprint.",
+      "src": "patterns/sprint/sprint-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sprint",
+        "overview"
+      ],
+      "lessonId": "nb-sprint",
+      "source": "ChatGPT Images"
+    },
+    "sprint-spr-p1": {
+      "conceptId": "sprint-spr-p1",
+      "family": "sprint",
+      "title": "SPRINT — a sprint",
+      "alt": "We’ll finish it in this sprint.",
+      "src": "patterns/sprint/sprint-spr-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sprint",
+        "spr-p1"
+      ],
+      "lessonId": "nb-sprint",
+      "source": "ChatGPT Images",
+      "sectionId": "spr-p1"
+    },
+    "sprint-spr-p2": {
+      "conceptId": "sprint-spr-p2",
+      "family": "sprint",
+      "title": "SPRINT PLANNING — sprint planning",
+      "alt": "Sprint planning is on Monday at ten.",
+      "src": "patterns/sprint/sprint-spr-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sprint",
+        "spr-p2"
+      ],
+      "lessonId": "nb-sprint",
+      "source": "ChatGPT Images",
+      "sectionId": "spr-p2"
+    },
+    "sprint-spr-p4": {
+      "conceptId": "sprint-spr-p4",
+      "family": "sprint",
+      "title": "SPRINT — carry over to the next sprint",
+      "alt": "The report task will carry over to the next sprint.",
+      "src": "patterns/sprint/sprint-spr-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sprint",
+        "spr-p4"
+      ],
+      "lessonId": "nb-sprint",
+      "source": "ChatGPT Images",
+      "sectionId": "spr-p4"
+    },
+    "roadmap-overview": {
+      "conceptId": "roadmap-overview",
+      "family": "roadmap",
+      "title": "ROADMAP",
+      "alt": "The manager showed the roadmap for the next six months. Dark mode is on the roadmap for next quarter. We review the roadmap every month.",
+      "src": "patterns/roadmap/roadmap-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "roadmap",
+        "overview"
+      ],
+      "lessonId": "nb-roadmap",
+      "source": "ChatGPT Images"
+    },
+    "roadmap-rdm-p1": {
+      "conceptId": "roadmap-rdm-p1",
+      "family": "roadmap",
+      "title": "ROADMAP — a / the roadmap",
+      "alt": "The manager showed the roadmap for the next six months.",
+      "src": "patterns/roadmap/roadmap-rdm-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "roadmap",
+        "rdm-p1"
+      ],
+      "lessonId": "nb-roadmap",
+      "source": "ChatGPT Images",
+      "sectionId": "rdm-p1"
+    },
+    "roadmap-rdm-p2": {
+      "conceptId": "roadmap-rdm-p2",
+      "family": "roadmap",
+      "title": "ON THE ROADMAP — X is on the roadmap",
+      "alt": "Dark mode is on the roadmap for next quarter.",
+      "src": "patterns/roadmap/roadmap-rdm-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "roadmap",
+        "rdm-p2"
+      ],
+      "lessonId": "nb-roadmap",
+      "source": "ChatGPT Images",
+      "sectionId": "rdm-p2"
+    },
+    "roadmap-rdm-p4": {
+      "conceptId": "roadmap-rdm-p4",
+      "family": "roadmap",
+      "title": "REVIEW THE ROADMAP — review / update the roadmap",
+      "alt": "We review the roadmap every month.",
+      "src": "patterns/roadmap/roadmap-rdm-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "roadmap",
+        "rdm-p4"
+      ],
+      "lessonId": "nb-roadmap",
+      "source": "ChatGPT Images",
+      "sectionId": "rdm-p4"
+    },
+    "dependency-overview": {
+      "conceptId": "dependency-overview",
+      "family": "dependency",
+      "title": "DEPENDENCY",
+      "alt": "The new page depends on the payment service. We have a dependency on the payments team. This pull request adds a new dependency.",
+      "src": "patterns/dependency/dependency-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dependency",
+        "overview"
+      ],
+      "lessonId": "nb-dependency",
+      "source": "ChatGPT Images"
+    },
+    "dependency-dpn-p1": {
+      "conceptId": "dependency-dpn-p1",
+      "family": "dependency",
+      "title": "A DEPENDENCY · DEPEND ON — X depends on Y",
+      "alt": "The new page depends on the payment service.",
+      "src": "patterns/dependency/dependency-dpn-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dependency",
+        "dpn-p1"
+      ],
+      "lessonId": "nb-dependency",
+      "source": "ChatGPT Images",
+      "sectionId": "dpn-p1"
+    },
+    "dependency-dpn-p2": {
+      "conceptId": "dependency-dpn-p2",
+      "family": "dependency",
+      "title": "DEPENDENCY ON — we have a dependency on X",
+      "alt": "We have a dependency on the payments team.",
+      "src": "patterns/dependency/dependency-dpn-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dependency",
+        "dpn-p2"
+      ],
+      "lessonId": "nb-dependency",
+      "source": "ChatGPT Images",
+      "sectionId": "dpn-p2"
+    },
+    "dependency-dpn-p4": {
+      "conceptId": "dependency-dpn-p4",
+      "family": "dependency",
+      "title": "DEPENDENCY — add / update / remove a dependency",
+      "alt": "This pull request adds a new dependency.",
+      "src": "patterns/dependency/dependency-dpn-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dependency",
+        "dpn-p4"
+      ],
+      "lessonId": "nb-dependency",
+      "source": "ChatGPT Images",
+      "sectionId": "dpn-p4"
+    },
+    "capacity-overview": {
+      "conceptId": "capacity-overview",
+      "family": "capacity",
+      "title": "CAPACITY",
+      "alt": "She said, “We don’t have the capacity this month.” “Or if we pause the old reporting work, we can free up capacity now.” We’ve been running over capacity for weeks. Honestly, we don’t have the capacity this month.",
+      "src": "patterns/capacity/capacity-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "capacity",
+        "overview"
+      ],
+      "lessonId": "nb-capacity",
+      "source": "ChatGPT Images"
+    },
+    "capacity-cpc-p1": {
+      "conceptId": "capacity-cpc-p1",
+      "family": "capacity",
+      "title": "HAVE THE CAPACITY — we don’t have the capacity this month",
+      "alt": "She said, “We don’t have the capacity this month.”",
+      "src": "patterns/capacity/capacity-cpc-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "capacity",
+        "cpc-p1"
+      ],
+      "lessonId": "nb-capacity",
+      "source": "ChatGPT Images",
+      "sectionId": "cpc-p1"
+    },
+    "capacity-cpc-p2": {
+      "conceptId": "capacity-cpc-p2",
+      "family": "capacity",
+      "title": "FREE UP CAPACITY — if we pause X, we can free up capacity",
+      "alt": "“Or if we pause the old reporting work, we can free up capacity now.”",
+      "src": "patterns/capacity/capacity-cpc-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "capacity",
+        "cpc-p2"
+      ],
+      "lessonId": "nb-capacity",
+      "source": "ChatGPT Images",
+      "sectionId": "cpc-p2"
+    },
+    "capacity-cpc-p4": {
+      "conceptId": "capacity-cpc-p4",
+      "family": "capacity",
+      "title": "RUNNING OVER CAPACITY — we’ve been over capacity for weeks",
+      "alt": "We’ve been running over capacity for weeks.",
+      "src": "patterns/capacity/capacity-cpc-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "capacity",
+        "cpc-p4"
+      ],
+      "lessonId": "nb-capacity",
+      "source": "ChatGPT Images",
+      "sectionId": "cpc-p4"
+    },
+    "capacity-cpc-speaking": {
+      "conceptId": "capacity-cpc-speaking",
+      "family": "capacity",
+      "title": "HONESTLY — not this month",
+      "alt": "Honestly, we don’t have the capacity this month.",
+      "src": "patterns/capacity/capacity-cpc-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "capacity",
+        "cpc-speaking"
+      ],
+      "lessonId": "nb-capacity",
+      "source": "ChatGPT Images",
+      "sectionId": "cpc-speaking"
+    },
+    "mitigate-overview": {
+      "conceptId": "mitigate-overview",
+      "family": "mitigate",
+      "title": "MITIGATE",
+      "alt": "We are setting up backups to mitigate this risk. A quick rollback mitigated the damage to customers. We can’t prevent the flood, but we can mitigate its impact. We bought travel insurance to mitigate the risks of the trip. The river is rising, so the villagers are using sandbags to mitigate the damage.",
+      "src": "patterns/mitigate/mitigate-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mitigate",
+        "overview"
+      ],
+      "lessonId": "nb-mitigate",
+      "source": "ChatGPT Images"
+    },
+    "mitigate-mit-p1": {
+      "conceptId": "mitigate-mit-p1",
+      "family": "mitigate",
+      "title": "MITIGATE A RISK — mitigate + this risk",
+      "alt": "We are setting up backups to mitigate this risk.",
+      "src": "patterns/mitigate/mitigate-mit-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mitigate",
+        "mit-p1"
+      ],
+      "lessonId": "nb-mitigate",
+      "source": "ChatGPT Images",
+      "sectionId": "mit-p1"
+    },
+    "mitigate-mit-p2": {
+      "conceptId": "mitigate-mit-p2",
+      "family": "mitigate",
+      "title": "MITIGATE THE IMPACT / DAMAGE — mitigated the damage to",
+      "alt": "A quick rollback mitigated the damage to customers.",
+      "src": "patterns/mitigate/mitigate-mit-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mitigate",
+        "mit-p2"
+      ],
+      "lessonId": "nb-mitigate",
+      "source": "ChatGPT Images",
+      "sectionId": "mit-p2"
+    },
+    "mitigate-mit-p3": {
+      "conceptId": "mitigate-mit-p3",
+      "family": "mitigate",
+      "title": "MITIGATE ITS IMPACT — can’t prevent…, but can mitigate",
+      "alt": "We can’t prevent the flood, but we can mitigate its impact.",
+      "src": "patterns/mitigate/mitigate-mit-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mitigate",
+        "mit-p3"
+      ],
+      "lessonId": "nb-mitigate",
+      "source": "ChatGPT Images",
+      "sectionId": "mit-p3"
+    },
+    "mitigate-mit-p4": {
+      "conceptId": "mitigate-mit-p4",
+      "family": "mitigate",
+      "title": "TO MITIGATE THE RISKS — to mitigate the risks of",
+      "alt": "We bought travel insurance to mitigate the risks of the trip.",
+      "src": "patterns/mitigate/mitigate-mit-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mitigate",
+        "mit-p4"
+      ],
+      "lessonId": "nb-mitigate",
+      "source": "ChatGPT Images",
+      "sectionId": "mit-p4"
+    },
+    "mitigate-mit-sandbag-wall": {
+      "conceptId": "mitigate-mit-sandbag-wall",
+      "family": "mitigate",
+      "title": "UNDER THE HOOD — use X to mitigate the damage",
+      "alt": "The river is rising, so the villagers are using sandbags to mitigate the damage.",
+      "src": "patterns/mitigate/mitigate-mit-sandbag-wall.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mitigate",
+        "mit-sandbag-wall"
+      ],
+      "lessonId": "nb-mitigate",
+      "source": "ChatGPT Images",
+      "sectionId": "mit-sandbag-wall"
+    },
+    "reconcile-overview": {
+      "conceptId": "reconcile-overview",
+      "family": "reconcile",
+      "title": "RECONCILE",
+      "alt": "The accountant reconciles the bank statement with the ledger every month. There is still a discrepancy of a thousand rupees to reconcile. Comparing only shows the difference; reconciling resolves it. We have to reconcile two very different views on the plan. Our cash book and the bank statement are two records that should tell the same story.",
+      "src": "patterns/reconcile/reconcile-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reconcile",
+        "overview"
+      ],
+      "lessonId": "nb-reconcile",
+      "source": "ChatGPT Images"
+    },
+    "reconcile-ren-p1": {
+      "conceptId": "reconcile-ren-p1",
+      "family": "reconcile",
+      "title": "RECONCILE A WITH B — reconcile A with B",
+      "alt": "The accountant reconciles the bank statement with the ledger every month.",
+      "src": "patterns/reconcile/reconcile-ren-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reconcile",
+        "ren-p1"
+      ],
+      "lessonId": "nb-reconcile",
+      "source": "ChatGPT Images",
+      "sectionId": "ren-p1"
+    },
+    "reconcile-ren-p2": {
+      "conceptId": "reconcile-ren-p2",
+      "family": "reconcile",
+      "title": "RECONCILE THE GAP — a discrepancy to reconcile",
+      "alt": "There is still a discrepancy of a thousand rupees to reconcile.",
+      "src": "patterns/reconcile/reconcile-ren-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reconcile",
+        "ren-p2"
+      ],
+      "lessonId": "nb-reconcile",
+      "source": "ChatGPT Images",
+      "sectionId": "ren-p2"
+    },
+    "reconcile-ren-p3": {
+      "conceptId": "reconcile-ren-p3",
+      "family": "reconcile",
+      "title": "RECONCILING RESOLVES IT — comparing shows; reconciling resolves",
+      "alt": "Comparing only shows the difference; reconciling resolves it.",
+      "src": "patterns/reconcile/reconcile-ren-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reconcile",
+        "ren-p3"
+      ],
+      "lessonId": "nb-reconcile",
+      "source": "ChatGPT Images",
+      "sectionId": "ren-p3"
+    },
+    "reconcile-ren-p4": {
+      "conceptId": "reconcile-ren-p4",
+      "family": "reconcile",
+      "title": "RECONCILE TWO VERY DIFFERENT VIEWS — reconcile two views",
+      "alt": "We have to reconcile two very different views on the plan.",
+      "src": "patterns/reconcile/reconcile-ren-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reconcile",
+        "ren-p4"
+      ],
+      "lessonId": "nb-reconcile",
+      "source": "ChatGPT Images",
+      "sectionId": "ren-p4"
+    },
+    "reconcile-ren-two-ledgers": {
+      "conceptId": "reconcile-ren-two-ledgers",
+      "family": "reconcile",
+      "title": "UNDER THE HOOD — two records that should tell the same story",
+      "alt": "Our cash book and the bank statement are two records that should tell the same story.",
+      "src": "patterns/reconcile/reconcile-ren-two-ledgers.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reconcile",
+        "ren-two-ledgers"
+      ],
+      "lessonId": "nb-reconcile",
+      "source": "ChatGPT Images",
+      "sectionId": "ren-two-ledgers"
+    },
+    "feasible-overview": {
+      "conceptId": "feasible-overview",
+      "family": "feasible",
+      "title": "FEASIBLE",
+      "alt": "Is it feasible to migrate all the data by the end of the month? We will do a feasibility study first. Anything is possible, but not everything is feasible with our budget. I want to get up at five every day, but is that feasible for me? Before building a bridge, engineers check the ground, the budget and the time.",
+      "src": "patterns/feasible/feasible-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "feasible",
+        "overview"
+      ],
+      "lessonId": "nb-feasible",
+      "source": "ChatGPT Images"
+    },
+    "feasible-fsb-p1": {
+      "conceptId": "feasible-fsb-p1",
+      "family": "feasible",
+      "title": "IS IT FEASIBLE TO…? — Is it feasible to + verb?",
+      "alt": "Is it feasible to migrate all the data by the end of the month?",
+      "src": "patterns/feasible/feasible-fsb-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "feasible",
+        "fsb-p1"
+      ],
+      "lessonId": "nb-feasible",
+      "source": "ChatGPT Images",
+      "sectionId": "fsb-p1"
+    },
+    "feasible-fsb-p2": {
+      "conceptId": "feasible-fsb-p2",
+      "family": "feasible",
+      "title": "FEASIBILITY — do a feasibility study",
+      "alt": "We will do a feasibility study first.",
+      "src": "patterns/feasible/feasible-fsb-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "feasible",
+        "fsb-p2"
+      ],
+      "lessonId": "nb-feasible",
+      "source": "ChatGPT Images",
+      "sectionId": "fsb-p2"
+    },
+    "feasible-fsb-p3": {
+      "conceptId": "feasible-fsb-p3",
+      "family": "feasible",
+      "title": "NOT EVERYTHING IS FEASIBLE — possible, but not feasible",
+      "alt": "Anything is possible, but not everything is feasible with our budget.",
+      "src": "patterns/feasible/feasible-fsb-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "feasible",
+        "fsb-p3"
+      ],
+      "lessonId": "nb-feasible",
+      "source": "ChatGPT Images",
+      "sectionId": "fsb-p3"
+    },
+    "feasible-fsb-p4": {
+      "conceptId": "feasible-fsb-p4",
+      "family": "feasible",
+      "title": "FEASIBLE IN EVERYDAY LIFE — is that feasible for me?",
+      "alt": "I want to get up at five every day, but is that feasible for me?",
+      "src": "patterns/feasible/feasible-fsb-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "feasible",
+        "fsb-p4"
+      ],
+      "lessonId": "nb-feasible",
+      "source": "ChatGPT Images",
+      "sectionId": "fsb-p4"
+    },
+    "feasible-fsb-bridge-survey": {
+      "conceptId": "feasible-fsb-bridge-survey",
+      "family": "feasible",
+      "title": "UNDER THE HOOD — check the ground, the budget and the time",
+      "alt": "Before building a bridge, engineers check the ground, the budget and the time.",
+      "src": "patterns/feasible/feasible-fsb-bridge-survey.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "feasible",
+        "fsb-bridge-survey"
+      ],
+      "lessonId": "nb-feasible",
+      "source": "ChatGPT Images",
+      "sectionId": "fsb-bridge-survey"
+    },
+    "blocker-overview": {
+      "conceptId": "blocker-overview",
+      "family": "blocker",
+      "title": "BLOCKER",
+      "alt": "I’ve hit a blocker on this ticket — the test environment is down. I’m still blocked on QA sign-off. Thanks for unblocking me so quickly! No blockers from my side today — I’ll raise the PR by evening. The visa paperwork delay was the final blocker for our trip.",
+      "src": "patterns/blocker/blocker-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "blocker",
+        "overview"
+      ],
+      "lessonId": "nb-blocker",
+      "source": "ChatGPT Images"
+    },
+    "blocker-blocker-hit": {
+      "conceptId": "blocker-blocker-hit",
+      "family": "blocker",
+      "title": "HIT / HAVE A BLOCKER — hit a blocker on + X",
+      "alt": "I’ve hit a blocker on this ticket — the test environment is down.",
+      "src": "patterns/blocker/blocker-blocker-hit.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "blocker",
+        "blocker-hit"
+      ],
+      "lessonId": "nb-blocker",
+      "source": "ChatGPT Images",
+      "sectionId": "blocker-hit"
+    },
+    "blocker-blocker-blocked-on": {
+      "conceptId": "blocker-blocker-blocked-on",
+      "family": "blocker",
+      "title": "BLOCKED ON / BY + X — blocked on + X",
+      "alt": "I’m still blocked on QA sign-off.",
+      "src": "patterns/blocker/blocker-blocker-blocked-on.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "blocker",
+        "blocker-blocked-on"
+      ],
+      "lessonId": "nb-blocker",
+      "source": "ChatGPT Images",
+      "sectionId": "blocker-blocked-on"
+    },
+    "blocker-blocker-clear": {
+      "conceptId": "blocker-blocker-clear",
+      "family": "blocker",
+      "title": "CLEAR A BLOCKER · UNBLOCK — unblocking me",
+      "alt": "Thanks for unblocking me so quickly!",
+      "src": "patterns/blocker/blocker-blocker-clear.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "blocker",
+        "blocker-clear"
+      ],
+      "lessonId": "nb-blocker",
+      "source": "ChatGPT Images",
+      "sectionId": "blocker-clear"
+    },
+    "blocker-blocker-standup": {
+      "conceptId": "blocker-blocker-standup",
+      "family": "blocker",
+      "title": "NO BLOCKERS — No blockers from my side",
+      "alt": "No blockers from my side today — I’ll raise the PR by evening.",
+      "src": "patterns/blocker/blocker-blocker-standup.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "blocker",
+        "blocker-standup"
+      ],
+      "lessonId": "nb-blocker",
+      "source": "ChatGPT Images",
+      "sectionId": "blocker-standup"
+    },
+    "blocker-blocker-daily": {
+      "conceptId": "blocker-blocker-daily",
+      "family": "blocker",
+      "title": "OUTSIDE TECH — the final blocker",
+      "alt": "The visa paperwork delay was the final blocker for our trip.",
+      "src": "patterns/blocker/blocker-blocker-daily.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "blocker",
+        "blocker-daily"
+      ],
+      "lessonId": "nb-blocker",
+      "source": "ChatGPT Images",
+      "sectionId": "blocker-daily"
+    },
+    "workaround-overview": {
+      "conceptId": "workaround-overview",
+      "family": "workaround",
+      "title": "WORKAROUND",
+      "alt": "I’ve found a simple workaround for this login bug. This is only a temporary workaround until we ship the permanent fix. We can work around the file size limit by using a Drive link. The main road was closed, so taking the canal route was our workaround. The payment page keeps crashing, so taking orders by phone is our workaround.",
+      "src": "patterns/workaround/workaround-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "workaround",
+        "overview"
+      ],
+      "lessonId": "nb-workaround",
+      "source": "ChatGPT Images"
+    },
+    "workaround-workaround-find": {
+      "conceptId": "workaround-workaround-find",
+      "family": "workaround",
+      "title": "FIND / HAVE A WORKAROUND — found a workaround for",
+      "alt": "I’ve found a simple workaround for this login bug.",
+      "src": "patterns/workaround/workaround-workaround-find.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "workaround",
+        "workaround-find"
+      ],
+      "lessonId": "nb-workaround",
+      "source": "ChatGPT Images",
+      "sectionId": "workaround-find"
+    },
+    "workaround-workaround-temp": {
+      "conceptId": "workaround-workaround-temp",
+      "family": "workaround",
+      "title": "TEMPORARY WORKAROUND VS PERMANENT FIX — temporary workaround until…",
+      "alt": "This is only a temporary workaround until we ship the permanent fix.",
+      "src": "patterns/workaround/workaround-workaround-temp.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "workaround",
+        "workaround-temp"
+      ],
+      "lessonId": "nb-workaround",
+      "source": "ChatGPT Images",
+      "sectionId": "workaround-temp"
+    },
+    "workaround-workaround-verb": {
+      "conceptId": "workaround-workaround-verb",
+      "family": "workaround",
+      "title": "WORK AROUND + OBSTACLE — work around + limit",
+      "alt": "We can work around the file size limit by using a Drive link.",
+      "src": "patterns/workaround/workaround-workaround-verb.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "workaround",
+        "workaround-verb"
+      ],
+      "lessonId": "nb-workaround",
+      "source": "ChatGPT Images",
+      "sectionId": "workaround-verb"
+    },
+    "workaround-workaround-daily": {
+      "conceptId": "workaround-workaround-daily",
+      "family": "workaround",
+      "title": "EVERYDAY WORKAROUNDS — was our workaround",
+      "alt": "The main road was closed, so taking the canal route was our workaround.",
+      "src": "patterns/workaround/workaround-workaround-daily.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "workaround",
+        "workaround-daily"
+      ],
+      "lessonId": "nb-workaround",
+      "source": "ChatGPT Images",
+      "sectionId": "workaround-daily"
+    },
+    "workaround-wrk-gate-lane-fix": {
+      "conceptId": "workaround-wrk-gate-lane-fix",
+      "family": "workaround",
+      "title": "UNDER THE HOOD — X is our workaround (the lane)",
+      "alt": "The payment page keeps crashing, so taking orders by phone is our workaround.",
+      "src": "patterns/workaround/workaround-wrk-gate-lane-fix.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "workaround",
+        "wrk-gate-lane-fix"
+      ],
+      "lessonId": "nb-workaround",
+      "source": "ChatGPT Images",
+      "sectionId": "wrk-gate-lane-fix"
+    },
+    "bottleneck-overview": {
+      "conceptId": "bottleneck-overview",
+      "family": "bottleneck",
+      "title": "BOTTLENECK",
+      "alt": "Code review is our biggest bottleneck right now. Waiting on one manager for every decision is creating a bottleneck. Memory wasn’t the issue — disk reading was the real bottleneck. We should look for bottlenecks before doubling our traffic.",
+      "src": "patterns/bottleneck/bottleneck-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bottleneck",
+        "overview"
+      ],
+      "lessonId": "nb-bottleneck",
+      "source": "ChatGPT Images"
+    },
+    "bottleneck-bottleneck-spot": {
+      "conceptId": "bottleneck-bottleneck-spot",
+      "family": "bottleneck",
+      "title": "A BOTTLENECK IN + PROCESS — biggest bottleneck",
+      "alt": "Code review is our biggest bottleneck right now.",
+      "src": "patterns/bottleneck/bottleneck-bottleneck-spot.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bottleneck",
+        "bottleneck-spot"
+      ],
+      "lessonId": "nb-bottleneck",
+      "source": "ChatGPT Images",
+      "sectionId": "bottleneck-spot"
+    },
+    "bottleneck-bottleneck-cause-fix": {
+      "conceptId": "bottleneck-bottleneck-cause-fix",
+      "family": "bottleneck",
+      "title": "CREATE VS CLEAR / EASE A BOTTLENECK — creating a bottleneck",
+      "alt": "Waiting on one manager for every decision is creating a bottleneck.",
+      "src": "patterns/bottleneck/bottleneck-bottleneck-cause-fix.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bottleneck",
+        "bottleneck-cause-fix"
+      ],
+      "lessonId": "nb-bottleneck",
+      "source": "ChatGPT Images",
+      "sectionId": "bottleneck-cause-fix"
+    },
+    "bottleneck-bottleneck-tech": {
+      "conceptId": "bottleneck-bottleneck-tech",
+      "family": "bottleneck",
+      "title": "TECHNICAL BOTTLENECKS — the real bottleneck",
+      "alt": "Memory wasn’t the issue — disk reading was the real bottleneck.",
+      "src": "patterns/bottleneck/bottleneck-bottleneck-tech.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bottleneck",
+        "bottleneck-tech"
+      ],
+      "lessonId": "nb-bottleneck",
+      "source": "ChatGPT Images",
+      "sectionId": "bottleneck-tech"
+    },
+    "bottleneck-bottleneck-plural": {
+      "conceptId": "bottleneck-bottleneck-plural",
+      "family": "bottleneck",
+      "title": "SPOTTING BOTTLENECKS EARLY — look for bottlenecks",
+      "alt": "We should look for bottlenecks before doubling our traffic.",
+      "src": "patterns/bottleneck/bottleneck-bottleneck-plural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bottleneck",
+        "bottleneck-plural"
+      ],
+      "lessonId": "nb-bottleneck",
+      "source": "ChatGPT Images",
+      "sectionId": "bottleneck-plural"
+    },
+    "pipeline-overview": {
+      "conceptId": "pipeline-overview",
+      "family": "pipeline",
+      "title": "PIPELINE IN TECH",
+      "alt": "The pipeline failed as soon as I pushed my code. This pipeline pulls sales data into the dashboard every night. Two new features are in the pipeline for next month. We have a strong sales pipeline for this quarter.",
+      "src": "patterns/pipeline/pipeline-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pipeline",
+        "overview"
+      ],
+      "lessonId": "nb-pipeline",
+      "source": "ChatGPT Images"
+    },
+    "pipeline-ppl-cicd": {
+      "conceptId": "pipeline-ppl-cicd",
+      "family": "pipeline",
+      "title": "THE CI/CD PIPELINE — the pipeline failed",
+      "alt": "The pipeline failed as soon as I pushed my code.",
+      "src": "patterns/pipeline/pipeline-ppl-cicd.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pipeline",
+        "ppl-cicd"
+      ],
+      "lessonId": "nb-pipeline",
+      "source": "ChatGPT Images",
+      "sectionId": "ppl-cicd"
+    },
+    "pipeline-ppl-data": {
+      "conceptId": "pipeline-ppl-data",
+      "family": "pipeline",
+      "title": "THE DATA PIPELINE — pull data into + target",
+      "alt": "This pipeline pulls sales data into the dashboard every night.",
+      "src": "patterns/pipeline/pipeline-ppl-data.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pipeline",
+        "ppl-data"
+      ],
+      "lessonId": "nb-pipeline",
+      "source": "ChatGPT Images",
+      "sectionId": "ppl-data"
+    },
+    "pipeline-ppl-idiom": {
+      "conceptId": "pipeline-ppl-idiom",
+      "family": "pipeline",
+      "title": "IN THE PIPELINE — be in the pipeline",
+      "alt": "Two new features are in the pipeline for next month.",
+      "src": "patterns/pipeline/pipeline-ppl-idiom.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pipeline",
+        "ppl-idiom"
+      ],
+      "lessonId": "nb-pipeline",
+      "source": "ChatGPT Images",
+      "sectionId": "ppl-idiom"
+    },
+    "pipeline-ppl-business": {
+      "conceptId": "pipeline-ppl-business",
+      "family": "pipeline",
+      "title": "SALES AND HIRING PIPELINES — a strong sales pipeline",
+      "alt": "We have a strong sales pipeline for this quarter.",
+      "src": "patterns/pipeline/pipeline-ppl-business.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pipeline",
+        "ppl-business"
+      ],
+      "lessonId": "nb-pipeline",
+      "source": "ChatGPT Images",
+      "sectionId": "ppl-business"
     }
   }
 }
