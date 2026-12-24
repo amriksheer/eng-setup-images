@@ -21416,6 +21416,415 @@
       "lessonId": "nb-critical-path",
       "source": "ChatGPT Images",
       "sectionId": "crp-manage"
+    },
+    "buy-in-overview": {
+      "conceptId": "buy-in-overview",
+      "family": "buy-in",
+      "title": "BUY-IN",
+      "alt": "We need buy-in from the security team. Let’s socialise the idea first. We have the team’s buy-in. There’s no buy-in from leadership.",
+      "src": "patterns/buy-in/buy-in-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "buy-in",
+        "overview"
+      ],
+      "lessonId": "nb-buy-in",
+      "source": "ChatGPT Images"
+    },
+    "buy-in-byn-what": {
+      "conceptId": "buy-in-byn-what",
+      "family": "buy-in",
+      "title": "BUY-IN FROM — buy-in from",
+      "alt": "We need buy-in from the security team.",
+      "src": "patterns/buy-in/buy-in-byn-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "buy-in",
+        "byn-what"
+      ],
+      "lessonId": "nb-buy-in",
+      "source": "ChatGPT Images",
+      "sectionId": "byn-what"
+    },
+    "buy-in-byn-get": {
+      "conceptId": "buy-in-byn-get",
+      "family": "buy-in",
+      "title": "SOCIALISE THE IDEA FIRST — socialise the idea first",
+      "alt": "Let’s socialise the idea first.",
+      "src": "patterns/buy-in/buy-in-byn-get.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "buy-in",
+        "byn-get"
+      ],
+      "lessonId": "nb-buy-in",
+      "source": "ChatGPT Images",
+      "sectionId": "byn-get"
+    },
+    "buy-in-byn-vs": {
+      "conceptId": "buy-in-byn-vs",
+      "family": "buy-in",
+      "title": "THE TEAM’S BUY-IN — the team’s buy-in",
+      "alt": "We have the team’s buy-in.",
+      "src": "patterns/buy-in/buy-in-byn-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "buy-in",
+        "byn-vs"
+      ],
+      "lessonId": "nb-buy-in",
+      "source": "ChatGPT Images",
+      "sectionId": "byn-vs"
+    },
+    "buy-in-byn-lacking": {
+      "conceptId": "buy-in-byn-lacking",
+      "family": "buy-in",
+      "title": "NO BUY-IN FROM — no buy-in from",
+      "alt": "There’s no buy-in from leadership.",
+      "src": "patterns/buy-in/buy-in-byn-lacking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "buy-in",
+        "byn-lacking"
+      ],
+      "lessonId": "nb-buy-in",
+      "source": "ChatGPT Images",
+      "sectionId": "byn-lacking"
+    },
+    "bikeshedding-overview": {
+      "conceptId": "bikeshedding-overview",
+      "family": "bikeshedding",
+      "title": "BIKESHEDDING",
+      "alt": "I think we’re bikeshedding. Let’s take this offline. We’re bikeshedding the button text. Either is fine — let’s just pick one.",
+      "src": "patterns/bikeshedding/bikeshedding-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bikeshedding",
+        "overview"
+      ],
+      "lessonId": "nb-bikeshedding",
+      "source": "ChatGPT Images"
+    },
+    "bikeshedding-bks-what": {
+      "conceptId": "bikeshedding-bks-what",
+      "family": "bikeshedding",
+      "title": "WE’RE BIKESHEDDING — we’re bikeshedding",
+      "alt": "I think we’re bikeshedding.",
+      "src": "patterns/bikeshedding/bikeshedding-bks-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bikeshedding",
+        "bks-what"
+      ],
+      "lessonId": "nb-bikeshedding",
+      "source": "ChatGPT Images",
+      "sectionId": "bks-what"
+    },
+    "bikeshedding-bks-stop": {
+      "conceptId": "bikeshedding-bks-stop",
+      "family": "bikeshedding",
+      "title": "TAKE THIS OFFLINE — take this offline",
+      "alt": "Let’s take this offline.",
+      "src": "patterns/bikeshedding/bikeshedding-bks-stop.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bikeshedding",
+        "bks-stop"
+      ],
+      "lessonId": "nb-bikeshedding",
+      "source": "ChatGPT Images",
+      "sectionId": "bks-stop"
+    },
+    "bikeshedding-bks-vs": {
+      "conceptId": "bikeshedding-bks-vs",
+      "family": "bikeshedding",
+      "title": "BIKESHEDDING THE BUTTON TEXT — bikeshedding the button text",
+      "alt": "We’re bikeshedding the button text.",
+      "src": "patterns/bikeshedding/bikeshedding-bks-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bikeshedding",
+        "bks-vs"
+      ],
+      "lessonId": "nb-bikeshedding",
+      "source": "ChatGPT Images",
+      "sectionId": "bks-vs"
+    },
+    "bikeshedding-bks-decide": {
+      "conceptId": "bikeshedding-bks-decide",
+      "family": "bikeshedding",
+      "title": "JUST PICK ONE — just pick one",
+      "alt": "Either is fine — let’s just pick one.",
+      "src": "patterns/bikeshedding/bikeshedding-bks-decide.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bikeshedding",
+        "bks-decide"
+      ],
+      "lessonId": "nb-bikeshedding",
+      "source": "ChatGPT Images",
+      "sectionId": "bks-decide"
+    },
+    "ownership-overview": {
+      "conceptId": "ownership-overview",
+      "family": "ownership",
+      "title": "OWNERSHIP",
+      "alt": "I’ll take ownership of the release. That was my mistake, and I own it. Dev has ownership of the database migration. Who owns this ticket?",
+      "src": "patterns/ownership/ownership-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ownership",
+        "overview"
+      ],
+      "lessonId": "nb-ownership",
+      "source": "ChatGPT Images"
+    },
+    "ownership-own-what": {
+      "conceptId": "ownership-own-what",
+      "family": "ownership",
+      "title": "TAKE OWNERSHIP OF THE RELEASE — take ownership of the release",
+      "alt": "I’ll take ownership of the release.",
+      "src": "patterns/ownership/ownership-own-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ownership",
+        "own-what"
+      ],
+      "lessonId": "nb-ownership",
+      "source": "ChatGPT Images",
+      "sectionId": "own-what"
+    },
+    "ownership-own-mistake": {
+      "conceptId": "ownership-own-mistake",
+      "family": "ownership",
+      "title": "MY MISTAKE, AND I OWN IT — my mistake, and I own it",
+      "alt": "That was my mistake, and I own it.",
+      "src": "patterns/ownership/ownership-own-mistake.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ownership",
+        "own-mistake"
+      ],
+      "lessonId": "nb-ownership",
+      "source": "ChatGPT Images",
+      "sectionId": "own-mistake"
+    },
+    "ownership-own-vs": {
+      "conceptId": "ownership-own-vs",
+      "family": "ownership",
+      "title": "HAS OWNERSHIP OF THE DATABASE MIGRATION — has ownership of the database migration",
+      "alt": "Dev has ownership of the database migration.",
+      "src": "patterns/ownership/ownership-own-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ownership",
+        "own-vs"
+      ],
+      "lessonId": "nb-ownership",
+      "source": "ChatGPT Images",
+      "sectionId": "own-vs"
+    },
+    "ownership-own-clear": {
+      "conceptId": "ownership-own-clear",
+      "family": "ownership",
+      "title": "OWNS THIS TICKET — who owns this ticket",
+      "alt": "Who owns this ticket?",
+      "src": "patterns/ownership/ownership-own-clear.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ownership",
+        "own-clear"
+      ],
+      "lessonId": "nb-ownership",
+      "source": "ChatGPT Images",
+      "sectionId": "own-clear"
+    },
+    "backlog-overview": {
+      "conceptId": "backlog-overview",
+      "family": "backlog",
+      "title": "BACKLOG",
+      "alt": "We don’t have time now — add it to the backlog. The login bug is at the top of the backlog. Requests keep coming in, and our backlog keeps growing.",
+      "src": "patterns/backlog/backlog-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "backlog",
+        "overview"
+      ],
+      "lessonId": "nb-backlog",
+      "source": "ChatGPT Images"
+    },
+    "backlog-bck-p1": {
+      "conceptId": "backlog-bck-p1",
+      "family": "backlog",
+      "title": "BACKLOG — the backlog",
+      "alt": "We don’t have time now — add it to the backlog.",
+      "src": "patterns/backlog/backlog-bck-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "backlog",
+        "bck-p1"
+      ],
+      "lessonId": "nb-backlog",
+      "source": "ChatGPT Images",
+      "sectionId": "bck-p1"
+    },
+    "backlog-bck-p2": {
+      "conceptId": "backlog-bck-p2",
+      "family": "backlog",
+      "title": "BACKLOG — at the top of the backlog",
+      "alt": "The login bug is at the top of the backlog.",
+      "src": "patterns/backlog/backlog-bck-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "backlog",
+        "bck-p2"
+      ],
+      "lessonId": "nb-backlog",
+      "source": "ChatGPT Images",
+      "sectionId": "bck-p2"
+    },
+    "backlog-bck-p4": {
+      "conceptId": "backlog-bck-p4",
+      "family": "backlog",
+      "title": "BACKLOG — a growing backlog",
+      "alt": "Requests keep coming in, and our backlog keeps growing.",
+      "src": "patterns/backlog/backlog-bck-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "backlog",
+        "bck-p4"
+      ],
+      "lessonId": "nb-backlog",
+      "source": "ChatGPT Images",
+      "sectionId": "bck-p4"
+    },
+    "sprint-overview": {
+      "conceptId": "sprint-overview",
+      "family": "sprint",
+      "title": "SPRINT",
+      "alt": "We’ll finish it in this sprint. Sprint planning is on Monday at ten. The report task will carry over to the next sprint.",
+      "src": "patterns/sprint/sprint-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sprint",
+        "overview"
+      ],
+      "lessonId": "nb-sprint",
+      "source": "ChatGPT Images"
+    },
+    "sprint-spr-p1": {
+      "conceptId": "sprint-spr-p1",
+      "family": "sprint",
+      "title": "SPRINT — a sprint",
+      "alt": "We’ll finish it in this sprint.",
+      "src": "patterns/sprint/sprint-spr-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sprint",
+        "spr-p1"
+      ],
+      "lessonId": "nb-sprint",
+      "source": "ChatGPT Images",
+      "sectionId": "spr-p1"
+    },
+    "sprint-spr-p2": {
+      "conceptId": "sprint-spr-p2",
+      "family": "sprint",
+      "title": "SPRINT PLANNING — sprint planning",
+      "alt": "Sprint planning is on Monday at ten.",
+      "src": "patterns/sprint/sprint-spr-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sprint",
+        "spr-p2"
+      ],
+      "lessonId": "nb-sprint",
+      "source": "ChatGPT Images",
+      "sectionId": "spr-p2"
+    },
+    "sprint-spr-p4": {
+      "conceptId": "sprint-spr-p4",
+      "family": "sprint",
+      "title": "SPRINT — carry over to the next sprint",
+      "alt": "The report task will carry over to the next sprint.",
+      "src": "patterns/sprint/sprint-spr-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sprint",
+        "spr-p4"
+      ],
+      "lessonId": "nb-sprint",
+      "source": "ChatGPT Images",
+      "sectionId": "spr-p4"
     }
   }
 }
