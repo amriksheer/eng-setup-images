@@ -20881,6 +20881,96 @@
       "lessonId": "nb-scope-creep",
       "source": "ChatGPT Images",
       "sectionId": "scp-manage"
+    },
+    "renovation-overview": {
+      "conceptId": "renovation-overview",
+      "family": "renovation",
+      "title": "Renovation",
+      "alt": "All uses in one picture: renovation · renovate · do up, the work, running it, renovation work done.",
+      "src": "patterns/renovation/renovation-overview.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "renovation",
+        "overview"
+      ],
+      "lessonId": "nb-renovation",
+      "sourceUrl": "https://share.gemini.google/K1PuePPIajh8"
+    },
+    "renovation-rnv-p1": {
+      "conceptId": "renovation-rnv-p1",
+      "family": "renovation",
+      "title": "We’re renovating the kitchen.",
+      "alt": "A RENOVATION is new skin on old bones. You RENOVATE the kitchen, or, at home, DO UP the flat.",
+      "src": "patterns/renovation/renovation-rnv-p1.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "renovation",
+        "rnv-p1"
+      ],
+      "lessonId": "nb-renovation",
+      "sectionId": "rnv-p1",
+      "sourceUrl": "https://share.gemini.google/K1PuePPIajh8"
+    },
+    "renovation-rnv-p2": {
+      "conceptId": "renovation-rnv-p2",
+      "family": "renovation",
+      "title": "They knocked down the wall between the rooms.",
+      "alt": "The renovation work: KNOCK DOWN a wall (remove one bone), REPAINT the rest, and RETILE the floor (new skin underfoot).",
+      "src": "patterns/renovation/renovation-rnv-p2.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "renovation",
+        "rnv-p2"
+      ],
+      "lessonId": "nb-renovation",
+      "sectionId": "rnv-p2",
+      "sourceUrl": "https://share.gemini.google/K1PuePPIajh8"
+    },
+    "renovation-rnv-p4": {
+      "conceptId": "renovation-rnv-p4",
+      "family": "renovation",
+      "title": "We hired a contractor.",
+      "alt": "The CONTRACTOR is the surgeon in charge of the new skin. Renovations famously go OVER BUDGET and run BEHIND SCHEDULE.",
+      "src": "patterns/renovation/renovation-rnv-p4.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "renovation",
+        "rnv-p4"
+      ],
+      "lessonId": "nb-renovation",
+      "sectionId": "rnv-p4",
+      "sourceUrl": "https://share.gemini.google/K1PuePPIajh8"
+    },
+    "renovation-rnv-speaking": {
+      "conceptId": "renovation-rnv-speaking",
+      "family": "renovation",
+      "title": "We’re having some renovation work done this week.",
+      "alt": "Upgrade path: Basic (“we’re having some renovation work done this week”) → Natural (“there might be drilling in the background”) → Precise (“it’s mostly between ten and one”) → Action (“can we move my calls to the afternoon?”).",
+      "src": "patterns/renovation/renovation-rnv-speaking.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "renovation",
+        "rnv-speaking"
+      ],
+      "lessonId": "nb-renovation",
+      "sectionId": "rnv-speaking",
+      "sourceUrl": "https://share.gemini.google/K1PuePPIajh8"
     }
   }
 }
