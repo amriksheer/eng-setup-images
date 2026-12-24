@@ -20971,6 +20971,451 @@
       "lessonId": "nb-renovation",
       "sectionId": "rnv-speaking",
       "sourceUrl": "https://share.gemini.google/K1PuePPIajh8"
+    },
+    "comprehensive-overview": {
+      "conceptId": "comprehensive-overview",
+      "family": "comprehensive",
+      "title": "COMPREHENSIVE",
+      "alt": "We need a comprehensive review of the code before the release. We have comprehensive test coverage for the login flow. He is very thorough; he checks every line twice. My mother had a comprehensive health check-up last week.",
+      "src": "patterns/comprehensive/comprehensive-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "comprehensive",
+        "overview"
+      ],
+      "lessonId": "nb-comprehensive",
+      "source": "ChatGPT Images"
+    },
+    "comprehensive-cop-p1": {
+      "conceptId": "comprehensive-cop-p1",
+      "family": "comprehensive",
+      "title": "A COMPREHENSIVE REVIEW OF — a comprehensive + noun (of + thing)",
+      "alt": "We need a comprehensive review of the code before the release.",
+      "src": "patterns/comprehensive/comprehensive-cop-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "comprehensive",
+        "cop-p1"
+      ],
+      "lessonId": "nb-comprehensive",
+      "source": "ChatGPT Images",
+      "sectionId": "cop-p1"
+    },
+    "comprehensive-cop-p2": {
+      "conceptId": "comprehensive-cop-p2",
+      "family": "comprehensive",
+      "title": "COMPREHENSIVE TESTS AND DOCS — comprehensive test coverage",
+      "alt": "We have comprehensive test coverage for the login flow.",
+      "src": "patterns/comprehensive/comprehensive-cop-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "comprehensive",
+        "cop-p2"
+      ],
+      "lessonId": "nb-comprehensive",
+      "source": "ChatGPT Images",
+      "sectionId": "cop-p2"
+    },
+    "comprehensive-cop-p3": {
+      "conceptId": "comprehensive-cop-p3",
+      "family": "comprehensive",
+      "title": "VERY THOROUGH — very thorough",
+      "alt": "He is very thorough; he checks every line twice.",
+      "src": "patterns/comprehensive/comprehensive-cop-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "comprehensive",
+        "cop-p3"
+      ],
+      "lessonId": "nb-comprehensive",
+      "source": "ChatGPT Images",
+      "sectionId": "cop-p3"
+    },
+    "comprehensive-cop-p4": {
+      "conceptId": "comprehensive-cop-p4",
+      "family": "comprehensive",
+      "title": "COMPREHENSIVE IN EVERYDAY LIFE — a comprehensive check-up",
+      "alt": "My mother had a comprehensive health check-up last week.",
+      "src": "patterns/comprehensive/comprehensive-cop-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "comprehensive",
+        "cop-p4"
+      ],
+      "lessonId": "nb-comprehensive",
+      "source": "ChatGPT Images",
+      "sectionId": "cop-p4"
+    },
+    "eta-overview": {
+      "conceptId": "eta-overview",
+      "family": "eta",
+      "title": "ETA",
+      "alt": "What is the ETA on the fix? We do not have an ETA yet — we are still investigating. The deadline is Friday, but our ETA is Wednesday, so we have two days of buffer. If the ETA changes, flag it early.",
+      "src": "patterns/eta/eta-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "eta",
+        "overview"
+      ],
+      "lessonId": "nb-eta",
+      "source": "ChatGPT Images"
+    },
+    "eta-eta-what": {
+      "conceptId": "eta-eta-what",
+      "family": "eta",
+      "title": "THE ETA ON — the ETA on the fix",
+      "alt": "What is the ETA on the fix?",
+      "src": "patterns/eta/eta-eta-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "eta",
+        "eta-what"
+      ],
+      "lessonId": "nb-eta",
+      "source": "ChatGPT Images",
+      "sectionId": "eta-what"
+    },
+    "eta-eta-change": {
+      "conceptId": "eta-eta-change",
+      "family": "eta",
+      "title": "AN ETA YET — an ETA yet",
+      "alt": "We do not have an ETA yet — we are still investigating.",
+      "src": "patterns/eta/eta-eta-change.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "eta",
+        "eta-change"
+      ],
+      "lessonId": "nb-eta",
+      "source": "ChatGPT Images",
+      "sectionId": "eta-change"
+    },
+    "eta-eta-vs": {
+      "conceptId": "eta-eta-vs",
+      "family": "eta",
+      "title": "OUR ETA — our ETA",
+      "alt": "The deadline is Friday, but our ETA is Wednesday, so we have two days of buffer.",
+      "src": "patterns/eta/eta-eta-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "eta",
+        "eta-vs"
+      ],
+      "lessonId": "nb-eta",
+      "source": "ChatGPT Images",
+      "sectionId": "eta-vs"
+    },
+    "eta-eta-share": {
+      "conceptId": "eta-eta-share",
+      "family": "eta",
+      "title": "FLAG IT EARLY — flag it early",
+      "alt": "If the ETA changes, flag it early.",
+      "src": "patterns/eta/eta-eta-share.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "eta",
+        "eta-share"
+      ],
+      "lessonId": "nb-eta",
+      "source": "ChatGPT Images",
+      "sectionId": "eta-share"
+    },
+    "sync-up-overview": {
+      "conceptId": "sync-up-overview",
+      "family": "sync-up",
+      "title": "SYNC UP",
+      "alt": "Let’s sync up after lunch. We synced up yesterday, so we are on the same page. Let’s catch up over coffee — I have not seen you for ages. Let’s set up a quick sync to unblock the release.",
+      "src": "patterns/sync-up/sync-up-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sync-up",
+        "overview"
+      ],
+      "lessonId": "nb-sync-up",
+      "source": "ChatGPT Images"
+    },
+    "sync-up-syn-what": {
+      "conceptId": "sync-up-syn-what",
+      "family": "sync-up",
+      "title": "SYNC UP — sync up",
+      "alt": "Let’s sync up after lunch.",
+      "src": "patterns/sync-up/sync-up-syn-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sync-up",
+        "syn-what"
+      ],
+      "lessonId": "nb-sync-up",
+      "source": "ChatGPT Images",
+      "sectionId": "syn-what"
+    },
+    "sync-up-syn-time": {
+      "conceptId": "sync-up-syn-time",
+      "family": "sync-up",
+      "title": "SYNCED UP — synced up",
+      "alt": "We synced up yesterday, so we are on the same page.",
+      "src": "patterns/sync-up/sync-up-syn-time.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sync-up",
+        "syn-time"
+      ],
+      "lessonId": "nb-sync-up",
+      "source": "ChatGPT Images",
+      "sectionId": "syn-time"
+    },
+    "sync-up-syn-vs": {
+      "conceptId": "sync-up-syn-vs",
+      "family": "sync-up",
+      "title": "CATCH UP — catch up",
+      "alt": "Let’s catch up over coffee — I have not seen you for ages.",
+      "src": "patterns/sync-up/sync-up-syn-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sync-up",
+        "syn-vs"
+      ],
+      "lessonId": "nb-sync-up",
+      "source": "ChatGPT Images",
+      "sectionId": "syn-vs"
+    },
+    "sync-up-syn-good": {
+      "conceptId": "sync-up-syn-good",
+      "family": "sync-up",
+      "title": "SET UP A QUICK SYNC — set up a quick sync",
+      "alt": "Let’s set up a quick sync to unblock the release.",
+      "src": "patterns/sync-up/sync-up-syn-good.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sync-up",
+        "syn-good"
+      ],
+      "lessonId": "nb-sync-up",
+      "source": "ChatGPT Images",
+      "sectionId": "syn-good"
+    },
+    "trade-off-overview": {
+      "conceptId": "trade-off-overview",
+      "family": "trade-off",
+      "title": "TRADE-OFF",
+      "alt": "There’s a trade-off between speed and cost. Let’s weigh the trade-offs. The trade-off is speed versus cost. If we cache it, we gain speed but lose freshness.",
+      "src": "patterns/trade-off/trade-off-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "trade-off",
+        "overview"
+      ],
+      "lessonId": "nb-trade-off",
+      "source": "ChatGPT Images"
+    },
+    "trade-off-tro-what": {
+      "conceptId": "trade-off-tro-what",
+      "family": "trade-off",
+      "title": "A TRADE-OFF BETWEEN — a trade-off between",
+      "alt": "There’s a trade-off between speed and cost.",
+      "src": "patterns/trade-off/trade-off-tro-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "trade-off",
+        "tro-what"
+      ],
+      "lessonId": "nb-trade-off",
+      "source": "ChatGPT Images",
+      "sectionId": "tro-what"
+    },
+    "trade-off-tro-decide": {
+      "conceptId": "trade-off-tro-decide",
+      "family": "trade-off",
+      "title": "WEIGH THE TRADE-OFFS — weigh the trade-offs",
+      "alt": "Let’s weigh the trade-offs.",
+      "src": "patterns/trade-off/trade-off-tro-decide.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "trade-off",
+        "tro-decide"
+      ],
+      "lessonId": "nb-trade-off",
+      "source": "ChatGPT Images",
+      "sectionId": "tro-decide"
+    },
+    "trade-off-tro-vs": {
+      "conceptId": "trade-off-tro-vs",
+      "family": "trade-off",
+      "title": "SPEED VERSUS COST — The trade-off is",
+      "alt": "The trade-off is speed versus cost.",
+      "src": "patterns/trade-off/trade-off-tro-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "trade-off",
+        "tro-vs"
+      ],
+      "lessonId": "nb-trade-off",
+      "source": "ChatGPT Images",
+      "sectionId": "tro-vs"
+    },
+    "trade-off-tro-explain": {
+      "conceptId": "trade-off-tro-explain",
+      "family": "trade-off",
+      "title": "GAIN SPEED BUT LOSE — gain speed but lose",
+      "alt": "If we cache it, we gain speed but lose freshness.",
+      "src": "patterns/trade-off/trade-off-tro-explain.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "trade-off",
+        "tro-explain"
+      ],
+      "lessonId": "nb-trade-off",
+      "source": "ChatGPT Images",
+      "sectionId": "tro-explain"
+    },
+    "critical-path-overview": {
+      "conceptId": "critical-path-overview",
+      "family": "critical-path",
+      "title": "CRITICAL PATH",
+      "alt": "The API is on the critical path. We have a week of slack on testing. Testing is on the critical path. Let’s take it off the critical path.",
+      "src": "patterns/critical-path/critical-path-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "critical-path",
+        "overview"
+      ],
+      "lessonId": "nb-critical-path",
+      "source": "ChatGPT Images"
+    },
+    "critical-path-crp-what": {
+      "conceptId": "critical-path-crp-what",
+      "family": "critical-path",
+      "title": "ON THE CRITICAL PATH — on the critical path",
+      "alt": "The API is on the critical path.",
+      "src": "patterns/critical-path/critical-path-crp-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "critical-path",
+        "crp-what"
+      ],
+      "lessonId": "nb-critical-path",
+      "source": "ChatGPT Images",
+      "sectionId": "crp-what"
+    },
+    "critical-path-crp-slack": {
+      "conceptId": "critical-path-crp-slack",
+      "family": "critical-path",
+      "title": "A WEEK OF SLACK — a week of slack",
+      "alt": "We have a week of slack on testing.",
+      "src": "patterns/critical-path/critical-path-crp-slack.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "critical-path",
+        "crp-slack"
+      ],
+      "lessonId": "nb-critical-path",
+      "source": "ChatGPT Images",
+      "sectionId": "crp-slack"
+    },
+    "critical-path-crp-vs": {
+      "conceptId": "critical-path-crp-vs",
+      "family": "critical-path",
+      "title": "ON THE CRITICAL PATH — is on the critical path",
+      "alt": "Testing is on the critical path.",
+      "src": "patterns/critical-path/critical-path-crp-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "critical-path",
+        "crp-vs"
+      ],
+      "lessonId": "nb-critical-path",
+      "source": "ChatGPT Images",
+      "sectionId": "crp-vs"
+    },
+    "critical-path-crp-manage": {
+      "conceptId": "critical-path-crp-manage",
+      "family": "critical-path",
+      "title": "OFF THE CRITICAL PATH — take it off the critical path",
+      "alt": "Let’s take it off the critical path.",
+      "src": "patterns/critical-path/critical-path-crp-manage.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "critical-path",
+        "crp-manage"
+      ],
+      "lessonId": "nb-critical-path",
+      "source": "ChatGPT Images",
+      "sectionId": "crp-manage"
     }
   }
 }
