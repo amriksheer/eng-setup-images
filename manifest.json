@@ -21825,6 +21825,451 @@
       "lessonId": "nb-sprint",
       "source": "ChatGPT Images",
       "sectionId": "spr-p4"
+    },
+    "roadmap-overview": {
+      "conceptId": "roadmap-overview",
+      "family": "roadmap",
+      "title": "ROADMAP",
+      "alt": "The manager showed the roadmap for the next six months. Dark mode is on the roadmap for next quarter. We review the roadmap every month.",
+      "src": "patterns/roadmap/roadmap-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "roadmap",
+        "overview"
+      ],
+      "lessonId": "nb-roadmap",
+      "source": "ChatGPT Images"
+    },
+    "roadmap-rdm-p1": {
+      "conceptId": "roadmap-rdm-p1",
+      "family": "roadmap",
+      "title": "ROADMAP — a / the roadmap",
+      "alt": "The manager showed the roadmap for the next six months.",
+      "src": "patterns/roadmap/roadmap-rdm-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "roadmap",
+        "rdm-p1"
+      ],
+      "lessonId": "nb-roadmap",
+      "source": "ChatGPT Images",
+      "sectionId": "rdm-p1"
+    },
+    "roadmap-rdm-p2": {
+      "conceptId": "roadmap-rdm-p2",
+      "family": "roadmap",
+      "title": "ON THE ROADMAP — X is on the roadmap",
+      "alt": "Dark mode is on the roadmap for next quarter.",
+      "src": "patterns/roadmap/roadmap-rdm-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "roadmap",
+        "rdm-p2"
+      ],
+      "lessonId": "nb-roadmap",
+      "source": "ChatGPT Images",
+      "sectionId": "rdm-p2"
+    },
+    "roadmap-rdm-p4": {
+      "conceptId": "roadmap-rdm-p4",
+      "family": "roadmap",
+      "title": "REVIEW THE ROADMAP — review / update the roadmap",
+      "alt": "We review the roadmap every month.",
+      "src": "patterns/roadmap/roadmap-rdm-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "roadmap",
+        "rdm-p4"
+      ],
+      "lessonId": "nb-roadmap",
+      "source": "ChatGPT Images",
+      "sectionId": "rdm-p4"
+    },
+    "dependency-overview": {
+      "conceptId": "dependency-overview",
+      "family": "dependency",
+      "title": "DEPENDENCY",
+      "alt": "The new page depends on the payment service. We have a dependency on the payments team. This pull request adds a new dependency.",
+      "src": "patterns/dependency/dependency-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dependency",
+        "overview"
+      ],
+      "lessonId": "nb-dependency",
+      "source": "ChatGPT Images"
+    },
+    "dependency-dpn-p1": {
+      "conceptId": "dependency-dpn-p1",
+      "family": "dependency",
+      "title": "A DEPENDENCY · DEPEND ON — X depends on Y",
+      "alt": "The new page depends on the payment service.",
+      "src": "patterns/dependency/dependency-dpn-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dependency",
+        "dpn-p1"
+      ],
+      "lessonId": "nb-dependency",
+      "source": "ChatGPT Images",
+      "sectionId": "dpn-p1"
+    },
+    "dependency-dpn-p2": {
+      "conceptId": "dependency-dpn-p2",
+      "family": "dependency",
+      "title": "DEPENDENCY ON — we have a dependency on X",
+      "alt": "We have a dependency on the payments team.",
+      "src": "patterns/dependency/dependency-dpn-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dependency",
+        "dpn-p2"
+      ],
+      "lessonId": "nb-dependency",
+      "source": "ChatGPT Images",
+      "sectionId": "dpn-p2"
+    },
+    "dependency-dpn-p4": {
+      "conceptId": "dependency-dpn-p4",
+      "family": "dependency",
+      "title": "DEPENDENCY — add / update / remove a dependency",
+      "alt": "This pull request adds a new dependency.",
+      "src": "patterns/dependency/dependency-dpn-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dependency",
+        "dpn-p4"
+      ],
+      "lessonId": "nb-dependency",
+      "source": "ChatGPT Images",
+      "sectionId": "dpn-p4"
+    },
+    "capacity-overview": {
+      "conceptId": "capacity-overview",
+      "family": "capacity",
+      "title": "CAPACITY",
+      "alt": "She said, “We don’t have the capacity this month.” “Or if we pause the old reporting work, we can free up capacity now.” We’ve been running over capacity for weeks. Honestly, we don’t have the capacity this month.",
+      "src": "patterns/capacity/capacity-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "capacity",
+        "overview"
+      ],
+      "lessonId": "nb-capacity",
+      "source": "ChatGPT Images"
+    },
+    "capacity-cpc-p1": {
+      "conceptId": "capacity-cpc-p1",
+      "family": "capacity",
+      "title": "HAVE THE CAPACITY — we don’t have the capacity this month",
+      "alt": "She said, “We don’t have the capacity this month.”",
+      "src": "patterns/capacity/capacity-cpc-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "capacity",
+        "cpc-p1"
+      ],
+      "lessonId": "nb-capacity",
+      "source": "ChatGPT Images",
+      "sectionId": "cpc-p1"
+    },
+    "capacity-cpc-p2": {
+      "conceptId": "capacity-cpc-p2",
+      "family": "capacity",
+      "title": "FREE UP CAPACITY — if we pause X, we can free up capacity",
+      "alt": "“Or if we pause the old reporting work, we can free up capacity now.”",
+      "src": "patterns/capacity/capacity-cpc-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "capacity",
+        "cpc-p2"
+      ],
+      "lessonId": "nb-capacity",
+      "source": "ChatGPT Images",
+      "sectionId": "cpc-p2"
+    },
+    "capacity-cpc-p4": {
+      "conceptId": "capacity-cpc-p4",
+      "family": "capacity",
+      "title": "RUNNING OVER CAPACITY — we’ve been over capacity for weeks",
+      "alt": "We’ve been running over capacity for weeks.",
+      "src": "patterns/capacity/capacity-cpc-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "capacity",
+        "cpc-p4"
+      ],
+      "lessonId": "nb-capacity",
+      "source": "ChatGPT Images",
+      "sectionId": "cpc-p4"
+    },
+    "capacity-cpc-speaking": {
+      "conceptId": "capacity-cpc-speaking",
+      "family": "capacity",
+      "title": "HONESTLY — not this month",
+      "alt": "Honestly, we don’t have the capacity this month.",
+      "src": "patterns/capacity/capacity-cpc-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "capacity",
+        "cpc-speaking"
+      ],
+      "lessonId": "nb-capacity",
+      "source": "ChatGPT Images",
+      "sectionId": "cpc-speaking"
+    },
+    "mitigate-overview": {
+      "conceptId": "mitigate-overview",
+      "family": "mitigate",
+      "title": "MITIGATE",
+      "alt": "We are setting up backups to mitigate this risk. A quick rollback mitigated the damage to customers. We can’t prevent the flood, but we can mitigate its impact. We bought travel insurance to mitigate the risks of the trip. The river is rising, so the villagers are using sandbags to mitigate the damage.",
+      "src": "patterns/mitigate/mitigate-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mitigate",
+        "overview"
+      ],
+      "lessonId": "nb-mitigate",
+      "source": "ChatGPT Images"
+    },
+    "mitigate-mit-p1": {
+      "conceptId": "mitigate-mit-p1",
+      "family": "mitigate",
+      "title": "MITIGATE A RISK — mitigate + this risk",
+      "alt": "We are setting up backups to mitigate this risk.",
+      "src": "patterns/mitigate/mitigate-mit-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mitigate",
+        "mit-p1"
+      ],
+      "lessonId": "nb-mitigate",
+      "source": "ChatGPT Images",
+      "sectionId": "mit-p1"
+    },
+    "mitigate-mit-p2": {
+      "conceptId": "mitigate-mit-p2",
+      "family": "mitigate",
+      "title": "MITIGATE THE IMPACT / DAMAGE — mitigated the damage to",
+      "alt": "A quick rollback mitigated the damage to customers.",
+      "src": "patterns/mitigate/mitigate-mit-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mitigate",
+        "mit-p2"
+      ],
+      "lessonId": "nb-mitigate",
+      "source": "ChatGPT Images",
+      "sectionId": "mit-p2"
+    },
+    "mitigate-mit-p3": {
+      "conceptId": "mitigate-mit-p3",
+      "family": "mitigate",
+      "title": "MITIGATE ITS IMPACT — can’t prevent…, but can mitigate",
+      "alt": "We can’t prevent the flood, but we can mitigate its impact.",
+      "src": "patterns/mitigate/mitigate-mit-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mitigate",
+        "mit-p3"
+      ],
+      "lessonId": "nb-mitigate",
+      "source": "ChatGPT Images",
+      "sectionId": "mit-p3"
+    },
+    "mitigate-mit-p4": {
+      "conceptId": "mitigate-mit-p4",
+      "family": "mitigate",
+      "title": "TO MITIGATE THE RISKS — to mitigate the risks of",
+      "alt": "We bought travel insurance to mitigate the risks of the trip.",
+      "src": "patterns/mitigate/mitigate-mit-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mitigate",
+        "mit-p4"
+      ],
+      "lessonId": "nb-mitigate",
+      "source": "ChatGPT Images",
+      "sectionId": "mit-p4"
+    },
+    "mitigate-mit-sandbag-wall": {
+      "conceptId": "mitigate-mit-sandbag-wall",
+      "family": "mitigate",
+      "title": "UNDER THE HOOD — use X to mitigate the damage",
+      "alt": "The river is rising, so the villagers are using sandbags to mitigate the damage.",
+      "src": "patterns/mitigate/mitigate-mit-sandbag-wall.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mitigate",
+        "mit-sandbag-wall"
+      ],
+      "lessonId": "nb-mitigate",
+      "source": "ChatGPT Images",
+      "sectionId": "mit-sandbag-wall"
+    },
+    "reconcile-overview": {
+      "conceptId": "reconcile-overview",
+      "family": "reconcile",
+      "title": "RECONCILE",
+      "alt": "The accountant reconciles the bank statement with the ledger every month. There is still a discrepancy of a thousand rupees to reconcile. Comparing only shows the difference; reconciling resolves it. We have to reconcile two very different views on the plan. Our cash book and the bank statement are two records that should tell the same story.",
+      "src": "patterns/reconcile/reconcile-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reconcile",
+        "overview"
+      ],
+      "lessonId": "nb-reconcile",
+      "source": "ChatGPT Images"
+    },
+    "reconcile-ren-p1": {
+      "conceptId": "reconcile-ren-p1",
+      "family": "reconcile",
+      "title": "RECONCILE A WITH B — reconcile A with B",
+      "alt": "The accountant reconciles the bank statement with the ledger every month.",
+      "src": "patterns/reconcile/reconcile-ren-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reconcile",
+        "ren-p1"
+      ],
+      "lessonId": "nb-reconcile",
+      "source": "ChatGPT Images",
+      "sectionId": "ren-p1"
+    },
+    "reconcile-ren-p2": {
+      "conceptId": "reconcile-ren-p2",
+      "family": "reconcile",
+      "title": "RECONCILE THE GAP — a discrepancy to reconcile",
+      "alt": "There is still a discrepancy of a thousand rupees to reconcile.",
+      "src": "patterns/reconcile/reconcile-ren-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reconcile",
+        "ren-p2"
+      ],
+      "lessonId": "nb-reconcile",
+      "source": "ChatGPT Images",
+      "sectionId": "ren-p2"
+    },
+    "reconcile-ren-p3": {
+      "conceptId": "reconcile-ren-p3",
+      "family": "reconcile",
+      "title": "RECONCILING RESOLVES IT — comparing shows; reconciling resolves",
+      "alt": "Comparing only shows the difference; reconciling resolves it.",
+      "src": "patterns/reconcile/reconcile-ren-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reconcile",
+        "ren-p3"
+      ],
+      "lessonId": "nb-reconcile",
+      "source": "ChatGPT Images",
+      "sectionId": "ren-p3"
+    },
+    "reconcile-ren-p4": {
+      "conceptId": "reconcile-ren-p4",
+      "family": "reconcile",
+      "title": "RECONCILE TWO VERY DIFFERENT VIEWS — reconcile two views",
+      "alt": "We have to reconcile two very different views on the plan.",
+      "src": "patterns/reconcile/reconcile-ren-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reconcile",
+        "ren-p4"
+      ],
+      "lessonId": "nb-reconcile",
+      "source": "ChatGPT Images",
+      "sectionId": "ren-p4"
+    },
+    "reconcile-ren-two-ledgers": {
+      "conceptId": "reconcile-ren-two-ledgers",
+      "family": "reconcile",
+      "title": "UNDER THE HOOD — two records that should tell the same story",
+      "alt": "Our cash book and the bank statement are two records that should tell the same story.",
+      "src": "patterns/reconcile/reconcile-ren-two-ledgers.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reconcile",
+        "ren-two-ledgers"
+      ],
+      "lessonId": "nb-reconcile",
+      "source": "ChatGPT Images",
+      "sectionId": "ren-two-ledgers"
     }
   }
 }
