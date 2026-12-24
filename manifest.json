@@ -19137,6 +19137,451 @@
       "lessonId": "nb-housework-do-make",
       "source": "Antigravity",
       "sectionId": "result-visible-now"
+    },
+    "grounding-overview": {
+      "conceptId": "grounding-overview",
+      "family": "grounding",
+      "title": "GROUNDING",
+      "alt": "Let’s ground the answers in the help centre. We retrieve the relevant articles first. This answer is grounded — see the links below. The bot is only as good as its sources.",
+      "src": "patterns/grounding/grounding-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "grounding",
+        "overview"
+      ],
+      "lessonId": "nb-grounding",
+      "source": "ChatGPT Images"
+    },
+    "grounding-grd-what": {
+      "conceptId": "grounding-grd-what",
+      "family": "grounding",
+      "title": "GROUND THE ANSWERS IN — ground the answers in",
+      "alt": "Let’s ground the answers in the help centre.",
+      "src": "patterns/grounding/grounding-grd-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "grounding",
+        "grd-what"
+      ],
+      "lessonId": "nb-grounding",
+      "source": "ChatGPT Images",
+      "sectionId": "grd-what"
+    },
+    "grounding-grd-how": {
+      "conceptId": "grounding-grd-how",
+      "family": "grounding",
+      "title": "RETRIEVE THE RELEVANT ARTICLES — retrieve the relevant articles",
+      "alt": "We retrieve the relevant articles first.",
+      "src": "patterns/grounding/grounding-grd-how.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "grounding",
+        "grd-how"
+      ],
+      "lessonId": "nb-grounding",
+      "source": "ChatGPT Images",
+      "sectionId": "grd-how"
+    },
+    "grounding-grd-vs": {
+      "conceptId": "grounding-grd-vs",
+      "family": "grounding",
+      "title": "IS GROUNDED — is grounded",
+      "alt": "This answer is grounded — see the links below.",
+      "src": "patterns/grounding/grounding-grd-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "grounding",
+        "grd-vs"
+      ],
+      "lessonId": "nb-grounding",
+      "source": "ChatGPT Images",
+      "sectionId": "grd-vs"
+    },
+    "grounding-grd-limits": {
+      "conceptId": "grounding-grd-limits",
+      "family": "grounding",
+      "title": "ONLY AS GOOD AS ITS SOURCES — only as good as the sources",
+      "alt": "The bot is only as good as its sources.",
+      "src": "patterns/grounding/grounding-grd-limits.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "grounding",
+        "grd-limits"
+      ],
+      "lessonId": "nb-grounding",
+      "source": "ChatGPT Images",
+      "sectionId": "grd-limits"
+    },
+    "inference-overview": {
+      "conceptId": "inference-overview",
+      "family": "inference",
+      "title": "INFERENCE",
+      "alt": "We run inference on GPUs in Mumbai. She didn’t say it, but I inferred it from her email. Training took three weeks. Inference latency is too high on the big model.",
+      "src": "patterns/inference/inference-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "inference",
+        "overview"
+      ],
+      "lessonId": "nb-inference",
+      "source": "ChatGPT Images"
+    },
+    "inference-inf-ai": {
+      "conceptId": "inference-inf-ai",
+      "family": "inference",
+      "title": "RUN INFERENCE ON — run inference on",
+      "alt": "We run inference on GPUs in Mumbai.",
+      "src": "patterns/inference/inference-inf-ai.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "inference",
+        "inf-ai"
+      ],
+      "lessonId": "nb-inference",
+      "source": "ChatGPT Images",
+      "sectionId": "inf-ai"
+    },
+    "inference-inf-everyday": {
+      "conceptId": "inference-inf-everyday",
+      "family": "inference",
+      "title": "INFERRED IT FROM HER EMAIL — inferred it from her email",
+      "alt": "She didn’t say it, but I inferred it from her email.",
+      "src": "patterns/inference/inference-inf-everyday.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "inference",
+        "inf-everyday"
+      ],
+      "lessonId": "nb-inference",
+      "source": "ChatGPT Images",
+      "sectionId": "inf-everyday"
+    },
+    "inference-inf-vs": {
+      "conceptId": "inference-inf-vs",
+      "family": "inference",
+      "title": "TRAINING TOOK — Training took three weeks",
+      "alt": "Training took three weeks.",
+      "src": "patterns/inference/inference-inf-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "inference",
+        "inf-vs"
+      ],
+      "lessonId": "nb-inference",
+      "source": "ChatGPT Images",
+      "sectionId": "inf-vs"
+    },
+    "inference-inf-cost": {
+      "conceptId": "inference-inf-cost",
+      "family": "inference",
+      "title": "INFERENCE LATENCY IS TOO HIGH — Inference latency is too high",
+      "alt": "Inference latency is too high on the big model.",
+      "src": "patterns/inference/inference-inf-cost.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "inference",
+        "inf-cost"
+      ],
+      "lessonId": "nb-inference",
+      "source": "ChatGPT Images",
+      "sectionId": "inf-cost"
+    },
+    "guardrails-overview": {
+      "conceptId": "guardrails-overview",
+      "family": "guardrails",
+      "title": "GUARDRAILS",
+      "alt": "We need to put guardrails in place before this goes live. The first check blocks harmful requests. Add a guardrail for large refunds. The guardrails are too strict; they block normal questions.",
+      "src": "patterns/guardrails/guardrails-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "guardrails",
+        "overview"
+      ],
+      "lessonId": "nb-guardrails",
+      "source": "ChatGPT Images"
+    },
+    "guardrails-gdl-what": {
+      "conceptId": "guardrails-gdl-what",
+      "family": "guardrails",
+      "title": "PUT GUARDRAILS IN PLACE — put guardrails in place",
+      "alt": "We need to put guardrails in place before this goes live.",
+      "src": "patterns/guardrails/guardrails-gdl-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "guardrails",
+        "gdl-what"
+      ],
+      "lessonId": "nb-guardrails",
+      "source": "ChatGPT Images",
+      "sectionId": "gdl-what"
+    },
+    "guardrails-gdl-kinds": {
+      "conceptId": "guardrails-gdl-kinds",
+      "family": "guardrails",
+      "title": "BLOCKS HARMFUL REQUESTS — blocks harmful requests",
+      "alt": "The first check blocks harmful requests.",
+      "src": "patterns/guardrails/guardrails-gdl-kinds.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "guardrails",
+        "gdl-kinds"
+      ],
+      "lessonId": "nb-guardrails",
+      "source": "ChatGPT Images",
+      "sectionId": "gdl-kinds"
+    },
+    "guardrails-gdl-vs": {
+      "conceptId": "guardrails-gdl-vs",
+      "family": "guardrails",
+      "title": "ADD A GUARDRAIL FOR — Add a guardrail for",
+      "alt": "Add a guardrail for large refunds.",
+      "src": "patterns/guardrails/guardrails-gdl-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "guardrails",
+        "gdl-vs"
+      ],
+      "lessonId": "nb-guardrails",
+      "source": "ChatGPT Images",
+      "sectionId": "gdl-vs"
+    },
+    "guardrails-gdl-balance": {
+      "conceptId": "guardrails-gdl-balance",
+      "family": "guardrails",
+      "title": "ARE TOO STRICT — are too strict",
+      "alt": "The guardrails are too strict; they block normal questions.",
+      "src": "patterns/guardrails/guardrails-gdl-balance.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "guardrails",
+        "gdl-balance"
+      ],
+      "lessonId": "nb-guardrails",
+      "source": "ChatGPT Images",
+      "sectionId": "gdl-balance"
+    },
+    "drift-overview": {
+      "conceptId": "drift-overview",
+      "family": "drift",
+      "title": "DRIFT",
+      "alt": "Staging has drifted from production. We have config drift on the web servers. The config has slowly drifted. We need to detect drift early.",
+      "src": "patterns/drift/drift-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "drift",
+        "overview"
+      ],
+      "lessonId": "nb-drift",
+      "source": "ChatGPT Images"
+    },
+    "drift-drf-what": {
+      "conceptId": "drift-drf-what",
+      "family": "drift",
+      "title": "HAS DRIFTED FROM — has drifted from",
+      "alt": "Staging has drifted from production.",
+      "src": "patterns/drift/drift-drf-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "drift",
+        "drf-what"
+      ],
+      "lessonId": "nb-drift",
+      "source": "ChatGPT Images",
+      "sectionId": "drf-what"
+    },
+    "drift-drf-kinds": {
+      "conceptId": "drift-drf-kinds",
+      "family": "drift",
+      "title": "CONFIG DRIFT — config drift",
+      "alt": "We have config drift on the web servers.",
+      "src": "patterns/drift/drift-drf-kinds.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "drift",
+        "drf-kinds"
+      ],
+      "lessonId": "nb-drift",
+      "source": "ChatGPT Images",
+      "sectionId": "drf-kinds"
+    },
+    "drift-drf-vs": {
+      "conceptId": "drift-drf-vs",
+      "family": "drift",
+      "title": "HAS SLOWLY DRIFTED — has drifted",
+      "alt": "The config has slowly drifted.",
+      "src": "patterns/drift/drift-drf-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "drift",
+        "drf-vs"
+      ],
+      "lessonId": "nb-drift",
+      "source": "ChatGPT Images",
+      "sectionId": "drf-vs"
+    },
+    "drift-drf-fix": {
+      "conceptId": "drift-drf-fix",
+      "family": "drift",
+      "title": "DETECT DRIFT EARLY — detect drift early",
+      "alt": "We need to detect drift early.",
+      "src": "patterns/drift/drift-drf-fix.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "drift",
+        "drf-fix"
+      ],
+      "lessonId": "nb-drift",
+      "source": "ChatGPT Images",
+      "sectionId": "drf-fix"
+    },
+    "north-star-overview": {
+      "conceptId": "north-star-overview",
+      "family": "north-star",
+      "title": "NORTH STAR",
+      "alt": "Our north star is weekly returning customers. Does this move us toward our north star? Retention is our north star. It’s a nice idea, but it’s off-strategy.",
+      "src": "patterns/north-star/north-star-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "north-star",
+        "overview"
+      ],
+      "lessonId": "nb-north-star",
+      "source": "ChatGPT Images"
+    },
+    "north-star-nst-what": {
+      "conceptId": "north-star-nst-what",
+      "family": "north-star",
+      "title": "OUR NORTH STAR IS — our north star is",
+      "alt": "Our north star is weekly returning customers.",
+      "src": "patterns/north-star/north-star-nst-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "north-star",
+        "nst-what"
+      ],
+      "lessonId": "nb-north-star",
+      "source": "ChatGPT Images",
+      "sectionId": "nst-what"
+    },
+    "north-star-nst-test": {
+      "conceptId": "north-star-nst-test",
+      "family": "north-star",
+      "title": "MOVE US TOWARD — move us toward",
+      "alt": "Does this move us toward our north star?",
+      "src": "patterns/north-star/north-star-nst-test.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "north-star",
+        "nst-test"
+      ],
+      "lessonId": "nb-north-star",
+      "source": "ChatGPT Images",
+      "sectionId": "nst-test"
+    },
+    "north-star-nst-vs": {
+      "conceptId": "north-star-nst-vs",
+      "family": "north-star",
+      "title": "IS OUR NORTH STAR — is our north star",
+      "alt": "Retention is our north star.",
+      "src": "patterns/north-star/north-star-nst-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "north-star",
+        "nst-vs"
+      ],
+      "lessonId": "nb-north-star",
+      "source": "ChatGPT Images",
+      "sectionId": "nst-vs"
+    },
+    "north-star-nst-no": {
+      "conceptId": "north-star-nst-no",
+      "family": "north-star",
+      "title": "BUT IT’S OFF-STRATEGY — but it’s off-strategy",
+      "alt": "It’s a nice idea, but it’s off-strategy.",
+      "src": "patterns/north-star/north-star-nst-no.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "north-star",
+        "nst-no"
+      ],
+      "lessonId": "nb-north-star",
+      "source": "ChatGPT Images",
+      "sectionId": "nst-no"
     }
   }
 }
