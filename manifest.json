@@ -19137,6 +19137,1750 @@
       "lessonId": "nb-housework-do-make",
       "source": "Antigravity",
       "sectionId": "result-visible-now"
+    },
+    "grounding-overview": {
+      "conceptId": "grounding-overview",
+      "family": "grounding",
+      "title": "GROUNDING",
+      "alt": "Let’s ground the answers in the help centre. We retrieve the relevant articles first. This answer is grounded — see the links below. The bot is only as good as its sources.",
+      "src": "patterns/grounding/grounding-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "grounding",
+        "overview"
+      ],
+      "lessonId": "nb-grounding",
+      "source": "ChatGPT Images"
+    },
+    "grounding-grd-what": {
+      "conceptId": "grounding-grd-what",
+      "family": "grounding",
+      "title": "GROUND THE ANSWERS IN — ground the answers in",
+      "alt": "Let’s ground the answers in the help centre.",
+      "src": "patterns/grounding/grounding-grd-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "grounding",
+        "grd-what"
+      ],
+      "lessonId": "nb-grounding",
+      "source": "ChatGPT Images",
+      "sectionId": "grd-what"
+    },
+    "grounding-grd-how": {
+      "conceptId": "grounding-grd-how",
+      "family": "grounding",
+      "title": "RETRIEVE THE RELEVANT ARTICLES — retrieve the relevant articles",
+      "alt": "We retrieve the relevant articles first.",
+      "src": "patterns/grounding/grounding-grd-how.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "grounding",
+        "grd-how"
+      ],
+      "lessonId": "nb-grounding",
+      "source": "ChatGPT Images",
+      "sectionId": "grd-how"
+    },
+    "grounding-grd-vs": {
+      "conceptId": "grounding-grd-vs",
+      "family": "grounding",
+      "title": "IS GROUNDED — is grounded",
+      "alt": "This answer is grounded — see the links below.",
+      "src": "patterns/grounding/grounding-grd-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "grounding",
+        "grd-vs"
+      ],
+      "lessonId": "nb-grounding",
+      "source": "ChatGPT Images",
+      "sectionId": "grd-vs"
+    },
+    "grounding-grd-limits": {
+      "conceptId": "grounding-grd-limits",
+      "family": "grounding",
+      "title": "ONLY AS GOOD AS ITS SOURCES — only as good as the sources",
+      "alt": "The bot is only as good as its sources.",
+      "src": "patterns/grounding/grounding-grd-limits.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "grounding",
+        "grd-limits"
+      ],
+      "lessonId": "nb-grounding",
+      "source": "ChatGPT Images",
+      "sectionId": "grd-limits"
+    },
+    "inference-overview": {
+      "conceptId": "inference-overview",
+      "family": "inference",
+      "title": "INFERENCE",
+      "alt": "We run inference on GPUs in Mumbai. She didn’t say it, but I inferred it from her email. Training took three weeks. Inference latency is too high on the big model.",
+      "src": "patterns/inference/inference-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "inference",
+        "overview"
+      ],
+      "lessonId": "nb-inference",
+      "source": "ChatGPT Images"
+    },
+    "inference-inf-ai": {
+      "conceptId": "inference-inf-ai",
+      "family": "inference",
+      "title": "RUN INFERENCE ON — run inference on",
+      "alt": "We run inference on GPUs in Mumbai.",
+      "src": "patterns/inference/inference-inf-ai.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "inference",
+        "inf-ai"
+      ],
+      "lessonId": "nb-inference",
+      "source": "ChatGPT Images",
+      "sectionId": "inf-ai"
+    },
+    "inference-inf-everyday": {
+      "conceptId": "inference-inf-everyday",
+      "family": "inference",
+      "title": "INFERRED IT FROM HER EMAIL — inferred it from her email",
+      "alt": "She didn’t say it, but I inferred it from her email.",
+      "src": "patterns/inference/inference-inf-everyday.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "inference",
+        "inf-everyday"
+      ],
+      "lessonId": "nb-inference",
+      "source": "ChatGPT Images",
+      "sectionId": "inf-everyday"
+    },
+    "inference-inf-vs": {
+      "conceptId": "inference-inf-vs",
+      "family": "inference",
+      "title": "TRAINING TOOK — Training took three weeks",
+      "alt": "Training took three weeks.",
+      "src": "patterns/inference/inference-inf-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "inference",
+        "inf-vs"
+      ],
+      "lessonId": "nb-inference",
+      "source": "ChatGPT Images",
+      "sectionId": "inf-vs"
+    },
+    "inference-inf-cost": {
+      "conceptId": "inference-inf-cost",
+      "family": "inference",
+      "title": "INFERENCE LATENCY IS TOO HIGH — Inference latency is too high",
+      "alt": "Inference latency is too high on the big model.",
+      "src": "patterns/inference/inference-inf-cost.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "inference",
+        "inf-cost"
+      ],
+      "lessonId": "nb-inference",
+      "source": "ChatGPT Images",
+      "sectionId": "inf-cost"
+    },
+    "guardrails-overview": {
+      "conceptId": "guardrails-overview",
+      "family": "guardrails",
+      "title": "GUARDRAILS",
+      "alt": "We need to put guardrails in place before this goes live. The first check blocks harmful requests. Add a guardrail for large refunds. The guardrails are too strict; they block normal questions.",
+      "src": "patterns/guardrails/guardrails-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "guardrails",
+        "overview"
+      ],
+      "lessonId": "nb-guardrails",
+      "source": "ChatGPT Images"
+    },
+    "guardrails-gdl-what": {
+      "conceptId": "guardrails-gdl-what",
+      "family": "guardrails",
+      "title": "PUT GUARDRAILS IN PLACE — put guardrails in place",
+      "alt": "We need to put guardrails in place before this goes live.",
+      "src": "patterns/guardrails/guardrails-gdl-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "guardrails",
+        "gdl-what"
+      ],
+      "lessonId": "nb-guardrails",
+      "source": "ChatGPT Images",
+      "sectionId": "gdl-what"
+    },
+    "guardrails-gdl-kinds": {
+      "conceptId": "guardrails-gdl-kinds",
+      "family": "guardrails",
+      "title": "BLOCKS HARMFUL REQUESTS — blocks harmful requests",
+      "alt": "The first check blocks harmful requests.",
+      "src": "patterns/guardrails/guardrails-gdl-kinds.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "guardrails",
+        "gdl-kinds"
+      ],
+      "lessonId": "nb-guardrails",
+      "source": "ChatGPT Images",
+      "sectionId": "gdl-kinds"
+    },
+    "guardrails-gdl-vs": {
+      "conceptId": "guardrails-gdl-vs",
+      "family": "guardrails",
+      "title": "ADD A GUARDRAIL FOR — Add a guardrail for",
+      "alt": "Add a guardrail for large refunds.",
+      "src": "patterns/guardrails/guardrails-gdl-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "guardrails",
+        "gdl-vs"
+      ],
+      "lessonId": "nb-guardrails",
+      "source": "ChatGPT Images",
+      "sectionId": "gdl-vs"
+    },
+    "guardrails-gdl-balance": {
+      "conceptId": "guardrails-gdl-balance",
+      "family": "guardrails",
+      "title": "ARE TOO STRICT — are too strict",
+      "alt": "The guardrails are too strict; they block normal questions.",
+      "src": "patterns/guardrails/guardrails-gdl-balance.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "guardrails",
+        "gdl-balance"
+      ],
+      "lessonId": "nb-guardrails",
+      "source": "ChatGPT Images",
+      "sectionId": "gdl-balance"
+    },
+    "drift-overview": {
+      "conceptId": "drift-overview",
+      "family": "drift",
+      "title": "DRIFT",
+      "alt": "Staging has drifted from production. We have config drift on the web servers. The config has slowly drifted. We need to detect drift early.",
+      "src": "patterns/drift/drift-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "drift",
+        "overview"
+      ],
+      "lessonId": "nb-drift",
+      "source": "ChatGPT Images"
+    },
+    "drift-drf-what": {
+      "conceptId": "drift-drf-what",
+      "family": "drift",
+      "title": "HAS DRIFTED FROM — has drifted from",
+      "alt": "Staging has drifted from production.",
+      "src": "patterns/drift/drift-drf-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "drift",
+        "drf-what"
+      ],
+      "lessonId": "nb-drift",
+      "source": "ChatGPT Images",
+      "sectionId": "drf-what"
+    },
+    "drift-drf-kinds": {
+      "conceptId": "drift-drf-kinds",
+      "family": "drift",
+      "title": "CONFIG DRIFT — config drift",
+      "alt": "We have config drift on the web servers.",
+      "src": "patterns/drift/drift-drf-kinds.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "drift",
+        "drf-kinds"
+      ],
+      "lessonId": "nb-drift",
+      "source": "ChatGPT Images",
+      "sectionId": "drf-kinds"
+    },
+    "drift-drf-vs": {
+      "conceptId": "drift-drf-vs",
+      "family": "drift",
+      "title": "HAS SLOWLY DRIFTED — has drifted",
+      "alt": "The config has slowly drifted.",
+      "src": "patterns/drift/drift-drf-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "drift",
+        "drf-vs"
+      ],
+      "lessonId": "nb-drift",
+      "source": "ChatGPT Images",
+      "sectionId": "drf-vs"
+    },
+    "drift-drf-fix": {
+      "conceptId": "drift-drf-fix",
+      "family": "drift",
+      "title": "DETECT DRIFT EARLY — detect drift early",
+      "alt": "We need to detect drift early.",
+      "src": "patterns/drift/drift-drf-fix.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "drift",
+        "drf-fix"
+      ],
+      "lessonId": "nb-drift",
+      "source": "ChatGPT Images",
+      "sectionId": "drf-fix"
+    },
+    "north-star-overview": {
+      "conceptId": "north-star-overview",
+      "family": "north-star",
+      "title": "NORTH STAR",
+      "alt": "Our north star is weekly returning customers. Does this move us toward our north star? Retention is our north star. It’s a nice idea, but it’s off-strategy.",
+      "src": "patterns/north-star/north-star-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "north-star",
+        "overview"
+      ],
+      "lessonId": "nb-north-star",
+      "source": "ChatGPT Images"
+    },
+    "north-star-nst-what": {
+      "conceptId": "north-star-nst-what",
+      "family": "north-star",
+      "title": "OUR NORTH STAR IS — our north star is",
+      "alt": "Our north star is weekly returning customers.",
+      "src": "patterns/north-star/north-star-nst-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "north-star",
+        "nst-what"
+      ],
+      "lessonId": "nb-north-star",
+      "source": "ChatGPT Images",
+      "sectionId": "nst-what"
+    },
+    "north-star-nst-test": {
+      "conceptId": "north-star-nst-test",
+      "family": "north-star",
+      "title": "MOVE US TOWARD — move us toward",
+      "alt": "Does this move us toward our north star?",
+      "src": "patterns/north-star/north-star-nst-test.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "north-star",
+        "nst-test"
+      ],
+      "lessonId": "nb-north-star",
+      "source": "ChatGPT Images",
+      "sectionId": "nst-test"
+    },
+    "north-star-nst-vs": {
+      "conceptId": "north-star-nst-vs",
+      "family": "north-star",
+      "title": "IS OUR NORTH STAR — is our north star",
+      "alt": "Retention is our north star.",
+      "src": "patterns/north-star/north-star-nst-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "north-star",
+        "nst-vs"
+      ],
+      "lessonId": "nb-north-star",
+      "source": "ChatGPT Images",
+      "sectionId": "nst-vs"
+    },
+    "north-star-nst-no": {
+      "conceptId": "north-star-nst-no",
+      "family": "north-star",
+      "title": "BUT IT’S OFF-STRATEGY — but it’s off-strategy",
+      "alt": "It’s a nice idea, but it’s off-strategy.",
+      "src": "patterns/north-star/north-star-nst-no.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "north-star",
+        "nst-no"
+      ],
+      "lessonId": "nb-north-star",
+      "source": "ChatGPT Images",
+      "sectionId": "nst-no"
+    },
+    "dogfooding-overview": {
+      "conceptId": "dogfooding-overview",
+      "family": "dogfooding",
+      "title": "DOGFOODING",
+      "alt": "We dogfood our own app. We caught it while dogfooding. We’re dogfooding it this month. Let’s roll it out internally first.",
+      "src": "patterns/dogfooding/dogfooding-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dogfooding",
+        "overview"
+      ],
+      "lessonId": "nb-dogfooding",
+      "source": "ChatGPT Images"
+    },
+    "dogfooding-dgf-what": {
+      "conceptId": "dogfooding-dgf-what",
+      "family": "dogfooding",
+      "title": "DOGFOOD OUR OWN APP — dogfood our own app",
+      "alt": "We dogfood our own app.",
+      "src": "patterns/dogfooding/dogfooding-dgf-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dogfooding",
+        "dgf-what"
+      ],
+      "lessonId": "nb-dogfooding",
+      "source": "ChatGPT Images",
+      "sectionId": "dgf-what"
+    },
+    "dogfooding-dgf-catch": {
+      "conceptId": "dogfooding-dgf-catch",
+      "family": "dogfooding",
+      "title": "WHILE DOGFOODING — caught it while dogfooding",
+      "alt": "We caught it while dogfooding.",
+      "src": "patterns/dogfooding/dogfooding-dgf-catch.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dogfooding",
+        "dgf-catch"
+      ],
+      "lessonId": "nb-dogfooding",
+      "source": "ChatGPT Images",
+      "sectionId": "dgf-catch"
+    },
+    "dogfooding-dgf-vs": {
+      "conceptId": "dogfooding-dgf-vs",
+      "family": "dogfooding",
+      "title": "DOGFOODING IT THIS MONTH — dogfooding it this month",
+      "alt": "We’re dogfooding it this month.",
+      "src": "patterns/dogfooding/dogfooding-dgf-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dogfooding",
+        "dgf-vs"
+      ],
+      "lessonId": "nb-dogfooding",
+      "source": "ChatGPT Images",
+      "sectionId": "dgf-vs"
+    },
+    "dogfooding-dgf-rollout": {
+      "conceptId": "dogfooding-dgf-rollout",
+      "family": "dogfooding",
+      "title": "INTERNALLY FIRST — internally first",
+      "alt": "Let’s roll it out internally first.",
+      "src": "patterns/dogfooding/dogfooding-dgf-rollout.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dogfooding",
+        "dgf-rollout"
+      ],
+      "lessonId": "nb-dogfooding",
+      "source": "ChatGPT Images",
+      "sectionId": "dgf-rollout"
+    },
+    "proof-of-concept-overview": {
+      "conceptId": "proof-of-concept-overview",
+      "family": "proof-of-concept",
+      "title": "PROOF OF CONCEPT",
+      "alt": "Let’s build a quick proof of concept first. It’s just a proof of concept, so the code is rough. We need a proof of concept to see if it’s even possible. The POC worked, so we can go ahead.",
+      "src": "patterns/proof-of-concept/proof-of-concept-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "proof-of-concept",
+        "overview"
+      ],
+      "lessonId": "nb-proof-of-concept",
+      "source": "ChatGPT Images"
+    },
+    "proof-of-concept-poc-what": {
+      "conceptId": "proof-of-concept-poc-what",
+      "family": "proof-of-concept",
+      "title": "A QUICK PROOF OF CONCEPT — a quick proof of concept",
+      "alt": "Let’s build a quick proof of concept first.",
+      "src": "patterns/proof-of-concept/proof-of-concept-poc-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "proof-of-concept",
+        "poc-what"
+      ],
+      "lessonId": "nb-proof-of-concept",
+      "source": "ChatGPT Images",
+      "sectionId": "poc-what"
+    },
+    "proof-of-concept-poc-rough": {
+      "conceptId": "proof-of-concept-poc-rough",
+      "family": "proof-of-concept",
+      "title": "JUST A PROOF OF CONCEPT — just a proof of concept",
+      "alt": "It’s just a proof of concept, so the code is rough.",
+      "src": "patterns/proof-of-concept/proof-of-concept-poc-rough.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "proof-of-concept",
+        "poc-rough"
+      ],
+      "lessonId": "nb-proof-of-concept",
+      "source": "ChatGPT Images",
+      "sectionId": "poc-rough"
+    },
+    "proof-of-concept-poc-vs": {
+      "conceptId": "proof-of-concept-poc-vs",
+      "family": "proof-of-concept",
+      "title": "A PROOF OF CONCEPT TO SEE IF — a proof of concept to see if",
+      "alt": "We need a proof of concept to see if it’s even possible.",
+      "src": "patterns/proof-of-concept/proof-of-concept-poc-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "proof-of-concept",
+        "poc-vs"
+      ],
+      "lessonId": "nb-proof-of-concept",
+      "source": "ChatGPT Images",
+      "sectionId": "poc-vs"
+    },
+    "proof-of-concept-poc-result": {
+      "conceptId": "proof-of-concept-poc-result",
+      "family": "proof-of-concept",
+      "title": "SO WE CAN GO AHEAD — worked, so we can go ahead",
+      "alt": "The POC worked, so we can go ahead.",
+      "src": "patterns/proof-of-concept/proof-of-concept-poc-result.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "proof-of-concept",
+        "poc-result"
+      ],
+      "lessonId": "nb-proof-of-concept",
+      "source": "ChatGPT Images",
+      "sectionId": "poc-result"
+    },
+    "prompt-overview": {
+      "conceptId": "prompt-overview",
+      "family": "prompt",
+      "title": "PROMPT",
+      "alt": "Ravi typed to the AI: “Write an email to the client.” Your prompt is too vague. I tweaked the prompt and added two examples.",
+      "src": "patterns/prompt/prompt-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "prompt",
+        "overview"
+      ],
+      "lessonId": "nb-prompt",
+      "source": "ChatGPT Images"
+    },
+    "prompt-pro-p1": {
+      "conceptId": "prompt-pro-p1",
+      "family": "prompt",
+      "title": "TYPED — I wrote a prompt for X",
+      "alt": "Ravi typed to the AI: “Write an email to the client.”",
+      "src": "patterns/prompt/prompt-pro-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "prompt",
+        "pro-p1"
+      ],
+      "lessonId": "nb-prompt",
+      "source": "ChatGPT Images",
+      "sectionId": "pro-p1"
+    },
+    "prompt-pro-p2": {
+      "conceptId": "prompt-pro-p2",
+      "family": "prompt",
+      "title": "TOO VAGUE — your prompt is too vague",
+      "alt": "Your prompt is too vague.",
+      "src": "patterns/prompt/prompt-pro-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "prompt",
+        "pro-p2"
+      ],
+      "lessonId": "nb-prompt",
+      "source": "ChatGPT Images",
+      "sectionId": "pro-p2"
+    },
+    "prompt-pro-p4": {
+      "conceptId": "prompt-pro-p4",
+      "family": "prompt",
+      "title": "TWEAKED THE PROMPT — I tweaked the prompt and…",
+      "alt": "I tweaked the prompt and added two examples.",
+      "src": "patterns/prompt/prompt-pro-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "prompt",
+        "pro-p4"
+      ],
+      "lessonId": "nb-prompt",
+      "source": "ChatGPT Images",
+      "sectionId": "pro-p4"
+    },
+    "context-window-overview": {
+      "conceptId": "context-window-overview",
+      "family": "context-window",
+      "title": "CONTEXT WINDOW",
+      "alt": "That was more than its context window. This model has a 200,000-token context window. Next time Nina gave it only the five files it needed. In long chats, the bot forgets the customer’s name.",
+      "src": "patterns/context-window/context-window-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "context-window",
+        "overview"
+      ],
+      "lessonId": "nb-context-window",
+      "source": "ChatGPT Images"
+    },
+    "context-window-con-p1": {
+      "conceptId": "context-window-con-p1",
+      "family": "context-window",
+      "title": "CONTEXT WINDOW — X won’t fit in the context window",
+      "alt": "That was more than its context window.",
+      "src": "patterns/context-window/context-window-con-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "context-window",
+        "con-p1"
+      ],
+      "lessonId": "nb-context-window",
+      "source": "ChatGPT Images",
+      "sectionId": "con-p1"
+    },
+    "context-window-con-p2": {
+      "conceptId": "context-window-con-p2",
+      "family": "context-window",
+      "title": "200,000-TOKEN — it has a X-token context window",
+      "alt": "This model has a 200,000-token context window.",
+      "src": "patterns/context-window/context-window-con-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "context-window",
+        "con-p2"
+      ],
+      "lessonId": "nb-context-window",
+      "source": "ChatGPT Images",
+      "sectionId": "con-p2"
+    },
+    "context-window-con-p4": {
+      "conceptId": "context-window-con-p4",
+      "family": "context-window",
+      "title": "ONLY THE FIVE FILES — give it only the files it needs",
+      "alt": "Next time Nina gave it only the five files it needed.",
+      "src": "patterns/context-window/context-window-con-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "context-window",
+        "con-p4"
+      ],
+      "lessonId": "nb-context-window",
+      "source": "ChatGPT Images",
+      "sectionId": "con-p4"
+    },
+    "context-window-con-speaking": {
+      "conceptId": "context-window-con-speaking",
+      "family": "context-window",
+      "title": "CUSTOMER’S NAME — in long chats the bot forgets X, because…",
+      "alt": "In long chats, the bot forgets the customer’s name.",
+      "src": "patterns/context-window/context-window-con-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "context-window",
+        "con-speaking"
+      ],
+      "lessonId": "nb-context-window",
+      "source": "ChatGPT Images",
+      "sectionId": "con-speaking"
+    },
+    "fine-tuning-overview": {
+      "conceptId": "fine-tuning-overview",
+      "family": "fine-tuning",
+      "title": "FINE-TUNING",
+      "alt": "The model was fine-tuned on them. Fine-tuning is for style, not for new facts. Before we fine-tune, let’s run the evaluation on the base model. Prompting got us most of the way, so we fine-tuned on our best replies.",
+      "src": "patterns/fine-tuning/fine-tuning-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fine-tuning",
+        "overview"
+      ],
+      "lessonId": "nb-fine-tuning",
+      "source": "ChatGPT Images"
+    },
+    "fine-tuning-fnt-p1": {
+      "conceptId": "fine-tuning-fnt-p1",
+      "family": "fine-tuning",
+      "title": "FINE-TUNED ON — we fine-tuned the model on X",
+      "alt": "The model was fine-tuned on them.",
+      "src": "patterns/fine-tuning/fine-tuning-fnt-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fine-tuning",
+        "fnt-p1"
+      ],
+      "lessonId": "nb-fine-tuning",
+      "source": "ChatGPT Images",
+      "sectionId": "fnt-p1"
+    },
+    "fine-tuning-fnt-p2": {
+      "conceptId": "fine-tuning-fnt-p2",
+      "family": "fine-tuning",
+      "title": "NOT FOR NEW FACTS — fine-tuning is for X, not for Y",
+      "alt": "Fine-tuning is for style, not for new facts.",
+      "src": "patterns/fine-tuning/fine-tuning-fnt-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fine-tuning",
+        "fnt-p2"
+      ],
+      "lessonId": "nb-fine-tuning",
+      "source": "ChatGPT Images",
+      "sectionId": "fnt-p2"
+    },
+    "fine-tuning-fnt-p4": {
+      "conceptId": "fine-tuning-fnt-p4",
+      "family": "fine-tuning",
+      "title": "BASE MODEL — before we fine-tune, let’s test the base model",
+      "alt": "Before we fine-tune, let’s run the evaluation on the base model.",
+      "src": "patterns/fine-tuning/fine-tuning-fnt-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fine-tuning",
+        "fnt-p4"
+      ],
+      "lessonId": "nb-fine-tuning",
+      "source": "ChatGPT Images",
+      "sectionId": "fnt-p4"
+    },
+    "fine-tuning-fnt-speaking": {
+      "conceptId": "fine-tuning-fnt-speaking",
+      "family": "fine-tuning",
+      "title": "MOST OF THE WAY — prompting got us most of the way, so we fine-tuned on X",
+      "alt": "Prompting got us most of the way, so we fine-tuned on our best replies.",
+      "src": "patterns/fine-tuning/fine-tuning-fnt-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fine-tuning",
+        "fnt-speaking"
+      ],
+      "lessonId": "nb-fine-tuning",
+      "source": "ChatGPT Images",
+      "sectionId": "fnt-speaking"
+    },
+    "embedding-overview": {
+      "conceptId": "embedding-overview",
+      "family": "embedding",
+      "title": "EMBEDDING",
+      "alt": "Ravi created an embedding for every message. Now all three messages sit close together in numbers. The new search works by meaning, not by words. Keyword rules miss half the messages, so let’s use embeddings.",
+      "src": "patterns/embedding/embedding-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "embedding",
+        "overview"
+      ],
+      "lessonId": "nb-embedding",
+      "source": "ChatGPT Images"
+    },
+    "embedding-mbd-p1": {
+      "conceptId": "embedding-mbd-p1",
+      "family": "embedding",
+      "title": "AN EMBEDDING FOR — we create an embedding for every X",
+      "alt": "Ravi created an embedding for every message.",
+      "src": "patterns/embedding/embedding-mbd-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "embedding",
+        "mbd-p1"
+      ],
+      "lessonId": "nb-embedding",
+      "source": "ChatGPT Images",
+      "sectionId": "mbd-p1"
+    },
+    "embedding-mbd-p2": {
+      "conceptId": "embedding-mbd-p2",
+      "family": "embedding",
+      "title": "CLOSE TOGETHER — X and Y share no words, but their embeddings are close together",
+      "alt": "Now all three messages sit close together in numbers.",
+      "src": "patterns/embedding/embedding-mbd-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "embedding",
+        "mbd-p2"
+      ],
+      "lessonId": "nb-embedding",
+      "source": "ChatGPT Images",
+      "sectionId": "mbd-p2"
+    },
+    "embedding-mbd-p4": {
+      "conceptId": "embedding-mbd-p4",
+      "family": "embedding",
+      "title": "BY MEANING — it searches by meaning, not by words",
+      "alt": "The new search works by meaning, not by words.",
+      "src": "patterns/embedding/embedding-mbd-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "embedding",
+        "mbd-p4"
+      ],
+      "lessonId": "nb-embedding",
+      "source": "ChatGPT Images",
+      "sectionId": "mbd-p4"
+    },
+    "embedding-mbd-speaking": {
+      "conceptId": "embedding-mbd-speaking",
+      "family": "embedding",
+      "title": "MISS HALF — keyword rules miss half the X, so let’s use embeddings",
+      "alt": "Keyword rules miss half the messages, so let’s use embeddings.",
+      "src": "patterns/embedding/embedding-mbd-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "embedding",
+        "mbd-speaking"
+      ],
+      "lessonId": "nb-embedding",
+      "source": "ChatGPT Images",
+      "sectionId": "mbd-speaking"
+    },
+    "retrieval-overview": {
+      "conceptId": "retrieval-overview",
+      "family": "retrieval",
+      "title": "RETRIEVAL",
+      "alt": "Nina added a retrieval step. Then it answers from that page, with a link to it. We split each document into small chunks. The bot guesses, so let’s retrieve the policy first.",
+      "src": "patterns/retrieval/retrieval-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "retrieval",
+        "overview"
+      ],
+      "lessonId": "nb-retrieval",
+      "source": "ChatGPT Images"
+    },
+    "retrieval-ret-p1": {
+      "conceptId": "retrieval-ret-p1",
+      "family": "retrieval",
+      "title": "RETRIEVAL STEP — we added a retrieval step",
+      "alt": "Nina added a retrieval step.",
+      "src": "patterns/retrieval/retrieval-ret-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "retrieval",
+        "ret-p1"
+      ],
+      "lessonId": "nb-retrieval",
+      "source": "ChatGPT Images",
+      "sectionId": "ret-p1"
+    },
+    "retrieval-ret-p2": {
+      "conceptId": "retrieval-ret-p2",
+      "family": "retrieval",
+      "title": "ANSWERS FROM THAT PAGE — it answers only from the retrieved pages",
+      "alt": "Then it answers from that page, with a link to it.",
+      "src": "patterns/retrieval/retrieval-ret-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "retrieval",
+        "ret-p2"
+      ],
+      "lessonId": "nb-retrieval",
+      "source": "ChatGPT Images",
+      "sectionId": "ret-p2"
+    },
+    "retrieval-ret-p4": {
+      "conceptId": "retrieval-ret-p4",
+      "family": "retrieval",
+      "title": "INTO SMALL CHUNKS — we split each document into chunks",
+      "alt": "We split each document into small chunks.",
+      "src": "patterns/retrieval/retrieval-ret-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "retrieval",
+        "ret-p4"
+      ],
+      "lessonId": "nb-retrieval",
+      "source": "ChatGPT Images",
+      "sectionId": "ret-p4"
+    },
+    "retrieval-ret-speaking": {
+      "conceptId": "retrieval-ret-speaking",
+      "family": "retrieval",
+      "title": "RETRIEVE THE POLICY FIRST — the bot guesses, so let’s retrieve X first",
+      "alt": "The bot guesses, so let’s retrieve the policy first.",
+      "src": "patterns/retrieval/retrieval-ret-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "retrieval",
+        "ret-speaking"
+      ],
+      "lessonId": "nb-retrieval",
+      "source": "ChatGPT Images",
+      "sectionId": "ret-speaking"
+    },
+    "evaluation-overview": {
+      "conceptId": "evaluation-overview",
+      "family": "evaluation",
+      "title": "EVALUATION",
+      "alt": "Let’s run our evaluation first. The new model got 180 right; the old one got 185. Compared with the baseline of 185, it went up to 192. They say it’s better, but on our eval it’s a little weaker.",
+      "src": "patterns/evaluation/evaluation-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "evaluation",
+        "overview"
+      ],
+      "lessonId": "nb-evaluation",
+      "source": "ChatGPT Images"
+    },
+    "evaluation-vlt-p1": {
+      "conceptId": "evaluation-vlt-p1",
+      "family": "evaluation",
+      "title": "RUN OUR EVALUATION — let’s run our eval first",
+      "alt": "Let’s run our evaluation first.",
+      "src": "patterns/evaluation/evaluation-vlt-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "evaluation",
+        "vlt-p1"
+      ],
+      "lessonId": "nb-evaluation",
+      "source": "ChatGPT Images",
+      "sectionId": "vlt-p1"
+    },
+    "evaluation-vlt-p2": {
+      "conceptId": "evaluation-vlt-p2",
+      "family": "evaluation",
+      "title": "180 RIGHT — it got 180 right; the old one got 185",
+      "alt": "The new model got 180 right; the old one got 185.",
+      "src": "patterns/evaluation/evaluation-vlt-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "evaluation",
+        "vlt-p2"
+      ],
+      "lessonId": "nb-evaluation",
+      "source": "ChatGPT Images",
+      "sectionId": "vlt-p2"
+    },
+    "evaluation-vlt-p4": {
+      "conceptId": "evaluation-vlt-p4",
+      "family": "evaluation",
+      "title": "THE BASELINE — up from 185, compared with the baseline",
+      "alt": "Compared with the baseline of 185, it went up to 192.",
+      "src": "patterns/evaluation/evaluation-vlt-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "evaluation",
+        "vlt-p4"
+      ],
+      "lessonId": "nb-evaluation",
+      "source": "ChatGPT Images",
+      "sectionId": "vlt-p4"
+    },
+    "evaluation-vlt-speaking": {
+      "conceptId": "evaluation-vlt-speaking",
+      "family": "evaluation",
+      "title": "ON OUR EVAL — they say it’s better, but on our eval it’s weaker",
+      "alt": "They say it’s better, but on our eval it’s a little weaker.",
+      "src": "patterns/evaluation/evaluation-vlt-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "evaluation",
+        "vlt-speaking"
+      ],
+      "lessonId": "nb-evaluation",
+      "source": "ChatGPT Images",
+      "sectionId": "vlt-speaking"
+    },
+    "agent-overview": {
+      "conceptId": "agent-overview",
+      "family": "agent",
+      "title": "AGENT",
+      "alt": "Simran asked a coding agent to fix the test. The agent ran the test and read the error. It has read access to the repo, not write access.",
+      "src": "patterns/agent/agent-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "agent",
+        "overview"
+      ],
+      "lessonId": "nb-agent",
+      "source": "ChatGPT Images"
+    },
+    "agent-gnt-p1": {
+      "conceptId": "agent-gnt-p1",
+      "family": "agent",
+      "title": "ASKED A CODING AGENT TO — I asked the agent to fix X",
+      "alt": "Simran asked a coding agent to fix the test.",
+      "src": "patterns/agent/agent-gnt-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "agent",
+        "gnt-p1"
+      ],
+      "lessonId": "nb-agent",
+      "source": "ChatGPT Images",
+      "sectionId": "gnt-p1"
+    },
+    "agent-gnt-p2": {
+      "conceptId": "agent-gnt-p2",
+      "family": "agent",
+      "title": "READ THE ERROR — it ran the test and read the error",
+      "alt": "The agent ran the test and read the error.",
+      "src": "patterns/agent/agent-gnt-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "agent",
+        "gnt-p2"
+      ],
+      "lessonId": "nb-agent",
+      "source": "ChatGPT Images",
+      "sectionId": "gnt-p2"
+    },
+    "agent-gnt-p4": {
+      "conceptId": "agent-gnt-p4",
+      "family": "agent",
+      "title": "READ ACCESS TO — it has read access to the repo",
+      "alt": "It has read access to the repo, not write access.",
+      "src": "patterns/agent/agent-gnt-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "agent",
+        "gnt-p4"
+      ],
+      "lessonId": "nb-agent",
+      "source": "ChatGPT Images",
+      "sectionId": "gnt-p4"
+    },
+    "token-overview": {
+      "conceptId": "token-overview",
+      "family": "token",
+      "title": "TOKEN",
+      "alt": "Every question came to thirty thousand tokens. Most of the bill is input tokens. Nina capped the replies at three hundred tokens. The bill doubled because we were sending the whole manual.",
+      "src": "patterns/token/token-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "token",
+        "overview"
+      ],
+      "lessonId": "nb-token",
+      "source": "ChatGPT Images"
+    },
+    "token-tkn-p1": {
+      "conceptId": "token-tkn-p1",
+      "family": "token",
+      "title": "CAME TO — each question comes to N tokens",
+      "alt": "Every question came to thirty thousand tokens.",
+      "src": "patterns/token/token-tkn-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "token",
+        "tkn-p1"
+      ],
+      "lessonId": "nb-token",
+      "source": "ChatGPT Images",
+      "sectionId": "tkn-p1"
+    },
+    "token-tkn-p2": {
+      "conceptId": "token-tkn-p2",
+      "family": "token",
+      "title": "INPUT TOKENS — most of the bill is input tokens",
+      "alt": "Most of the bill is input tokens.",
+      "src": "patterns/token/token-tkn-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "token",
+        "tkn-p2"
+      ],
+      "lessonId": "nb-token",
+      "source": "ChatGPT Images",
+      "sectionId": "tkn-p2"
+    },
+    "token-tkn-p4": {
+      "conceptId": "token-tkn-p4",
+      "family": "token",
+      "title": "CAPPED THE REPLIES AT — we capped the reply at N tokens",
+      "alt": "Nina capped the replies at three hundred tokens.",
+      "src": "patterns/token/token-tkn-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "token",
+        "tkn-p4"
+      ],
+      "lessonId": "nb-token",
+      "source": "ChatGPT Images",
+      "sectionId": "tkn-p4"
+    },
+    "token-tkn-speaking": {
+      "conceptId": "token-tkn-speaking",
+      "family": "token",
+      "title": "WE WERE SENDING — the bill doubled because we were sending X",
+      "alt": "The bill doubled because we were sending the whole manual.",
+      "src": "patterns/token/token-tkn-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "token",
+        "tkn-speaking"
+      ],
+      "lessonId": "nb-token",
+      "source": "ChatGPT Images",
+      "sectionId": "tkn-speaking"
+    },
+    "latency-budget-overview": {
+      "conceptId": "latency-budget-overview",
+      "family": "latency-budget",
+      "title": "LATENCY BUDGET",
+      "alt": "We have a one-second latency budget. The new filter takes 200 ms. Nina asked, “Where will that time come from?” The filter adds 200 ms, and we don’t have room for that.",
+      "src": "patterns/latency-budget/latency-budget-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "latency-budget",
+        "overview"
+      ],
+      "lessonId": "nb-latency-budget",
+      "source": "ChatGPT Images"
+    },
+    "latency-budget-ltn-p1": {
+      "conceptId": "latency-budget-ltn-p1",
+      "family": "latency-budget",
+      "title": "ONE-SECOND LATENCY BUDGET — we have a one-second latency budget",
+      "alt": "We have a one-second latency budget.",
+      "src": "patterns/latency-budget/latency-budget-ltn-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "latency-budget",
+        "ltn-p1"
+      ],
+      "lessonId": "nb-latency-budget",
+      "source": "ChatGPT Images",
+      "sectionId": "ltn-p1"
+    },
+    "latency-budget-ltn-p2": {
+      "conceptId": "latency-budget-ltn-p2",
+      "family": "latency-budget",
+      "title": "TAKES 200 MS — X takes N ms",
+      "alt": "The new filter takes 200 ms.",
+      "src": "patterns/latency-budget/latency-budget-ltn-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "latency-budget",
+        "ltn-p2"
+      ],
+      "lessonId": "nb-latency-budget",
+      "source": "ChatGPT Images",
+      "sectionId": "ltn-p2"
+    },
+    "latency-budget-ltn-p4": {
+      "conceptId": "latency-budget-ltn-p4",
+      "family": "latency-budget",
+      "title": "COME FROM — where will that time come from?",
+      "alt": "Nina asked, “Where will that time come from?”",
+      "src": "patterns/latency-budget/latency-budget-ltn-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "latency-budget",
+        "ltn-p4"
+      ],
+      "lessonId": "nb-latency-budget",
+      "source": "ChatGPT Images",
+      "sectionId": "ltn-p4"
+    },
+    "latency-budget-ltn-speaking": {
+      "conceptId": "latency-budget-ltn-speaking",
+      "family": "latency-budget",
+      "title": "ADDS 200 MS — X adds N ms",
+      "alt": "The filter adds 200 ms, and we don’t have room for that.",
+      "src": "patterns/latency-budget/latency-budget-ltn-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "latency-budget",
+        "ltn-speaking"
+      ],
+      "lessonId": "nb-latency-budget",
+      "source": "ChatGPT Images",
+      "sectionId": "ltn-speaking"
+    },
+    "human-in-the-loop-overview": {
+      "conceptId": "human-in-the-loop-overview",
+      "family": "human-in-the-loop",
+      "title": "HUMAN IN THE LOOP",
+      "alt": "That’s why we always keep a human in the loop. It gives small refunds by itself. She overrode the decision and refunded five hundred. Small refunds go out by themselves, but big ones need Simran’s approval.",
+      "src": "patterns/human-in-the-loop/human-in-the-loop-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "human-in-the-loop",
+        "overview"
+      ],
+      "lessonId": "nb-human-in-the-loop",
+      "source": "ChatGPT Images"
+    },
+    "human-in-the-loop-hmn-p1": {
+      "conceptId": "human-in-the-loop-hmn-p1",
+      "family": "human-in-the-loop",
+      "title": "A HUMAN IN THE LOOP — we always keep a human in the loop",
+      "alt": "That’s why we always keep a human in the loop.",
+      "src": "patterns/human-in-the-loop/human-in-the-loop-hmn-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "human-in-the-loop",
+        "hmn-p1"
+      ],
+      "lessonId": "nb-human-in-the-loop",
+      "source": "ChatGPT Images",
+      "sectionId": "hmn-p1"
+    },
+    "human-in-the-loop-hmn-p2": {
+      "conceptId": "human-in-the-loop-hmn-p2",
+      "family": "human-in-the-loop",
+      "title": "SMALL REFUNDS BY ITSELF — it gives small refunds by itself",
+      "alt": "It gives small refunds by itself.",
+      "src": "patterns/human-in-the-loop/human-in-the-loop-hmn-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "human-in-the-loop",
+        "hmn-p2"
+      ],
+      "lessonId": "nb-human-in-the-loop",
+      "source": "ChatGPT Images",
+      "sectionId": "hmn-p2"
+    },
+    "human-in-the-loop-hmn-p4": {
+      "conceptId": "human-in-the-loop-hmn-p4",
+      "family": "human-in-the-loop",
+      "title": "OVERRODE THE DECISION — she overrode the decision and refunded X",
+      "alt": "She overrode the decision and refunded five hundred.",
+      "src": "patterns/human-in-the-loop/human-in-the-loop-hmn-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "human-in-the-loop",
+        "hmn-p4"
+      ],
+      "lessonId": "nb-human-in-the-loop",
+      "source": "ChatGPT Images",
+      "sectionId": "hmn-p4"
+    },
+    "human-in-the-loop-hmn-speaking": {
+      "conceptId": "human-in-the-loop-hmn-speaking",
+      "family": "human-in-the-loop",
+      "title": "GO OUT BY THEMSELVES — small ones go out by themselves",
+      "alt": "Small refunds go out by themselves, but big ones need Simran’s approval.",
+      "src": "patterns/human-in-the-loop/human-in-the-loop-hmn-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "human-in-the-loop",
+        "hmn-speaking"
+      ],
+      "lessonId": "nb-human-in-the-loop",
+      "source": "ChatGPT Images",
+      "sectionId": "hmn-speaking"
+    },
+    "stakeholder-overview": {
+      "conceptId": "stakeholder-overview",
+      "family": "stakeholder",
+      "title": "STAKEHOLDER",
+      "alt": "The key stakeholders for this project are sales, support and finance. Keep stakeholders in the loop with a short email every Friday. Every customer is a stakeholder, but not every stakeholder is a customer. Sales want it fast and security want it safe — the stakeholders want different things.",
+      "src": "patterns/stakeholder/stakeholder-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "stakeholder",
+        "overview"
+      ],
+      "lessonId": "nb-stakeholder",
+      "source": "ChatGPT Images"
+    },
+    "stakeholder-skh-who": {
+      "conceptId": "stakeholder-skh-who",
+      "family": "stakeholder",
+      "title": "KEY STAKEHOLDERS — key stakeholders",
+      "alt": "The key stakeholders for this project are sales, support and finance.",
+      "src": "patterns/stakeholder/stakeholder-skh-who.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "stakeholder",
+        "skh-who"
+      ],
+      "lessonId": "nb-stakeholder",
+      "source": "ChatGPT Images",
+      "sectionId": "skh-who"
+    },
+    "stakeholder-skh-manage": {
+      "conceptId": "stakeholder-skh-manage",
+      "family": "stakeholder",
+      "title": "IN THE LOOP — keep stakeholders in the loop",
+      "alt": "Keep stakeholders in the loop with a short email every Friday.",
+      "src": "patterns/stakeholder/stakeholder-skh-manage.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "stakeholder",
+        "skh-manage"
+      ],
+      "lessonId": "nb-stakeholder",
+      "source": "ChatGPT Images",
+      "sectionId": "skh-manage"
+    },
+    "stakeholder-skh-vs": {
+      "conceptId": "stakeholder-skh-vs",
+      "family": "stakeholder",
+      "title": "NOT EVERY STAKEHOLDER — not every stakeholder",
+      "alt": "Every customer is a stakeholder, but not every stakeholder is a customer.",
+      "src": "patterns/stakeholder/stakeholder-skh-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "stakeholder",
+        "skh-vs"
+      ],
+      "lessonId": "nb-stakeholder",
+      "source": "ChatGPT Images",
+      "sectionId": "skh-vs"
+    },
+    "stakeholder-skh-conflict": {
+      "conceptId": "stakeholder-skh-conflict",
+      "family": "stakeholder",
+      "title": "WANT DIFFERENT THINGS — want different things",
+      "alt": "Sales want it fast and security want it safe — the stakeholders want different things.",
+      "src": "patterns/stakeholder/stakeholder-skh-conflict.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "stakeholder",
+        "skh-conflict"
+      ],
+      "lessonId": "nb-stakeholder",
+      "source": "ChatGPT Images",
+      "sectionId": "skh-conflict"
+    },
+    "deliverable-overview": {
+      "conceptId": "deliverable-overview",
+      "family": "deliverable",
+      "title": "DELIVERABLE",
+      "alt": "The main deliverable for phase one is a working login page. Stitching is the task; the finished suit is the deliverable. We will hand over the first deliverable to the client on Friday. The deliverable is a new checkout; the outcome we want is fewer abandoned baskets.",
+      "src": "patterns/deliverable/deliverable-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deliverable",
+        "overview"
+      ],
+      "lessonId": "nb-deliverable",
+      "source": "ChatGPT Images"
+    },
+    "deliverable-dlv-what": {
+      "conceptId": "deliverable-dlv-what",
+      "family": "deliverable",
+      "title": "THE MAIN DELIVERABLE — the main deliverable",
+      "alt": "The main deliverable for phase one is a working login page.",
+      "src": "patterns/deliverable/deliverable-dlv-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deliverable",
+        "dlv-what"
+      ],
+      "lessonId": "nb-deliverable",
+      "source": "ChatGPT Images",
+      "sectionId": "dlv-what"
+    },
+    "deliverable-dlv-vs": {
+      "conceptId": "deliverable-dlv-vs",
+      "family": "deliverable",
+      "title": "IS THE DELIVERABLE — is the deliverable",
+      "alt": "Stitching is the task; the finished suit is the deliverable.",
+      "src": "patterns/deliverable/deliverable-dlv-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deliverable",
+        "dlv-vs"
+      ],
+      "lessonId": "nb-deliverable",
+      "source": "ChatGPT Images",
+      "sectionId": "dlv-vs"
+    },
+    "deliverable-dlv-hand": {
+      "conceptId": "deliverable-dlv-hand",
+      "family": "deliverable",
+      "title": "HAND OVER THE FIRST DELIVERABLE — hand over the first deliverable",
+      "alt": "We will hand over the first deliverable to the client on Friday.",
+      "src": "patterns/deliverable/deliverable-dlv-hand.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deliverable",
+        "dlv-hand"
+      ],
+      "lessonId": "nb-deliverable",
+      "source": "ChatGPT Images",
+      "sectionId": "dlv-hand"
+    },
+    "deliverable-dlv-outcome": {
+      "conceptId": "deliverable-dlv-outcome",
+      "family": "deliverable",
+      "title": "THE OUTCOME WE WANT — the outcome we want",
+      "alt": "The deliverable is a new checkout; the outcome we want is fewer abandoned baskets.",
+      "src": "patterns/deliverable/deliverable-dlv-outcome.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deliverable",
+        "dlv-outcome"
+      ],
+      "lessonId": "nb-deliverable",
+      "source": "ChatGPT Images",
+      "sectionId": "dlv-outcome"
+    },
+    "scope-creep-overview": {
+      "conceptId": "scope-creep-overview",
+      "family": "scope-creep",
+      "title": "SCOPE CREEP",
+      "alt": "A new “small” request every week — this is clearly scope creep. The mobile app is out of scope for this project. If the client wants something new, they should raise a change request so time and cost are agreed again. We can add this, but what should we take out in exchange?",
+      "src": "patterns/scope-creep/scope-creep-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "scope-creep",
+        "overview"
+      ],
+      "lessonId": "nb-scope-creep",
+      "source": "ChatGPT Images"
+    },
+    "scope-creep-scp-what": {
+      "conceptId": "scope-creep-scp-what",
+      "family": "scope-creep",
+      "title": "CLEARLY SCOPE CREEP — clearly scope creep",
+      "alt": "A new “small” request every week — this is clearly scope creep.",
+      "src": "patterns/scope-creep/scope-creep-scp-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "scope-creep",
+        "scp-what"
+      ],
+      "lessonId": "nb-scope-creep",
+      "source": "ChatGPT Images",
+      "sectionId": "scp-what"
+    },
+    "scope-creep-scp-scope": {
+      "conceptId": "scope-creep-scp-scope",
+      "family": "scope-creep",
+      "title": "OUT OF SCOPE — out of scope",
+      "alt": "The mobile app is out of scope for this project.",
+      "src": "patterns/scope-creep/scope-creep-scp-scope.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "scope-creep",
+        "scp-scope"
+      ],
+      "lessonId": "nb-scope-creep",
+      "source": "ChatGPT Images",
+      "sectionId": "scp-scope"
+    },
+    "scope-creep-scp-vs": {
+      "conceptId": "scope-creep-scp-vs",
+      "family": "scope-creep",
+      "title": "RAISE A CHANGE REQUEST — raise a change request",
+      "alt": "If the client wants something new, they should raise a change request so time and cost are agreed again.",
+      "src": "patterns/scope-creep/scope-creep-scp-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "scope-creep",
+        "scp-vs"
+      ],
+      "lessonId": "nb-scope-creep",
+      "source": "ChatGPT Images",
+      "sectionId": "scp-vs"
+    },
+    "scope-creep-scp-manage": {
+      "conceptId": "scope-creep-scp-manage",
+      "family": "scope-creep",
+      "title": "TAKE OUT IN EXCHANGE — take out in exchange",
+      "alt": "We can add this, but what should we take out in exchange?",
+      "src": "patterns/scope-creep/scope-creep-scp-manage.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "scope-creep",
+        "scp-manage"
+      ],
+      "lessonId": "nb-scope-creep",
+      "source": "ChatGPT Images",
+      "sectionId": "scp-manage"
     }
   }
 }
