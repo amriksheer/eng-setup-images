@@ -20436,6 +20436,451 @@
       "lessonId": "nb-token",
       "source": "ChatGPT Images",
       "sectionId": "tkn-speaking"
+    },
+    "latency-budget-overview": {
+      "conceptId": "latency-budget-overview",
+      "family": "latency-budget",
+      "title": "LATENCY BUDGET",
+      "alt": "We have a one-second latency budget. The new filter takes 200 ms. Nina asked, “Where will that time come from?” The filter adds 200 ms, and we don’t have room for that.",
+      "src": "patterns/latency-budget/latency-budget-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "latency-budget",
+        "overview"
+      ],
+      "lessonId": "nb-latency-budget",
+      "source": "ChatGPT Images"
+    },
+    "latency-budget-ltn-p1": {
+      "conceptId": "latency-budget-ltn-p1",
+      "family": "latency-budget",
+      "title": "ONE-SECOND LATENCY BUDGET — we have a one-second latency budget",
+      "alt": "We have a one-second latency budget.",
+      "src": "patterns/latency-budget/latency-budget-ltn-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "latency-budget",
+        "ltn-p1"
+      ],
+      "lessonId": "nb-latency-budget",
+      "source": "ChatGPT Images",
+      "sectionId": "ltn-p1"
+    },
+    "latency-budget-ltn-p2": {
+      "conceptId": "latency-budget-ltn-p2",
+      "family": "latency-budget",
+      "title": "TAKES 200 MS — X takes N ms",
+      "alt": "The new filter takes 200 ms.",
+      "src": "patterns/latency-budget/latency-budget-ltn-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "latency-budget",
+        "ltn-p2"
+      ],
+      "lessonId": "nb-latency-budget",
+      "source": "ChatGPT Images",
+      "sectionId": "ltn-p2"
+    },
+    "latency-budget-ltn-p4": {
+      "conceptId": "latency-budget-ltn-p4",
+      "family": "latency-budget",
+      "title": "COME FROM — where will that time come from?",
+      "alt": "Nina asked, “Where will that time come from?”",
+      "src": "patterns/latency-budget/latency-budget-ltn-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "latency-budget",
+        "ltn-p4"
+      ],
+      "lessonId": "nb-latency-budget",
+      "source": "ChatGPT Images",
+      "sectionId": "ltn-p4"
+    },
+    "latency-budget-ltn-speaking": {
+      "conceptId": "latency-budget-ltn-speaking",
+      "family": "latency-budget",
+      "title": "ADDS 200 MS — X adds N ms",
+      "alt": "The filter adds 200 ms, and we don’t have room for that.",
+      "src": "patterns/latency-budget/latency-budget-ltn-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "latency-budget",
+        "ltn-speaking"
+      ],
+      "lessonId": "nb-latency-budget",
+      "source": "ChatGPT Images",
+      "sectionId": "ltn-speaking"
+    },
+    "human-in-the-loop-overview": {
+      "conceptId": "human-in-the-loop-overview",
+      "family": "human-in-the-loop",
+      "title": "HUMAN IN THE LOOP",
+      "alt": "That’s why we always keep a human in the loop. It gives small refunds by itself. She overrode the decision and refunded five hundred. Small refunds go out by themselves, but big ones need Simran’s approval.",
+      "src": "patterns/human-in-the-loop/human-in-the-loop-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "human-in-the-loop",
+        "overview"
+      ],
+      "lessonId": "nb-human-in-the-loop",
+      "source": "ChatGPT Images"
+    },
+    "human-in-the-loop-hmn-p1": {
+      "conceptId": "human-in-the-loop-hmn-p1",
+      "family": "human-in-the-loop",
+      "title": "A HUMAN IN THE LOOP — we always keep a human in the loop",
+      "alt": "That’s why we always keep a human in the loop.",
+      "src": "patterns/human-in-the-loop/human-in-the-loop-hmn-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "human-in-the-loop",
+        "hmn-p1"
+      ],
+      "lessonId": "nb-human-in-the-loop",
+      "source": "ChatGPT Images",
+      "sectionId": "hmn-p1"
+    },
+    "human-in-the-loop-hmn-p2": {
+      "conceptId": "human-in-the-loop-hmn-p2",
+      "family": "human-in-the-loop",
+      "title": "SMALL REFUNDS BY ITSELF — it gives small refunds by itself",
+      "alt": "It gives small refunds by itself.",
+      "src": "patterns/human-in-the-loop/human-in-the-loop-hmn-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "human-in-the-loop",
+        "hmn-p2"
+      ],
+      "lessonId": "nb-human-in-the-loop",
+      "source": "ChatGPT Images",
+      "sectionId": "hmn-p2"
+    },
+    "human-in-the-loop-hmn-p4": {
+      "conceptId": "human-in-the-loop-hmn-p4",
+      "family": "human-in-the-loop",
+      "title": "OVERRODE THE DECISION — she overrode the decision and refunded X",
+      "alt": "She overrode the decision and refunded five hundred.",
+      "src": "patterns/human-in-the-loop/human-in-the-loop-hmn-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "human-in-the-loop",
+        "hmn-p4"
+      ],
+      "lessonId": "nb-human-in-the-loop",
+      "source": "ChatGPT Images",
+      "sectionId": "hmn-p4"
+    },
+    "human-in-the-loop-hmn-speaking": {
+      "conceptId": "human-in-the-loop-hmn-speaking",
+      "family": "human-in-the-loop",
+      "title": "GO OUT BY THEMSELVES — small ones go out by themselves",
+      "alt": "Small refunds go out by themselves, but big ones need Simran’s approval.",
+      "src": "patterns/human-in-the-loop/human-in-the-loop-hmn-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "human-in-the-loop",
+        "hmn-speaking"
+      ],
+      "lessonId": "nb-human-in-the-loop",
+      "source": "ChatGPT Images",
+      "sectionId": "hmn-speaking"
+    },
+    "stakeholder-overview": {
+      "conceptId": "stakeholder-overview",
+      "family": "stakeholder",
+      "title": "STAKEHOLDER",
+      "alt": "The key stakeholders for this project are sales, support and finance. Keep stakeholders in the loop with a short email every Friday. Every customer is a stakeholder, but not every stakeholder is a customer. Sales want it fast and security want it safe — the stakeholders want different things.",
+      "src": "patterns/stakeholder/stakeholder-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "stakeholder",
+        "overview"
+      ],
+      "lessonId": "nb-stakeholder",
+      "source": "ChatGPT Images"
+    },
+    "stakeholder-skh-who": {
+      "conceptId": "stakeholder-skh-who",
+      "family": "stakeholder",
+      "title": "KEY STAKEHOLDERS — key stakeholders",
+      "alt": "The key stakeholders for this project are sales, support and finance.",
+      "src": "patterns/stakeholder/stakeholder-skh-who.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "stakeholder",
+        "skh-who"
+      ],
+      "lessonId": "nb-stakeholder",
+      "source": "ChatGPT Images",
+      "sectionId": "skh-who"
+    },
+    "stakeholder-skh-manage": {
+      "conceptId": "stakeholder-skh-manage",
+      "family": "stakeholder",
+      "title": "IN THE LOOP — keep stakeholders in the loop",
+      "alt": "Keep stakeholders in the loop with a short email every Friday.",
+      "src": "patterns/stakeholder/stakeholder-skh-manage.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "stakeholder",
+        "skh-manage"
+      ],
+      "lessonId": "nb-stakeholder",
+      "source": "ChatGPT Images",
+      "sectionId": "skh-manage"
+    },
+    "stakeholder-skh-vs": {
+      "conceptId": "stakeholder-skh-vs",
+      "family": "stakeholder",
+      "title": "NOT EVERY STAKEHOLDER — not every stakeholder",
+      "alt": "Every customer is a stakeholder, but not every stakeholder is a customer.",
+      "src": "patterns/stakeholder/stakeholder-skh-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "stakeholder",
+        "skh-vs"
+      ],
+      "lessonId": "nb-stakeholder",
+      "source": "ChatGPT Images",
+      "sectionId": "skh-vs"
+    },
+    "stakeholder-skh-conflict": {
+      "conceptId": "stakeholder-skh-conflict",
+      "family": "stakeholder",
+      "title": "WANT DIFFERENT THINGS — want different things",
+      "alt": "Sales want it fast and security want it safe — the stakeholders want different things.",
+      "src": "patterns/stakeholder/stakeholder-skh-conflict.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "stakeholder",
+        "skh-conflict"
+      ],
+      "lessonId": "nb-stakeholder",
+      "source": "ChatGPT Images",
+      "sectionId": "skh-conflict"
+    },
+    "deliverable-overview": {
+      "conceptId": "deliverable-overview",
+      "family": "deliverable",
+      "title": "DELIVERABLE",
+      "alt": "The main deliverable for phase one is a working login page. Stitching is the task; the finished suit is the deliverable. We will hand over the first deliverable to the client on Friday. The deliverable is a new checkout; the outcome we want is fewer abandoned baskets.",
+      "src": "patterns/deliverable/deliverable-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deliverable",
+        "overview"
+      ],
+      "lessonId": "nb-deliverable",
+      "source": "ChatGPT Images"
+    },
+    "deliverable-dlv-what": {
+      "conceptId": "deliverable-dlv-what",
+      "family": "deliverable",
+      "title": "THE MAIN DELIVERABLE — the main deliverable",
+      "alt": "The main deliverable for phase one is a working login page.",
+      "src": "patterns/deliverable/deliverable-dlv-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deliverable",
+        "dlv-what"
+      ],
+      "lessonId": "nb-deliverable",
+      "source": "ChatGPT Images",
+      "sectionId": "dlv-what"
+    },
+    "deliverable-dlv-vs": {
+      "conceptId": "deliverable-dlv-vs",
+      "family": "deliverable",
+      "title": "IS THE DELIVERABLE — is the deliverable",
+      "alt": "Stitching is the task; the finished suit is the deliverable.",
+      "src": "patterns/deliverable/deliverable-dlv-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deliverable",
+        "dlv-vs"
+      ],
+      "lessonId": "nb-deliverable",
+      "source": "ChatGPT Images",
+      "sectionId": "dlv-vs"
+    },
+    "deliverable-dlv-hand": {
+      "conceptId": "deliverable-dlv-hand",
+      "family": "deliverable",
+      "title": "HAND OVER THE FIRST DELIVERABLE — hand over the first deliverable",
+      "alt": "We will hand over the first deliverable to the client on Friday.",
+      "src": "patterns/deliverable/deliverable-dlv-hand.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deliverable",
+        "dlv-hand"
+      ],
+      "lessonId": "nb-deliverable",
+      "source": "ChatGPT Images",
+      "sectionId": "dlv-hand"
+    },
+    "deliverable-dlv-outcome": {
+      "conceptId": "deliverable-dlv-outcome",
+      "family": "deliverable",
+      "title": "THE OUTCOME WE WANT — the outcome we want",
+      "alt": "The deliverable is a new checkout; the outcome we want is fewer abandoned baskets.",
+      "src": "patterns/deliverable/deliverable-dlv-outcome.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deliverable",
+        "dlv-outcome"
+      ],
+      "lessonId": "nb-deliverable",
+      "source": "ChatGPT Images",
+      "sectionId": "dlv-outcome"
+    },
+    "scope-creep-overview": {
+      "conceptId": "scope-creep-overview",
+      "family": "scope-creep",
+      "title": "SCOPE CREEP",
+      "alt": "A new “small” request every week — this is clearly scope creep. The mobile app is out of scope for this project. If the client wants something new, they should raise a change request so time and cost are agreed again. We can add this, but what should we take out in exchange?",
+      "src": "patterns/scope-creep/scope-creep-overview.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "scope-creep",
+        "overview"
+      ],
+      "lessonId": "nb-scope-creep",
+      "source": "ChatGPT Images"
+    },
+    "scope-creep-scp-what": {
+      "conceptId": "scope-creep-scp-what",
+      "family": "scope-creep",
+      "title": "CLEARLY SCOPE CREEP — clearly scope creep",
+      "alt": "A new “small” request every week — this is clearly scope creep.",
+      "src": "patterns/scope-creep/scope-creep-scp-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "scope-creep",
+        "scp-what"
+      ],
+      "lessonId": "nb-scope-creep",
+      "source": "ChatGPT Images",
+      "sectionId": "scp-what"
+    },
+    "scope-creep-scp-scope": {
+      "conceptId": "scope-creep-scp-scope",
+      "family": "scope-creep",
+      "title": "OUT OF SCOPE — out of scope",
+      "alt": "The mobile app is out of scope for this project.",
+      "src": "patterns/scope-creep/scope-creep-scp-scope.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "scope-creep",
+        "scp-scope"
+      ],
+      "lessonId": "nb-scope-creep",
+      "source": "ChatGPT Images",
+      "sectionId": "scp-scope"
+    },
+    "scope-creep-scp-vs": {
+      "conceptId": "scope-creep-scp-vs",
+      "family": "scope-creep",
+      "title": "RAISE A CHANGE REQUEST — raise a change request",
+      "alt": "If the client wants something new, they should raise a change request so time and cost are agreed again.",
+      "src": "patterns/scope-creep/scope-creep-scp-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "scope-creep",
+        "scp-vs"
+      ],
+      "lessonId": "nb-scope-creep",
+      "source": "ChatGPT Images",
+      "sectionId": "scp-vs"
+    },
+    "scope-creep-scp-manage": {
+      "conceptId": "scope-creep-scp-manage",
+      "family": "scope-creep",
+      "title": "TAKE OUT IN EXCHANGE — take out in exchange",
+      "alt": "We can add this, but what should we take out in exchange?",
+      "src": "patterns/scope-creep/scope-creep-scp-manage.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "scope-creep",
+        "scp-manage"
+      ],
+      "lessonId": "nb-scope-creep",
+      "source": "ChatGPT Images",
+      "sectionId": "scp-manage"
     }
   }
 }
