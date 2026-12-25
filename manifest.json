@@ -23597,6 +23597,1122 @@
       ],
       "lessonId": "nb-consistent",
       "sourceUrl": "https://share.gemini.google/7oaN9AxtevtZ"
+    },
+    "01-apparently-overview": {
+      "conceptId": "01-apparently-overview",
+      "family": "apparently",
+      "title": "Apparently",
+      "alt": "All uses.",
+      "src": "patterns/apparently/01-apparently-overview.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "apparently",
+        "overview"
+      ],
+      "lessonId": "nb-apparently",
+      "sourceUrl": "https://share.gemini.google/nYM6q4DXNvzm"
+    },
+    "01-apparently-apparently-hearsay": {
+      "conceptId": "01-apparently-apparently-hearsay",
+      "family": "apparently",
+      "title": "Apparently, + clause — passing on news or rumours you heard",
+      "alt": "Apparently, + clause — passing on news or rumours you heard.",
+      "src": "patterns/apparently/01-apparently-apparently-hearsay.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "apparently",
+        "apparently-hearsay"
+      ],
+      "lessonId": "nb-apparently",
+      "sectionId": "apparently-hearsay",
+      "sourceUrl": "https://share.gemini.google/nYM6q4DXNvzm"
+    },
+    "01-apparently-apparently-end": {
+      "conceptId": "01-apparently-apparently-end",
+      "family": "apparently",
+      "title": "…, apparently. — natural spoken tag at the end",
+      "alt": "…, apparently. — natural spoken tag at the end.",
+      "src": "patterns/apparently/01-apparently-apparently-end.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "apparently",
+        "apparently-end"
+      ],
+      "lessonId": "nb-apparently",
+      "sectionId": "apparently-end",
+      "sourceUrl": "https://share.gemini.google/nYM6q4DXNvzm"
+    },
+    "01-apparently-apparently-mid": {
+      "conceptId": "01-apparently-apparently-mid",
+      "family": "apparently",
+      "title": "Subject + apparently + verb — mid-sentence placement",
+      "alt": "Subject + apparently + verb — mid-sentence placement.",
+      "src": "patterns/apparently/01-apparently-apparently-mid.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "apparently",
+        "apparently-mid"
+      ],
+      "lessonId": "nb-apparently",
+      "sectionId": "apparently-mid",
+      "sourceUrl": "https://share.gemini.google/nYM6q4DXNvzm"
+    },
+    "01-apparently-apparently-replies": {
+      "conceptId": "01-apparently-apparently-replies",
+      "family": "apparently",
+      "title": "Apparently! · Apparently so · Apparently not — fast spoken replies",
+      "alt": "Apparently! · Apparently so · Apparently not — fast spoken replies.",
+      "src": "patterns/apparently/01-apparently-apparently-replies.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "apparently",
+        "apparently-replies"
+      ],
+      "lessonId": "nb-apparently",
+      "sectionId": "apparently-replies",
+      "sourceUrl": "https://share.gemini.google/nYM6q4DXNvzm"
+    },
+    "01-apparently-apparently-surprise": {
+      "conceptId": "01-apparently-apparently-surprise",
+      "family": "apparently",
+      "title": "Surprise, irony, or polite disbelief — “so they say!”",
+      "alt": "Surprise, irony, or polite disbelief — “so they say!”.",
+      "src": "patterns/apparently/01-apparently-apparently-surprise.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "apparently",
+        "apparently-surprise"
+      ],
+      "lessonId": "nb-apparently",
+      "sectionId": "apparently-surprise",
+      "sourceUrl": "https://share.gemini.google/nYM6q4DXNvzm"
+    },
+    "01-apparently-apparently-vs-actually-obviously": {
+      "conceptId": "01-apparently-apparently-vs-actually-obviously",
+      "family": "apparently",
+      "title": "apparently vs obviously vs actually — pick the exact lens",
+      "alt": "apparently vs obviously vs actually — pick the exact lens.",
+      "src": "patterns/apparently/01-apparently-apparently-vs-actually-obviously.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "apparently",
+        "apparently-vs-actually-obviously"
+      ],
+      "lessonId": "nb-apparently",
+      "sectionId": "apparently-vs-actually-obviously",
+      "sourceUrl": "https://share.gemini.google/nYM6q4DXNvzm"
+    },
+    "01-apparently-say-it-naturally": {
+      "conceptId": "01-apparently-say-it-naturally",
+      "family": "apparently",
+      "title": "Say it naturally — literal Punjabi translations → crisp English",
+      "alt": "Say it naturally — literal Punjabi translations → crisp English.",
+      "src": "patterns/apparently/01-apparently-say-it-naturally.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "apparently",
+        "say-it-naturally"
+      ],
+      "lessonId": "nb-apparently",
+      "sectionId": "say-it-naturally",
+      "sourceUrl": "https://share.gemini.google/nYM6q4DXNvzm"
+    },
+    "01-apparently-apr-speaking": {
+      "conceptId": "01-apparently-apr-speaking",
+      "family": "apparently",
+      "title": "Build natural stand-up sentences with APPARENTLY",
+      "alt": "Build natural stand-up sentences with APPARENTLY.",
+      "src": "patterns/apparently/01-apparently-apr-speaking.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "apparently",
+        "apr-speaking"
+      ],
+      "lessonId": "nb-apparently",
+      "sectionId": "apr-speaking",
+      "sourceUrl": "https://share.gemini.google/nYM6q4DXNvzm"
+    },
+    "01-apparently-contrast": {
+      "conceptId": "01-apparently-contrast",
+      "family": "apparently",
+      "title": "Apparently",
+      "alt": "Related words for contrast.",
+      "src": "patterns/apparently/01-apparently-contrast.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "apparently",
+        "contrast"
+      ],
+      "lessonId": "nb-apparently",
+      "sourceUrl": "https://share.gemini.google/nYM6q4DXNvzm"
+    },
+    "01-miss-spend-borrow-overview": {
+      "conceptId": "01-miss-spend-borrow-overview",
+      "family": "miss-spend-borrow",
+      "title": "Miss · Spend vs Take time · Borrow vs Lend",
+      "alt": "All uses.",
+      "src": "patterns/miss-spend-borrow/01-miss-spend-borrow-overview.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "miss-spend-borrow",
+        "overview"
+      ],
+      "lessonId": "nb-miss-spend-borrow",
+      "sourceUrl": "https://share.gemini.google/Lqf1wT9oSvwG"
+    },
+    "01-miss-spend-borrow-miss-event": {
+      "conceptId": "01-miss-spend-borrow-miss-event",
+      "family": "miss-spend-borrow",
+      "title": "miss + bus / flight / class / call — be too late or fail to catch",
+      "alt": "miss + bus / flight / class / call — be too late or fail to catch.",
+      "src": "patterns/miss-spend-borrow/01-miss-spend-borrow-miss-event.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "miss-spend-borrow",
+        "miss-event"
+      ],
+      "lessonId": "nb-miss-spend-borrow",
+      "sectionId": "miss-event",
+      "sourceUrl": "https://share.gemini.google/Lqf1wT9oSvwG"
+    },
+    "01-miss-spend-borrow-miss-person": {
+      "conceptId": "01-miss-spend-borrow-miss-person",
+      "family": "miss-spend-borrow",
+      "title": "miss + person / home · miss out (on) — feel absence · lose a chance",
+      "alt": "miss + person / home · miss out (on) — feel absence · lose a chance.",
+      "src": "patterns/miss-spend-borrow/01-miss-spend-borrow-miss-person.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "miss-spend-borrow",
+        "miss-person"
+      ],
+      "lessonId": "nb-miss-spend-borrow",
+      "sectionId": "miss-person",
+      "sourceUrl": "https://share.gemini.google/Lqf1wT9oSvwG"
+    },
+    "01-miss-spend-borrow-missing-narrow": {
+      "conceptId": "01-miss-spend-borrow-missing-narrow",
+      "family": "miss-spend-borrow",
+      "title": "be missing · barely missed — gone or lost · almost hit",
+      "alt": "be missing · barely missed — gone or lost · almost hit.",
+      "src": "patterns/miss-spend-borrow/01-miss-spend-borrow-missing-narrow.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "miss-spend-borrow",
+        "missing-narrow"
+      ],
+      "lessonId": "nb-miss-spend-borrow",
+      "sectionId": "missing-narrow",
+      "sourceUrl": "https://share.gemini.google/Lqf1wT9oSvwG"
+    },
+    "01-miss-spend-borrow-spend-on": {
+      "conceptId": "01-miss-spend-borrow-spend-on",
+      "family": "miss-spend-borrow",
+      "title": "spend + time / money + on + noun — put resources into something",
+      "alt": "spend + time / money + on + noun — put resources into something.",
+      "src": "patterns/miss-spend-borrow/01-miss-spend-borrow-spend-on.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "miss-spend-borrow",
+        "spend-on"
+      ],
+      "lessonId": "nb-miss-spend-borrow",
+      "sectionId": "spend-on",
+      "sourceUrl": "https://share.gemini.google/Lqf1wT9oSvwG"
+    },
+    "01-miss-spend-borrow-spend-ing": {
+      "conceptId": "01-miss-spend-borrow-spend-ing",
+      "family": "miss-spend-borrow",
+      "title": "spend + time + V-ing — do something for a stretch of time",
+      "alt": "spend + time + V-ing — do something for a stretch of time.",
+      "src": "patterns/miss-spend-borrow/01-miss-spend-borrow-spend-ing.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "miss-spend-borrow",
+        "spend-ing"
+      ],
+      "lessonId": "nb-miss-spend-borrow",
+      "sectionId": "spend-ing",
+      "sourceUrl": "https://share.gemini.google/Lqf1wT9oSvwG"
+    },
+    "01-miss-spend-borrow-it-takes": {
+      "conceptId": "01-miss-spend-borrow-it-takes",
+      "family": "miss-spend-borrow",
+      "title": "it takes + (person) + time + to + V1 — how long a task needs",
+      "alt": "it takes + (person) + time + to + V1 — how long a task needs.",
+      "src": "patterns/miss-spend-borrow/01-miss-spend-borrow-it-takes.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "miss-spend-borrow",
+        "it-takes"
+      ],
+      "lessonId": "nb-miss-spend-borrow",
+      "sectionId": "it-takes",
+      "sourceUrl": "https://share.gemini.google/Lqf1wT9oSvwG"
+    },
+    "01-miss-spend-borrow-borrow-from": {
+      "conceptId": "01-miss-spend-borrow-borrow-from",
+      "family": "miss-spend-borrow",
+      "title": "borrow + thing + (from + person) — take temporarily",
+      "alt": "borrow + thing + (from + person) — take temporarily.",
+      "src": "patterns/miss-spend-borrow/01-miss-spend-borrow-borrow-from.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "miss-spend-borrow",
+        "borrow-from"
+      ],
+      "lessonId": "nb-miss-spend-borrow",
+      "sectionId": "borrow-from",
+      "sourceUrl": "https://share.gemini.google/Lqf1wT9oSvwG"
+    },
+    "01-miss-spend-borrow-lend-to": {
+      "conceptId": "01-miss-spend-borrow-lend-to",
+      "family": "miss-spend-borrow",
+      "title": "lend + person + thing · lend + thing + to — give temporarily",
+      "alt": "lend + person + thing · lend + thing + to — give temporarily.",
+      "src": "patterns/miss-spend-borrow/01-miss-spend-borrow-lend-to.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "miss-spend-borrow",
+        "lend-to"
+      ],
+      "lessonId": "nb-miss-spend-borrow",
+      "sectionId": "lend-to",
+      "sourceUrl": "https://share.gemini.google/Lqf1wT9oSvwG"
+    },
+    "01-miss-spend-borrow-msb-chunks": {
+      "conceptId": "01-miss-spend-borrow-msb-chunks",
+      "family": "miss-spend-borrow",
+      "title": "Chunks — How long does it take? · spend time with · can’t afford to miss",
+      "alt": "Chunks — How long does it take? · spend time with · can’t afford to miss.",
+      "src": "patterns/miss-spend-borrow/01-miss-spend-borrow-msb-chunks.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "miss-spend-borrow",
+        "msb-chunks"
+      ],
+      "lessonId": "nb-miss-spend-borrow",
+      "sectionId": "msb-chunks",
+      "sourceUrl": "https://share.gemini.google/Lqf1wT9oSvwG"
+    },
+    "01-miss-spend-borrow-msb-directions": {
+      "conceptId": "01-miss-spend-borrow-msb-directions",
+      "family": "miss-spend-borrow",
+      "title": "Direction & preposition guard — borrow from · lend to · spend on · take to",
+      "alt": "Direction & preposition guard — borrow from · lend to · spend on · take to.",
+      "src": "patterns/miss-spend-borrow/01-miss-spend-borrow-msb-directions.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "miss-spend-borrow",
+        "msb-directions"
+      ],
+      "lessonId": "nb-miss-spend-borrow",
+      "sectionId": "msb-directions",
+      "sourceUrl": "https://share.gemini.google/Lqf1wT9oSvwG"
+    },
+    "01-miss-spend-borrow-say-it-naturally": {
+      "conceptId": "01-miss-spend-borrow-say-it-naturally",
+      "family": "miss-spend-borrow",
+      "title": "Say it naturally — Punjabi literal traps → clear English",
+      "alt": "Say it naturally — Punjabi literal traps → clear English.",
+      "src": "patterns/miss-spend-borrow/01-miss-spend-borrow-say-it-naturally.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "miss-spend-borrow",
+        "say-it-naturally"
+      ],
+      "lessonId": "nb-miss-spend-borrow",
+      "sectionId": "say-it-naturally",
+      "sourceUrl": "https://share.gemini.google/Lqf1wT9oSvwG"
+    },
+    "01-miss-spend-borrow-contrast": {
+      "conceptId": "01-miss-spend-borrow-contrast",
+      "family": "miss-spend-borrow",
+      "title": "Miss · Spend vs Take time · Borrow vs Lend",
+      "alt": "Related words for contrast.",
+      "src": "patterns/miss-spend-borrow/01-miss-spend-borrow-contrast.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "miss-spend-borrow",
+        "contrast"
+      ],
+      "lessonId": "nb-miss-spend-borrow",
+      "sourceUrl": "https://share.gemini.google/Lqf1wT9oSvwG"
+    },
+    "01-suggest-recommend-mind-overview": {
+      "conceptId": "01-suggest-recommend-mind-overview",
+      "family": "suggest-recommend-mind",
+      "title": "Suggest / Recommend / Mind / Agree / Depend",
+      "alt": "All uses.",
+      "src": "patterns/suggest-recommend-mind/01-suggest-recommend-mind-overview.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "suggest-recommend-mind",
+        "overview"
+      ],
+      "lessonId": "nb-suggest-recommend-mind",
+      "sourceUrl": "https://share.gemini.google/pRPqTrLdGfhC"
+    },
+    "01-suggest-recommend-mind-suggest-ing": {
+      "conceptId": "01-suggest-recommend-mind-suggest-ing",
+      "family": "suggest-recommend-mind",
+      "title": "suggest + V-ing / noun — put an idea forward",
+      "alt": "suggest + V-ing / noun — put an idea forward.",
+      "src": "patterns/suggest-recommend-mind/01-suggest-recommend-mind-suggest-ing.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "suggest-recommend-mind",
+        "suggest-ing"
+      ],
+      "lessonId": "nb-suggest-recommend-mind",
+      "sectionId": "suggest-ing",
+      "sourceUrl": "https://share.gemini.google/pRPqTrLdGfhC"
+    },
+    "01-suggest-recommend-mind-suggest-that": {
+      "conceptId": "01-suggest-recommend-mind-suggest-that",
+      "family": "suggest-recommend-mind",
+      "title": "suggest (+ to + person) + that + sentence — name who should act",
+      "alt": "suggest (+ to + person) + that + sentence — name who should act.",
+      "src": "patterns/suggest-recommend-mind/01-suggest-recommend-mind-suggest-that.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "suggest-recommend-mind",
+        "suggest-that"
+      ],
+      "lessonId": "nb-suggest-recommend-mind",
+      "sectionId": "suggest-that",
+      "sourceUrl": "https://share.gemini.google/pRPqTrLdGfhC"
+    },
+    "01-suggest-recommend-mind-recommend": {
+      "conceptId": "01-suggest-recommend-mind-recommend",
+      "family": "suggest-recommend-mind",
+      "title": "recommend + noun / V-ing / that — praise the best choice",
+      "alt": "recommend + noun / V-ing / that — praise the best choice.",
+      "src": "patterns/suggest-recommend-mind/01-suggest-recommend-mind-recommend.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "suggest-recommend-mind",
+        "recommend"
+      ],
+      "lessonId": "nb-suggest-recommend-mind",
+      "sectionId": "recommend",
+      "sourceUrl": "https://share.gemini.google/pRPqTrLdGfhC"
+    },
+    "01-suggest-recommend-mind-mind-ing": {
+      "conceptId": "01-suggest-recommend-mind-mind-ing",
+      "family": "suggest-recommend-mind",
+      "title": "mind + V-ing · Would you mind…? — feel bothered · polite request",
+      "alt": "mind + V-ing · Would you mind…? — feel bothered · polite request.",
+      "src": "patterns/suggest-recommend-mind/01-suggest-recommend-mind-mind-ing.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "suggest-recommend-mind",
+        "mind-ing"
+      ],
+      "lessonId": "nb-suggest-recommend-mind",
+      "sectionId": "mind-ing",
+      "sourceUrl": "https://share.gemini.google/pRPqTrLdGfhC"
+    },
+    "01-suggest-recommend-mind-mind-if-chunks": {
+      "conceptId": "01-suggest-recommend-mind-mind-if-chunks",
+      "family": "suggest-recommend-mind",
+      "title": "mind if · Never mind · Change my mind — permission & fixed phrases",
+      "alt": "mind if · Never mind · Change my mind — permission & fixed phrases.",
+      "src": "patterns/suggest-recommend-mind/01-suggest-recommend-mind-mind-if-chunks.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "suggest-recommend-mind",
+        "mind-if-chunks"
+      ],
+      "lessonId": "nb-suggest-recommend-mind",
+      "sectionId": "mind-if-chunks",
+      "sourceUrl": "https://share.gemini.google/pRPqTrLdGfhC"
+    },
+    "01-suggest-recommend-mind-agree-with-on": {
+      "conceptId": "01-suggest-recommend-mind-agree-with-on",
+      "family": "suggest-recommend-mind",
+      "title": "agree with (person) · agree on (plan) — share the same view",
+      "alt": "agree with (person) · agree on (plan) — share the same view.",
+      "src": "patterns/suggest-recommend-mind/01-suggest-recommend-mind-agree-with-on.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "suggest-recommend-mind",
+        "agree-with-on"
+      ],
+      "lessonId": "nb-suggest-recommend-mind",
+      "sectionId": "agree-with-on",
+      "sourceUrl": "https://share.gemini.google/pRPqTrLdGfhC"
+    },
+    "01-suggest-recommend-mind-agree-to": {
+      "conceptId": "01-suggest-recommend-mind-agree-to",
+      "family": "suggest-recommend-mind",
+      "title": "agree to + V1 / terms · I couldn’t agree more — say yes · total agreement",
+      "alt": "agree to + V1 / terms · I couldn’t agree more — say yes · total agreement.",
+      "src": "patterns/suggest-recommend-mind/01-suggest-recommend-mind-agree-to.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "suggest-recommend-mind",
+        "agree-to"
+      ],
+      "lessonId": "nb-suggest-recommend-mind",
+      "sectionId": "agree-to",
+      "sourceUrl": "https://share.gemini.google/pRPqTrLdGfhC"
+    },
+    "01-suggest-recommend-mind-depend-on": {
+      "conceptId": "01-suggest-recommend-mind-depend-on",
+      "family": "suggest-recommend-mind",
+      "title": "depend on — be decided by · trust someone reliably",
+      "alt": "depend on — be decided by · trust someone reliably.",
+      "src": "patterns/suggest-recommend-mind/01-suggest-recommend-mind-depend-on.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "suggest-recommend-mind",
+        "depend-on"
+      ],
+      "lessonId": "nb-suggest-recommend-mind",
+      "sectionId": "depend-on",
+      "sourceUrl": "https://share.gemini.google/pRPqTrLdGfhC"
+    },
+    "01-suggest-recommend-mind-it-depends": {
+      "conceptId": "01-suggest-recommend-mind-it-depends",
+      "family": "suggest-recommend-mind",
+      "title": "It depends (+ on + how / what / when) — not a simple yes or no",
+      "alt": "It depends (+ on + how / what / when) — not a simple yes or no.",
+      "src": "patterns/suggest-recommend-mind/01-suggest-recommend-mind-it-depends.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "suggest-recommend-mind",
+        "it-depends"
+      ],
+      "lessonId": "nb-suggest-recommend-mind",
+      "sectionId": "it-depends",
+      "sourceUrl": "https://share.gemini.google/pRPqTrLdGfhC"
+    },
+    "01-suggest-recommend-mind-srm-trap-guard": {
+      "conceptId": "01-suggest-recommend-mind-srm-trap-guard",
+      "family": "suggest-recommend-mind",
+      "title": "Trap guard — no “suggest me to”, no “I am agree”, answer “No” to mind",
+      "alt": "Trap guard — no “suggest me to”, no “I am agree”, answer “No” to mind.",
+      "src": "patterns/suggest-recommend-mind/01-suggest-recommend-mind-srm-trap-guard.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "suggest-recommend-mind",
+        "srm-trap-guard"
+      ],
+      "lessonId": "nb-suggest-recommend-mind",
+      "sectionId": "srm-trap-guard",
+      "sourceUrl": "https://share.gemini.google/pRPqTrLdGfhC"
+    },
+    "01-suggest-recommend-mind-say-it-naturally": {
+      "conceptId": "01-suggest-recommend-mind-say-it-naturally",
+      "family": "suggest-recommend-mind",
+      "title": "Say it naturally — stiff or literal traps → clean English",
+      "alt": "Say it naturally — stiff or literal traps → clean English.",
+      "src": "patterns/suggest-recommend-mind/01-suggest-recommend-mind-say-it-naturally.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "suggest-recommend-mind",
+        "say-it-naturally"
+      ],
+      "lessonId": "nb-suggest-recommend-mind",
+      "sectionId": "say-it-naturally",
+      "sourceUrl": "https://share.gemini.google/pRPqTrLdGfhC"
+    },
+    "01-suggest-recommend-mind-contrast": {
+      "conceptId": "01-suggest-recommend-mind-contrast",
+      "family": "suggest-recommend-mind",
+      "title": "Suggest / Recommend / Mind / Agree / Depend",
+      "alt": "Related words for contrast.",
+      "src": "patterns/suggest-recommend-mind/01-suggest-recommend-mind-contrast.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "suggest-recommend-mind",
+        "contrast"
+      ],
+      "lessonId": "nb-suggest-recommend-mind",
+      "sourceUrl": "https://share.gemini.google/pRPqTrLdGfhC"
+    },
+    "01-mean-happen-seem-overview": {
+      "conceptId": "01-mean-happen-seem-overview",
+      "family": "mean-happen-seem",
+      "title": "Mean / Happen / Seem",
+      "alt": "All uses.",
+      "src": "patterns/mean-happen-seem/01-mean-happen-seem-overview.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "mean-happen-seem",
+        "overview"
+      ],
+      "lessonId": "nb-mean-happen-seem",
+      "sourceUrl": "https://share.gemini.google/pxm8rr3MYsn8"
+    },
+    "01-mean-happen-seem-what-does-mean": {
+      "conceptId": "01-mean-happen-seem-what-does-mean",
+      "family": "mean-happen-seem",
+      "title": "What does … mean? · It means… — ask and explain meanings",
+      "alt": "What does … mean? · It means… — ask and explain meanings.",
+      "src": "patterns/mean-happen-seem/01-mean-happen-seem-what-does-mean.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "mean-happen-seem",
+        "what-does-mean"
+      ],
+      "lessonId": "nb-mean-happen-seem",
+      "sectionId": "what-does-mean",
+      "sourceUrl": "https://share.gemini.google/pxm8rr3MYsn8"
+    },
+    "01-mean-happen-seem-mean-to-do": {
+      "conceptId": "01-mean-happen-seem-mean-to-do",
+      "family": "mean-happen-seem",
+      "title": "mean to + V1 · didn’t mean to — intend · do by accident",
+      "alt": "mean to + V1 · didn’t mean to — intend · do by accident.",
+      "src": "patterns/mean-happen-seem/01-mean-happen-seem-mean-to-do.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "mean-happen-seem",
+        "mean-to-do"
+      ],
+      "lessonId": "nb-mean-happen-seem",
+      "sectionId": "mean-to-do",
+      "sourceUrl": "https://share.gemini.google/pxm8rr3MYsn8"
+    },
+    "01-mean-happen-seem-what-do-you-mean": {
+      "conceptId": "01-mean-happen-seem-what-do-you-mean",
+      "family": "mean-happen-seem",
+      "title": "What do you mean? · I mean… — clarify what someone is saying",
+      "alt": "What do you mean? · I mean… — clarify what someone is saying.",
+      "src": "patterns/mean-happen-seem/01-mean-happen-seem-what-do-you-mean.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "mean-happen-seem",
+        "what-do-you-mean"
+      ],
+      "lessonId": "nb-mean-happen-seem",
+      "sectionId": "what-do-you-mean",
+      "sourceUrl": "https://share.gemini.google/pxm8rr3MYsn8"
+    },
+    "01-mean-happen-seem-be-meant-to-for": {
+      "conceptId": "01-mean-happen-seem-be-meant-to-for",
+      "family": "mean-happen-seem",
+      "title": "be meant to · be meant for — supposed to happen · made for someone",
+      "alt": "be meant to · be meant for — supposed to happen · made for someone.",
+      "src": "patterns/mean-happen-seem/01-mean-happen-seem-be-meant-to-for.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "mean-happen-seem",
+        "be-meant-to-for"
+      ],
+      "lessonId": "nb-mean-happen-seem",
+      "sectionId": "be-meant-to-for",
+      "sourceUrl": "https://share.gemini.google/pxm8rr3MYsn8"
+    },
+    "01-mean-happen-seem-happen-event": {
+      "conceptId": "01-mean-happen-seem-happen-event",
+      "family": "mean-happen-seem",
+      "title": "happen · What happened? — occur by itself (never passive)",
+      "alt": "happen · What happened? — occur by itself (never passive).",
+      "src": "patterns/mean-happen-seem/01-mean-happen-seem-happen-event.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "mean-happen-seem",
+        "happen-event"
+      ],
+      "lessonId": "nb-mean-happen-seem",
+      "sectionId": "happen-event",
+      "sourceUrl": "https://share.gemini.google/pxm8rr3MYsn8"
+    },
+    "01-mean-happen-seem-happen-to-v1": {
+      "conceptId": "01-mean-happen-seem-happen-to-v1",
+      "family": "mean-happen-seem",
+      "title": "happen to + V1 — do or find something purely by chance",
+      "alt": "happen to + V1 — do or find something purely by chance.",
+      "src": "patterns/mean-happen-seem/01-mean-happen-seem-happen-to-v1.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "mean-happen-seem",
+        "happen-to-v1"
+      ],
+      "lessonId": "nb-mean-happen-seem",
+      "sectionId": "happen-to-v1",
+      "sourceUrl": "https://share.gemini.google/pxm8rr3MYsn8"
+    },
+    "01-mean-happen-seem-seem-adj-to": {
+      "conceptId": "01-mean-happen-seem-seem-adj-to",
+      "family": "mean-happen-seem",
+      "title": "seem + adjective · seem to + V1 — appear from the outside",
+      "alt": "seem + adjective · seem to + V1 — appear from the outside.",
+      "src": "patterns/mean-happen-seem/01-mean-happen-seem-seem-adj-to.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "mean-happen-seem",
+        "seem-adj-to"
+      ],
+      "lessonId": "nb-mean-happen-seem",
+      "sectionId": "seem-adj-to",
+      "sourceUrl": "https://share.gemini.google/pxm8rr3MYsn8"
+    },
+    "01-mean-happen-seem-it-seems-like": {
+      "conceptId": "01-mean-happen-seem-it-seems-like",
+      "family": "mean-happen-seem",
+      "title": "It seems (that) · It seems like — general impression of a situation",
+      "alt": "It seems (that) · It seems like — general impression of a situation.",
+      "src": "patterns/mean-happen-seem/01-mean-happen-seem-it-seems-like.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "mean-happen-seem",
+        "it-seems-like"
+      ],
+      "lessonId": "nb-mean-happen-seem",
+      "sectionId": "it-seems-like",
+      "sourceUrl": "https://share.gemini.google/pxm8rr3MYsn8"
+    },
+    "01-mean-happen-seem-mhs-chunks": {
+      "conceptId": "01-mean-happen-seem-mhs-chunks",
+      "family": "mean-happen-seem",
+      "title": "Chunks — as it happens · seem to have · didn’t mean it · happen what may",
+      "alt": "Chunks — as it happens · seem to have · didn’t mean it · happen what may.",
+      "src": "patterns/mean-happen-seem/01-mean-happen-seem-mhs-chunks.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "mean-happen-seem",
+        "mhs-chunks"
+      ],
+      "lessonId": "nb-mean-happen-seem",
+      "sectionId": "mhs-chunks",
+      "sourceUrl": "https://share.gemini.google/pxm8rr3MYsn8"
+    },
+    "01-mean-happen-seem-mhs-trap-guard": {
+      "conceptId": "01-mean-happen-seem-mhs-trap-guard",
+      "family": "mean-happen-seem",
+      "title": "Trap guard — no “was happened”, no “is seeming”, no “What means…?”",
+      "alt": "Trap guard — no “was happened”, no “is seeming”, no “What means…?”.",
+      "src": "patterns/mean-happen-seem/01-mean-happen-seem-mhs-trap-guard.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "mean-happen-seem",
+        "mhs-trap-guard"
+      ],
+      "lessonId": "nb-mean-happen-seem",
+      "sectionId": "mhs-trap-guard",
+      "sourceUrl": "https://share.gemini.google/pxm8rr3MYsn8"
+    },
+    "01-mean-happen-seem-say-it-naturally": {
+      "conceptId": "01-mean-happen-seem-say-it-naturally",
+      "family": "mean-happen-seem",
+      "title": "Say it naturally — literal Punjabi traps → crisp English",
+      "alt": "Say it naturally — literal Punjabi traps → crisp English.",
+      "src": "patterns/mean-happen-seem/01-mean-happen-seem-say-it-naturally.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "mean-happen-seem",
+        "say-it-naturally"
+      ],
+      "lessonId": "nb-mean-happen-seem",
+      "sectionId": "say-it-naturally",
+      "sourceUrl": "https://share.gemini.google/pxm8rr3MYsn8"
+    },
+    "01-mean-happen-seem-contrast": {
+      "conceptId": "01-mean-happen-seem-contrast",
+      "family": "mean-happen-seem",
+      "title": "Mean / Happen / Seem",
+      "alt": "Related words for contrast.",
+      "src": "patterns/mean-happen-seem/01-mean-happen-seem-contrast.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "mean-happen-seem",
+        "contrast"
+      ],
+      "lessonId": "nb-mean-happen-seem",
+      "sourceUrl": "https://share.gemini.google/pxm8rr3MYsn8"
+    },
+    "01-speak-talk-audio-overview": {
+      "conceptId": "01-speak-talk-audio-overview",
+      "family": "speak-talk-audio",
+      "title": "Communication & audio words (speak/talk/say/tell · sound/voice/volume)",
+      "alt": "All uses.",
+      "src": "patterns/speak-talk-audio/01-speak-talk-audio-overview.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "speak-talk-audio",
+        "overview"
+      ],
+      "lessonId": "nb-speak-talk-audio",
+      "sourceUrl": "https://share.gemini.google/AzgemKEzMh31"
+    },
+    "01-speak-talk-audio-communication-verbs": {
+      "conceptId": "01-speak-talk-audio-communication-verbs",
+      "family": "speak-talk-audio",
+      "title": "Communication verbs & the Golden Preposition Shortcut",
+      "alt": "Communication verbs & the Golden Preposition Shortcut.",
+      "src": "patterns/speak-talk-audio/01-speak-talk-audio-communication-verbs.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "speak-talk-audio",
+        "communication-verbs"
+      ],
+      "lessonId": "nb-speak-talk-audio",
+      "sectionId": "communication-verbs",
+      "sourceUrl": "https://share.gemini.google/AzgemKEzMh31"
+    },
+    "01-speak-talk-audio-audio-dials": {
+      "conceptId": "01-speak-talk-audio-audio-dials",
+      "family": "speak-talk-audio",
+      "title": "Audio vocabulary (sound, voice, volume, noise, tone, audio)",
+      "alt": "Audio vocabulary (sound, voice, volume, noise, tone, audio).",
+      "src": "patterns/speak-talk-audio/01-speak-talk-audio-audio-dials.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "speak-talk-audio",
+        "audio-dials"
+      ],
+      "lessonId": "nb-speak-talk-audio",
+      "sectionId": "audio-dials",
+      "sourceUrl": "https://share.gemini.google/AzgemKEzMh31"
+    },
+    "01-speak-talk-audio-contrast-drills": {
+      "conceptId": "01-speak-talk-audio-contrast-drills",
+      "family": "speak-talk-audio",
+      "title": "Spoken contrast drills",
+      "alt": "Spoken contrast drills.",
+      "src": "patterns/speak-talk-audio/01-speak-talk-audio-contrast-drills.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "speak-talk-audio",
+        "contrast-drills"
+      ],
+      "lessonId": "nb-speak-talk-audio",
+      "sectionId": "contrast-drills",
+      "sourceUrl": "https://share.gemini.google/AzgemKEzMh31"
+    },
+    "01-speak-talk-audio-contrast": {
+      "conceptId": "01-speak-talk-audio-contrast",
+      "family": "speak-talk-audio",
+      "title": "Communication & audio words (speak/talk/say/tell · sound/voice/volume)",
+      "alt": "Related words for contrast.",
+      "src": "patterns/speak-talk-audio/01-speak-talk-audio-contrast.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "speak-talk-audio",
+        "contrast"
+      ],
+      "lessonId": "nb-speak-talk-audio",
+      "sourceUrl": "https://share.gemini.google/AzgemKEzMh31"
+    },
+    "01-resilient-overview": {
+      "conceptId": "01-resilient-overview",
+      "family": "resilient",
+      "title": "Resilient",
+      "alt": "All uses.",
+      "src": "patterns/resilient/01-resilient-overview.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "resilient",
+        "overview"
+      ],
+      "lessonId": "nb-resilient",
+      "sourceUrl": "https://share.gemini.google/GkObvbW0Zbea"
+    },
+    "01-resilient-rsl-p1": {
+      "conceptId": "01-resilient-rsl-p1",
+      "family": "resilient",
+      "title": "a resilient system / service",
+      "alt": "a resilient system / service.",
+      "src": "patterns/resilient/01-resilient-rsl-p1.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "resilient",
+        "rsl-p1"
+      ],
+      "lessonId": "nb-resilient",
+      "sectionId": "rsl-p1",
+      "sourceUrl": "https://share.gemini.google/GkObvbW0Zbea"
+    },
+    "01-resilient-rsl-p2": {
+      "conceptId": "01-resilient-rsl-p2",
+      "family": "resilient",
+      "title": "resilient to + noun · make X more resilient",
+      "alt": "resilient to + noun · make X more resilient.",
+      "src": "patterns/resilient/01-resilient-rsl-p2.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "resilient",
+        "rsl-p2"
+      ],
+      "lessonId": "nb-resilient",
+      "sectionId": "rsl-p2",
+      "sourceUrl": "https://share.gemini.google/GkObvbW0Zbea"
+    },
+    "01-resilient-rsl-p3": {
+      "conceptId": "01-resilient-rsl-p3",
+      "family": "resilient",
+      "title": "resilient vs reliable vs robust vs strong",
+      "alt": "resilient vs reliable vs robust vs strong.",
+      "src": "patterns/resilient/01-resilient-rsl-p3.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "resilient",
+        "rsl-p3"
+      ],
+      "lessonId": "nb-resilient",
+      "sectionId": "rsl-p3",
+      "sourceUrl": "https://share.gemini.google/GkObvbW0Zbea"
+    },
+    "01-resilient-rsl-p4": {
+      "conceptId": "01-resilient-rsl-p4",
+      "family": "resilient",
+      "title": "resilience · build resilience · a resilient person",
+      "alt": "resilience · build resilience · a resilient person.",
+      "src": "patterns/resilient/01-resilient-rsl-p4.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "resilient",
+        "rsl-p4"
+      ],
+      "lessonId": "nb-resilient",
+      "sectionId": "rsl-p4",
+      "sourceUrl": "https://share.gemini.google/GkObvbW0Zbea"
+    },
+    "01-resilient-rsl-p5": {
+      "conceptId": "01-resilient-rsl-p5",
+      "family": "resilient",
+      "title": "Say it naturally — bounce back · get back on your feet · roll with the punches",
+      "alt": "Say it naturally — bounce back · get back on your feet · roll with the punches.",
+      "src": "patterns/resilient/01-resilient-rsl-p5.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "resilient",
+        "rsl-p5"
+      ],
+      "lessonId": "nb-resilient",
+      "sectionId": "rsl-p5",
+      "sourceUrl": "https://share.gemini.google/GkObvbW0Zbea"
+    },
+    "01-resilient-rsl-speaking": {
+      "conceptId": "01-resilient-rsl-speaking",
+      "family": "resilient",
+      "title": "Build natural stand-up sentences with RESILIENT",
+      "alt": "Build natural stand-up sentences with RESILIENT.",
+      "src": "patterns/resilient/01-resilient-rsl-speaking.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "resilient",
+        "rsl-speaking"
+      ],
+      "lessonId": "nb-resilient",
+      "sectionId": "rsl-speaking",
+      "sourceUrl": "https://share.gemini.google/GkObvbW0Zbea"
+    },
+    "01-resilient-contrast": {
+      "conceptId": "01-resilient-contrast",
+      "family": "resilient",
+      "title": "Resilient",
+      "alt": "Related words for contrast.",
+      "src": "patterns/resilient/01-resilient-contrast.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "resilient",
+        "contrast"
+      ],
+      "lessonId": "nb-resilient",
+      "sourceUrl": "https://share.gemini.google/GkObvbW0Zbea"
     }
   }
 }
