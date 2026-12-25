@@ -23201,6 +23201,258 @@
       ],
       "lessonId": "nb-under-uses",
       "sourceUrl": "https://share.gemini.google/86u4VuX6Kbcl"
+    },
+    "02-camera-2-overview": {
+      "conceptId": "02-camera-2-overview",
+      "family": "camera-2",
+      "title": "Camera 2: Who did you … to? (10 question frames)",
+      "alt": "All uses: Person: Who did you …?; Person + small word: Who did you … to / with / for?; Thing: What did you …?; Thing + small word: What did you … it for / with?; Right now: Who are you …ing with?; Up to now: Who have you … with?; Responsibility: What / Who are you responsible for?; Assignment: Who are you supposed to … to?; Intention: Who are you planning to … with?; Only imagined: Who would you … to?; One verb through the frames: send; Under the hood: the job of each part.",
+      "src": "patterns/camera-2/02-camera-2-overview.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "camera-2",
+        "overview"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sourceUrl": "https://share.gemini.google/FHrm2EfKXAcW"
+    },
+    "02-camera-2-overview-2": {
+      "conceptId": "02-camera-2-overview-2",
+      "family": "camera-2",
+      "title": "Camera 2: Who did you … to? (10 question frames)",
+      "alt": "All uses: Person: Who did you …?; Person + small word: Who did you … to / with / for?; Thing: What did you …?; Thing + small word: What did you … it for / with?; Right now: Who are you …ing with?; Up to now: Who have you … with?; Responsibility: What / Who are you responsible for?; Assignment: Who are you supposed to … to?; Intention: Who are you planning to … with?; Only imagined: Who would you … to?; One verb through the frames: send; Under the hood: the job of each part.",
+      "src": "patterns/camera-2/02-camera-2-overview-2.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "camera-2",
+        "overview-2"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sourceUrl": "https://share.gemini.google/FHrm2EfKXAcW"
+    },
+    "02-camera-2-overview-3": {
+      "conceptId": "02-camera-2-overview-3",
+      "family": "camera-2",
+      "title": "Camera 2: Who did you … to? (10 question frames)",
+      "alt": "All uses: Person: Who did you …?; Person + small word: Who did you … to / with / for?; Thing: What did you …?; Thing + small word: What did you … it for / with?; Right now: Who are you …ing with?; Up to now: Who have you … with?; Responsibility: What / Who are you responsible for?; Assignment: Who are you supposed to … to?; Intention: Who are you planning to … with?; Only imagined: Who would you … to?; One verb through the frames: send; Under the hood: the job of each part.",
+      "src": "patterns/camera-2/02-camera-2-overview-3.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "camera-2",
+        "overview-3"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sourceUrl": "https://share.gemini.google/FHrm2EfKXAcW"
+    },
+    "02-camera-2-overview-4": {
+      "conceptId": "02-camera-2-overview-4",
+      "family": "camera-2",
+      "title": "Camera 2: Who did you … to? (10 question frames)",
+      "alt": "All uses: Person: Who did you …?; Person + small word: Who did you … to / with / for?; Thing: What did you …?; Thing + small word: What did you … it for / with?; Right now: Who are you …ing with?; Up to now: Who have you … with?; Responsibility: What / Who are you responsible for?; Assignment: Who are you supposed to … to?; Intention: Who are you planning to … with?; Only imagined: Who would you … to?; One verb through the frames: send; Under the hood: the job of each part.",
+      "src": "patterns/camera-2/02-camera-2-overview-4.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "camera-2",
+        "overview-4"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sourceUrl": "https://share.gemini.google/FHrm2EfKXAcW"
+    },
+    "02-camera-2-overview-5": {
+      "conceptId": "02-camera-2-overview-5",
+      "family": "camera-2",
+      "title": "Camera 2: Who did you … to? (10 question frames)",
+      "alt": "All uses: Person: Who did you …?; Person + small word: Who did you … to / with / for?; Thing: What did you …?; Thing + small word: What did you … it for / with?; Right now: Who are you …ing with?; Up to now: Who have you … with?; Responsibility: What / Who are you responsible for?; Assignment: Who are you supposed to … to?; Intention: Who are you planning to … with?; Only imagined: Who would you … to?; One verb through the frames: send; Under the hood: the job of each part.",
+      "src": "patterns/camera-2/02-camera-2-overview-5.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "camera-2",
+        "overview-5"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sourceUrl": "https://share.gemini.google/FHrm2EfKXAcW"
+    },
+    "02-camera-2-overview-6": {
+      "conceptId": "02-camera-2-overview-6",
+      "family": "camera-2",
+      "title": "Camera 2: Who did you … to? (10 question frames)",
+      "alt": "All uses: Person: Who did you …?; Person + small word: Who did you … to / with / for?; Thing: What did you …?; Thing + small word: What did you … it for / with?; Right now: Who are you …ing with?; Up to now: Who have you … with?; Responsibility: What / Who are you responsible for?; Assignment: Who are you supposed to … to?; Intention: Who are you planning to … with?; Only imagined: Who would you … to?; One verb through the frames: send; Under the hood: the job of each part.",
+      "src": "patterns/camera-2/02-camera-2-overview-6.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "camera-2",
+        "overview-6"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sourceUrl": "https://share.gemini.google/FHrm2EfKXAcW"
+    },
+    "02-camera-2-overview-7": {
+      "conceptId": "02-camera-2-overview-7",
+      "family": "camera-2",
+      "title": "Camera 2: Who did you … to? (10 question frames)",
+      "alt": "All uses: Person: Who did you …?; Person + small word: Who did you … to / with / for?; Thing: What did you …?; Thing + small word: What did you … it for / with?; Right now: Who are you …ing with?; Up to now: Who have you … with?; Responsibility: What / Who are you responsible for?; Assignment: Who are you supposed to … to?; Intention: Who are you planning to … with?; Only imagined: Who would you … to?; One verb through the frames: send; Under the hood: the job of each part.",
+      "src": "patterns/camera-2/02-camera-2-overview-7.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "camera-2",
+        "overview-7"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sourceUrl": "https://share.gemini.google/FHrm2EfKXAcW"
+    },
+    "02-camera-2-overview-8": {
+      "conceptId": "02-camera-2-overview-8",
+      "family": "camera-2",
+      "title": "Camera 2: Who did you … to? (10 question frames)",
+      "alt": "All uses: Person: Who did you …?; Person + small word: Who did you … to / with / for?; Thing: What did you …?; Thing + small word: What did you … it for / with?; Right now: Who are you …ing with?; Up to now: Who have you … with?; Responsibility: What / Who are you responsible for?; Assignment: Who are you supposed to … to?; Intention: Who are you planning to … with?; Only imagined: Who would you … to?; One verb through the frames: send; Under the hood: the job of each part.",
+      "src": "patterns/camera-2/02-camera-2-overview-8.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "camera-2",
+        "overview-8"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sourceUrl": "https://share.gemini.google/FHrm2EfKXAcW"
+    },
+    "02-camera-2-overview-9": {
+      "conceptId": "02-camera-2-overview-9",
+      "family": "camera-2",
+      "title": "Camera 2: Who did you … to? (10 question frames)",
+      "alt": "All uses: Person: Who did you …?; Person + small word: Who did you … to / with / for?; Thing: What did you …?; Thing + small word: What did you … it for / with?; Right now: Who are you …ing with?; Up to now: Who have you … with?; Responsibility: What / Who are you responsible for?; Assignment: Who are you supposed to … to?; Intention: Who are you planning to … with?; Only imagined: Who would you … to?; One verb through the frames: send; Under the hood: the job of each part.",
+      "src": "patterns/camera-2/02-camera-2-overview-9.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "camera-2",
+        "overview-9"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sourceUrl": "https://share.gemini.google/FHrm2EfKXAcW"
+    },
+    "02-camera-2-overview-10": {
+      "conceptId": "02-camera-2-overview-10",
+      "family": "camera-2",
+      "title": "Camera 2: Who did you … to? (10 question frames)",
+      "alt": "All uses: Person: Who did you …?; Person + small word: Who did you … to / with / for?; Thing: What did you …?; Thing + small word: What did you … it for / with?; Right now: Who are you …ing with?; Up to now: Who have you … with?; Responsibility: What / Who are you responsible for?; Assignment: Who are you supposed to … to?; Intention: Who are you planning to … with?; Only imagined: Who would you … to?; One verb through the frames: send; Under the hood: the job of each part.",
+      "src": "patterns/camera-2/02-camera-2-overview-10.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "camera-2",
+        "overview-10"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sourceUrl": "https://share.gemini.google/FHrm2EfKXAcW"
+    },
+    "02-camera-2-overview-11": {
+      "conceptId": "02-camera-2-overview-11",
+      "family": "camera-2",
+      "title": "Camera 2: Who did you … to? (10 question frames)",
+      "alt": "All uses: Person: Who did you …?; Person + small word: Who did you … to / with / for?; Thing: What did you …?; Thing + small word: What did you … it for / with?; Right now: Who are you …ing with?; Up to now: Who have you … with?; Responsibility: What / Who are you responsible for?; Assignment: Who are you supposed to … to?; Intention: Who are you planning to … with?; Only imagined: Who would you … to?; One verb through the frames: send; Under the hood: the job of each part.",
+      "src": "patterns/camera-2/02-camera-2-overview-11.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "camera-2",
+        "overview-11"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sourceUrl": "https://share.gemini.google/FHrm2EfKXAcW"
+    },
+    "02-camera-2-overview-12": {
+      "conceptId": "02-camera-2-overview-12",
+      "family": "camera-2",
+      "title": "Camera 2: Who did you … to? (10 question frames)",
+      "alt": "All uses: Person: Who did you …?; Person + small word: Who did you … to / with / for?; Thing: What did you …?; Thing + small word: What did you … it for / with?; Right now: Who are you …ing with?; Up to now: Who have you … with?; Responsibility: What / Who are you responsible for?; Assignment: Who are you supposed to … to?; Intention: Who are you planning to … with?; Only imagined: Who would you … to?; One verb through the frames: send; Under the hood: the job of each part.",
+      "src": "patterns/camera-2/02-camera-2-overview-12.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "camera-2",
+        "overview-12"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sourceUrl": "https://share.gemini.google/FHrm2EfKXAcW"
+    },
+    "02-camera-2-overview-13": {
+      "conceptId": "02-camera-2-overview-13",
+      "family": "camera-2",
+      "title": "Camera 2: Who did you … to? (10 question frames)",
+      "alt": "All uses: Person: Who did you …?; Person + small word: Who did you … to / with / for?; Thing: What did you …?; Thing + small word: What did you … it for / with?; Right now: Who are you …ing with?; Up to now: Who have you … with?; Responsibility: What / Who are you responsible for?; Assignment: Who are you supposed to … to?; Intention: Who are you planning to … with?; Only imagined: Who would you … to?; One verb through the frames: send; Under the hood: the job of each part.",
+      "src": "patterns/camera-2/02-camera-2-overview-13.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "camera-2",
+        "overview-13"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sourceUrl": "https://share.gemini.google/FHrm2EfKXAcW"
+    },
+    "02-camera-2-overview-14": {
+      "conceptId": "02-camera-2-overview-14",
+      "family": "camera-2",
+      "title": "Camera 2: Who did you … to? (10 question frames)",
+      "alt": "All uses: Person: Who did you …?; Person + small word: Who did you … to / with / for?; Thing: What did you …?; Thing + small word: What did you … it for / with?; Right now: Who are you …ing with?; Up to now: Who have you … with?; Responsibility: What / Who are you responsible for?; Assignment: Who are you supposed to … to?; Intention: Who are you planning to … with?; Only imagined: Who would you … to?; One verb through the frames: send; Under the hood: the job of each part.",
+      "src": "patterns/camera-2/02-camera-2-overview-14.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "camera-2",
+        "overview-14"
+      ],
+      "lessonId": "c-camera-2-questions",
+      "sourceUrl": "https://share.gemini.google/FHrm2EfKXAcW"
     }
   }
 }
