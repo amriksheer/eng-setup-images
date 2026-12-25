@@ -23453,6 +23453,150 @@
       ],
       "lessonId": "c-camera-2-questions",
       "sourceUrl": "https://share.gemini.google/FHrm2EfKXAcW"
+    },
+    "02-consistent-overview": {
+      "conceptId": "02-consistent-overview",
+      "family": "consistent",
+      "title": "Consistent",
+      "alt": "All uses.",
+      "src": "patterns/consistent/02-consistent-overview.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "consistent",
+        "overview"
+      ],
+      "lessonId": "nb-consistent",
+      "sourceUrl": "https://share.gemini.google/7oaN9AxtevtZ"
+    },
+    "02-consistent-cst-same": {
+      "conceptId": "02-consistent-cst-same",
+      "family": "consistent",
+      "title": "be / stay consistent — same quality & habit every time",
+      "alt": "be / stay consistent — same quality & habit every time.",
+      "src": "patterns/consistent/02-consistent-cst-same.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "consistent",
+        "cst-same"
+      ],
+      "lessonId": "nb-consistent",
+      "sectionId": "cst-same",
+      "sourceUrl": "https://share.gemini.google/7oaN9AxtevtZ"
+    },
+    "02-consistent-cst-with": {
+      "conceptId": "02-consistent-cst-with",
+      "family": "consistent",
+      "title": "consistent WITH — matching rules & facts (never “to”)",
+      "alt": "consistent WITH — matching rules & facts (never “to”).",
+      "src": "patterns/consistent/02-consistent-cst-with.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "consistent",
+        "cst-with"
+      ],
+      "lessonId": "nb-consistent",
+      "sectionId": "cst-with",
+      "sourceUrl": "https://share.gemini.google/7oaN9AxtevtZ"
+    },
+    "02-consistent-cst-vs": {
+      "conceptId": "02-consistent-cst-vs",
+      "family": "consistent",
+      "title": "consistent vs steady vs reliable",
+      "alt": "consistent vs steady vs reliable.",
+      "src": "patterns/consistent/02-consistent-cst-vs.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "consistent",
+        "cst-vs"
+      ],
+      "lessonId": "nb-consistent",
+      "sectionId": "cst-vs",
+      "sourceUrl": "https://share.gemini.google/7oaN9AxtevtZ"
+    },
+    "02-consistent-cst-word": {
+      "conceptId": "02-consistent-cst-word",
+      "family": "consistent",
+      "title": "consistency · consistently · inconsistent — word family",
+      "alt": "consistency · consistently · inconsistent — word family.",
+      "src": "patterns/consistent/02-consistent-cst-word.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "consistent",
+        "cst-word"
+      ],
+      "lessonId": "nb-consistent",
+      "sectionId": "cst-word",
+      "sourceUrl": "https://share.gemini.google/7oaN9AxtevtZ"
+    },
+    "02-consistent-cst-natural": {
+      "conceptId": "02-consistent-cst-natural",
+      "family": "consistent",
+      "title": "Say it naturally — “keep it consistent” & “track record”",
+      "alt": "Say it naturally — “keep it consistent” & “track record”.",
+      "src": "patterns/consistent/02-consistent-cst-natural.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "consistent",
+        "cst-natural"
+      ],
+      "lessonId": "nb-consistent",
+      "sectionId": "cst-natural",
+      "sourceUrl": "https://share.gemini.google/7oaN9AxtevtZ"
+    },
+    "02-consistent-cst-speaking": {
+      "conceptId": "02-consistent-cst-speaking",
+      "family": "consistent",
+      "title": "Build natural stand-up sentences with CONSISTENT",
+      "alt": "Build natural stand-up sentences with CONSISTENT.",
+      "src": "patterns/consistent/02-consistent-cst-speaking.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "consistent",
+        "cst-speaking"
+      ],
+      "lessonId": "nb-consistent",
+      "sectionId": "cst-speaking",
+      "sourceUrl": "https://share.gemini.google/7oaN9AxtevtZ"
+    },
+    "02-consistent-contrast": {
+      "conceptId": "02-consistent-contrast",
+      "family": "consistent",
+      "title": "Consistent",
+      "alt": "Related words for contrast.",
+      "src": "patterns/consistent/02-consistent-contrast.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "consistent",
+        "contrast"
+      ],
+      "lessonId": "nb-consistent",
+      "sourceUrl": "https://share.gemini.google/7oaN9AxtevtZ"
     }
   }
 }
