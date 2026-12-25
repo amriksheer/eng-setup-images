@@ -9492,12 +9492,12 @@
       "source": "ChatGPT Images",
       "sectionId": "about-edge"
     },
-    "up-pattern-overview": {
-      "conceptId": "up-pattern-overview",
+    "01-up-pattern-overview": {
+      "conceptId": "01-up-pattern-overview",
       "family": "up-pattern",
       "title": "VERB + UP",
       "alt": "Cover up the leftover food and put it in the fridge. Eat up your vegetables — don’t leave any. We’ll clean up this old code before merging. Go ahead, I’ll catch up with you after this call. This story doesn’t add up — something feels off. Cheer up — one rough demo isn’t the end of the world.",
-      "src": "patterns/up-pattern/up-pattern-overview.webp",
+      "src": "patterns/up-pattern/01-up-pattern-overview.webp",
       "roles": [
         "learning-visual",
         "mental-model"
@@ -9509,12 +9509,12 @@
       "lessonId": "nb-up-pattern",
       "source": "ChatGPT Images"
     },
-    "up-pattern-up-cover": {
-      "conceptId": "up-pattern-up-cover",
+    "01-up-pattern-up-cover": {
+      "conceptId": "01-up-pattern-up-cover",
       "family": "up-pattern",
       "title": "COVER UP — cover up + noun",
       "alt": "They tried to cover up the mistake before the audit.",
-      "src": "patterns/up-pattern/up-pattern-up-cover.webp",
+      "src": "patterns/up-pattern/01-up-pattern-up-cover.webp",
       "roles": [
         "learning-visual",
         "mental-model"
@@ -9527,12 +9527,12 @@
       "source": "ChatGPT Images",
       "sectionId": "up-cover"
     },
-    "up-pattern-up-finish": {
-      "conceptId": "up-pattern-up-finish",
+    "01-up-pattern-up-finish": {
+      "conceptId": "01-up-pattern-up-finish",
       "family": "up-pattern",
       "title": "EAT UP / USE UP — eat up + food",
       "alt": "Eat up your vegetables — don’t leave any.",
-      "src": "patterns/up-pattern/up-pattern-up-finish.webp",
+      "src": "patterns/up-pattern/01-up-pattern-up-finish.webp",
       "roles": [
         "learning-visual",
         "mental-model"
@@ -9545,12 +9545,12 @@
       "source": "ChatGPT Images",
       "sectionId": "up-finish"
     },
-    "up-pattern-up-clean": {
-      "conceptId": "up-pattern-up-clean",
+    "01-up-pattern-up-clean": {
+      "conceptId": "01-up-pattern-up-clean",
       "family": "up-pattern",
       "title": "CLEAN UP / TIDY UP / WRAP UP — clean up + mess/code",
       "alt": "We’ll clean up this old code before merging.",
-      "src": "patterns/up-pattern/up-pattern-up-clean.webp",
+      "src": "patterns/up-pattern/01-up-pattern-up-clean.webp",
       "roles": [
         "learning-visual",
         "mental-model"
@@ -9563,12 +9563,12 @@
       "source": "ChatGPT Images",
       "sectionId": "up-clean"
     },
-    "up-pattern-up-catch": {
-      "conceptId": "up-pattern-up-catch",
+    "01-up-pattern-up-catch": {
+      "conceptId": "01-up-pattern-up-catch",
       "family": "up-pattern",
       "title": "CATCH UP — Let’s catch up soon.",
       "alt": "It’s been ages — let’s catch up over coffee on Friday.",
-      "src": "patterns/up-pattern/up-pattern-up-catch.webp",
+      "src": "patterns/up-pattern/01-up-pattern-up-catch.webp",
       "roles": [
         "learning-visual",
         "mental-model"
@@ -9581,12 +9581,12 @@
       "source": "ChatGPT Images",
       "sectionId": "up-catch"
     },
-    "up-pattern-up-collect": {
-      "conceptId": "up-pattern-up-collect",
+    "01-up-pattern-up-collect": {
+      "conceptId": "01-up-pattern-up-collect",
       "family": "up-pattern",
       "title": "SAVE UP / ADD UP / SUM UP — save up for X",
       "alt": "He’s saving up for a new laptop.",
-      "src": "patterns/up-pattern/up-pattern-up-collect.webp",
+      "src": "patterns/up-pattern/01-up-pattern-up-collect.webp",
       "roles": [
         "learning-visual",
         "mental-model"
@@ -9599,12 +9599,12 @@
       "source": "ChatGPT Images",
       "sectionId": "up-collect"
     },
-    "up-pattern-up-lift": {
-      "conceptId": "up-pattern-up-lift",
+    "01-up-pattern-up-lift": {
+      "conceptId": "01-up-pattern-up-lift",
       "family": "up-pattern",
       "title": "SPEAK UP / CHEER UP / WAKE UP / GROW UP — speak up",
       "alt": "Sorry, could you speak up a bit? The line is weak.",
-      "src": "patterns/up-pattern/up-pattern-up-lift.webp",
+      "src": "patterns/up-pattern/01-up-pattern-up-lift.webp",
       "roles": [
         "learning-visual",
         "mental-model"
@@ -9617,12 +9617,12 @@
       "source": "ChatGPT Images",
       "sectionId": "up-lift"
     },
-    "up-pattern-up-end-mess": {
-      "conceptId": "up-pattern-up-end-mess",
+    "01-up-pattern-up-end-mess": {
+      "conceptId": "01-up-pattern-up-end-mess",
       "family": "up-pattern",
       "title": "END UP / MESS UP — end up + -ing",
       "alt": "We planned to stay five minutes, but we ended up staying two hours.",
-      "src": "patterns/up-pattern/up-pattern-up-end-mess.webp",
+      "src": "patterns/up-pattern/01-up-pattern-up-end-mess.webp",
       "roles": [
         "learning-visual",
         "mental-model"
@@ -9635,12 +9635,12 @@
       "source": "ChatGPT Images",
       "sectionId": "up-end-mess"
     },
-    "up-pattern-up-close-appear": {
-      "conceptId": "up-pattern-up-close-appear",
+    "01-up-pattern-up-close-appear": {
+      "conceptId": "01-up-pattern-up-close-appear",
       "family": "up-pattern",
       "title": "LOCK UP / PACK UP / SHOW UP — lock up",
       "alt": "Who’s locking up the office tonight?",
-      "src": "patterns/up-pattern/up-pattern-up-close-appear.webp",
+      "src": "patterns/up-pattern/01-up-pattern-up-close-appear.webp",
       "roles": [
         "learning-visual",
         "mental-model"
@@ -22769,6 +22769,330 @@
       "lessonId": "nb-pipeline",
       "source": "ChatGPT Images",
       "sectionId": "ppl-business"
+    },
+    "02-up-pattern-overview": {
+      "conceptId": "02-up-pattern-overview",
+      "family": "up-pattern",
+      "title": "Verb + Up (cover up, eat up, catch up…)",
+      "alt": "All uses.",
+      "src": "patterns/up-pattern/02-up-pattern-overview.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "up-pattern",
+        "overview"
+      ],
+      "lessonId": "nb-up-pattern",
+      "sourceUrl": "https://share.gemini.google/nfKiOKFAJ1wD"
+    },
+    "02-up-pattern-up-cover": {
+      "conceptId": "02-up-pattern-up-cover",
+      "family": "up-pattern",
+      "title": "cover up — hide completely or wrap up",
+      "alt": "cover up — hide completely or wrap up.",
+      "src": "patterns/up-pattern/02-up-pattern-up-cover.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "up-pattern",
+        "up-cover"
+      ],
+      "lessonId": "nb-up-pattern",
+      "sectionId": "up-cover",
+      "sourceUrl": "https://share.gemini.google/nfKiOKFAJ1wD"
+    },
+    "02-up-pattern-up-finish": {
+      "conceptId": "02-up-pattern-up-finish",
+      "family": "up-pattern",
+      "title": "eat up / use up — finish every last bit",
+      "alt": "eat up / use up — finish every last bit.",
+      "src": "patterns/up-pattern/02-up-pattern-up-finish.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "up-pattern",
+        "up-finish"
+      ],
+      "lessonId": "nb-up-pattern",
+      "sectionId": "up-finish",
+      "sourceUrl": "https://share.gemini.google/nfKiOKFAJ1wD"
+    },
+    "02-up-pattern-up-clean": {
+      "conceptId": "02-up-pattern-up-clean",
+      "family": "up-pattern",
+      "title": "clean up / tidy up / wrap up — put everything in order and finish",
+      "alt": "clean up / tidy up / wrap up — put everything in order and finish.",
+      "src": "patterns/up-pattern/02-up-pattern-up-clean.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "up-pattern",
+        "up-clean"
+      ],
+      "lessonId": "nb-up-pattern",
+      "sectionId": "up-clean",
+      "sourceUrl": "https://share.gemini.google/nfKiOKFAJ1wD"
+    },
+    "02-up-pattern-up-catch": {
+      "conceptId": "02-up-pattern-up-catch",
+      "family": "up-pattern",
+      "title": "catch up (with / on) — close the gap and get level",
+      "alt": "catch up (with / on) — close the gap and get level.",
+      "src": "patterns/up-pattern/02-up-pattern-up-catch.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "up-pattern",
+        "up-catch"
+      ],
+      "lessonId": "nb-up-pattern",
+      "sectionId": "up-catch",
+      "sourceUrl": "https://share.gemini.google/nfKiOKFAJ1wD"
+    },
+    "02-up-pattern-up-collect": {
+      "conceptId": "02-up-pattern-up-collect",
+      "family": "up-pattern",
+      "title": "save up / add up / sum up — pile bit by bit to the full total",
+      "alt": "save up / add up / sum up — pile bit by bit to the full total.",
+      "src": "patterns/up-pattern/02-up-pattern-up-collect.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "up-pattern",
+        "up-collect"
+      ],
+      "lessonId": "nb-up-pattern",
+      "sectionId": "up-collect",
+      "sourceUrl": "https://share.gemini.google/nfKiOKFAJ1wD"
+    },
+    "02-up-pattern-up-lift": {
+      "conceptId": "02-up-pattern-up-lift",
+      "family": "up-pattern",
+      "title": "speak up / cheer up / wake up / grow up — lift voice, mood, or age",
+      "alt": "speak up / cheer up / wake up / grow up — lift voice, mood, or age.",
+      "src": "patterns/up-pattern/02-up-pattern-up-lift.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "up-pattern",
+        "up-lift"
+      ],
+      "lessonId": "nb-up-pattern",
+      "sectionId": "up-lift",
+      "sourceUrl": "https://share.gemini.google/nfKiOKFAJ1wD"
+    },
+    "02-up-pattern-up-end-mess": {
+      "conceptId": "02-up-pattern-up-end-mess",
+      "family": "up-pattern",
+      "title": "end up / mess up — where it finally lands, or spoiling it",
+      "alt": "end up / mess up — where it finally lands, or spoiling it.",
+      "src": "patterns/up-pattern/02-up-pattern-up-end-mess.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "up-pattern",
+        "up-end-mess"
+      ],
+      "lessonId": "nb-up-pattern",
+      "sectionId": "up-end-mess",
+      "sourceUrl": "https://share.gemini.google/nfKiOKFAJ1wD"
+    },
+    "02-up-pattern-up-close-appear": {
+      "conceptId": "02-up-pattern-up-close-appear",
+      "family": "up-pattern",
+      "title": "lock up / pack up / show up — close up for the day, or turn up",
+      "alt": "lock up / pack up / show up — close up for the day, or turn up.",
+      "src": "patterns/up-pattern/02-up-pattern-up-close-appear.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "up-pattern",
+        "up-close-appear"
+      ],
+      "lessonId": "nb-up-pattern",
+      "sectionId": "up-close-appear",
+      "sourceUrl": "https://share.gemini.google/nfKiOKFAJ1wD"
+    },
+    "02-up-pattern-contrast": {
+      "conceptId": "02-up-pattern-contrast",
+      "family": "up-pattern",
+      "title": "Verb + Up (cover up, eat up, catch up…)",
+      "alt": "Related words for contrast.",
+      "src": "patterns/up-pattern/02-up-pattern-contrast.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "up-pattern",
+        "contrast"
+      ],
+      "lessonId": "nb-up-pattern",
+      "sourceUrl": "https://share.gemini.google/nfKiOKFAJ1wD"
+    },
+    "02-comprehensive-overview": {
+      "conceptId": "02-comprehensive-overview",
+      "family": "comprehensive",
+      "title": "Comprehensive",
+      "alt": "All uses.",
+      "src": "patterns/comprehensive/02-comprehensive-overview.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "comprehensive",
+        "overview"
+      ],
+      "lessonId": "nb-comprehensive",
+      "sourceUrl": "https://share.gemini.google/3cflfTBjhuSS"
+    },
+    "02-comprehensive-cop-p1": {
+      "conceptId": "02-comprehensive-cop-p1",
+      "family": "comprehensive",
+      "title": "a comprehensive review / plan / guide — every part covered",
+      "alt": "a comprehensive review / plan / guide — every part covered.",
+      "src": "patterns/comprehensive/02-comprehensive-cop-p1.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "comprehensive",
+        "cop-p1"
+      ],
+      "lessonId": "nb-comprehensive",
+      "sectionId": "cop-p1",
+      "sourceUrl": "https://share.gemini.google/3cflfTBjhuSS"
+    },
+    "02-comprehensive-cop-p2": {
+      "conceptId": "02-comprehensive-cop-p2",
+      "family": "comprehensive",
+      "title": "comprehensive tests and docs — every case covered",
+      "alt": "comprehensive tests and docs — every case covered.",
+      "src": "patterns/comprehensive/02-comprehensive-cop-p2.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "comprehensive",
+        "cop-p2"
+      ],
+      "lessonId": "nb-comprehensive",
+      "sectionId": "cop-p2",
+      "sourceUrl": "https://share.gemini.google/3cflfTBjhuSS"
+    },
+    "02-comprehensive-cop-p3": {
+      "conceptId": "02-comprehensive-cop-p3",
+      "family": "comprehensive",
+      "title": "Comprehensive vs thorough vs comprehensible",
+      "alt": "Comprehensive vs thorough vs comprehensible.",
+      "src": "patterns/comprehensive/02-comprehensive-cop-p3.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "comprehensive",
+        "cop-p3"
+      ],
+      "lessonId": "nb-comprehensive",
+      "sectionId": "cop-p3",
+      "sourceUrl": "https://share.gemini.google/3cflfTBjhuSS"
+    },
+    "02-comprehensive-cop-p4": {
+      "conceptId": "02-comprehensive-cop-p4",
+      "family": "comprehensive",
+      "title": "Comprehensive in everyday life — check-ups, insurance, guides",
+      "alt": "Comprehensive in everyday life — check-ups, insurance, guides.",
+      "src": "patterns/comprehensive/02-comprehensive-cop-p4.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "comprehensive",
+        "cop-p4"
+      ],
+      "lessonId": "nb-comprehensive",
+      "sectionId": "cop-p4",
+      "sourceUrl": "https://share.gemini.google/3cflfTBjhuSS"
+    },
+    "02-comprehensive-cop-p5": {
+      "conceptId": "02-comprehensive-cop-p5",
+      "family": "comprehensive",
+      "title": "Say it naturally",
+      "alt": "Say it naturally.",
+      "src": "patterns/comprehensive/02-comprehensive-cop-p5.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "comprehensive",
+        "cop-p5"
+      ],
+      "lessonId": "nb-comprehensive",
+      "sectionId": "cop-p5",
+      "sourceUrl": "https://share.gemini.google/3cflfTBjhuSS"
+    },
+    "02-comprehensive-cop-speaking": {
+      "conceptId": "02-comprehensive-cop-speaking",
+      "family": "comprehensive",
+      "title": "Build natural stand-up sentences with COMPREHENSIVE",
+      "alt": "Build natural stand-up sentences with COMPREHENSIVE.",
+      "src": "patterns/comprehensive/02-comprehensive-cop-speaking.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "comprehensive",
+        "cop-speaking"
+      ],
+      "lessonId": "nb-comprehensive",
+      "sectionId": "cop-speaking",
+      "sourceUrl": "https://share.gemini.google/3cflfTBjhuSS"
+    },
+    "02-comprehensive-contrast": {
+      "conceptId": "02-comprehensive-contrast",
+      "family": "comprehensive",
+      "title": "Comprehensive",
+      "alt": "Related words for contrast.",
+      "src": "patterns/comprehensive/02-comprehensive-contrast.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "comprehensive",
+        "contrast"
+      ],
+      "lessonId": "nb-comprehensive",
+      "sourceUrl": "https://share.gemini.google/3cflfTBjhuSS"
     }
   }
 }
