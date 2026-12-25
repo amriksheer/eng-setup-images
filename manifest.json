@@ -23093,6 +23093,114 @@
       ],
       "lessonId": "nb-comprehensive",
       "sourceUrl": "https://share.gemini.google/3cflfTBjhuSS"
+    },
+    "02-under-uses-overview": {
+      "conceptId": "02-under-uses-overview",
+      "family": "under-uses",
+      "title": "Under — All Uses",
+      "alt": "All uses.",
+      "src": "patterns/under-uses/02-under-uses-overview.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "under-uses",
+        "overview"
+      ],
+      "lessonId": "nb-under-uses",
+      "sourceUrl": "https://share.gemini.google/86u4VuX6Kbcl"
+    },
+    "02-under-uses-under-place": {
+      "conceptId": "02-under-uses-under-place",
+      "family": "under-uses",
+      "title": "under the desk / bridge / tree — place directly beneath",
+      "alt": "under the desk / bridge / tree — place directly beneath.",
+      "src": "patterns/under-uses/02-under-uses-under-place.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "under-uses",
+        "under-place"
+      ],
+      "lessonId": "nb-under-uses",
+      "sectionId": "under-place",
+      "sourceUrl": "https://share.gemini.google/86u4VuX6Kbcl"
+    },
+    "02-under-uses-under-less": {
+      "conceptId": "02-under-uses-under-less",
+      "family": "under-uses",
+      "title": "under 18 / under 10 mins / under budget — less than a limit",
+      "alt": "under 18 / under 10 mins / under budget — less than a limit.",
+      "src": "patterns/under-uses/02-under-uses-under-less.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "under-uses",
+        "under-less"
+      ],
+      "lessonId": "nb-under-uses",
+      "sectionId": "under-less",
+      "sourceUrl": "https://share.gemini.google/86u4VuX6Kbcl"
+    },
+    "02-under-uses-under-state": {
+      "conceptId": "02-under-uses-under-state",
+      "family": "under-uses",
+      "title": "under pressure / control / construction — states without “the”",
+      "alt": "under pressure / control / construction — states without “the”.",
+      "src": "patterns/under-uses/02-under-uses-under-state.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "under-uses",
+        "under-state"
+      ],
+      "lessonId": "nb-under-uses",
+      "sectionId": "under-state",
+      "sourceUrl": "https://share.gemini.google/86u4VuX6Kbcl"
+    },
+    "02-under-uses-under-rule": {
+      "conceptId": "02-under-uses-under-rule",
+      "family": "under-uses",
+      "title": "under the rule / under my name — authority, booking & “under the hood”",
+      "alt": "under the rule / under my name — authority, booking & “under the hood”.",
+      "src": "patterns/under-uses/02-under-uses-under-rule.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "under-uses",
+        "under-rule"
+      ],
+      "lessonId": "nb-under-uses",
+      "sectionId": "under-rule",
+      "sourceUrl": "https://share.gemini.google/86u4VuX6Kbcl"
+    },
+    "02-under-uses-contrast": {
+      "conceptId": "02-under-uses-contrast",
+      "family": "under-uses",
+      "title": "Under — All Uses",
+      "alt": "Related words for contrast.",
+      "src": "patterns/under-uses/02-under-uses-contrast.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "under-uses",
+        "contrast"
+      ],
+      "lessonId": "nb-under-uses",
+      "sourceUrl": "https://share.gemini.google/86u4VuX6Kbcl"
     }
   }
 }
