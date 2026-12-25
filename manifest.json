@@ -24713,6 +24713,726 @@
       ],
       "lessonId": "nb-resilient",
       "sourceUrl": "https://share.gemini.google/GkObvbW0Zbea"
+    },
+    "02-thorough-overview": {
+      "conceptId": "02-thorough-overview",
+      "family": "thorough",
+      "title": "Thorough",
+      "alt": "All uses.",
+      "src": "patterns/thorough/02-thorough-overview.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "thorough",
+        "overview"
+      ],
+      "lessonId": "nb-thorough",
+      "sourceUrl": "https://share.gemini.google/1yvcgfl8pTMv"
+    },
+    "02-thorough-tho-p1": {
+      "conceptId": "02-thorough-tho-p1",
+      "family": "thorough",
+      "title": "a thorough check / review / search · a thorough clean",
+      "alt": "a thorough check / review / search · a thorough clean.",
+      "src": "patterns/thorough/02-thorough-tho-p1.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "thorough",
+        "tho-p1"
+      ],
+      "lessonId": "nb-thorough",
+      "sectionId": "tho-p1",
+      "sourceUrl": "https://share.gemini.google/1yvcgfl8pTMv"
+    },
+    "02-thorough-tho-p2": {
+      "conceptId": "02-thorough-tho-p2",
+      "family": "thorough",
+      "title": "a thorough person · be thorough in · a thorough job",
+      "alt": "a thorough person · be thorough in · a thorough job.",
+      "src": "patterns/thorough/02-thorough-tho-p2.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "thorough",
+        "tho-p2"
+      ],
+      "lessonId": "nb-thorough",
+      "sectionId": "tho-p2",
+      "sourceUrl": "https://share.gemini.google/1yvcgfl8pTMv"
+    },
+    "02-thorough-tho-p3": {
+      "conceptId": "02-thorough-tho-p3",
+      "family": "thorough",
+      "title": "thorough vs comprehensive vs detailed vs careful",
+      "alt": "thorough vs comprehensive vs detailed vs careful.",
+      "src": "patterns/thorough/02-thorough-tho-p3.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "thorough",
+        "tho-p3"
+      ],
+      "lessonId": "nb-thorough",
+      "sectionId": "tho-p3",
+      "sourceUrl": "https://share.gemini.google/1yvcgfl8pTMv"
+    },
+    "02-thorough-tho-p4": {
+      "conceptId": "02-thorough-tho-p4",
+      "family": "thorough",
+      "title": "thoroughly · thoroughness · thoroughly enjoyed",
+      "alt": "thoroughly · thoroughness · thoroughly enjoyed.",
+      "src": "patterns/thorough/02-thorough-tho-p4.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "thorough",
+        "tho-p4"
+      ],
+      "lessonId": "nb-thorough",
+      "sectionId": "tho-p4",
+      "sourceUrl": "https://share.gemini.google/1yvcgfl8pTMv"
+    },
+    "02-thorough-tho-p5": {
+      "conceptId": "02-thorough-tho-p5",
+      "family": "thorough",
+      "title": "Say it naturally — go through it properly · Let’s be thorough",
+      "alt": "Say it naturally — go through it properly · Let’s be thorough.",
+      "src": "patterns/thorough/02-thorough-tho-p5.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "thorough",
+        "tho-p5"
+      ],
+      "lessonId": "nb-thorough",
+      "sectionId": "tho-p5",
+      "sourceUrl": "https://share.gemini.google/1yvcgfl8pTMv"
+    },
+    "02-thorough-tho-speaking": {
+      "conceptId": "02-thorough-tho-speaking",
+      "family": "thorough",
+      "title": "Build natural stand-up sentences with THOROUGH",
+      "alt": "Build natural stand-up sentences with THOROUGH.",
+      "src": "patterns/thorough/02-thorough-tho-speaking.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "thorough",
+        "tho-speaking"
+      ],
+      "lessonId": "nb-thorough",
+      "sectionId": "tho-speaking",
+      "sourceUrl": "https://share.gemini.google/1yvcgfl8pTMv"
+    },
+    "02-thorough-contrast": {
+      "conceptId": "02-thorough-contrast",
+      "family": "thorough",
+      "title": "Thorough",
+      "alt": "Related words for contrast.",
+      "src": "patterns/thorough/02-thorough-contrast.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "thorough",
+        "contrast"
+      ],
+      "lessonId": "nb-thorough",
+      "sourceUrl": "https://share.gemini.google/1yvcgfl8pTMv"
+    },
+    "01-root-cause-overview": {
+      "conceptId": "01-root-cause-overview",
+      "family": "root-cause",
+      "title": "Root Cause",
+      "alt": "All uses.",
+      "src": "patterns/root-cause/01-root-cause-overview.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "root-cause",
+        "overview"
+      ],
+      "lessonId": "nb-root-cause",
+      "sourceUrl": "https://share.gemini.google/CxAtlQSQf9uX"
+    },
+    "01-root-cause-rtc-p1": {
+      "conceptId": "01-root-cause-rtc-p1",
+      "family": "root-cause",
+      "title": "the root cause of the crash · the root cause was…",
+      "alt": "the root cause of the crash · the root cause was….",
+      "src": "patterns/root-cause/01-root-cause-rtc-p1.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "root-cause",
+        "rtc-p1"
+      ],
+      "lessonId": "nb-root-cause",
+      "sectionId": "rtc-p1",
+      "sourceUrl": "https://share.gemini.google/CxAtlQSQf9uX"
+    },
+    "01-root-cause-rtc-p2": {
+      "conceptId": "01-root-cause-rtc-p2",
+      "family": "root-cause",
+      "title": "find / identify / fix the root cause",
+      "alt": "find / identify / fix the root cause.",
+      "src": "patterns/root-cause/01-root-cause-rtc-p2.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "root-cause",
+        "rtc-p2"
+      ],
+      "lessonId": "nb-root-cause",
+      "sectionId": "rtc-p2",
+      "sourceUrl": "https://share.gemini.google/CxAtlQSQf9uX"
+    },
+    "01-root-cause-rtc-p3": {
+      "conceptId": "01-root-cause-rtc-p3",
+      "family": "root-cause",
+      "title": "root cause vs symptom vs trigger vs reason",
+      "alt": "root cause vs symptom vs trigger vs reason.",
+      "src": "patterns/root-cause/01-root-cause-rtc-p3.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "root-cause",
+        "rtc-p3"
+      ],
+      "lessonId": "nb-root-cause",
+      "sectionId": "rtc-p3",
+      "sourceUrl": "https://share.gemini.google/CxAtlQSQf9uX"
+    },
+    "01-root-cause-rtc-p4": {
+      "conceptId": "01-root-cause-rtc-p4",
+      "family": "root-cause",
+      "title": "root cause analysis · The root cause is that… · underlying cause",
+      "alt": "root cause analysis · The root cause is that… · underlying cause.",
+      "src": "patterns/root-cause/01-root-cause-rtc-p4.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "root-cause",
+        "rtc-p4"
+      ],
+      "lessonId": "nb-root-cause",
+      "sectionId": "rtc-p4",
+      "sourceUrl": "https://share.gemini.google/CxAtlQSQf9uX"
+    },
+    "01-root-cause-rtc-p5": {
+      "conceptId": "01-root-cause-rtc-p5",
+      "family": "root-cause",
+      "title": "Say it naturally — get to the bottom of it · what’s really behind it",
+      "alt": "Say it naturally — get to the bottom of it · what’s really behind it.",
+      "src": "patterns/root-cause/01-root-cause-rtc-p5.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "root-cause",
+        "rtc-p5"
+      ],
+      "lessonId": "nb-root-cause",
+      "sectionId": "rtc-p5",
+      "sourceUrl": "https://share.gemini.google/CxAtlQSQf9uX"
+    },
+    "01-root-cause-rtc-speaking": {
+      "conceptId": "01-root-cause-rtc-speaking",
+      "family": "root-cause",
+      "title": "Build natural stand-up sentences with ROOT CAUSE",
+      "alt": "Build natural stand-up sentences with ROOT CAUSE.",
+      "src": "patterns/root-cause/01-root-cause-rtc-speaking.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "root-cause",
+        "rtc-speaking"
+      ],
+      "lessonId": "nb-root-cause",
+      "sectionId": "rtc-speaking",
+      "sourceUrl": "https://share.gemini.google/CxAtlQSQf9uX"
+    },
+    "01-root-cause-contrast": {
+      "conceptId": "01-root-cause-contrast",
+      "family": "root-cause",
+      "title": "Root Cause",
+      "alt": "Related words for contrast.",
+      "src": "patterns/root-cause/01-root-cause-contrast.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "root-cause",
+        "contrast"
+      ],
+      "lessonId": "nb-root-cause",
+      "sourceUrl": "https://share.gemini.google/CxAtlQSQf9uX"
+    },
+    "01-bug-overview": {
+      "conceptId": "01-bug-overview",
+      "family": "bug",
+      "title": "Bug",
+      "alt": "All uses.",
+      "src": "patterns/bug/01-bug-overview.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "bug",
+        "overview"
+      ],
+      "lessonId": "nb-bug",
+      "sourceUrl": "https://share.gemini.google/AsSEwU6mzCJg"
+    },
+    "01-bug-bgx-find": {
+      "conceptId": "01-bug-bgx-find",
+      "family": "bug",
+      "title": "a bug in… — finding, reporting and logging bugs",
+      "alt": "a bug in… — finding, reporting and logging bugs.",
+      "src": "patterns/bug/01-bug-bgx-find.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "bug",
+        "bgx-find"
+      ],
+      "lessonId": "nb-bug",
+      "sectionId": "bgx-find",
+      "sourceUrl": "https://share.gemini.google/AsSEwU6mzCJg"
+    },
+    "01-bug-bgx-fix": {
+      "conceptId": "01-bug-bgx-fix",
+      "family": "bug",
+      "title": "reproduce / fix / hotfix / root cause — working on a bug",
+      "alt": "reproduce / fix / hotfix / root cause — working on a bug.",
+      "src": "patterns/bug/01-bug-bgx-fix.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "bug",
+        "bgx-fix"
+      ],
+      "lessonId": "nb-bug",
+      "sectionId": "bgx-fix",
+      "sourceUrl": "https://share.gemini.google/AsSEwU6mzCJg"
+    },
+    "01-bug-bgx-severity": {
+      "conceptId": "01-bug-bgx-severity",
+      "family": "bug",
+      "title": "minor / major / critical / showstopper — how bad is the bug?",
+      "alt": "minor / major / critical / showstopper — how bad is the bug?.",
+      "src": "patterns/bug/01-bug-bgx-severity.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "bug",
+        "bgx-severity"
+      ],
+      "lessonId": "nb-bug",
+      "sectionId": "bgx-severity",
+      "sourceUrl": "https://share.gemini.google/AsSEwU6mzCJg"
+    },
+    "01-bug-bgx-life": {
+      "conceptId": "01-bug-bgx-life",
+      "family": "bug",
+      "title": "Bug outside code — a stomach bug / it bugs me / the travel bug",
+      "alt": "Bug outside code — a stomach bug / it bugs me / the travel bug.",
+      "src": "patterns/bug/01-bug-bgx-life.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "bug",
+        "bgx-life"
+      ],
+      "lessonId": "nb-bug",
+      "sectionId": "bgx-life",
+      "sourceUrl": "https://share.gemini.google/AsSEwU6mzCJg"
+    },
+    "01-bug-bgx-natural": {
+      "conceptId": "01-bug-bgx-natural",
+      "family": "bug",
+      "title": "Say it naturally — a glitch / works on my machine / flaky / an edge case",
+      "alt": "Say it naturally — a glitch / works on my machine / flaky / an edge case.",
+      "src": "patterns/bug/01-bug-bgx-natural.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "bug",
+        "bgx-natural"
+      ],
+      "lessonId": "nb-bug",
+      "sectionId": "bgx-natural",
+      "sourceUrl": "https://share.gemini.google/AsSEwU6mzCJg"
+    },
+    "01-bug-bgx-speaking": {
+      "conceptId": "01-bug-bgx-speaking",
+      "family": "bug",
+      "title": "Build natural stand-up sentences with BUG",
+      "alt": "Build natural stand-up sentences with BUG.",
+      "src": "patterns/bug/01-bug-bgx-speaking.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "bug",
+        "bgx-speaking"
+      ],
+      "lessonId": "nb-bug",
+      "sectionId": "bgx-speaking",
+      "sourceUrl": "https://share.gemini.google/AsSEwU6mzCJg"
+    },
+    "01-bug-contrast": {
+      "conceptId": "01-bug-contrast",
+      "family": "bug",
+      "title": "Bug",
+      "alt": "Related words for contrast.",
+      "src": "patterns/bug/01-bug-contrast.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "bug",
+        "contrast"
+      ],
+      "lessonId": "nb-bug",
+      "sourceUrl": "https://share.gemini.google/AsSEwU6mzCJg"
+    },
+    "01-release-overview": {
+      "conceptId": "01-release-overview",
+      "family": "release",
+      "title": "Release",
+      "alt": "All uses.",
+      "src": "patterns/release/01-release-overview.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "release",
+        "overview"
+      ],
+      "lessonId": "nb-release",
+      "sourceUrl": "https://share.gemini.google/o0enOoritGJW"
+    },
+    "01-release-rls-noun": {
+      "conceptId": "01-release-rls-noun",
+      "family": "release",
+      "title": "a release (noun) — the next release, release notes, major / minor",
+      "alt": "a release (noun) — the next release, release notes, major / minor.",
+      "src": "patterns/release/01-release-rls-noun.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "release",
+        "rls-noun"
+      ],
+      "lessonId": "nb-release",
+      "sectionId": "rls-noun",
+      "sourceUrl": "https://share.gemini.google/o0enOoritGJW"
+    },
+    "01-release-rls-verb": {
+      "conceptId": "01-release-rls-verb",
+      "family": "release",
+      "title": "release / launch / ship — getting it out",
+      "alt": "release / launch / ship — getting it out.",
+      "src": "patterns/release/01-release-rls-verb.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "release",
+        "rls-verb"
+      ],
+      "lessonId": "nb-release",
+      "sectionId": "rls-verb",
+      "sourceUrl": "https://share.gemini.google/o0enOoritGJW"
+    },
+    "01-release-rls-roll": {
+      "conceptId": "01-release-rls-roll",
+      "family": "release",
+      "title": "roll out / roll back — releasing step by step, and undoing it",
+      "alt": "roll out / roll back — releasing step by step, and undoing it.",
+      "src": "patterns/release/01-release-rls-roll.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "release",
+        "rls-roll"
+      ],
+      "lessonId": "nb-release",
+      "sectionId": "rls-roll",
+      "sourceUrl": "https://share.gemini.google/o0enOoritGJW"
+    },
+    "01-release-rls-life": {
+      "conceptId": "01-release-rls-life",
+      "family": "release",
+      "title": "Release outside tech — hospital, films, press, stress",
+      "alt": "Release outside tech — hospital, films, press, stress.",
+      "src": "patterns/release/01-release-rls-life.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "release",
+        "rls-life"
+      ],
+      "lessonId": "nb-release",
+      "sectionId": "rls-life",
+      "sourceUrl": "https://share.gemini.google/o0enOoritGJW"
+    },
+    "01-release-rls-natural": {
+      "conceptId": "01-release-rls-natural",
+      "family": "release",
+      "title": "Say it naturally — goes live / is live / code freeze / out yet?",
+      "alt": "Say it naturally — goes live / is live / code freeze / out yet?.",
+      "src": "patterns/release/01-release-rls-natural.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "release",
+        "rls-natural"
+      ],
+      "lessonId": "nb-release",
+      "sectionId": "rls-natural",
+      "sourceUrl": "https://share.gemini.google/o0enOoritGJW"
+    },
+    "01-release-rls-speaking": {
+      "conceptId": "01-release-rls-speaking",
+      "family": "release",
+      "title": "Build natural stand-up sentences with RELEASE",
+      "alt": "Build natural stand-up sentences with RELEASE.",
+      "src": "patterns/release/01-release-rls-speaking.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "release",
+        "rls-speaking"
+      ],
+      "lessonId": "nb-release",
+      "sectionId": "rls-speaking",
+      "sourceUrl": "https://share.gemini.google/o0enOoritGJW"
+    },
+    "01-release-contrast": {
+      "conceptId": "01-release-contrast",
+      "family": "release",
+      "title": "Release",
+      "alt": "Related words for contrast.",
+      "src": "patterns/release/01-release-contrast.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "release",
+        "contrast"
+      ],
+      "lessonId": "nb-release",
+      "sourceUrl": "https://share.gemini.google/o0enOoritGJW"
+    },
+    "01-review-overview": {
+      "conceptId": "01-review-overview",
+      "family": "review",
+      "title": "Review",
+      "alt": "All uses.",
+      "src": "patterns/review/01-review-overview.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "review",
+        "overview"
+      ],
+      "lessonId": "nb-review",
+      "sourceUrl": "https://share.gemini.google/ivs0yZMQwHuX"
+    },
+    "01-review-rvw-code": {
+      "conceptId": "01-review-rvw-code",
+      "family": "review",
+      "title": "code review — review my PR, wait for a review, approve",
+      "alt": "code review — review my PR, wait for a review, approve.",
+      "src": "patterns/review/01-review-rvw-code.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "review",
+        "rvw-code"
+      ],
+      "lessonId": "nb-review",
+      "sectionId": "rvw-code",
+      "sourceUrl": "https://share.gemini.google/ivs0yZMQwHuX"
+    },
+    "01-review-rvw-comments": {
+      "conceptId": "01-review-rvw-comments",
+      "family": "review",
+      "title": "review comments — leave, address, a nit, looks good to me",
+      "alt": "review comments — leave, address, a nit, looks good to me.",
+      "src": "patterns/review/01-review-rvw-comments.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "review",
+        "rvw-comments"
+      ],
+      "lessonId": "nb-review",
+      "sectionId": "rvw-comments",
+      "sourceUrl": "https://share.gemini.google/ivs0yZMQwHuX"
+    },
+    "01-review-rvw-perf": {
+      "conceptId": "01-review-rvw-perf",
+      "family": "review",
+      "title": "performance review / review the plan — looking back to judge",
+      "alt": "performance review / review the plan — looking back to judge.",
+      "src": "patterns/review/01-review-rvw-perf.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "review",
+        "rvw-perf"
+      ],
+      "lessonId": "nb-review",
+      "sectionId": "rvw-perf",
+      "sourceUrl": "https://share.gemini.google/ivs0yZMQwHuX"
+    },
+    "01-review-rvw-which": {
+      "conceptId": "01-review-rvw-which",
+      "family": "review",
+      "title": "review, revise, proofread or overview?",
+      "alt": "review, revise, proofread or overview?.",
+      "src": "patterns/review/01-review-rvw-which.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "review",
+        "rvw-which"
+      ],
+      "lessonId": "nb-review",
+      "sectionId": "rvw-which",
+      "sourceUrl": "https://share.gemini.google/ivs0yZMQwHuX"
+    },
+    "01-review-rvw-natural": {
+      "conceptId": "01-review-rvw-natural",
+      "family": "review",
+      "title": "Say it naturally — take a look / a second pair of eyes / go over / sign off",
+      "alt": "Say it naturally — take a look / a second pair of eyes / go over / sign off.",
+      "src": "patterns/review/01-review-rvw-natural.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "review",
+        "rvw-natural"
+      ],
+      "lessonId": "nb-review",
+      "sectionId": "rvw-natural",
+      "sourceUrl": "https://share.gemini.google/ivs0yZMQwHuX"
+    },
+    "01-review-rvw-speaking": {
+      "conceptId": "01-review-rvw-speaking",
+      "family": "review",
+      "title": "Build natural stand-up sentences with REVIEW",
+      "alt": "Build natural stand-up sentences with REVIEW.",
+      "src": "patterns/review/01-review-rvw-speaking.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "review",
+        "rvw-speaking"
+      ],
+      "lessonId": "nb-review",
+      "sectionId": "rvw-speaking",
+      "sourceUrl": "https://share.gemini.google/ivs0yZMQwHuX"
+    },
+    "01-review-contrast": {
+      "conceptId": "01-review-contrast",
+      "family": "review",
+      "title": "Review",
+      "alt": "Related words for contrast.",
+      "src": "patterns/review/01-review-contrast.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "review",
+        "contrast"
+      ],
+      "lessonId": "nb-review",
+      "sourceUrl": "https://share.gemini.google/ivs0yZMQwHuX"
     }
   }
 }
