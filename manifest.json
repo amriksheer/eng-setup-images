@@ -41017,6 +41017,148 @@
       ],
       "lessonId": "nb-sense",
       "source": "ChatGPT Images"
+    },
+    "01-probably-overview": {
+      "conceptId": "01-probably-overview",
+      "family": "probably",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/probably/01-probably-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "probably",
+        "overview"
+      ],
+      "lessonId": "nb-probably",
+      "source": "ChatGPT Images"
+    },
+    "01-probably-probably-scale": {
+      "conceptId": "01-probably-probably-scale",
+      "family": "probably",
+      "title": "Positive sentences — after be, modals, and will",
+      "alt": "Positive sentences — after be, modals, and will",
+      "src": "patterns/probably/01-probably-probably-scale.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "probably",
+        "probably-scale"
+      ],
+      "lessonId": "nb-probably",
+      "source": "ChatGPT Images",
+      "sectionId": "probably-scale"
+    },
+    "01-probably-probably-neg": {
+      "conceptId": "01-probably-probably-neg",
+      "family": "probably",
+      "title": "Negatives — probably BEFORE won’t, isn’t, didn’t, can’t",
+      "alt": "Negatives — probably BEFORE won’t, isn’t, didn’t, can’t",
+      "src": "patterns/probably/01-probably-probably-neg.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "probably",
+        "probably-neg"
+      ],
+      "lessonId": "nb-probably",
+      "source": "ChatGPT Images",
+      "sectionId": "probably-neg"
+    },
+    "01-probably-probably-main-verb": {
+      "conceptId": "01-probably-probably-main-verb",
+      "family": "probably",
+      "title": "With main verbs (no helper) — probably forgot, probably needs",
+      "alt": "With main verbs (no helper) — probably forgot, probably needs",
+      "src": "patterns/probably/01-probably-probably-main-verb.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "probably",
+        "probably-main-verb"
+      ],
+      "lessonId": "nb-probably",
+      "source": "ChatGPT Images",
+      "sectionId": "probably-main-verb"
+    },
+    "01-probably-probably-replies": {
+      "conceptId": "01-probably-probably-replies",
+      "family": "probably",
+      "title": "Probably. · Probably not. — fast everyday replies",
+      "alt": "Probably. · Probably not. — fast everyday replies",
+      "src": "patterns/probably/01-probably-probably-replies.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "probably",
+        "probably-replies"
+      ],
+      "lessonId": "nb-probably",
+      "source": "ChatGPT Images",
+      "sectionId": "probably-replies"
+    },
+    "01-probably-probably-soft-opinion": {
+      "conceptId": "01-probably-probably-soft-opinion",
+      "family": "probably",
+      "title": "Polite opinions — probably the best, you’re probably right",
+      "alt": "Polite opinions — probably the best, you’re probably right",
+      "src": "patterns/probably/01-probably-probably-soft-opinion.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "probably",
+        "probably-soft-opinion"
+      ],
+      "lessonId": "nb-probably",
+      "source": "ChatGPT Images",
+      "sectionId": "probably-soft-opinion"
+    },
+    "01-probably-prb-speaking": {
+      "conceptId": "01-probably-prb-speaking",
+      "family": "probably",
+      "title": "Build natural stand-up sentences with PROBABLY",
+      "alt": "Build natural stand-up sentences with PROBABLY",
+      "src": "patterns/probably/01-probably-prb-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "probably",
+        "prb-speaking"
+      ],
+      "lessonId": "nb-probably",
+      "source": "ChatGPT Images",
+      "sectionId": "prb-speaking"
+    },
+    "01-probably-contrast": {
+      "conceptId": "01-probably-contrast",
+      "family": "probably",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/probably/01-probably-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "probably",
+        "contrast"
+      ],
+      "lessonId": "nb-probably",
+      "source": "ChatGPT Images"
     }
   }
 }
