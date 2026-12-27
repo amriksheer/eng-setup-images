@@ -35159,6 +35159,716 @@
       ],
       "lessonId": "nb-splurge",
       "source": "ChatGPT Images"
+    },
+    "01-mortgage-overview": {
+      "conceptId": "01-mortgage-overview",
+      "family": "mortgage",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/mortgage/01-mortgage-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "mortgage",
+        "overview"
+      ],
+      "lessonId": "nb-mortgage",
+      "source": "ChatGPT Images"
+    },
+    "01-mortgage-mor-p1": {
+      "conceptId": "01-mortgage-mor-p1",
+      "family": "mortgage",
+      "title": "mortgage · take out · pay off",
+      "alt": "mortgage · take out · pay off",
+      "src": "patterns/mortgage/01-mortgage-mor-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mortgage",
+        "mor-p1"
+      ],
+      "lessonId": "nb-mortgage",
+      "source": "ChatGPT Images",
+      "sectionId": "mor-p1"
+    },
+    "01-mortgage-mor-p2": {
+      "conceptId": "01-mortgage-mor-p2",
+      "family": "mortgage",
+      "title": "The numbers: monthly payment · interest rate · fixed or variable",
+      "alt": "The numbers: monthly payment · interest rate · fixed or variable",
+      "src": "patterns/mortgage/01-mortgage-mor-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mortgage",
+        "mor-p2"
+      ],
+      "lessonId": "nb-mortgage",
+      "source": "ChatGPT Images",
+      "sectionId": "mor-p2"
+    },
+    "01-mortgage-mor-p3": {
+      "conceptId": "01-mortgage-mor-p3",
+      "family": "mortgage",
+      "title": "Mortgage, loan or rent? — choosing the word",
+      "alt": "Mortgage, loan or rent? — choosing the word",
+      "src": "patterns/mortgage/01-mortgage-mor-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mortgage",
+        "mor-p3"
+      ],
+      "lessonId": "nb-mortgage",
+      "source": "ChatGPT Images",
+      "sectionId": "mor-p3"
+    },
+    "01-mortgage-mor-p4": {
+      "conceptId": "01-mortgage-mor-p4",
+      "family": "mortgage",
+      "title": "At the bank: apply for · get approved · switch",
+      "alt": "At the bank: apply for · get approved · switch",
+      "src": "patterns/mortgage/01-mortgage-mor-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mortgage",
+        "mor-p4"
+      ],
+      "lessonId": "nb-mortgage",
+      "source": "ChatGPT Images",
+      "sectionId": "mor-p4"
+    },
+    "01-mortgage-mor-p5": {
+      "conceptId": "01-mortgage-mor-p5",
+      "family": "mortgage",
+      "title": "Say it naturally — mortgage instead of long phrases",
+      "alt": "Say it naturally — mortgage instead of long phrases",
+      "src": "patterns/mortgage/01-mortgage-mor-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mortgage",
+        "mor-p5"
+      ],
+      "lessonId": "nb-mortgage",
+      "source": "ChatGPT Images",
+      "sectionId": "mor-p5"
+    },
+    "01-mortgage-mor-speaking": {
+      "conceptId": "01-mortgage-mor-speaking",
+      "family": "mortgage",
+      "title": "Tell a colleague about your new home, naturally",
+      "alt": "Tell a colleague about your new home, naturally",
+      "src": "patterns/mortgage/01-mortgage-mor-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "mortgage",
+        "mor-speaking"
+      ],
+      "lessonId": "nb-mortgage",
+      "source": "ChatGPT Images",
+      "sectionId": "mor-speaking"
+    },
+    "01-mortgage-contrast": {
+      "conceptId": "01-mortgage-contrast",
+      "family": "mortgage",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/mortgage/01-mortgage-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "mortgage",
+        "contrast"
+      ],
+      "lessonId": "nb-mortgage",
+      "source": "ChatGPT Images"
+    },
+    "01-instalment-overview": {
+      "conceptId": "01-instalment-overview",
+      "family": "instalment",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/instalment/01-instalment-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "instalment",
+        "overview"
+      ],
+      "lessonId": "nb-instalment",
+      "source": "ChatGPT Images"
+    },
+    "01-instalment-int-p1": {
+      "conceptId": "01-instalment-int-p1",
+      "family": "instalment",
+      "title": "instalment · in instalments · the final instalment",
+      "alt": "instalment · in instalments · the final instalment",
+      "src": "patterns/instalment/01-instalment-int-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "instalment",
+        "int-p1"
+      ],
+      "lessonId": "nb-instalment",
+      "source": "ChatGPT Images",
+      "sectionId": "int-p1"
+    },
+    "01-instalment-int-p2": {
+      "conceptId": "01-instalment-int-p2",
+      "family": "instalment",
+      "title": "Setting it up: split · spread · interest-free",
+      "alt": "Setting it up: split · spread · interest-free",
+      "src": "patterns/instalment/01-instalment-int-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "instalment",
+        "int-p2"
+      ],
+      "lessonId": "nb-instalment",
+      "source": "ChatGPT Images",
+      "sectionId": "int-p2"
+    },
+    "01-instalment-int-p3": {
+      "conceptId": "01-instalment-int-p3",
+      "family": "instalment",
+      "title": "Instalment, deposit or lump sum? — choosing the word",
+      "alt": "Instalment, deposit or lump sum? — choosing the word",
+      "src": "patterns/instalment/01-instalment-int-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "instalment",
+        "int-p3"
+      ],
+      "lessonId": "nb-instalment",
+      "source": "ChatGPT Images",
+      "sectionId": "int-p3"
+    },
+    "01-instalment-int-p4": {
+      "conceptId": "01-instalment-int-p4",
+      "family": "instalment",
+      "title": "When it goes wrong: miss · late fee · pay off early",
+      "alt": "When it goes wrong: miss · late fee · pay off early",
+      "src": "patterns/instalment/01-instalment-int-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "instalment",
+        "int-p4"
+      ],
+      "lessonId": "nb-instalment",
+      "source": "ChatGPT Images",
+      "sectionId": "int-p4"
+    },
+    "01-instalment-int-p5": {
+      "conceptId": "01-instalment-int-p5",
+      "family": "instalment",
+      "title": "Say it naturally — instalment instead of long phrases",
+      "alt": "Say it naturally — instalment instead of long phrases",
+      "src": "patterns/instalment/01-instalment-int-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "instalment",
+        "int-p5"
+      ],
+      "lessonId": "nb-instalment",
+      "source": "ChatGPT Images",
+      "sectionId": "int-p5"
+    },
+    "01-instalment-int-speaking": {
+      "conceptId": "01-instalment-int-speaking",
+      "family": "instalment",
+      "title": "Ask a shop about paying in instalments, naturally",
+      "alt": "Ask a shop about paying in instalments, naturally",
+      "src": "patterns/instalment/01-instalment-int-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "instalment",
+        "int-speaking"
+      ],
+      "lessonId": "nb-instalment",
+      "source": "ChatGPT Images",
+      "sectionId": "int-speaking"
+    },
+    "01-instalment-contrast": {
+      "conceptId": "01-instalment-contrast",
+      "family": "instalment",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/instalment/01-instalment-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "instalment",
+        "contrast"
+      ],
+      "lessonId": "nb-instalment",
+      "source": "ChatGPT Images"
+    },
+    "01-errand-overview": {
+      "conceptId": "01-errand-overview",
+      "family": "errand",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/errand/01-errand-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "errand",
+        "overview"
+      ],
+      "lessonId": "nb-errand",
+      "source": "ChatGPT Images"
+    },
+    "01-errand-rrn-p1": {
+      "conceptId": "01-errand-rrn-p1",
+      "family": "errand",
+      "title": "run an errand · run errands",
+      "alt": "run an errand · run errands",
+      "src": "patterns/errand/01-errand-rrn-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "errand",
+        "rrn-p1"
+      ],
+      "lessonId": "nb-errand",
+      "source": "ChatGPT Images",
+      "sectionId": "rrn-p1"
+    },
+    "01-errand-rrn-p2": {
+      "conceptId": "01-errand-rrn-p2",
+      "family": "errand",
+      "title": "have errands to run · a quick errand",
+      "alt": "have errands to run · a quick errand",
+      "src": "patterns/errand/01-errand-rrn-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "errand",
+        "rrn-p2"
+      ],
+      "lessonId": "nb-errand",
+      "source": "ChatGPT Images",
+      "sectionId": "rrn-p2"
+    },
+    "01-errand-rrn-p3": {
+      "conceptId": "01-errand-rrn-p3",
+      "family": "errand",
+      "title": "errand vs chore vs task vs shopping",
+      "alt": "errand vs chore vs task vs shopping",
+      "src": "patterns/errand/01-errand-rrn-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "errand",
+        "rrn-p3"
+      ],
+      "lessonId": "nb-errand",
+      "source": "ChatGPT Images",
+      "sectionId": "rrn-p3"
+    },
+    "01-errand-rrn-p4": {
+      "conceptId": "01-errand-rrn-p4",
+      "family": "errand",
+      "title": "run an errand for + person · send X on an errand",
+      "alt": "run an errand for + person · send X on an errand",
+      "src": "patterns/errand/01-errand-rrn-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "errand",
+        "rrn-p4"
+      ],
+      "lessonId": "nb-errand",
+      "source": "ChatGPT Images",
+      "sectionId": "rrn-p4"
+    },
+    "01-errand-rrn-p5": {
+      "conceptId": "01-errand-rrn-p5",
+      "family": "errand",
+      "title": "Say it naturally — pop out · pop to the shop · drop off · pick up",
+      "alt": "Say it naturally — pop out · pop to the shop · drop off · pick up",
+      "src": "patterns/errand/01-errand-rrn-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "errand",
+        "rrn-p5"
+      ],
+      "lessonId": "nb-errand",
+      "source": "ChatGPT Images",
+      "sectionId": "rrn-p5"
+    },
+    "01-errand-rrn-speaking": {
+      "conceptId": "01-errand-rrn-speaking",
+      "family": "errand",
+      "title": "Build natural work sentences with ERRAND",
+      "alt": "Build natural work sentences with ERRAND",
+      "src": "patterns/errand/01-errand-rrn-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "errand",
+        "rrn-speaking"
+      ],
+      "lessonId": "nb-errand",
+      "source": "ChatGPT Images",
+      "sectionId": "rrn-speaking"
+    },
+    "01-errand-contrast": {
+      "conceptId": "01-errand-contrast",
+      "family": "errand",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/errand/01-errand-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "errand",
+        "contrast"
+      ],
+      "lessonId": "nb-errand",
+      "source": "ChatGPT Images"
+    },
+    "01-chore-overview": {
+      "conceptId": "01-chore-overview",
+      "family": "chore",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/chore/01-chore-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "chore",
+        "overview"
+      ],
+      "lessonId": "nb-chore",
+      "source": "ChatGPT Images"
+    },
+    "01-chore-cho-p1": {
+      "conceptId": "01-chore-cho-p1",
+      "family": "chore",
+      "title": "do the chores · household chores",
+      "alt": "do the chores · household chores",
+      "src": "patterns/chore/01-chore-cho-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "chore",
+        "cho-p1"
+      ],
+      "lessonId": "nb-chore",
+      "source": "ChatGPT Images",
+      "sectionId": "cho-p1"
+    },
+    "01-chore-cho-p2": {
+      "conceptId": "01-chore-cho-p2",
+      "family": "chore",
+      "title": "such a chore · feel like a chore · a chore to + verb",
+      "alt": "such a chore · feel like a chore · a chore to + verb",
+      "src": "patterns/chore/01-chore-cho-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "chore",
+        "cho-p2"
+      ],
+      "lessonId": "nb-chore",
+      "source": "ChatGPT Images",
+      "sectionId": "cho-p2"
+    },
+    "01-chore-cho-p3": {
+      "conceptId": "01-chore-cho-p3",
+      "family": "chore",
+      "title": "chore vs housework vs errand vs job",
+      "alt": "chore vs housework vs errand vs job",
+      "src": "patterns/chore/01-chore-cho-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "chore",
+        "cho-p3"
+      ],
+      "lessonId": "nb-chore",
+      "source": "ChatGPT Images",
+      "sectionId": "cho-p3"
+    },
+    "01-chore-cho-p4": {
+      "conceptId": "01-chore-cho-p4",
+      "family": "chore",
+      "title": "share / split the chores · take turns",
+      "alt": "share / split the chores · take turns",
+      "src": "patterns/chore/01-chore-cho-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "chore",
+        "cho-p4"
+      ],
+      "lessonId": "nb-chore",
+      "source": "ChatGPT Images",
+      "sectionId": "cho-p4"
+    },
+    "01-chore-cho-p5": {
+      "conceptId": "01-chore-cho-p5",
+      "family": "chore",
+      "title": "Say it naturally — whose turn is it? · I’ll do it later · it won’t do itself",
+      "alt": "Say it naturally — whose turn is it? · I’ll do it later · it won’t do itself",
+      "src": "patterns/chore/01-chore-cho-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "chore",
+        "cho-p5"
+      ],
+      "lessonId": "nb-chore",
+      "source": "ChatGPT Images",
+      "sectionId": "cho-p5"
+    },
+    "01-chore-cho-speaking": {
+      "conceptId": "01-chore-cho-speaking",
+      "family": "chore",
+      "title": "Build natural stand-up sentences with CHORE",
+      "alt": "Build natural stand-up sentences with CHORE",
+      "src": "patterns/chore/01-chore-cho-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "chore",
+        "cho-speaking"
+      ],
+      "lessonId": "nb-chore",
+      "source": "ChatGPT Images",
+      "sectionId": "cho-speaking"
+    },
+    "01-chore-contrast": {
+      "conceptId": "01-chore-contrast",
+      "family": "chore",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/chore/01-chore-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "chore",
+        "contrast"
+      ],
+      "lessonId": "nb-chore",
+      "source": "ChatGPT Images"
+    },
+    "01-hassle-overview": {
+      "conceptId": "01-hassle-overview",
+      "family": "hassle",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/hassle/01-hassle-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "hassle",
+        "overview"
+      ],
+      "lessonId": "nb-hassle",
+      "source": "ChatGPT Images"
+    },
+    "01-hassle-hss-p1": {
+      "conceptId": "01-hassle-hss-p1",
+      "family": "hassle",
+      "title": "it’s a hassle (to + verb) · such a hassle",
+      "alt": "it’s a hassle (to + verb) · such a hassle",
+      "src": "patterns/hassle/01-hassle-hss-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hassle",
+        "hss-p1"
+      ],
+      "lessonId": "nb-hassle",
+      "source": "ChatGPT Images",
+      "sectionId": "hss-p1"
+    },
+    "01-hassle-hss-p2": {
+      "conceptId": "01-hassle-hss-p2",
+      "family": "hassle",
+      "title": "too much hassle · (not) worth the hassle",
+      "alt": "too much hassle · (not) worth the hassle",
+      "src": "patterns/hassle/01-hassle-hss-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hassle",
+        "hss-p2"
+      ],
+      "lessonId": "nb-hassle",
+      "source": "ChatGPT Images",
+      "sectionId": "hss-p2"
+    },
+    "01-hassle-hss-p3": {
+      "conceptId": "01-hassle-hss-p3",
+      "family": "hassle",
+      "title": "hassle vs problem vs trouble vs bother",
+      "alt": "hassle vs problem vs trouble vs bother",
+      "src": "patterns/hassle/01-hassle-hss-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hassle",
+        "hss-p3"
+      ],
+      "lessonId": "nb-hassle",
+      "source": "ChatGPT Images",
+      "sectionId": "hss-p3"
+    },
+    "01-hassle-hss-p4": {
+      "conceptId": "01-hassle-hss-p4",
+      "family": "hassle",
+      "title": "hassle-free · save X the hassle of + verb-ing",
+      "alt": "hassle-free · save X the hassle of + verb-ing",
+      "src": "patterns/hassle/01-hassle-hss-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hassle",
+        "hss-p4"
+      ],
+      "lessonId": "nb-hassle",
+      "source": "ChatGPT Images",
+      "sectionId": "hss-p4"
+    },
+    "01-hassle-hss-p5": {
+      "conceptId": "01-hassle-hss-p5",
+      "family": "hassle",
+      "title": "Say it naturally — no hassle! · what a pain · stop hassling me",
+      "alt": "Say it naturally — no hassle! · what a pain · stop hassling me",
+      "src": "patterns/hassle/01-hassle-hss-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hassle",
+        "hss-p5"
+      ],
+      "lessonId": "nb-hassle",
+      "source": "ChatGPT Images",
+      "sectionId": "hss-p5"
+    },
+    "01-hassle-hss-speaking": {
+      "conceptId": "01-hassle-hss-speaking",
+      "family": "hassle",
+      "title": "Build natural stand-up sentences with HASSLE",
+      "alt": "Build natural stand-up sentences with HASSLE",
+      "src": "patterns/hassle/01-hassle-hss-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hassle",
+        "hss-speaking"
+      ],
+      "lessonId": "nb-hassle",
+      "source": "ChatGPT Images",
+      "sectionId": "hss-speaking"
+    },
+    "01-hassle-contrast": {
+      "conceptId": "01-hassle-contrast",
+      "family": "hassle",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/hassle/01-hassle-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "hassle",
+        "contrast"
+      ],
+      "lessonId": "nb-hassle",
+      "source": "ChatGPT Images"
     }
   }
 }
