@@ -42011,6 +42011,148 @@
       ],
       "lessonId": "nb-suspect",
       "source": "ChatGPT Images"
+    },
+    "01-comb-through-overview": {
+      "conceptId": "01-comb-through-overview",
+      "family": "comb-through",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/comb-through/01-comb-through-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "comb-through",
+        "overview"
+      ],
+      "lessonId": "nb-comb-through",
+      "source": "ChatGPT Images"
+    },
+    "01-comb-through-cmb-p1": {
+      "conceptId": "01-comb-through-cmb-p1",
+      "family": "comb-through",
+      "title": "comb through the logs · combing through old emails",
+      "alt": "comb through the logs · combing through old emails",
+      "src": "patterns/comb-through/01-comb-through-cmb-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "comb-through",
+        "cmb-p1"
+      ],
+      "lessonId": "nb-comb-through",
+      "source": "ChatGPT Images",
+      "sectionId": "cmb-p1"
+    },
+    "01-comb-through-cmb-p2": {
+      "conceptId": "01-comb-through-cmb-p2",
+      "family": "comb-through",
+      "title": "comb through X for Y · spend hours combing through",
+      "alt": "comb through X for Y · spend hours combing through",
+      "src": "patterns/comb-through/01-comb-through-cmb-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "comb-through",
+        "cmb-p2"
+      ],
+      "lessonId": "nb-comb-through",
+      "source": "ChatGPT Images",
+      "sectionId": "cmb-p2"
+    },
+    "01-comb-through-cmb-p3": {
+      "conceptId": "01-comb-through-cmb-p3",
+      "family": "comb-through",
+      "title": "comb through vs skim vs go through vs glance at",
+      "alt": "comb through vs skim vs go through vs glance at",
+      "src": "patterns/comb-through/01-comb-through-cmb-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "comb-through",
+        "cmb-p3"
+      ],
+      "lessonId": "nb-comb-through",
+      "source": "ChatGPT Images",
+      "sectionId": "cmb-p3"
+    },
+    "01-comb-through-cmb-p4": {
+      "conceptId": "01-comb-through-cmb-p4",
+      "family": "comb-through",
+      "title": "with a fine-tooth comb · comb the area · a needle in a haystack",
+      "alt": "with a fine-tooth comb · comb the area · a needle in a haystack",
+      "src": "patterns/comb-through/01-comb-through-cmb-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "comb-through",
+        "cmb-p4"
+      ],
+      "lessonId": "nb-comb-through",
+      "source": "ChatGPT Images",
+      "sectionId": "cmb-p4"
+    },
+    "01-comb-through-cmb-p5": {
+      "conceptId": "01-comb-through-cmb-p5",
+      "family": "comb-through",
+      "title": "Say it naturally — go through it line by line · I’ve looked everywhere · have a proper look",
+      "alt": "Say it naturally — go through it line by line · I’ve looked everywhere · have a proper look",
+      "src": "patterns/comb-through/01-comb-through-cmb-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "comb-through",
+        "cmb-p5"
+      ],
+      "lessonId": "nb-comb-through",
+      "source": "ChatGPT Images",
+      "sectionId": "cmb-p5"
+    },
+    "01-comb-through-cmb-speaking": {
+      "conceptId": "01-comb-through-cmb-speaking",
+      "family": "comb-through",
+      "title": "Build natural stand-up sentences with COMB THROUGH",
+      "alt": "Build natural stand-up sentences with COMB THROUGH",
+      "src": "patterns/comb-through/01-comb-through-cmb-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "comb-through",
+        "cmb-speaking"
+      ],
+      "lessonId": "nb-comb-through",
+      "source": "ChatGPT Images",
+      "sectionId": "cmb-speaking"
+    },
+    "01-comb-through-contrast": {
+      "conceptId": "01-comb-through-contrast",
+      "family": "comb-through",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/comb-through/01-comb-through-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "comb-through",
+        "contrast"
+      ],
+      "lessonId": "nb-comb-through",
+      "source": "ChatGPT Images"
     }
   }
 }
