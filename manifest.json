@@ -31609,6 +31609,716 @@
       ],
       "lessonId": "nb-presumably",
       "source": "ChatGPT Images"
+    },
+    "01-pain-point-overview": {
+      "conceptId": "01-pain-point-overview",
+      "family": "pain-point",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/pain-point/01-pain-point-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "pain-point",
+        "overview"
+      ],
+      "lessonId": "nb-pain-point",
+      "source": "ChatGPT Images"
+    },
+    "01-pain-point-pnp-p1": {
+      "conceptId": "01-pain-point-pnp-p1",
+      "family": "pain-point",
+      "title": "pain point · the biggest · keeps happening",
+      "alt": "pain point · the biggest · keeps happening",
+      "src": "patterns/pain-point/01-pain-point-pnp-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pain-point",
+        "pnp-p1"
+      ],
+      "lessonId": "nb-pain-point",
+      "source": "ChatGPT Images",
+      "sectionId": "pnp-p1"
+    },
+    "01-pain-point-pnp-p2": {
+      "conceptId": "01-pain-point-pnp-p2",
+      "family": "pain-point",
+      "title": "Finding it: notice · dig into · fix",
+      "alt": "Finding it: notice · dig into · fix",
+      "src": "patterns/pain-point/01-pain-point-pnp-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pain-point",
+        "pnp-p2"
+      ],
+      "lessonId": "nb-pain-point",
+      "source": "ChatGPT Images",
+      "sectionId": "pnp-p2"
+    },
+    "01-pain-point-pnp-p3": {
+      "conceptId": "01-pain-point-pnp-p3",
+      "family": "pain-point",
+      "title": "Pain point, bug or nice-to-have? — choosing the word",
+      "alt": "Pain point, bug or nice-to-have? — choosing the word",
+      "src": "patterns/pain-point/01-pain-point-pnp-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pain-point",
+        "pnp-p3"
+      ],
+      "lessonId": "nb-pain-point",
+      "source": "ChatGPT Images",
+      "sectionId": "pnp-p3"
+    },
+    "01-pain-point-pnp-p4": {
+      "conceptId": "01-pain-point-pnp-p4",
+      "family": "pain-point",
+      "title": "What it does: slows down · frustrates · drives away",
+      "alt": "What it does: slows down · frustrates · drives away",
+      "src": "patterns/pain-point/01-pain-point-pnp-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pain-point",
+        "pnp-p4"
+      ],
+      "lessonId": "nb-pain-point",
+      "source": "ChatGPT Images",
+      "sectionId": "pnp-p4"
+    },
+    "01-pain-point-pnp-p5": {
+      "conceptId": "01-pain-point-pnp-p5",
+      "family": "pain-point",
+      "title": "Say it naturally — friction instead of long phrases",
+      "alt": "Say it naturally — friction instead of long phrases",
+      "src": "patterns/pain-point/01-pain-point-pnp-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pain-point",
+        "pnp-p5"
+      ],
+      "lessonId": "nb-pain-point",
+      "source": "ChatGPT Images",
+      "sectionId": "pnp-p5"
+    },
+    "01-pain-point-pnp-speaking": {
+      "conceptId": "01-pain-point-pnp-speaking",
+      "family": "pain-point",
+      "title": "Raise a pain point in a product meeting, naturally",
+      "alt": "Raise a pain point in a product meeting, naturally",
+      "src": "patterns/pain-point/01-pain-point-pnp-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pain-point",
+        "pnp-speaking"
+      ],
+      "lessonId": "nb-pain-point",
+      "source": "ChatGPT Images",
+      "sectionId": "pnp-speaking"
+    },
+    "01-pain-point-contrast": {
+      "conceptId": "01-pain-point-contrast",
+      "family": "pain-point",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/pain-point/01-pain-point-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "pain-point",
+        "contrast"
+      ],
+      "lessonId": "nb-pain-point",
+      "source": "ChatGPT Images"
+    },
+    "01-ideally-overview": {
+      "conceptId": "01-ideally-overview",
+      "family": "ideally",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/ideally/01-ideally-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "ideally",
+        "overview"
+      ],
+      "lessonId": "nb-ideally",
+      "source": "ChatGPT Images"
+    },
+    "01-ideally-dll-p1": {
+      "conceptId": "01-ideally-dll-p1",
+      "family": "ideally",
+      "title": "Ideally, … · Ideally, we’d … · ideally by …",
+      "alt": "Ideally, … · Ideally, we’d … · ideally by …",
+      "src": "patterns/ideally/01-ideally-dll-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ideally",
+        "dll-p1"
+      ],
+      "lessonId": "nb-ideally",
+      "source": "ChatGPT Images",
+      "sectionId": "dll-p1"
+    },
+    "01-ideally-dll-p2": {
+      "conceptId": "01-ideally-dll-p2",
+      "family": "ideally",
+      "title": "Ideally …, but … · Realistically, … · it’s more like …",
+      "alt": "Ideally …, but … · Realistically, … · it’s more like …",
+      "src": "patterns/ideally/01-ideally-dll-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ideally",
+        "dll-p2"
+      ],
+      "lessonId": "nb-ideally",
+      "source": "ChatGPT Images",
+      "sectionId": "dll-p2"
+    },
+    "01-ideally-dll-p3": {
+      "conceptId": "01-ideally-dll-p3",
+      "family": "ideally",
+      "title": "Ideally, hopefully or realistically? — choosing the word",
+      "alt": "Ideally, hopefully or realistically? — choosing the word",
+      "src": "patterns/ideally/01-ideally-dll-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ideally",
+        "dll-p3"
+      ],
+      "lessonId": "nb-ideally",
+      "source": "ChatGPT Images",
+      "sectionId": "dll-p3"
+    },
+    "01-ideally-dll-p4": {
+      "conceptId": "01-ideally-dll-p4",
+      "family": "ideally",
+      "title": "In an ideal world · best case · worst case",
+      "alt": "In an ideal world · best case · worst case",
+      "src": "patterns/ideally/01-ideally-dll-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ideally",
+        "dll-p4"
+      ],
+      "lessonId": "nb-ideally",
+      "source": "ChatGPT Images",
+      "sectionId": "dll-p4"
+    },
+    "01-ideally-dll-p5": {
+      "conceptId": "01-ideally-dll-p5",
+      "family": "ideally",
+      "title": "Say it naturally — ideally instead of long phrases",
+      "alt": "Say it naturally — ideally instead of long phrases",
+      "src": "patterns/ideally/01-ideally-dll-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ideally",
+        "dll-p5"
+      ],
+      "lessonId": "nb-ideally",
+      "source": "ChatGPT Images",
+      "sectionId": "dll-p5"
+    },
+    "01-ideally-dll-speaking": {
+      "conceptId": "01-ideally-dll-speaking",
+      "family": "ideally",
+      "title": "Give a best case and a real case, naturally",
+      "alt": "Give a best case and a real case, naturally",
+      "src": "patterns/ideally/01-ideally-dll-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ideally",
+        "dll-speaking"
+      ],
+      "lessonId": "nb-ideally",
+      "source": "ChatGPT Images",
+      "sectionId": "dll-speaking"
+    },
+    "01-ideally-contrast": {
+      "conceptId": "01-ideally-contrast",
+      "family": "ideally",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/ideally/01-ideally-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "ideally",
+        "contrast"
+      ],
+      "lessonId": "nb-ideally",
+      "source": "ChatGPT Images"
+    },
+    "01-essentially-overview": {
+      "conceptId": "01-essentially-overview",
+      "family": "essentially",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/essentially/01-essentially-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "essentially",
+        "overview"
+      ],
+      "lessonId": "nb-essentially",
+      "source": "ChatGPT Images"
+    },
+    "01-essentially-ssn-p1": {
+      "conceptId": "01-essentially-ssn-p1",
+      "family": "essentially",
+      "title": "Essentially, … · essentially the same · essentially done",
+      "alt": "Essentially, … · essentially the same · essentially done",
+      "src": "patterns/essentially/01-essentially-ssn-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "essentially",
+        "ssn-p1"
+      ],
+      "lessonId": "nb-essentially",
+      "source": "ChatGPT Images",
+      "sectionId": "ssn-p1"
+    },
+    "01-essentially-ssn-p2": {
+      "conceptId": "01-essentially-ssn-p2",
+      "family": "essentially",
+      "title": "essential · the essentials · it’s essential to …",
+      "alt": "essential · the essentials · it’s essential to …",
+      "src": "patterns/essentially/01-essentially-ssn-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "essentially",
+        "ssn-p2"
+      ],
+      "lessonId": "nb-essentially",
+      "source": "ChatGPT Images",
+      "sectionId": "ssn-p2"
+    },
+    "01-essentially-ssn-p3": {
+      "conceptId": "01-essentially-ssn-p3",
+      "family": "essentially",
+      "title": "Essentially, basically or exactly? — choosing the word",
+      "alt": "Essentially, basically or exactly? — choosing the word",
+      "src": "patterns/essentially/01-essentially-ssn-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "essentially",
+        "ssn-p3"
+      ],
+      "lessonId": "nb-essentially",
+      "source": "ChatGPT Images",
+      "sectionId": "ssn-p3"
+    },
+    "01-essentially-ssn-p4": {
+      "conceptId": "01-essentially-ssn-p4",
+      "family": "essentially",
+      "title": "At its core · the heart of … · leaving out the details",
+      "alt": "At its core · the heart of … · leaving out the details",
+      "src": "patterns/essentially/01-essentially-ssn-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "essentially",
+        "ssn-p4"
+      ],
+      "lessonId": "nb-essentially",
+      "source": "ChatGPT Images",
+      "sectionId": "ssn-p4"
+    },
+    "01-essentially-ssn-p5": {
+      "conceptId": "01-essentially-ssn-p5",
+      "family": "essentially",
+      "title": "Say it naturally — essentially instead of long phrases",
+      "alt": "Say it naturally — essentially instead of long phrases",
+      "src": "patterns/essentially/01-essentially-ssn-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "essentially",
+        "ssn-p5"
+      ],
+      "lessonId": "nb-essentially",
+      "source": "ChatGPT Images",
+      "sectionId": "ssn-p5"
+    },
+    "01-essentially-ssn-speaking": {
+      "conceptId": "01-essentially-ssn-speaking",
+      "family": "essentially",
+      "title": "Explain your job to someone outside tech, naturally",
+      "alt": "Explain your job to someone outside tech, naturally",
+      "src": "patterns/essentially/01-essentially-ssn-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "essentially",
+        "ssn-speaking"
+      ],
+      "lessonId": "nb-essentially",
+      "source": "ChatGPT Images",
+      "sectionId": "ssn-speaking"
+    },
+    "01-essentially-contrast": {
+      "conceptId": "01-essentially-contrast",
+      "family": "essentially",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/essentially/01-essentially-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "essentially",
+        "contrast"
+      ],
+      "lessonId": "nb-essentially",
+      "source": "ChatGPT Images"
+    },
+    "01-quick-win-overview": {
+      "conceptId": "01-quick-win-overview",
+      "family": "quick-win",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/quick-win/01-quick-win-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "quick-win",
+        "overview"
+      ],
+      "lessonId": "nb-quick-win",
+      "source": "ChatGPT Images"
+    },
+    "01-quick-win-qck-p1": {
+      "conceptId": "01-quick-win-qck-p1",
+      "family": "quick-win",
+      "title": "quick win · low effort · high impact",
+      "alt": "quick win · low effort · high impact",
+      "src": "patterns/quick-win/01-quick-win-qck-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "quick-win",
+        "qck-p1"
+      ],
+      "lessonId": "nb-quick-win",
+      "source": "ChatGPT Images",
+      "sectionId": "qck-p1"
+    },
+    "01-quick-win-qck-p2": {
+      "conceptId": "01-quick-win-qck-p2",
+      "family": "quick-win",
+      "title": "Getting one: look for · ship · show",
+      "alt": "Getting one: look for · ship · show",
+      "src": "patterns/quick-win/01-quick-win-qck-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "quick-win",
+        "qck-p2"
+      ],
+      "lessonId": "nb-quick-win",
+      "source": "ChatGPT Images",
+      "sectionId": "qck-p2"
+    },
+    "01-quick-win-qck-p3": {
+      "conceptId": "01-quick-win-qck-p3",
+      "family": "quick-win",
+      "title": "Quick win, quick fix or big project? — choosing the word",
+      "alt": "Quick win, quick fix or big project? — choosing the word",
+      "src": "patterns/quick-win/01-quick-win-qck-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "quick-win",
+        "qck-p3"
+      ],
+      "lessonId": "nb-quick-win",
+      "source": "ChatGPT Images",
+      "sectionId": "qck-p3"
+    },
+    "01-quick-win-qck-p4": {
+      "conceptId": "01-quick-win-qck-p4",
+      "family": "quick-win",
+      "title": "What it gives you: build trust · boost morale · buy time",
+      "alt": "What it gives you: build trust · boost morale · buy time",
+      "src": "patterns/quick-win/01-quick-win-qck-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "quick-win",
+        "qck-p4"
+      ],
+      "lessonId": "nb-quick-win",
+      "source": "ChatGPT Images",
+      "sectionId": "qck-p4"
+    },
+    "01-quick-win-qck-p5": {
+      "conceptId": "01-quick-win-qck-p5",
+      "family": "quick-win",
+      "title": "Say it naturally — an easy one instead of long phrases",
+      "alt": "Say it naturally — an easy one instead of long phrases",
+      "src": "patterns/quick-win/01-quick-win-qck-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "quick-win",
+        "qck-p5"
+      ],
+      "lessonId": "nb-quick-win",
+      "source": "ChatGPT Images",
+      "sectionId": "qck-p5"
+    },
+    "01-quick-win-qck-speaking": {
+      "conceptId": "01-quick-win-qck-speaking",
+      "family": "quick-win",
+      "title": "Suggest a quick win in planning, naturally",
+      "alt": "Suggest a quick win in planning, naturally",
+      "src": "patterns/quick-win/01-quick-win-qck-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "quick-win",
+        "qck-speaking"
+      ],
+      "lessonId": "nb-quick-win",
+      "source": "ChatGPT Images",
+      "sectionId": "qck-speaking"
+    },
+    "01-quick-win-contrast": {
+      "conceptId": "01-quick-win-contrast",
+      "family": "quick-win",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/quick-win/01-quick-win-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "quick-win",
+        "contrast"
+      ],
+      "lessonId": "nb-quick-win",
+      "source": "ChatGPT Images"
+    },
+    "01-specifically-overview": {
+      "conceptId": "01-specifically-overview",
+      "family": "specifically",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/specifically/01-specifically-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "specifically",
+        "overview"
+      ],
+      "lessonId": "nb-specifically",
+      "source": "ChatGPT Images"
+    },
+    "01-specifically-spc-for": {
+      "conceptId": "01-specifically-spc-for",
+      "family": "specifically",
+      "title": "specifically for — built for one exact target",
+      "alt": "specifically for — built for one exact target",
+      "src": "patterns/specifically/01-specifically-spc-for.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "specifically",
+        "spc-for"
+      ],
+      "lessonId": "nb-specifically",
+      "source": "ChatGPT Images",
+      "sectionId": "spc-for"
+    },
+    "01-specifically-spc-more": {
+      "conceptId": "01-specifically-spc-more",
+      "family": "specifically",
+      "title": "More specifically — zooming in during meetings",
+      "alt": "More specifically — zooming in during meetings",
+      "src": "patterns/specifically/01-specifically-spc-more.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "specifically",
+        "spc-more"
+      ],
+      "lessonId": "nb-specifically",
+      "source": "ChatGPT Images",
+      "sectionId": "spc-more"
+    },
+    "01-specifically-spc-vs": {
+      "conceptId": "01-specifically-spc-vs",
+      "family": "specifically",
+      "title": "specifically vs especially vs special",
+      "alt": "specifically vs especially vs special",
+      "src": "patterns/specifically/01-specifically-spc-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "specifically",
+        "spc-vs"
+      ],
+      "lessonId": "nb-specifically",
+      "source": "ChatGPT Images",
+      "sectionId": "spc-vs"
+    },
+    "01-specifically-spc-adj": {
+      "conceptId": "01-specifically-spc-adj",
+      "family": "specifically",
+      "title": "specific — the adjective (“Can you be more specific?”)",
+      "alt": "specific — the adjective (“Can you be more specific?”)",
+      "src": "patterns/specifically/01-specifically-spc-adj.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "specifically",
+        "spc-adj"
+      ],
+      "lessonId": "nb-specifically",
+      "source": "ChatGPT Images",
+      "sectionId": "spc-adj"
+    },
+    "01-specifically-spc-natural": {
+      "conceptId": "01-specifically-spc-natural",
+      "family": "specifically",
+      "title": "Say it naturally — “Not specifically” & “What specifically?”",
+      "alt": "Say it naturally — “Not specifically” & “What specifically?”",
+      "src": "patterns/specifically/01-specifically-spc-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "specifically",
+        "spc-natural"
+      ],
+      "lessonId": "nb-specifically",
+      "source": "ChatGPT Images",
+      "sectionId": "spc-natural"
+    },
+    "01-specifically-spc-speaking": {
+      "conceptId": "01-specifically-spc-speaking",
+      "family": "specifically",
+      "title": "Build natural stand-up sentences with SPECIFICALLY",
+      "alt": "Build natural stand-up sentences with SPECIFICALLY",
+      "src": "patterns/specifically/01-specifically-spc-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "specifically",
+        "spc-speaking"
+      ],
+      "lessonId": "nb-specifically",
+      "source": "ChatGPT Images",
+      "sectionId": "spc-speaking"
+    },
+    "01-specifically-contrast": {
+      "conceptId": "01-specifically-contrast",
+      "family": "specifically",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/specifically/01-specifically-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "specifically",
+        "contrast"
+      ],
+      "lessonId": "nb-specifically",
+      "source": "ChatGPT Images"
     }
   }
 }
