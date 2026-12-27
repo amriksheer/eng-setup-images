@@ -40271,6 +40271,148 @@
       ],
       "lessonId": "nb-cumbersome",
       "source": "ChatGPT Images"
+    },
+    "01-clunky-overview": {
+      "conceptId": "01-clunky-overview",
+      "family": "clunky",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/clunky/01-clunky-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "clunky",
+        "overview"
+      ],
+      "lessonId": "nb-clunky",
+      "source": "ChatGPT Images"
+    },
+    "01-clunky-clk-p1": {
+      "conceptId": "01-clunky-clk-p1",
+      "family": "clunky",
+      "title": "a clunky interface / tool / laptop",
+      "alt": "a clunky interface / tool / laptop",
+      "src": "patterns/clunky/01-clunky-clk-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "clunky",
+        "clk-p1"
+      ],
+      "lessonId": "nb-clunky",
+      "source": "ChatGPT Images",
+      "sectionId": "clk-p1"
+    },
+    "01-clunky-clk-p2": {
+      "conceptId": "01-clunky-clk-p2",
+      "family": "clunky",
+      "title": "it feels / looks / sounds clunky · a bit clunky",
+      "alt": "it feels / looks / sounds clunky · a bit clunky",
+      "src": "patterns/clunky/01-clunky-clk-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "clunky",
+        "clk-p2"
+      ],
+      "lessonId": "nb-clunky",
+      "source": "ChatGPT Images",
+      "sectionId": "clk-p2"
+    },
+    "01-clunky-clk-p3": {
+      "conceptId": "01-clunky-clk-p3",
+      "family": "clunky",
+      "title": "clunky vs clumsy vs smooth vs awkward",
+      "alt": "clunky vs clumsy vs smooth vs awkward",
+      "src": "patterns/clunky/01-clunky-clk-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "clunky",
+        "clk-p3"
+      ],
+      "lessonId": "nb-clunky",
+      "source": "ChatGPT Images",
+      "sectionId": "clk-p3"
+    },
+    "01-clunky-clk-p4": {
+      "conceptId": "01-clunky-clk-p4",
+      "family": "clunky",
+      "title": "clunky wording · a clunky workaround · clunkier than",
+      "alt": "clunky wording · a clunky workaround · clunkier than",
+      "src": "patterns/clunky/01-clunky-clk-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "clunky",
+        "clk-p4"
+      ],
+      "lessonId": "nb-clunky",
+      "source": "ChatGPT Images",
+      "sectionId": "clk-p4"
+    },
+    "01-clunky-clk-p5": {
+      "conceptId": "01-clunky-clk-p5",
+      "family": "clunky",
+      "title": "Say it naturally — it does the job · it’s rough around the edges · it gets there in the end",
+      "alt": "Say it naturally — it does the job · it’s rough around the edges · it gets there in the end",
+      "src": "patterns/clunky/01-clunky-clk-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "clunky",
+        "clk-p5"
+      ],
+      "lessonId": "nb-clunky",
+      "source": "ChatGPT Images",
+      "sectionId": "clk-p5"
+    },
+    "01-clunky-clk-speaking": {
+      "conceptId": "01-clunky-clk-speaking",
+      "family": "clunky",
+      "title": "Build natural stand-up sentences with CLUNKY",
+      "alt": "Build natural stand-up sentences with CLUNKY",
+      "src": "patterns/clunky/01-clunky-clk-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "clunky",
+        "clk-speaking"
+      ],
+      "lessonId": "nb-clunky",
+      "source": "ChatGPT Images",
+      "sectionId": "clk-speaking"
+    },
+    "01-clunky-contrast": {
+      "conceptId": "01-clunky-contrast",
+      "family": "clunky",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/clunky/01-clunky-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "clunky",
+        "contrast"
+      ],
+      "lessonId": "nb-clunky",
+      "source": "ChatGPT Images"
     }
   }
 }
