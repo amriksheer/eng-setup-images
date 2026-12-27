@@ -38709,6 +38709,148 @@
       ],
       "lessonId": "nb-align",
       "source": "ChatGPT Images"
+    },
+    "01-manage-overview": {
+      "conceptId": "01-manage-overview",
+      "family": "manage",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/manage/01-manage-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "manage",
+        "overview"
+      ],
+      "lessonId": "nb-manage",
+      "source": "ChatGPT Images"
+    },
+    "01-manage-mng-run": {
+      "conceptId": "01-manage-mng-run",
+      "family": "manage",
+      "title": "manage = run, lead — a team, a project, a shop",
+      "alt": "manage = run, lead — a team, a project, a shop",
+      "src": "patterns/manage/01-manage-mng-run.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "manage",
+        "mng-run"
+      ],
+      "lessonId": "nb-manage",
+      "source": "ChatGPT Images",
+      "sectionId": "mng-run"
+    },
+    "01-manage-mng-to": {
+      "conceptId": "01-manage-mng-to",
+      "family": "manage",
+      "title": "managed to + verb — succeeding in something hard",
+      "alt": "managed to + verb — succeeding in something hard",
+      "src": "patterns/manage/01-manage-mng-to.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "manage",
+        "mng-to"
+      ],
+      "lessonId": "nb-manage",
+      "source": "ChatGPT Images",
+      "sectionId": "mng-to"
+    },
+    "01-manage-mng-cope": {
+      "conceptId": "01-manage-mng-cope",
+      "family": "manage",
+      "title": "manage = cope — I’ll manage, how do you manage, manage on",
+      "alt": "manage = cope — I’ll manage, how do you manage, manage on",
+      "src": "patterns/manage/01-manage-mng-cope.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "manage",
+        "mng-cope"
+      ],
+      "lessonId": "nb-manage",
+      "source": "ChatGPT Images",
+      "sectionId": "mng-cope"
+    },
+    "01-manage-mng-control": {
+      "conceptId": "01-manage-mng-control",
+      "family": "manage",
+      "title": "manage + thing — time, stress, risk, expectations",
+      "alt": "manage + thing — time, stress, risk, expectations",
+      "src": "patterns/manage/01-manage-mng-control.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "manage",
+        "mng-control"
+      ],
+      "lessonId": "nb-manage",
+      "source": "ChatGPT Images",
+      "sectionId": "mng-control"
+    },
+    "01-manage-mng-natural": {
+      "conceptId": "01-manage-mng-natural",
+      "family": "manage",
+      "title": "Say it naturally — handle it / juggle / keep on top of / micromanage",
+      "alt": "Say it naturally — handle it / juggle / keep on top of / micromanage",
+      "src": "patterns/manage/01-manage-mng-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "manage",
+        "mng-natural"
+      ],
+      "lessonId": "nb-manage",
+      "source": "ChatGPT Images",
+      "sectionId": "mng-natural"
+    },
+    "01-manage-mng-speaking": {
+      "conceptId": "01-manage-mng-speaking",
+      "family": "manage",
+      "title": "Build natural stand-up sentences with MANAGE",
+      "alt": "Build natural stand-up sentences with MANAGE",
+      "src": "patterns/manage/01-manage-mng-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "manage",
+        "mng-speaking"
+      ],
+      "lessonId": "nb-manage",
+      "source": "ChatGPT Images",
+      "sectionId": "mng-speaking"
+    },
+    "01-manage-contrast": {
+      "conceptId": "01-manage-contrast",
+      "family": "manage",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/manage/01-manage-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "manage",
+        "contrast"
+      ],
+      "lessonId": "nb-manage",
+      "source": "ChatGPT Images"
     }
   }
 }
