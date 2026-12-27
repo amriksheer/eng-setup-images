@@ -41301,6 +41301,148 @@
       ],
       "lessonId": "nb-obviously",
       "source": "ChatGPT Images"
+    },
+    "01-eventually-overview": {
+      "conceptId": "01-eventually-overview",
+      "family": "eventually",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/eventually/01-eventually-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "eventually",
+        "overview"
+      ],
+      "lessonId": "nb-eventually",
+      "source": "ChatGPT Images"
+    },
+    "01-eventually-evt-verb": {
+      "conceptId": "01-eventually-evt-verb",
+      "family": "eventually",
+      "title": "Subject + eventually + verb — after waiting or trying",
+      "alt": "Subject + eventually + verb — after waiting or trying",
+      "src": "patterns/eventually/01-eventually-evt-verb.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "eventually",
+        "evt-verb"
+      ],
+      "lessonId": "nb-eventually",
+      "source": "ChatGPT Images",
+      "sectionId": "evt-verb"
+    },
+    "01-eventually-evt-time": {
+      "conceptId": "01-eventually-evt-time",
+      "family": "eventually",
+      "title": "At first … and eventually — the time arc",
+      "alt": "At first … and eventually — the time arc",
+      "src": "patterns/eventually/01-eventually-evt-time.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "eventually",
+        "evt-time"
+      ],
+      "lessonId": "nb-eventually",
+      "source": "ChatGPT Images",
+      "sectionId": "evt-time"
+    },
+    "01-eventually-evt-vs": {
+      "conceptId": "01-eventually-evt-vs",
+      "family": "eventually",
+      "title": "eventually vs finally vs actually",
+      "alt": "eventually vs finally vs actually",
+      "src": "patterns/eventually/01-eventually-evt-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "eventually",
+        "evt-vs"
+      ],
+      "lessonId": "nb-eventually",
+      "source": "ChatGPT Images",
+      "sectionId": "evt-vs"
+    },
+    "01-eventually-evt-adj": {
+      "conceptId": "01-eventually-evt-adj",
+      "family": "eventually",
+      "title": "eventual — the adjective (“the eventual outcome”)",
+      "alt": "eventual — the adjective (“the eventual outcome”)",
+      "src": "patterns/eventually/01-eventually-evt-adj.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "eventually",
+        "evt-adj"
+      ],
+      "lessonId": "nb-eventually",
+      "source": "ChatGPT Images",
+      "sectionId": "evt-adj"
+    },
+    "01-eventually-evt-natural": {
+      "conceptId": "01-eventually-evt-natural",
+      "family": "eventually",
+      "title": "Say it naturally — “in the end” & “sooner or later”",
+      "alt": "Say it naturally — “in the end” & “sooner or later”",
+      "src": "patterns/eventually/01-eventually-evt-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "eventually",
+        "evt-natural"
+      ],
+      "lessonId": "nb-eventually",
+      "source": "ChatGPT Images",
+      "sectionId": "evt-natural"
+    },
+    "01-eventually-evt-speaking": {
+      "conceptId": "01-eventually-evt-speaking",
+      "family": "eventually",
+      "title": "Build natural stand-up sentences with EVENTUALLY",
+      "alt": "Build natural stand-up sentences with EVENTUALLY",
+      "src": "patterns/eventually/01-eventually-evt-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "eventually",
+        "evt-speaking"
+      ],
+      "lessonId": "nb-eventually",
+      "source": "ChatGPT Images",
+      "sectionId": "evt-speaking"
+    },
+    "01-eventually-contrast": {
+      "conceptId": "01-eventually-contrast",
+      "family": "eventually",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/eventually/01-eventually-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "eventually",
+        "contrast"
+      ],
+      "lessonId": "nb-eventually",
+      "source": "ChatGPT Images"
     }
   }
 }
