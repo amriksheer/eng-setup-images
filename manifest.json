@@ -34449,6 +34449,716 @@
       ],
       "lessonId": "nb-fragile",
       "source": "ChatGPT Images"
+    },
+    "01-outing-overview": {
+      "conceptId": "01-outing-overview",
+      "family": "outing",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/outing/01-outing-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "outing",
+        "overview"
+      ],
+      "lessonId": "nb-outing",
+      "source": "ChatGPT Images"
+    },
+    "01-outing-otg-go": {
+      "conceptId": "01-outing-otg-go",
+      "family": "outing",
+      "title": "go on an outing — stepping out together",
+      "alt": "go on an outing — stepping out together",
+      "src": "patterns/outing/01-outing-otg-go.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "outing",
+        "otg-go"
+      ],
+      "lessonId": "nb-outing",
+      "source": "ChatGPT Images",
+      "sectionId": "otg-go"
+    },
+    "01-outing-otg-team-family": {
+      "conceptId": "01-outing-otg-team-family",
+      "family": "outing",
+      "title": "team outing & family outing — planning and hosting",
+      "alt": "team outing & family outing — planning and hosting",
+      "src": "patterns/outing/01-outing-otg-team-family.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "outing",
+        "otg-team-family"
+      ],
+      "lessonId": "nb-outing",
+      "source": "ChatGPT Images",
+      "sectionId": "otg-team-family"
+    },
+    "01-outing-otg-chooser": {
+      "conceptId": "01-outing-otg-chooser",
+      "family": "outing",
+      "title": "outing, trip, picnic or hangout?",
+      "alt": "outing, trip, picnic or hangout?",
+      "src": "patterns/outing/01-outing-otg-chooser.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "outing",
+        "otg-chooser"
+      ],
+      "lessonId": "nb-outing",
+      "source": "ChatGPT Images",
+      "sectionId": "otg-chooser"
+    },
+    "01-outing-otg-work": {
+      "conceptId": "01-outing-otg-work",
+      "family": "outing",
+      "title": "At work — company outing, offsite, step out for lunch",
+      "alt": "At work — company outing, offsite, step out for lunch",
+      "src": "patterns/outing/01-outing-otg-work.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "outing",
+        "otg-work"
+      ],
+      "lessonId": "nb-outing",
+      "source": "ChatGPT Images",
+      "sectionId": "otg-work"
+    },
+    "01-outing-otg-natural": {
+      "conceptId": "01-outing-otg-natural",
+      "family": "outing",
+      "title": "Say it naturally — a day out / get out of the house / stretch our legs",
+      "alt": "Say it naturally — a day out / get out of the house / stretch our legs",
+      "src": "patterns/outing/01-outing-otg-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "outing",
+        "otg-natural"
+      ],
+      "lessonId": "nb-outing",
+      "source": "ChatGPT Images",
+      "sectionId": "otg-natural"
+    },
+    "01-outing-otg-speaking": {
+      "conceptId": "01-outing-otg-speaking",
+      "family": "outing",
+      "title": "Build natural stand-up sentences with OUTING",
+      "alt": "Build natural stand-up sentences with OUTING",
+      "src": "patterns/outing/01-outing-otg-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "outing",
+        "otg-speaking"
+      ],
+      "lessonId": "nb-outing",
+      "source": "ChatGPT Images",
+      "sectionId": "otg-speaking"
+    },
+    "01-outing-contrast": {
+      "conceptId": "01-outing-contrast",
+      "family": "outing",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/outing/01-outing-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "outing",
+        "contrast"
+      ],
+      "lessonId": "nb-outing",
+      "source": "ChatGPT Images"
+    },
+    "01-expense-overview": {
+      "conceptId": "01-expense-overview",
+      "family": "expense",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/expense/01-expense-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "expense",
+        "overview"
+      ],
+      "lessonId": "nb-expense",
+      "source": "ChatGPT Images"
+    },
+    "01-expense-xpn-daily": {
+      "conceptId": "01-expense-xpn-daily",
+      "family": "expense",
+      "title": "monthly / living expenses — always plural for ongoing bills",
+      "alt": "monthly / living expenses — always plural for ongoing bills",
+      "src": "patterns/expense/01-expense-xpn-daily.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "expense",
+        "xpn-daily"
+      ],
+      "lessonId": "nb-expense",
+      "source": "ChatGPT Images",
+      "sectionId": "xpn-daily"
+    },
+    "01-expense-xpn-work": {
+      "conceptId": "01-expense-xpn-work",
+      "family": "expense",
+      "title": "Work & travel expenses — claim / reimburse",
+      "alt": "Work & travel expenses — claim / reimburse",
+      "src": "patterns/expense/01-expense-xpn-work.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "expense",
+        "xpn-work"
+      ],
+      "lessonId": "nb-expense",
+      "source": "ChatGPT Images",
+      "sectionId": "xpn-work"
+    },
+    "01-expense-xpn-vs": {
+      "conceptId": "01-expense-xpn-vs",
+      "family": "expense",
+      "title": "expense vs cost vs price vs fee",
+      "alt": "expense vs cost vs price vs fee",
+      "src": "patterns/expense/01-expense-xpn-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "expense",
+        "xpn-vs"
+      ],
+      "lessonId": "nb-expense",
+      "source": "ChatGPT Images",
+      "sectionId": "xpn-vs"
+    },
+    "01-expense-xpn-at": {
+      "conceptId": "01-expense-xpn-at",
+      "family": "expense",
+      "title": "at the expense of… & at someone’s expense",
+      "alt": "at the expense of… & at someone’s expense",
+      "src": "patterns/expense/01-expense-xpn-at.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "expense",
+        "xpn-at"
+      ],
+      "lessonId": "nb-expense",
+      "source": "ChatGPT Images",
+      "sectionId": "xpn-at"
+    },
+    "01-expense-xpn-natural": {
+      "conceptId": "01-expense-xpn-natural",
+      "family": "expense",
+      "title": "Say it naturally — worth the expense / unexpected expense",
+      "alt": "Say it naturally — worth the expense / unexpected expense",
+      "src": "patterns/expense/01-expense-xpn-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "expense",
+        "xpn-natural"
+      ],
+      "lessonId": "nb-expense",
+      "source": "ChatGPT Images",
+      "sectionId": "xpn-natural"
+    },
+    "01-expense-xpn-speaking": {
+      "conceptId": "01-expense-xpn-speaking",
+      "family": "expense",
+      "title": "Build natural stand-up sentences with EXPENSE",
+      "alt": "Build natural stand-up sentences with EXPENSE",
+      "src": "patterns/expense/01-expense-xpn-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "expense",
+        "xpn-speaking"
+      ],
+      "lessonId": "nb-expense",
+      "source": "ChatGPT Images",
+      "sectionId": "xpn-speaking"
+    },
+    "01-expense-contrast": {
+      "conceptId": "01-expense-contrast",
+      "family": "expense",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/expense/01-expense-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "expense",
+        "contrast"
+      ],
+      "lessonId": "nb-expense",
+      "source": "ChatGPT Images"
+    },
+    "01-warranty-overview": {
+      "conceptId": "01-warranty-overview",
+      "family": "warranty",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/warranty/01-warranty-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "warranty",
+        "overview"
+      ],
+      "lessonId": "nb-warranty",
+      "source": "ChatGPT Images"
+    },
+    "01-warranty-wrn-under": {
+      "conceptId": "01-warranty-wrn-under",
+      "family": "warranty",
+      "title": "under warranty · comes with a warranty · covers · runs out",
+      "alt": "under warranty · comes with a warranty · covers · runs out",
+      "src": "patterns/warranty/01-warranty-wrn-under.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "warranty",
+        "wrn-under"
+      ],
+      "lessonId": "nb-warranty",
+      "source": "ChatGPT Images",
+      "sectionId": "wrn-under"
+    },
+    "01-warranty-wrn-claim": {
+      "conceptId": "01-warranty-wrn-claim",
+      "family": "warranty",
+      "title": "make a warranty claim · fixed for free · keep the bill · doesn’t cover",
+      "alt": "make a warranty claim · fixed for free · keep the bill · doesn’t cover",
+      "src": "patterns/warranty/01-warranty-wrn-claim.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "warranty",
+        "wrn-claim"
+      ],
+      "lessonId": "nb-warranty",
+      "source": "ChatGPT Images",
+      "sectionId": "wrn-claim"
+    },
+    "01-warranty-wrn-vs": {
+      "conceptId": "01-warranty-wrn-vs",
+      "family": "warranty",
+      "title": "warranty vs guarantee vs insurance vs receipt",
+      "alt": "warranty vs guarantee vs insurance vs receipt",
+      "src": "patterns/warranty/01-warranty-wrn-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "warranty",
+        "wrn-vs"
+      ],
+      "lessonId": "nb-warranty",
+      "source": "ChatGPT Images",
+      "sectionId": "wrn-vs"
+    },
+    "01-warranty-wrn-rules": {
+      "conceptId": "01-warranty-wrn-rules",
+      "family": "warranty",
+      "title": "extended warranty · void the warranty · register to activate · worth it?",
+      "alt": "extended warranty · void the warranty · register to activate · worth it?",
+      "src": "patterns/warranty/01-warranty-wrn-rules.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "warranty",
+        "wrn-rules"
+      ],
+      "lessonId": "nb-warranty",
+      "source": "ChatGPT Images",
+      "sectionId": "wrn-rules"
+    },
+    "01-warranty-wrn-natural": {
+      "conceptId": "01-warranty-wrn-natural",
+      "family": "warranty",
+      "title": "Say it naturally — still covered? · swapped it for free · out of warranty · a replacement",
+      "alt": "Say it naturally — still covered? · swapped it for free · out of warranty · a replacement",
+      "src": "patterns/warranty/01-warranty-wrn-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "warranty",
+        "wrn-natural"
+      ],
+      "lessonId": "nb-warranty",
+      "source": "ChatGPT Images",
+      "sectionId": "wrn-natural"
+    },
+    "01-warranty-wrn-speaking": {
+      "conceptId": "01-warranty-wrn-speaking",
+      "family": "warranty",
+      "title": "Build natural stand-up sentences with warranty",
+      "alt": "Build natural stand-up sentences with warranty",
+      "src": "patterns/warranty/01-warranty-wrn-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "warranty",
+        "wrn-speaking"
+      ],
+      "lessonId": "nb-warranty",
+      "source": "ChatGPT Images",
+      "sectionId": "wrn-speaking"
+    },
+    "01-warranty-contrast": {
+      "conceptId": "01-warranty-contrast",
+      "family": "warranty",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/warranty/01-warranty-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "warranty",
+        "contrast"
+      ],
+      "lessonId": "nb-warranty",
+      "source": "ChatGPT Images"
+    },
+    "01-reimburse-overview": {
+      "conceptId": "01-reimburse-overview",
+      "family": "reimburse",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/reimburse/01-reimburse-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "reimburse",
+        "overview"
+      ],
+      "lessonId": "nb-reimburse",
+      "source": "ChatGPT Images"
+    },
+    "01-reimburse-rmb-p1": {
+      "conceptId": "01-reimburse-rmb-p1",
+      "family": "reimburse",
+      "title": "reimburse + person + for + expense",
+      "alt": "reimburse + person + for + expense",
+      "src": "patterns/reimburse/01-reimburse-rmb-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reimburse",
+        "rmb-p1"
+      ],
+      "lessonId": "nb-reimburse",
+      "source": "ChatGPT Images",
+      "sectionId": "rmb-p1"
+    },
+    "01-reimburse-rmb-p2": {
+      "conceptId": "01-reimburse-rmb-p2",
+      "family": "reimburse",
+      "title": "get / be reimbursed (for + noun)",
+      "alt": "get / be reimbursed (for + noun)",
+      "src": "patterns/reimburse/01-reimburse-rmb-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reimburse",
+        "rmb-p2"
+      ],
+      "lessonId": "nb-reimburse",
+      "source": "ChatGPT Images",
+      "sectionId": "rmb-p2"
+    },
+    "01-reimburse-rmb-p3": {
+      "conceptId": "01-reimburse-rmb-p3",
+      "family": "reimburse",
+      "title": "reimburse vs refund vs pay back vs compensate",
+      "alt": "reimburse vs refund vs pay back vs compensate",
+      "src": "patterns/reimburse/01-reimburse-rmb-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reimburse",
+        "rmb-p3"
+      ],
+      "lessonId": "nb-reimburse",
+      "source": "ChatGPT Images",
+      "sectionId": "rmb-p3"
+    },
+    "01-reimburse-rmb-p4": {
+      "conceptId": "01-reimburse-rmb-p4",
+      "family": "reimburse",
+      "title": "claim reimbursement · a reimbursement form",
+      "alt": "claim reimbursement · a reimbursement form",
+      "src": "patterns/reimburse/01-reimburse-rmb-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reimburse",
+        "rmb-p4"
+      ],
+      "lessonId": "nb-reimburse",
+      "source": "ChatGPT Images",
+      "sectionId": "rmb-p4"
+    },
+    "01-reimburse-rmb-p5": {
+      "conceptId": "01-reimburse-rmb-p5",
+      "family": "reimburse",
+      "title": "Say it naturally — claim it back · expense it · out of pocket",
+      "alt": "Say it naturally — claim it back · expense it · out of pocket",
+      "src": "patterns/reimburse/01-reimburse-rmb-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reimburse",
+        "rmb-p5"
+      ],
+      "lessonId": "nb-reimburse",
+      "source": "ChatGPT Images",
+      "sectionId": "rmb-p5"
+    },
+    "01-reimburse-rmb-speaking": {
+      "conceptId": "01-reimburse-rmb-speaking",
+      "family": "reimburse",
+      "title": "Build natural office sentences with REIMBURSE",
+      "alt": "Build natural office sentences with REIMBURSE",
+      "src": "patterns/reimburse/01-reimburse-rmb-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reimburse",
+        "rmb-speaking"
+      ],
+      "lessonId": "nb-reimburse",
+      "source": "ChatGPT Images",
+      "sectionId": "rmb-speaking"
+    },
+    "01-reimburse-contrast": {
+      "conceptId": "01-reimburse-contrast",
+      "family": "reimburse",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/reimburse/01-reimburse-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "reimburse",
+        "contrast"
+      ],
+      "lessonId": "nb-reimburse",
+      "source": "ChatGPT Images"
+    },
+    "01-splurge-overview": {
+      "conceptId": "01-splurge-overview",
+      "family": "splurge",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/splurge/01-splurge-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "splurge",
+        "overview"
+      ],
+      "lessonId": "nb-splurge",
+      "source": "ChatGPT Images"
+    },
+    "01-splurge-spl-p1": {
+      "conceptId": "01-splurge-spl-p1",
+      "family": "splurge",
+      "title": "splurge on + noun",
+      "alt": "splurge on + noun",
+      "src": "patterns/splurge/01-splurge-spl-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "splurge",
+        "spl-p1"
+      ],
+      "lessonId": "nb-splurge",
+      "source": "ChatGPT Images",
+      "sectionId": "spl-p1"
+    },
+    "01-splurge-spl-p2": {
+      "conceptId": "01-splurge-spl-p2",
+      "family": "splurge",
+      "title": "a splurge · a birthday splurge",
+      "alt": "a splurge · a birthday splurge",
+      "src": "patterns/splurge/01-splurge-spl-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "splurge",
+        "spl-p2"
+      ],
+      "lessonId": "nb-splurge",
+      "source": "ChatGPT Images",
+      "sectionId": "spl-p2"
+    },
+    "01-splurge-spl-p3": {
+      "conceptId": "01-splurge-spl-p3",
+      "family": "splurge",
+      "title": "splurge vs waste vs invest vs spend",
+      "alt": "splurge vs waste vs invest vs spend",
+      "src": "patterns/splurge/01-splurge-spl-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "splurge",
+        "spl-p3"
+      ],
+      "lessonId": "nb-splurge",
+      "source": "ChatGPT Images",
+      "sectionId": "spl-p3"
+    },
+    "01-splurge-spl-p4": {
+      "conceptId": "01-splurge-spl-p4",
+      "family": "splurge",
+      "title": "splurge a little · can’t afford to splurge · save on X, splurge on Y",
+      "alt": "splurge a little · can’t afford to splurge · save on X, splurge on Y",
+      "src": "patterns/splurge/01-splurge-spl-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "splurge",
+        "spl-p4"
+      ],
+      "lessonId": "nb-splurge",
+      "source": "ChatGPT Images",
+      "sectionId": "spl-p4"
+    },
+    "01-splurge-spl-p5": {
+      "conceptId": "01-splurge-spl-p5",
+      "family": "splurge",
+      "title": "Say it naturally — treat myself · go all out · a bit pricey",
+      "alt": "Say it naturally — treat myself · go all out · a bit pricey",
+      "src": "patterns/splurge/01-splurge-spl-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "splurge",
+        "spl-p5"
+      ],
+      "lessonId": "nb-splurge",
+      "source": "ChatGPT Images",
+      "sectionId": "spl-p5"
+    },
+    "01-splurge-spl-speaking": {
+      "conceptId": "01-splurge-spl-speaking",
+      "family": "splurge",
+      "title": "Build natural work sentences with SPLURGE",
+      "alt": "Build natural work sentences with SPLURGE",
+      "src": "patterns/splurge/01-splurge-spl-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "splurge",
+        "spl-speaking"
+      ],
+      "lessonId": "nb-splurge",
+      "source": "ChatGPT Images",
+      "sectionId": "spl-speaking"
+    },
+    "01-splurge-contrast": {
+      "conceptId": "01-splurge-contrast",
+      "family": "splurge",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/splurge/01-splurge-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "splurge",
+        "contrast"
+      ],
+      "lessonId": "nb-splurge",
+      "source": "ChatGPT Images"
     }
   }
 }
