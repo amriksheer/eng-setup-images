@@ -38851,6 +38851,148 @@
       ],
       "lessonId": "nb-manage",
       "source": "ChatGPT Images"
+    },
+    "01-smoothly-overview": {
+      "conceptId": "01-smoothly-overview",
+      "family": "smoothly",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/smoothly/01-smoothly-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "smoothly",
+        "overview"
+      ],
+      "lessonId": "nb-smoothly",
+      "source": "ChatGPT Images"
+    },
+    "01-smoothly-smo-go": {
+      "conceptId": "01-smoothly-smo-go",
+      "family": "smoothly",
+      "title": "go / run smoothly — no bumps along the way",
+      "alt": "go / run smoothly — no bumps along the way",
+      "src": "patterns/smoothly/01-smoothly-smo-go.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "smoothly",
+        "smo-go"
+      ],
+      "lessonId": "nb-smoothly",
+      "source": "ChatGPT Images",
+      "sectionId": "smo-go"
+    },
+    "01-smoothly-smo-adj": {
+      "conceptId": "01-smoothly-smo-adj",
+      "family": "smoothly",
+      "title": "smooth (adjective) — a smooth handover, transition, flight; smooth things over",
+      "alt": "smooth (adjective) — a smooth handover, transition, flight; smooth things over",
+      "src": "patterns/smoothly/01-smoothly-smo-adj.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "smoothly",
+        "smo-adj"
+      ],
+      "lessonId": "nb-smoothly",
+      "source": "ChatGPT Images",
+      "sectionId": "smo-adj"
+    },
+    "01-smoothly-smo-which": {
+      "conceptId": "01-smoothly-smo-which",
+      "family": "smoothly",
+      "title": "smoothly, easily, well or without a hitch?",
+      "alt": "smoothly, easily, well or without a hitch?",
+      "src": "patterns/smoothly/01-smoothly-smo-which.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "smoothly",
+        "smo-which"
+      ],
+      "lessonId": "nb-smoothly",
+      "source": "ChatGPT Images",
+      "sectionId": "smo-which"
+    },
+    "01-smoothly-smo-scale": {
+      "conceptId": "01-smoothly-smo-scale",
+      "family": "smoothly",
+      "title": "How did it go — a disaster, bumpy, a few hiccups, without a hitch",
+      "alt": "How did it go — a disaster, bumpy, a few hiccups, without a hitch",
+      "src": "patterns/smoothly/01-smoothly-smo-scale.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "smoothly",
+        "smo-scale"
+      ],
+      "lessonId": "nb-smoothly",
+      "source": "ChatGPT Images",
+      "sectionId": "smo-scale"
+    },
+    "01-smoothly-smo-natural": {
+      "conceptId": "01-smoothly-smo-natural",
+      "family": "smoothly",
+      "title": "Say it naturally — like clockwork / plain sailing / touch wood / fingers crossed",
+      "alt": "Say it naturally — like clockwork / plain sailing / touch wood / fingers crossed",
+      "src": "patterns/smoothly/01-smoothly-smo-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "smoothly",
+        "smo-natural"
+      ],
+      "lessonId": "nb-smoothly",
+      "source": "ChatGPT Images",
+      "sectionId": "smo-natural"
+    },
+    "01-smoothly-smo-speaking": {
+      "conceptId": "01-smoothly-smo-speaking",
+      "family": "smoothly",
+      "title": "Build natural stand-up sentences with SMOOTHLY",
+      "alt": "Build natural stand-up sentences with SMOOTHLY",
+      "src": "patterns/smoothly/01-smoothly-smo-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "smoothly",
+        "smo-speaking"
+      ],
+      "lessonId": "nb-smoothly",
+      "source": "ChatGPT Images",
+      "sectionId": "smo-speaking"
+    },
+    "01-smoothly-contrast": {
+      "conceptId": "01-smoothly-contrast",
+      "family": "smoothly",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/smoothly/01-smoothly-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "smoothly",
+        "contrast"
+      ],
+      "lessonId": "nb-smoothly",
+      "source": "ChatGPT Images"
     }
   }
 }
