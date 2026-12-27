@@ -41585,6 +41585,148 @@
       ],
       "lessonId": "nb-garbled",
       "source": "ChatGPT Images"
+    },
+    "01-sporadic-overview": {
+      "conceptId": "01-sporadic-overview",
+      "family": "sporadic",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/sporadic/01-sporadic-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sporadic",
+        "overview"
+      ],
+      "lessonId": "nb-sporadic",
+      "source": "ChatGPT Images"
+    },
+    "01-sporadic-spo-p1": {
+      "conceptId": "01-sporadic-spo-p1",
+      "family": "sporadic",
+      "title": "sporadic errors · sporadic rain · sporadic contact",
+      "alt": "sporadic errors · sporadic rain · sporadic contact",
+      "src": "patterns/sporadic/01-sporadic-spo-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sporadic",
+        "spo-p1"
+      ],
+      "lessonId": "nb-sporadic",
+      "source": "ChatGPT Images",
+      "sectionId": "spo-p1"
+    },
+    "01-sporadic-spo-p2": {
+      "conceptId": "01-sporadic-spo-p2",
+      "family": "sporadic",
+      "title": "The errors are sporadic · It happens sporadically",
+      "alt": "The errors are sporadic · It happens sporadically",
+      "src": "patterns/sporadic/01-sporadic-spo-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sporadic",
+        "spo-p2"
+      ],
+      "lessonId": "nb-sporadic",
+      "source": "ChatGPT Images",
+      "sectionId": "spo-p2"
+    },
+    "01-sporadic-spo-p3": {
+      "conceptId": "01-sporadic-spo-p3",
+      "family": "sporadic",
+      "title": "sporadic vs intermittent vs frequent vs rare",
+      "alt": "sporadic vs intermittent vs frequent vs rare",
+      "src": "patterns/sporadic/01-sporadic-spo-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sporadic",
+        "spo-p3"
+      ],
+      "lessonId": "nb-sporadic",
+      "source": "ChatGPT Images",
+      "sectionId": "spo-p3"
+    },
+    "01-sporadic-spo-p4": {
+      "conceptId": "01-sporadic-spo-p4",
+      "family": "sporadic",
+      "title": "only sporadic · too sporadic to… · from sporadic to regular",
+      "alt": "only sporadic · too sporadic to… · from sporadic to regular",
+      "src": "patterns/sporadic/01-sporadic-spo-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sporadic",
+        "spo-p4"
+      ],
+      "lessonId": "nb-sporadic",
+      "source": "ChatGPT Images",
+      "sectionId": "spo-p4"
+    },
+    "01-sporadic-spo-p5": {
+      "conceptId": "01-sporadic-spo-p5",
+      "family": "sporadic",
+      "title": "Say it naturally — on and off · every now and then · it comes and goes",
+      "alt": "Say it naturally — on and off · every now and then · it comes and goes",
+      "src": "patterns/sporadic/01-sporadic-spo-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sporadic",
+        "spo-p5"
+      ],
+      "lessonId": "nb-sporadic",
+      "source": "ChatGPT Images",
+      "sectionId": "spo-p5"
+    },
+    "01-sporadic-spo-speaking": {
+      "conceptId": "01-sporadic-spo-speaking",
+      "family": "sporadic",
+      "title": "Build natural stand-up sentences with SPORADIC",
+      "alt": "Build natural stand-up sentences with SPORADIC",
+      "src": "patterns/sporadic/01-sporadic-spo-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sporadic",
+        "spo-speaking"
+      ],
+      "lessonId": "nb-sporadic",
+      "source": "ChatGPT Images",
+      "sectionId": "spo-speaking"
+    },
+    "01-sporadic-contrast": {
+      "conceptId": "01-sporadic-contrast",
+      "family": "sporadic",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/sporadic/01-sporadic-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sporadic",
+        "contrast"
+      ],
+      "lessonId": "nb-sporadic",
+      "source": "ChatGPT Images"
     }
   }
 }
