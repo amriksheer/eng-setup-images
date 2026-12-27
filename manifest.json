@@ -39703,6 +39703,148 @@
       ],
       "lessonId": "nb-straightforward",
       "source": "ChatGPT Images"
+    },
+    "01-robust-overview": {
+      "conceptId": "01-robust-overview",
+      "family": "robust",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/robust/01-robust-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "robust",
+        "overview"
+      ],
+      "lessonId": "nb-robust",
+      "source": "ChatGPT Images"
+    },
+    "01-robust-rob-p1": {
+      "conceptId": "01-robust-rob-p1",
+      "family": "robust",
+      "title": "a robust solution / process / test",
+      "alt": "a robust solution / process / test",
+      "src": "patterns/robust/01-robust-rob-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "robust",
+        "rob-p1"
+      ],
+      "lessonId": "nb-robust",
+      "source": "ChatGPT Images",
+      "sectionId": "rob-p1"
+    },
+    "01-robust-rob-p2": {
+      "conceptId": "01-robust-rob-p2",
+      "family": "robust",
+      "title": "robust enough to… · robust against bad input · make it more robust",
+      "alt": "robust enough to… · robust against bad input · make it more robust",
+      "src": "patterns/robust/01-robust-rob-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "robust",
+        "rob-p2"
+      ],
+      "lessonId": "nb-robust",
+      "source": "ChatGPT Images",
+      "sectionId": "rob-p2"
+    },
+    "01-robust-rob-p3": {
+      "conceptId": "01-robust-rob-p3",
+      "family": "robust",
+      "title": "robust vs resilient vs reliable vs sturdy",
+      "alt": "robust vs resilient vs reliable vs sturdy",
+      "src": "patterns/robust/01-robust-rob-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "robust",
+        "rob-p3"
+      ],
+      "lessonId": "nb-robust",
+      "source": "ChatGPT Images",
+      "sectionId": "rob-p3"
+    },
+    "01-robust-rob-p4": {
+      "conceptId": "01-robust-rob-p4",
+      "family": "robust",
+      "title": "robustness · test the robustness of X",
+      "alt": "robustness · test the robustness of X",
+      "src": "patterns/robust/01-robust-rob-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "robust",
+        "rob-p4"
+      ],
+      "lessonId": "nb-robust",
+      "source": "ChatGPT Images",
+      "sectionId": "rob-p4"
+    },
+    "01-robust-rob-p5": {
+      "conceptId": "01-robust-rob-p5",
+      "family": "robust",
+      "title": "Say it naturally — rock solid · it can take it · built to last · it’ll hold up",
+      "alt": "Say it naturally — rock solid · it can take it · built to last · it’ll hold up",
+      "src": "patterns/robust/01-robust-rob-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "robust",
+        "rob-p5"
+      ],
+      "lessonId": "nb-robust",
+      "source": "ChatGPT Images",
+      "sectionId": "rob-p5"
+    },
+    "01-robust-rob-speaking": {
+      "conceptId": "01-robust-rob-speaking",
+      "family": "robust",
+      "title": "Build natural stand-up sentences with ROBUST",
+      "alt": "Build natural stand-up sentences with ROBUST",
+      "src": "patterns/robust/01-robust-rob-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "robust",
+        "rob-speaking"
+      ],
+      "lessonId": "nb-robust",
+      "source": "ChatGPT Images",
+      "sectionId": "rob-speaking"
+    },
+    "01-robust-contrast": {
+      "conceptId": "01-robust-contrast",
+      "family": "robust",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/robust/01-robust-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "robust",
+        "contrast"
+      ],
+      "lessonId": "nb-robust",
+      "source": "ChatGPT Images"
     }
   }
 }
