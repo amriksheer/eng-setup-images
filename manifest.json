@@ -29621,6 +29621,716 @@
       ],
       "lessonId": "nb-walkthrough",
       "source": "ChatGPT Images"
+    },
+    "01-deep-dive-overview": {
+      "conceptId": "01-deep-dive-overview",
+      "family": "deep-dive",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/deep-dive/01-deep-dive-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "deep-dive",
+        "overview"
+      ],
+      "lessonId": "nb-deep-dive",
+      "source": "ChatGPT Images"
+    },
+    "01-deep-dive-dpd-p1": {
+      "conceptId": "01-deep-dive-dpd-p1",
+      "family": "deep-dive",
+      "title": "deep dive · into · dive deep",
+      "alt": "deep dive · into · dive deep",
+      "src": "patterns/deep-dive/01-deep-dive-dpd-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deep-dive",
+        "dpd-p1"
+      ],
+      "lessonId": "nb-deep-dive",
+      "source": "ChatGPT Images",
+      "sectionId": "dpd-p1"
+    },
+    "01-deep-dive-dpd-p2": {
+      "conceptId": "01-deep-dive-dpd-p2",
+      "family": "deep-dive",
+      "title": "Down at the bottom: dig through · trace · find the root cause",
+      "alt": "Down at the bottom: dig through · trace · find the root cause",
+      "src": "patterns/deep-dive/01-deep-dive-dpd-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deep-dive",
+        "dpd-p2"
+      ],
+      "lessonId": "nb-deep-dive",
+      "source": "ChatGPT Images",
+      "sectionId": "dpd-p2"
+    },
+    "01-deep-dive-dpd-p3": {
+      "conceptId": "01-deep-dive-dpd-p3",
+      "family": "deep-dive",
+      "title": "Deep dive, overview or quick look? — choosing the word",
+      "alt": "Deep dive, overview or quick look? — choosing the word",
+      "src": "patterns/deep-dive/01-deep-dive-dpd-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deep-dive",
+        "dpd-p3"
+      ],
+      "lessonId": "nb-deep-dive",
+      "source": "ChatGPT Images",
+      "sectionId": "dpd-p3"
+    },
+    "01-deep-dive-dpd-p4": {
+      "conceptId": "01-deep-dive-dpd-p4",
+      "family": "deep-dive",
+      "title": "Planning one: block time · stay on one topic · share findings",
+      "alt": "Planning one: block time · stay on one topic · share findings",
+      "src": "patterns/deep-dive/01-deep-dive-dpd-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deep-dive",
+        "dpd-p4"
+      ],
+      "lessonId": "nb-deep-dive",
+      "source": "ChatGPT Images",
+      "sectionId": "dpd-p4"
+    },
+    "01-deep-dive-dpd-p5": {
+      "conceptId": "01-deep-dive-dpd-p5",
+      "family": "deep-dive",
+      "title": "Say it naturally — get to the bottom of it instead of long phrases",
+      "alt": "Say it naturally — get to the bottom of it instead of long phrases",
+      "src": "patterns/deep-dive/01-deep-dive-dpd-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deep-dive",
+        "dpd-p5"
+      ],
+      "lessonId": "nb-deep-dive",
+      "source": "ChatGPT Images",
+      "sectionId": "dpd-p5"
+    },
+    "01-deep-dive-dpd-speaking": {
+      "conceptId": "01-deep-dive-dpd-speaking",
+      "family": "deep-dive",
+      "title": "Propose a deep dive in a meeting, naturally",
+      "alt": "Propose a deep dive in a meeting, naturally",
+      "src": "patterns/deep-dive/01-deep-dive-dpd-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "deep-dive",
+        "dpd-speaking"
+      ],
+      "lessonId": "nb-deep-dive",
+      "source": "ChatGPT Images",
+      "sectionId": "dpd-speaking"
+    },
+    "01-deep-dive-contrast": {
+      "conceptId": "01-deep-dive-contrast",
+      "family": "deep-dive",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/deep-dive/01-deep-dive-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "deep-dive",
+        "contrast"
+      ],
+      "lessonId": "nb-deep-dive",
+      "source": "ChatGPT Images"
+    },
+    "01-ballpark-figure-overview": {
+      "conceptId": "01-ballpark-figure-overview",
+      "family": "ballpark-figure",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/ballpark-figure/01-ballpark-figure-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "ballpark-figure",
+        "overview"
+      ],
+      "lessonId": "nb-ballpark-figure",
+      "source": "ChatGPT Images"
+    },
+    "01-ballpark-figure-bll-p1": {
+      "conceptId": "01-ballpark-figure-bll-p1",
+      "family": "ballpark-figure",
+      "title": "ballpark figure · as a ballpark · about",
+      "alt": "ballpark figure · as a ballpark · about",
+      "src": "patterns/ballpark-figure/01-ballpark-figure-bll-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ballpark-figure",
+        "bll-p1"
+      ],
+      "lessonId": "nb-ballpark-figure",
+      "source": "ChatGPT Images",
+      "sectionId": "bll-p1"
+    },
+    "01-ballpark-figure-bll-p2": {
+      "conceptId": "01-ballpark-figure-bll-p2",
+      "family": "ballpark-figure",
+      "title": "Shaping the number: a range · give or take · in the right ballpark",
+      "alt": "Shaping the number: a range · give or take · in the right ballpark",
+      "src": "patterns/ballpark-figure/01-ballpark-figure-bll-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ballpark-figure",
+        "bll-p2"
+      ],
+      "lessonId": "nb-ballpark-figure",
+      "source": "ChatGPT Images",
+      "sectionId": "bll-p2"
+    },
+    "01-ballpark-figure-bll-p3": {
+      "conceptId": "01-ballpark-figure-bll-p3",
+      "family": "ballpark-figure",
+      "title": "Ballpark, exact figure or wild guess? — choosing the word",
+      "alt": "Ballpark, exact figure or wild guess? — choosing the word",
+      "src": "patterns/ballpark-figure/01-ballpark-figure-bll-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ballpark-figure",
+        "bll-p3"
+      ],
+      "lessonId": "nb-ballpark-figure",
+      "source": "ChatGPT Images",
+      "sectionId": "bll-p3"
+    },
+    "01-ballpark-figure-bll-p4": {
+      "conceptId": "01-ballpark-figure-bll-p4",
+      "family": "ballpark-figure",
+      "title": "Giving one safely: don’t hold me to it · firm up · by Friday",
+      "alt": "Giving one safely: don’t hold me to it · firm up · by Friday",
+      "src": "patterns/ballpark-figure/01-ballpark-figure-bll-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ballpark-figure",
+        "bll-p4"
+      ],
+      "lessonId": "nb-ballpark-figure",
+      "source": "ChatGPT Images",
+      "sectionId": "bll-p4"
+    },
+    "01-ballpark-figure-bll-p5": {
+      "conceptId": "01-ballpark-figure-bll-p5",
+      "family": "ballpark-figure",
+      "title": "Say it naturally — roughly instead of long phrases",
+      "alt": "Say it naturally — roughly instead of long phrases",
+      "src": "patterns/ballpark-figure/01-ballpark-figure-bll-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ballpark-figure",
+        "bll-p5"
+      ],
+      "lessonId": "nb-ballpark-figure",
+      "source": "ChatGPT Images",
+      "sectionId": "bll-p5"
+    },
+    "01-ballpark-figure-bll-speaking": {
+      "conceptId": "01-ballpark-figure-bll-speaking",
+      "family": "ballpark-figure",
+      "title": "Give a ballpark on a call, naturally",
+      "alt": "Give a ballpark on a call, naturally",
+      "src": "patterns/ballpark-figure/01-ballpark-figure-bll-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ballpark-figure",
+        "bll-speaking"
+      ],
+      "lessonId": "nb-ballpark-figure",
+      "source": "ChatGPT Images",
+      "sectionId": "bll-speaking"
+    },
+    "01-ballpark-figure-contrast": {
+      "conceptId": "01-ballpark-figure-contrast",
+      "family": "ballpark-figure",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/ballpark-figure/01-ballpark-figure-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "ballpark-figure",
+        "contrast"
+      ],
+      "lessonId": "nb-ballpark-figure",
+      "source": "ChatGPT Images"
+    },
+    "01-timebox-overview": {
+      "conceptId": "01-timebox-overview",
+      "family": "timebox",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/timebox/01-timebox-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "timebox",
+        "overview"
+      ],
+      "lessonId": "nb-timebox",
+      "source": "ChatGPT Images"
+    },
+    "01-timebox-tmb-p1": {
+      "conceptId": "01-timebox-tmb-p1",
+      "family": "timebox",
+      "title": "timebox · to · is up",
+      "alt": "timebox · to · is up",
+      "src": "patterns/timebox/01-timebox-tmb-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "timebox",
+        "tmb-p1"
+      ],
+      "lessonId": "nb-timebox",
+      "source": "ChatGPT Images",
+      "sectionId": "tmb-p1"
+    },
+    "01-timebox-tmb-p2": {
+      "conceptId": "01-timebox-tmb-p2",
+      "family": "timebox",
+      "title": "When the bell rings: stop · take stock · move on",
+      "alt": "When the bell rings: stop · take stock · move on",
+      "src": "patterns/timebox/01-timebox-tmb-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "timebox",
+        "tmb-p2"
+      ],
+      "lessonId": "nb-timebox",
+      "source": "ChatGPT Images",
+      "sectionId": "tmb-p2"
+    },
+    "01-timebox-tmb-p3": {
+      "conceptId": "01-timebox-tmb-p3",
+      "family": "timebox",
+      "title": "Timebox, deadline or estimate? — choosing the word",
+      "alt": "Timebox, deadline or estimate? — choosing the word",
+      "src": "patterns/timebox/01-timebox-tmb-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "timebox",
+        "tmb-p3"
+      ],
+      "lessonId": "nb-timebox",
+      "source": "ChatGPT Images",
+      "sectionId": "tmb-p3"
+    },
+    "01-timebox-tmb-p4": {
+      "conceptId": "01-timebox-tmb-p4",
+      "family": "timebox",
+      "title": "Inside the box: one goal · no rabbit holes · pair up after",
+      "alt": "Inside the box: one goal · no rabbit holes · pair up after",
+      "src": "patterns/timebox/01-timebox-tmb-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "timebox",
+        "tmb-p4"
+      ],
+      "lessonId": "nb-timebox",
+      "source": "ChatGPT Images",
+      "sectionId": "tmb-p4"
+    },
+    "01-timebox-tmb-p5": {
+      "conceptId": "01-timebox-tmb-p5",
+      "family": "timebox",
+      "title": "Say it naturally — let’s give it an hour instead of long phrases",
+      "alt": "Say it naturally — let’s give it an hour instead of long phrases",
+      "src": "patterns/timebox/01-timebox-tmb-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "timebox",
+        "tmb-p5"
+      ],
+      "lessonId": "nb-timebox",
+      "source": "ChatGPT Images",
+      "sectionId": "tmb-p5"
+    },
+    "01-timebox-tmb-speaking": {
+      "conceptId": "01-timebox-tmb-speaking",
+      "family": "timebox",
+      "title": "Suggest a timebox at stand-up, naturally",
+      "alt": "Suggest a timebox at stand-up, naturally",
+      "src": "patterns/timebox/01-timebox-tmb-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "timebox",
+        "tmb-speaking"
+      ],
+      "lessonId": "nb-timebox",
+      "source": "ChatGPT Images",
+      "sectionId": "tmb-speaking"
+    },
+    "01-timebox-contrast": {
+      "conceptId": "01-timebox-contrast",
+      "family": "timebox",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/timebox/01-timebox-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "timebox",
+        "contrast"
+      ],
+      "lessonId": "nb-timebox",
+      "source": "ChatGPT Images"
+    },
+    "01-turnaround-time-overview": {
+      "conceptId": "01-turnaround-time-overview",
+      "family": "turnaround-time",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/turnaround-time/01-turnaround-time-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "turnaround-time",
+        "overview"
+      ],
+      "lessonId": "nb-turnaround-time",
+      "source": "ChatGPT Images"
+    },
+    "01-turnaround-time-trn-p1": {
+      "conceptId": "01-turnaround-time-trn-p1",
+      "family": "turnaround-time",
+      "title": "turnaround time · a 24-hour turnaround · turn it around",
+      "alt": "turnaround time · a 24-hour turnaround · turn it around",
+      "src": "patterns/turnaround-time/01-turnaround-time-trn-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "turnaround-time",
+        "trn-p1"
+      ],
+      "lessonId": "nb-turnaround-time",
+      "source": "ChatGPT Images",
+      "sectionId": "trn-p1"
+    },
+    "01-turnaround-time-trn-p2": {
+      "conceptId": "01-turnaround-time-trn-p2",
+      "family": "turnaround-time",
+      "title": "Where the time goes: sits waiting · hand-off · bottleneck",
+      "alt": "Where the time goes: sits waiting · hand-off · bottleneck",
+      "src": "patterns/turnaround-time/01-turnaround-time-trn-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "turnaround-time",
+        "trn-p2"
+      ],
+      "lessonId": "nb-turnaround-time",
+      "source": "ChatGPT Images",
+      "sectionId": "trn-p2"
+    },
+    "01-turnaround-time-trn-p3": {
+      "conceptId": "01-turnaround-time-trn-p3",
+      "family": "turnaround-time",
+      "title": "Turnaround time, response time or deadline? — choosing the word",
+      "alt": "Turnaround time, response time or deadline? — choosing the word",
+      "src": "patterns/turnaround-time/01-turnaround-time-trn-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "turnaround-time",
+        "trn-p3"
+      ],
+      "lessonId": "nb-turnaround-time",
+      "source": "ChatGPT Images",
+      "sectionId": "trn-p3"
+    },
+    "01-turnaround-time-trn-p4": {
+      "conceptId": "01-turnaround-time-trn-p4",
+      "family": "turnaround-time",
+      "title": "Making it faster: measure each step · cut the waiting · commit to a time",
+      "alt": "Making it faster: measure each step · cut the waiting · commit to a time",
+      "src": "patterns/turnaround-time/01-turnaround-time-trn-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "turnaround-time",
+        "trn-p4"
+      ],
+      "lessonId": "nb-turnaround-time",
+      "source": "ChatGPT Images",
+      "sectionId": "trn-p4"
+    },
+    "01-turnaround-time-trn-p5": {
+      "conceptId": "01-turnaround-time-trn-p5",
+      "family": "turnaround-time",
+      "title": "Say it naturally — how quickly can you turn it around? instead of long phrases",
+      "alt": "Say it naturally — how quickly can you turn it around? instead of long phrases",
+      "src": "patterns/turnaround-time/01-turnaround-time-trn-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "turnaround-time",
+        "trn-p5"
+      ],
+      "lessonId": "nb-turnaround-time",
+      "source": "ChatGPT Images",
+      "sectionId": "trn-p5"
+    },
+    "01-turnaround-time-trn-speaking": {
+      "conceptId": "01-turnaround-time-trn-speaking",
+      "family": "turnaround-time",
+      "title": "Explain a slow turnaround to your manager, naturally",
+      "alt": "Explain a slow turnaround to your manager, naturally",
+      "src": "patterns/turnaround-time/01-turnaround-time-trn-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "turnaround-time",
+        "trn-speaking"
+      ],
+      "lessonId": "nb-turnaround-time",
+      "source": "ChatGPT Images",
+      "sectionId": "trn-speaking"
+    },
+    "01-turnaround-time-contrast": {
+      "conceptId": "01-turnaround-time-contrast",
+      "family": "turnaround-time",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/turnaround-time/01-turnaround-time-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "turnaround-time",
+        "contrast"
+      ],
+      "lessonId": "nb-turnaround-time",
+      "source": "ChatGPT Images"
+    },
+    "01-democratize-overview": {
+      "conceptId": "01-democratize-overview",
+      "family": "democratize",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/democratize/01-democratize-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "democratize",
+        "overview"
+      ],
+      "lessonId": "nb-democratize",
+      "source": "ChatGPT Images"
+    },
+    "01-democratize-dmc-core": {
+      "conceptId": "01-democratize-dmc-core",
+      "family": "democratize",
+      "title": "democratize + thing — from a few experts to everyone",
+      "alt": "democratize + thing — from a few experts to everyone",
+      "src": "patterns/democratize/01-democratize-dmc-core.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "democratize",
+        "dmc-core"
+      ],
+      "lessonId": "nb-democratize",
+      "source": "ChatGPT Images",
+      "sectionId": "dmc-core"
+    },
+    "01-democratize-dmc-access": {
+      "conceptId": "01-democratize-dmc-access",
+      "family": "democratize",
+      "title": "democratize access to + thing — open the door for everyone",
+      "alt": "democratize access to + thing — open the door for everyone",
+      "src": "patterns/democratize/01-democratize-dmc-access.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "democratize",
+        "dmc-access"
+      ],
+      "lessonId": "nb-democratize",
+      "source": "ChatGPT Images",
+      "sectionId": "dmc-access"
+    },
+    "01-democratize-dmc-noun": {
+      "conceptId": "01-democratize-dmc-noun",
+      "family": "democratize",
+      "title": "the democratization of + thing — the noun for talks and slides",
+      "alt": "the democratization of + thing — the noun for talks and slides",
+      "src": "patterns/democratize/01-democratize-dmc-noun.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "democratize",
+        "dmc-noun"
+      ],
+      "lessonId": "nb-democratize",
+      "source": "ChatGPT Images",
+      "sectionId": "dmc-noun"
+    },
+    "01-democratize-dmc-politics": {
+      "conceptId": "01-democratize-dmc-politics",
+      "family": "democratize",
+      "title": "Tool, country or team? — the old political meaning and the team trap",
+      "alt": "Tool, country or team? — the old political meaning and the team trap",
+      "src": "patterns/democratize/01-democratize-dmc-politics.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "democratize",
+        "dmc-politics"
+      ],
+      "lessonId": "nb-democratize",
+      "source": "ChatGPT Images",
+      "sectionId": "dmc-politics"
+    },
+    "01-democratize-dmc-natural": {
+      "conceptId": "01-democratize-dmc-natural",
+      "family": "democratize",
+      "title": "Say it naturally — democratize in talks, simpler words in chat",
+      "alt": "Say it naturally — democratize in talks, simpler words in chat",
+      "src": "patterns/democratize/01-democratize-dmc-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "democratize",
+        "dmc-natural"
+      ],
+      "lessonId": "nb-democratize",
+      "source": "ChatGPT Images",
+      "sectionId": "dmc-natural"
+    },
+    "01-democratize-dmc-speaking": {
+      "conceptId": "01-democratize-dmc-speaking",
+      "family": "democratize",
+      "title": "Build natural stand-up sentences with DEMOCRATIZE",
+      "alt": "Build natural stand-up sentences with DEMOCRATIZE",
+      "src": "patterns/democratize/01-democratize-dmc-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "democratize",
+        "dmc-speaking"
+      ],
+      "lessonId": "nb-democratize",
+      "source": "ChatGPT Images",
+      "sectionId": "dmc-speaking"
+    },
+    "01-democratize-contrast": {
+      "conceptId": "01-democratize-contrast",
+      "family": "democratize",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/democratize/01-democratize-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "democratize",
+        "contrast"
+      ],
+      "lessonId": "nb-democratize",
+      "source": "ChatGPT Images"
     }
   }
 }
