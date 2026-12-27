@@ -42721,6 +42721,148 @@
       ],
       "lessonId": "nb-culprit",
       "source": "ChatGPT Images"
+    },
+    "01-stem-from-overview": {
+      "conceptId": "01-stem-from-overview",
+      "family": "stem-from",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/stem-from/01-stem-from-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "stem-from",
+        "overview"
+      ],
+      "lessonId": "nb-stem-from",
+      "source": "ChatGPT Images"
+    },
+    "01-stem-from-stf-p1": {
+      "conceptId": "01-stem-from-stf-p1",
+      "family": "stem-from",
+      "title": "The bugs stem from one old function",
+      "alt": "The bugs stem from one old function",
+      "src": "patterns/stem-from/01-stem-from-stf-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "stem-from",
+        "stf-p1"
+      ],
+      "lessonId": "nb-stem-from",
+      "source": "ChatGPT Images",
+      "sectionId": "stf-p1"
+    },
+    "01-stem-from-stf-p2": {
+      "conceptId": "01-stem-from-stf-p2",
+      "family": "stem-from",
+      "title": "It stems from the fact that…",
+      "alt": "It stems from the fact that…",
+      "src": "patterns/stem-from/01-stem-from-stf-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "stem-from",
+        "stf-p2"
+      ],
+      "lessonId": "nb-stem-from",
+      "source": "ChatGPT Images",
+      "sectionId": "stf-p2"
+    },
+    "01-stem-from-stf-p3": {
+      "conceptId": "01-stem-from-stf-p3",
+      "family": "stem-from",
+      "title": "stem from vs lead to vs be caused by vs come from",
+      "alt": "stem from vs lead to vs be caused by vs come from",
+      "src": "patterns/stem-from/01-stem-from-stf-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "stem-from",
+        "stf-p3"
+      ],
+      "lessonId": "nb-stem-from",
+      "source": "ChatGPT Images",
+      "sectionId": "stf-p3"
+    },
+    "01-stem-from-stf-p4": {
+      "conceptId": "01-stem-from-stf-p4",
+      "family": "stem-from",
+      "title": "originate from · result from · go back to",
+      "alt": "originate from · result from · go back to",
+      "src": "patterns/stem-from/01-stem-from-stf-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "stem-from",
+        "stf-p4"
+      ],
+      "lessonId": "nb-stem-from",
+      "source": "ChatGPT Images",
+      "sectionId": "stf-p4"
+    },
+    "01-stem-from-stf-p5": {
+      "conceptId": "01-stem-from-stf-p5",
+      "family": "stem-from",
+      "title": "Say it naturally — it all comes from · it’s down to · that’s where it started",
+      "alt": "Say it naturally — it all comes from · it’s down to · that’s where it started",
+      "src": "patterns/stem-from/01-stem-from-stf-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "stem-from",
+        "stf-p5"
+      ],
+      "lessonId": "nb-stem-from",
+      "source": "ChatGPT Images",
+      "sectionId": "stf-p5"
+    },
+    "01-stem-from-stf-speaking": {
+      "conceptId": "01-stem-from-stf-speaking",
+      "family": "stem-from",
+      "title": "Build natural stand-up sentences with STEM FROM",
+      "alt": "Build natural stand-up sentences with STEM FROM",
+      "src": "patterns/stem-from/01-stem-from-stf-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "stem-from",
+        "stf-speaking"
+      ],
+      "lessonId": "nb-stem-from",
+      "source": "ChatGPT Images",
+      "sectionId": "stf-speaking"
+    },
+    "01-stem-from-contrast": {
+      "conceptId": "01-stem-from-contrast",
+      "family": "stem-from",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/stem-from/01-stem-from-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "stem-from",
+        "contrast"
+      ],
+      "lessonId": "nb-stem-from",
+      "source": "ChatGPT Images"
     }
   }
 }
