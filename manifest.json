@@ -40129,6 +40129,148 @@
       ],
       "lessonId": "nb-flexible",
       "source": "ChatGPT Images"
+    },
+    "01-reliable-overview": {
+      "conceptId": "01-reliable-overview",
+      "family": "reliable",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/reliable/01-reliable-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "reliable",
+        "overview"
+      ],
+      "lessonId": "nb-reliable",
+      "source": "ChatGPT Images"
+    },
+    "01-reliable-rlb-adj": {
+      "conceptId": "01-reliable-rlb-adj",
+      "family": "reliable",
+      "title": "reliable people, machines, sources & tests",
+      "alt": "reliable people, machines, sources & tests",
+      "src": "patterns/reliable/01-reliable-rlb-adj.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reliable",
+        "rlb-adj"
+      ],
+      "lessonId": "nb-reliable",
+      "source": "ChatGPT Images",
+      "sectionId": "rlb-adj"
+    },
+    "01-reliable-rlb-on": {
+      "conceptId": "01-reliable-rlb-on",
+      "family": "reliable",
+      "title": "rely ON + noun/-ing & runs reliably",
+      "alt": "rely ON + noun/-ing & runs reliably",
+      "src": "patterns/reliable/01-reliable-rlb-on.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reliable",
+        "rlb-on"
+      ],
+      "lessonId": "nb-reliable",
+      "source": "ChatGPT Images",
+      "sectionId": "rlb-on"
+    },
+    "01-reliable-rlb-vs": {
+      "conceptId": "01-reliable-rlb-vs",
+      "family": "reliable",
+      "title": "reliable vs dependable vs consistent vs honest",
+      "alt": "reliable vs dependable vs consistent vs honest",
+      "src": "patterns/reliable/01-reliable-rlb-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reliable",
+        "rlb-vs"
+      ],
+      "lessonId": "nb-reliable",
+      "source": "ChatGPT Images",
+      "sectionId": "rlb-vs"
+    },
+    "01-reliable-rlb-un": {
+      "conceptId": "01-reliable-rlb-un",
+      "family": "reliable",
+      "title": "unreliable (never “in-”!) & reliability (never “-ness”!)",
+      "alt": "unreliable (never “in-”!) & reliability (never “-ness”!)",
+      "src": "patterns/reliable/01-reliable-rlb-un.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reliable",
+        "rlb-un"
+      ],
+      "lessonId": "nb-reliable",
+      "source": "ChatGPT Images",
+      "sectionId": "rlb-un"
+    },
+    "01-reliable-rlb-natural": {
+      "conceptId": "01-reliable-rlb-natural",
+      "family": "reliable",
+      "title": "Say it naturally — “you can always rely on me”",
+      "alt": "Say it naturally — “you can always rely on me”",
+      "src": "patterns/reliable/01-reliable-rlb-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reliable",
+        "rlb-natural"
+      ],
+      "lessonId": "nb-reliable",
+      "source": "ChatGPT Images",
+      "sectionId": "rlb-natural"
+    },
+    "01-reliable-rlb-speaking": {
+      "conceptId": "01-reliable-rlb-speaking",
+      "family": "reliable",
+      "title": "Build natural stand-up sentences with RELIABLE",
+      "alt": "Build natural stand-up sentences with RELIABLE",
+      "src": "patterns/reliable/01-reliable-rlb-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "reliable",
+        "rlb-speaking"
+      ],
+      "lessonId": "nb-reliable",
+      "source": "ChatGPT Images",
+      "sectionId": "rlb-speaking"
+    },
+    "01-reliable-contrast": {
+      "conceptId": "01-reliable-contrast",
+      "family": "reliable",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/reliable/01-reliable-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "reliable",
+        "contrast"
+      ],
+      "lessonId": "nb-reliable",
+      "source": "ChatGPT Images"
     }
   }
 }
