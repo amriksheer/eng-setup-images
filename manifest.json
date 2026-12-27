@@ -38993,6 +38993,148 @@
       ],
       "lessonId": "nb-smoothly",
       "source": "ChatGPT Images"
+    },
+    "01-handle-overview": {
+      "conceptId": "01-handle-overview",
+      "family": "handle",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/handle/01-handle-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "handle",
+        "overview"
+      ],
+      "lessonId": "nb-handle",
+      "source": "ChatGPT Images"
+    },
+    "01-handle-hnd-deal": {
+      "conceptId": "01-handle-hnd-deal",
+      "family": "handle",
+      "title": "handle it — dealing with something (no “with”)",
+      "alt": "handle it — dealing with something (no “with”)",
+      "src": "patterns/handle/01-handle-hnd-deal.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "handle",
+        "hnd-deal"
+      ],
+      "lessonId": "nb-handle",
+      "source": "ChatGPT Images",
+      "sectionId": "hnd-deal"
+    },
+    "01-handle-hnd-well": {
+      "conceptId": "01-handle-hnd-well",
+      "family": "handle",
+      "title": "handle well / handle pressure / handle with care",
+      "alt": "handle well / handle pressure / handle with care",
+      "src": "patterns/handle/01-handle-hnd-well.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "handle",
+        "hnd-well"
+      ],
+      "lessonId": "nb-handle",
+      "source": "ChatGPT Images",
+      "sectionId": "hnd-well"
+    },
+    "01-handle-hnd-job": {
+      "conceptId": "01-handle-hnd-job",
+      "family": "handle",
+      "title": "Who handles what — X handles payroll, who’s handling…?, in charge of",
+      "alt": "Who handles what — X handles payroll, who’s handling…?, in charge of",
+      "src": "patterns/handle/01-handle-hnd-job.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "handle",
+        "hnd-job"
+      ],
+      "lessonId": "nb-handle",
+      "source": "ChatGPT Images",
+      "sectionId": "hnd-job"
+    },
+    "01-handle-hnd-noun": {
+      "conceptId": "01-handle-hnd-noun",
+      "family": "handle",
+      "title": "handle (noun) — a door handle, your online handle, get a handle on",
+      "alt": "handle (noun) — a door handle, your online handle, get a handle on",
+      "src": "patterns/handle/01-handle-hnd-noun.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "handle",
+        "hnd-noun"
+      ],
+      "lessonId": "nb-handle",
+      "source": "ChatGPT Images",
+      "sectionId": "hnd-noun"
+    },
+    "01-handle-hnd-natural": {
+      "conceptId": "01-handle-hnd-natural",
+      "family": "handle",
+      "title": "Say it naturally — I’ve got this / leave it with me / under control / fly off the handle",
+      "alt": "Say it naturally — I’ve got this / leave it with me / under control / fly off the handle",
+      "src": "patterns/handle/01-handle-hnd-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "handle",
+        "hnd-natural"
+      ],
+      "lessonId": "nb-handle",
+      "source": "ChatGPT Images",
+      "sectionId": "hnd-natural"
+    },
+    "01-handle-hnd-speaking": {
+      "conceptId": "01-handle-hnd-speaking",
+      "family": "handle",
+      "title": "Build natural stand-up sentences with HANDLE",
+      "alt": "Build natural stand-up sentences with HANDLE",
+      "src": "patterns/handle/01-handle-hnd-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "handle",
+        "hnd-speaking"
+      ],
+      "lessonId": "nb-handle",
+      "source": "ChatGPT Images",
+      "sectionId": "hnd-speaking"
+    },
+    "01-handle-contrast": {
+      "conceptId": "01-handle-contrast",
+      "family": "handle",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/handle/01-handle-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "handle",
+        "contrast"
+      ],
+      "lessonId": "nb-handle",
+      "source": "ChatGPT Images"
     }
   }
 }
