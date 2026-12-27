@@ -39561,6 +39561,148 @@
       ],
       "lessonId": "nb-consider",
       "source": "ChatGPT Images"
+    },
+    "01-insist-overview": {
+      "conceptId": "01-insist-overview",
+      "family": "insist",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/insist/01-insist-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "insist",
+        "overview"
+      ],
+      "lessonId": "nb-insist",
+      "source": "ChatGPT Images"
+    },
+    "01-insist-ins-on-ing": {
+      "conceptId": "01-insist-ins-on-ing",
+      "family": "insist",
+      "title": "insist ON + -ing / noun — the golden rule",
+      "alt": "insist ON + -ing / noun — the golden rule",
+      "src": "patterns/insist/01-insist-ins-on-ing.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "insist",
+        "ins-on-ing"
+      ],
+      "lessonId": "nb-insist",
+      "source": "ChatGPT Images",
+      "sectionId": "ins-on-ing"
+    },
+    "01-insist-ins-that": {
+      "conceptId": "01-insist-ins-that",
+      "family": "insist",
+      "title": "insist (that) + clause — defending a truth or demanding action",
+      "alt": "insist (that) + clause — defending a truth or demanding action",
+      "src": "patterns/insist/01-insist-ins-that.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "insist",
+        "ins-that"
+      ],
+      "lessonId": "nb-insist",
+      "source": "ChatGPT Images",
+      "sectionId": "ins-that"
+    },
+    "01-insist-ins-polite": {
+      "conceptId": "01-insist-ins-polite",
+      "family": "insist",
+      "title": "“No, I insist!” & “If you insist!” — polite social warmth",
+      "alt": "“No, I insist!” & “If you insist!” — polite social warmth",
+      "src": "patterns/insist/01-insist-ins-polite.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "insist",
+        "ins-polite"
+      ],
+      "lessonId": "nb-insist",
+      "source": "ChatGPT Images",
+      "sectionId": "ins-polite"
+    },
+    "01-insist-ins-vs-demand": {
+      "conceptId": "01-insist-ins-vs-demand",
+      "family": "insist",
+      "title": "insist vs demand vs persist — pick the right strength",
+      "alt": "insist vs demand vs persist — pick the right strength",
+      "src": "patterns/insist/01-insist-ins-vs-demand.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "insist",
+        "ins-vs-demand"
+      ],
+      "lessonId": "nb-insist",
+      "source": "ChatGPT Images",
+      "sectionId": "ins-vs-demand"
+    },
+    "01-insist-ins-natural": {
+      "conceptId": "01-insist-ins-natural",
+      "family": "insist",
+      "title": "Say it naturally — firm without sounding rude",
+      "alt": "Say it naturally — firm without sounding rude",
+      "src": "patterns/insist/01-insist-ins-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "insist",
+        "ins-natural"
+      ],
+      "lessonId": "nb-insist",
+      "source": "ChatGPT Images",
+      "sectionId": "ins-natural"
+    },
+    "01-insist-ins-speaking": {
+      "conceptId": "01-insist-ins-speaking",
+      "family": "insist",
+      "title": "Build natural stand-up sentences with INSIST",
+      "alt": "Build natural stand-up sentences with INSIST",
+      "src": "patterns/insist/01-insist-ins-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "insist",
+        "ins-speaking"
+      ],
+      "lessonId": "nb-insist",
+      "source": "ChatGPT Images",
+      "sectionId": "ins-speaking"
+    },
+    "01-insist-contrast": {
+      "conceptId": "01-insist-contrast",
+      "family": "insist",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/insist/01-insist-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "insist",
+        "contrast"
+      ],
+      "lessonId": "nb-insist",
+      "source": "ChatGPT Images"
     }
   }
 }
