@@ -35869,6 +35869,716 @@
       ],
       "lessonId": "nb-hassle",
       "source": "ChatGPT Images"
+    },
+    "01-maintenance-overview": {
+      "conceptId": "01-maintenance-overview",
+      "family": "maintenance",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/maintenance/01-maintenance-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "maintenance",
+        "overview"
+      ],
+      "lessonId": "nb-maintenance",
+      "source": "ChatGPT Images"
+    },
+    "01-maintenance-mai-p1": {
+      "conceptId": "01-maintenance-mai-p1",
+      "family": "maintenance",
+      "title": "need / do maintenance · regular maintenance",
+      "alt": "need / do maintenance · regular maintenance",
+      "src": "patterns/maintenance/01-maintenance-mai-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "maintenance",
+        "mai-p1"
+      ],
+      "lessonId": "nb-maintenance",
+      "source": "ChatGPT Images",
+      "sectionId": "mai-p1"
+    },
+    "01-maintenance-mai-p2": {
+      "conceptId": "01-maintenance-mai-p2",
+      "family": "maintenance",
+      "title": "down for maintenance · under maintenance",
+      "alt": "down for maintenance · under maintenance",
+      "src": "patterns/maintenance/01-maintenance-mai-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "maintenance",
+        "mai-p2"
+      ],
+      "lessonId": "nb-maintenance",
+      "source": "ChatGPT Images",
+      "sectionId": "mai-p2"
+    },
+    "01-maintenance-mai-p3": {
+      "conceptId": "01-maintenance-mai-p3",
+      "family": "maintenance",
+      "title": "maintenance vs repair vs service vs upgrade",
+      "alt": "maintenance vs repair vs service vs upgrade",
+      "src": "patterns/maintenance/01-maintenance-mai-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "maintenance",
+        "mai-p3"
+      ],
+      "lessonId": "nb-maintenance",
+      "source": "ChatGPT Images",
+      "sectionId": "mai-p3"
+    },
+    "01-maintenance-mai-p4": {
+      "conceptId": "01-maintenance-mai-p4",
+      "family": "maintenance",
+      "title": "maintain · well-maintained · low-maintenance",
+      "alt": "maintain · well-maintained · low-maintenance",
+      "src": "patterns/maintenance/01-maintenance-mai-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "maintenance",
+        "mai-p4"
+      ],
+      "lessonId": "nb-maintenance",
+      "source": "ChatGPT Images",
+      "sectionId": "mai-p4"
+    },
+    "01-maintenance-mai-p5": {
+      "conceptId": "01-maintenance-mai-p5",
+      "family": "maintenance",
+      "title": "Say it naturally — look after it · keep it in good shape · a quick once-over",
+      "alt": "Say it naturally — look after it · keep it in good shape · a quick once-over",
+      "src": "patterns/maintenance/01-maintenance-mai-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "maintenance",
+        "mai-p5"
+      ],
+      "lessonId": "nb-maintenance",
+      "source": "ChatGPT Images",
+      "sectionId": "mai-p5"
+    },
+    "01-maintenance-mai-speaking": {
+      "conceptId": "01-maintenance-mai-speaking",
+      "family": "maintenance",
+      "title": "Build natural stand-up sentences with MAINTENANCE",
+      "alt": "Build natural stand-up sentences with MAINTENANCE",
+      "src": "patterns/maintenance/01-maintenance-mai-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "maintenance",
+        "mai-speaking"
+      ],
+      "lessonId": "nb-maintenance",
+      "source": "ChatGPT Images",
+      "sectionId": "mai-speaking"
+    },
+    "01-maintenance-contrast": {
+      "conceptId": "01-maintenance-contrast",
+      "family": "maintenance",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/maintenance/01-maintenance-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "maintenance",
+        "contrast"
+      ],
+      "lessonId": "nb-maintenance",
+      "source": "ChatGPT Images"
+    },
+    "01-itinerary-overview": {
+      "conceptId": "01-itinerary-overview",
+      "family": "itinerary",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/itinerary/01-itinerary-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "itinerary",
+        "overview"
+      ],
+      "lessonId": "nb-itinerary",
+      "source": "ChatGPT Images"
+    },
+    "01-itinerary-tnr-p1": {
+      "conceptId": "01-itinerary-tnr-p1",
+      "family": "itinerary",
+      "title": "itinerary · send · day one",
+      "alt": "itinerary · send · day one",
+      "src": "patterns/itinerary/01-itinerary-tnr-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "itinerary",
+        "tnr-p1"
+      ],
+      "lessonId": "nb-itinerary",
+      "source": "ChatGPT Images",
+      "sectionId": "tnr-p1"
+    },
+    "01-itinerary-tnr-p2": {
+      "conceptId": "01-itinerary-tnr-p2",
+      "family": "itinerary",
+      "title": "Inside the card: leg · stopover · free day",
+      "alt": "Inside the card: leg · stopover · free day",
+      "src": "patterns/itinerary/01-itinerary-tnr-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "itinerary",
+        "tnr-p2"
+      ],
+      "lessonId": "nb-itinerary",
+      "source": "ChatGPT Images",
+      "sectionId": "tnr-p2"
+    },
+    "01-itinerary-tnr-p3": {
+      "conceptId": "01-itinerary-tnr-p3",
+      "family": "itinerary",
+      "title": "Itinerary, agenda or schedule? — choosing the word",
+      "alt": "Itinerary, agenda or schedule? — choosing the word",
+      "src": "patterns/itinerary/01-itinerary-tnr-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "itinerary",
+        "tnr-p3"
+      ],
+      "lessonId": "nb-itinerary",
+      "source": "ChatGPT Images",
+      "sectionId": "tnr-p3"
+    },
+    "01-itinerary-tnr-p4": {
+      "conceptId": "01-itinerary-tnr-p4",
+      "family": "itinerary",
+      "title": "Judging it: packed · flexible · change",
+      "alt": "Judging it: packed · flexible · change",
+      "src": "patterns/itinerary/01-itinerary-tnr-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "itinerary",
+        "tnr-p4"
+      ],
+      "lessonId": "nb-itinerary",
+      "source": "ChatGPT Images",
+      "sectionId": "tnr-p4"
+    },
+    "01-itinerary-tnr-p5": {
+      "conceptId": "01-itinerary-tnr-p5",
+      "family": "itinerary",
+      "title": "Say it naturally — itinerary instead of long phrases",
+      "alt": "Say it naturally — itinerary instead of long phrases",
+      "src": "patterns/itinerary/01-itinerary-tnr-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "itinerary",
+        "tnr-p5"
+      ],
+      "lessonId": "nb-itinerary",
+      "source": "ChatGPT Images",
+      "sectionId": "tnr-p5"
+    },
+    "01-itinerary-tnr-speaking": {
+      "conceptId": "01-itinerary-tnr-speaking",
+      "family": "itinerary",
+      "title": "Walk a colleague through the trip, naturally",
+      "alt": "Walk a colleague through the trip, naturally",
+      "src": "patterns/itinerary/01-itinerary-tnr-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "itinerary",
+        "tnr-speaking"
+      ],
+      "lessonId": "nb-itinerary",
+      "source": "ChatGPT Images",
+      "sectionId": "tnr-speaking"
+    },
+    "01-itinerary-contrast": {
+      "conceptId": "01-itinerary-contrast",
+      "family": "itinerary",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/itinerary/01-itinerary-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "itinerary",
+        "contrast"
+      ],
+      "lessonId": "nb-itinerary",
+      "source": "ChatGPT Images"
+    },
+    "01-boarding-pass-overview": {
+      "conceptId": "01-boarding-pass-overview",
+      "family": "boarding-pass",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/boarding-pass/01-boarding-pass-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "boarding-pass",
+        "overview"
+      ],
+      "lessonId": "nb-boarding-pass",
+      "source": "ChatGPT Images"
+    },
+    "01-boarding-pass-boa-p1": {
+      "conceptId": "01-boarding-pass-boa-p1",
+      "family": "boarding-pass",
+      "title": "boarding pass · seat · gate",
+      "alt": "boarding pass · seat · gate",
+      "src": "patterns/boarding-pass/01-boarding-pass-boa-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "boarding-pass",
+        "boa-p1"
+      ],
+      "lessonId": "nb-boarding-pass",
+      "source": "ChatGPT Images",
+      "sectionId": "boa-p1"
+    },
+    "01-boarding-pass-boa-p2": {
+      "conceptId": "01-boarding-pass-boa-p2",
+      "family": "boarding-pass",
+      "title": "Getting it: print · download · scan",
+      "alt": "Getting it: print · download · scan",
+      "src": "patterns/boarding-pass/01-boarding-pass-boa-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "boarding-pass",
+        "boa-p2"
+      ],
+      "lessonId": "nb-boarding-pass",
+      "source": "ChatGPT Images",
+      "sectionId": "boa-p2"
+    },
+    "01-boarding-pass-boa-p3": {
+      "conceptId": "01-boarding-pass-boa-p3",
+      "family": "boarding-pass",
+      "title": "Boarding pass, ticket or receipt? — choosing the word",
+      "alt": "Boarding pass, ticket or receipt? — choosing the word",
+      "src": "patterns/boarding-pass/01-boarding-pass-boa-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "boarding-pass",
+        "boa-p3"
+      ],
+      "lessonId": "nb-boarding-pass",
+      "source": "ChatGPT Images",
+      "sectionId": "boa-p3"
+    },
+    "01-boarding-pass-boa-p4": {
+      "conceptId": "01-boarding-pass-boa-p4",
+      "family": "boarding-pass",
+      "title": "At the gate: now boarding · board · final call",
+      "alt": "At the gate: now boarding · board · final call",
+      "src": "patterns/boarding-pass/01-boarding-pass-boa-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "boarding-pass",
+        "boa-p4"
+      ],
+      "lessonId": "nb-boarding-pass",
+      "source": "ChatGPT Images",
+      "sectionId": "boa-p4"
+    },
+    "01-boarding-pass-boa-p5": {
+      "conceptId": "01-boarding-pass-boa-p5",
+      "family": "boarding-pass",
+      "title": "Say it naturally — boarding pass instead of long phrases",
+      "alt": "Say it naturally — boarding pass instead of long phrases",
+      "src": "patterns/boarding-pass/01-boarding-pass-boa-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "boarding-pass",
+        "boa-p5"
+      ],
+      "lessonId": "nb-boarding-pass",
+      "source": "ChatGPT Images",
+      "sectionId": "boa-p5"
+    },
+    "01-boarding-pass-boa-speaking": {
+      "conceptId": "01-boarding-pass-boa-speaking",
+      "family": "boarding-pass",
+      "title": "Sort out a boarding pass problem at the desk",
+      "alt": "Sort out a boarding pass problem at the desk",
+      "src": "patterns/boarding-pass/01-boarding-pass-boa-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "boarding-pass",
+        "boa-speaking"
+      ],
+      "lessonId": "nb-boarding-pass",
+      "source": "ChatGPT Images",
+      "sectionId": "boa-speaking"
+    },
+    "01-boarding-pass-contrast": {
+      "conceptId": "01-boarding-pass-contrast",
+      "family": "boarding-pass",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/boarding-pass/01-boarding-pass-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "boarding-pass",
+        "contrast"
+      ],
+      "lessonId": "nb-boarding-pass",
+      "source": "ChatGPT Images"
+    },
+    "01-layover-overview": {
+      "conceptId": "01-layover-overview",
+      "family": "layover",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/layover/01-layover-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "layover",
+        "overview"
+      ],
+      "lessonId": "nb-layover",
+      "source": "ChatGPT Images"
+    },
+    "01-layover-lyv-p1": {
+      "conceptId": "01-layover-lyv-p1",
+      "family": "layover",
+      "title": "layover · connecting flight · direct",
+      "alt": "layover · connecting flight · direct",
+      "src": "patterns/layover/01-layover-lyv-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "layover",
+        "lyv-p1"
+      ],
+      "lessonId": "nb-layover",
+      "source": "ChatGPT Images",
+      "sectionId": "lyv-p1"
+    },
+    "01-layover-lyv-p2": {
+      "conceptId": "01-layover-lyv-p2",
+      "family": "layover",
+      "title": "How long: tight · long · just right",
+      "alt": "How long: tight · long · just right",
+      "src": "patterns/layover/01-layover-lyv-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "layover",
+        "lyv-p2"
+      ],
+      "lessonId": "nb-layover",
+      "source": "ChatGPT Images",
+      "sectionId": "lyv-p2"
+    },
+    "01-layover-lyv-p3": {
+      "conceptId": "01-layover-lyv-p3",
+      "family": "layover",
+      "title": "Layover, stopover or delay? — choosing the word",
+      "alt": "Layover, stopover or delay? — choosing the word",
+      "src": "patterns/layover/01-layover-lyv-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "layover",
+        "lyv-p3"
+      ],
+      "lessonId": "nb-layover",
+      "source": "ChatGPT Images",
+      "sectionId": "lyv-p3"
+    },
+    "01-layover-lyv-p4": {
+      "conceptId": "01-layover-lyv-p4",
+      "family": "layover",
+      "title": "When it goes wrong: miss · rebook · make it",
+      "alt": "When it goes wrong: miss · rebook · make it",
+      "src": "patterns/layover/01-layover-lyv-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "layover",
+        "lyv-p4"
+      ],
+      "lessonId": "nb-layover",
+      "source": "ChatGPT Images",
+      "sectionId": "lyv-p4"
+    },
+    "01-layover-lyv-p5": {
+      "conceptId": "01-layover-lyv-p5",
+      "family": "layover",
+      "title": "Say it naturally — layover instead of long phrases",
+      "alt": "Say it naturally — layover instead of long phrases",
+      "src": "patterns/layover/01-layover-lyv-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "layover",
+        "lyv-p5"
+      ],
+      "lessonId": "nb-layover",
+      "source": "ChatGPT Images",
+      "sectionId": "lyv-p5"
+    },
+    "01-layover-lyv-speaking": {
+      "conceptId": "01-layover-lyv-speaking",
+      "family": "layover",
+      "title": "Ask the airline about a tight connection",
+      "alt": "Ask the airline about a tight connection",
+      "src": "patterns/layover/01-layover-lyv-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "layover",
+        "lyv-speaking"
+      ],
+      "lessonId": "nb-layover",
+      "source": "ChatGPT Images",
+      "sectionId": "lyv-speaking"
+    },
+    "01-layover-contrast": {
+      "conceptId": "01-layover-contrast",
+      "family": "layover",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/layover/01-layover-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "layover",
+        "contrast"
+      ],
+      "lessonId": "nb-layover",
+      "source": "ChatGPT Images"
+    },
+    "01-jet-lag-overview": {
+      "conceptId": "01-jet-lag-overview",
+      "family": "jet-lag",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/jet-lag/01-jet-lag-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "jet-lag",
+        "overview"
+      ],
+      "lessonId": "nb-jet-lag",
+      "source": "ChatGPT Images"
+    },
+    "01-jet-lag-jtl-have": {
+      "conceptId": "01-jet-lag-jtl-have",
+      "family": "jet-lag",
+      "title": "have bad jet lag · lasts · still jet-lagged from · the time difference",
+      "alt": "have bad jet lag · lasts · still jet-lagged from · the time difference",
+      "src": "patterns/jet-lag/01-jet-lag-jtl-have.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "jet-lag",
+        "jtl-have"
+      ],
+      "lessonId": "nb-jet-lag",
+      "source": "ChatGPT Images",
+      "sectionId": "jtl-have"
+    },
+    "01-jet-lag-jtl-body": {
+      "conceptId": "01-jet-lag-jtl-body",
+      "family": "jet-lag",
+      "title": "woke up at three · couldn’t sleep · sleepy all afternoon · keep waking up",
+      "alt": "woke up at three · couldn’t sleep · sleepy all afternoon · keep waking up",
+      "src": "patterns/jet-lag/01-jet-lag-jtl-body.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "jet-lag",
+        "jtl-body"
+      ],
+      "lessonId": "nb-jet-lag",
+      "source": "ChatGPT Images",
+      "sectionId": "jtl-body"
+    },
+    "01-jet-lag-jtl-vs": {
+      "conceptId": "01-jet-lag-jtl-vs",
+      "family": "jet-lag",
+      "title": "jet lag vs tired vs sleepy vs exhausted",
+      "alt": "jet lag vs tired vs sleepy vs exhausted",
+      "src": "patterns/jet-lag/01-jet-lag-jtl-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "jet-lag",
+        "jtl-vs"
+      ],
+      "lessonId": "nb-jet-lag",
+      "source": "ChatGPT Images",
+      "sectionId": "jtl-vs"
+    },
+    "01-jet-lag-jtl-over": {
+      "conceptId": "01-jet-lag-jtl-over",
+      "family": "jet-lag",
+      "title": "get over · stay awake until · sunlight in the morning · adjust to",
+      "alt": "get over · stay awake until · sunlight in the morning · adjust to",
+      "src": "patterns/jet-lag/01-jet-lag-jtl-over.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "jet-lag",
+        "jtl-over"
+      ],
+      "lessonId": "nb-jet-lag",
+      "source": "ChatGPT Images",
+      "sectionId": "jtl-over"
+    },
+    "01-jet-lag-jtl-natural": {
+      "conceptId": "01-jet-lag-jtl-natural",
+      "family": "jet-lag",
+      "title": "Say it naturally — so jet-lagged · all over the place · running on four hours · still on India time",
+      "alt": "Say it naturally — so jet-lagged · all over the place · running on four hours · still on India time",
+      "src": "patterns/jet-lag/01-jet-lag-jtl-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "jet-lag",
+        "jtl-natural"
+      ],
+      "lessonId": "nb-jet-lag",
+      "source": "ChatGPT Images",
+      "sectionId": "jtl-natural"
+    },
+    "01-jet-lag-jtl-speaking": {
+      "conceptId": "01-jet-lag-jtl-speaking",
+      "family": "jet-lag",
+      "title": "Build natural stand-up sentences with jet lag",
+      "alt": "Build natural stand-up sentences with jet lag",
+      "src": "patterns/jet-lag/01-jet-lag-jtl-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "jet-lag",
+        "jtl-speaking"
+      ],
+      "lessonId": "nb-jet-lag",
+      "source": "ChatGPT Images",
+      "sectionId": "jtl-speaking"
+    },
+    "01-jet-lag-contrast": {
+      "conceptId": "01-jet-lag-contrast",
+      "family": "jet-lag",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/jet-lag/01-jet-lag-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "jet-lag",
+        "contrast"
+      ],
+      "lessonId": "nb-jet-lag",
+      "source": "ChatGPT Images"
     }
   }
 }
