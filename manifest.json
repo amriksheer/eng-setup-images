@@ -37999,6 +37999,716 @@
       ],
       "lessonId": "nb-priority",
       "source": "ChatGPT Images"
+    },
+    "01-milestone-overview": {
+      "conceptId": "01-milestone-overview",
+      "family": "milestone",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/milestone/01-milestone-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "milestone",
+        "overview"
+      ],
+      "lessonId": "nb-milestone",
+      "source": "ChatGPT Images"
+    },
+    "01-milestone-mls-p1": {
+      "conceptId": "01-milestone-mls-p1",
+      "family": "milestone",
+      "title": "a milestone · hit / reach a milestone",
+      "alt": "a milestone · hit / reach a milestone",
+      "src": "patterns/milestone/01-milestone-mls-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "milestone",
+        "mls-p1"
+      ],
+      "lessonId": "nb-milestone",
+      "source": "ChatGPT Images",
+      "sectionId": "mls-p1"
+    },
+    "01-milestone-mls-p2": {
+      "conceptId": "01-milestone-mls-p2",
+      "family": "milestone",
+      "title": "set milestones · the next milestone · milestone two",
+      "alt": "set milestones · the next milestone · milestone two",
+      "src": "patterns/milestone/01-milestone-mls-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "milestone",
+        "mls-p2"
+      ],
+      "lessonId": "nb-milestone",
+      "source": "ChatGPT Images",
+      "sectionId": "mls-p2"
+    },
+    "01-milestone-mls-p3": {
+      "conceptId": "01-milestone-mls-p3",
+      "family": "milestone",
+      "title": "milestone, deadline or deliverable? — choosing the right word",
+      "alt": "milestone, deadline or deliverable? — choosing the right word",
+      "src": "patterns/milestone/01-milestone-mls-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "milestone",
+        "mls-p3"
+      ],
+      "lessonId": "nb-milestone",
+      "source": "ChatGPT Images",
+      "sectionId": "mls-p3"
+    },
+    "01-milestone-mls-p4": {
+      "conceptId": "01-milestone-mls-p4",
+      "family": "milestone",
+      "title": "miss a milestone · on track for a milestone",
+      "alt": "miss a milestone · on track for a milestone",
+      "src": "patterns/milestone/01-milestone-mls-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "milestone",
+        "mls-p4"
+      ],
+      "lessonId": "nb-milestone",
+      "source": "ChatGPT Images",
+      "sectionId": "mls-p4"
+    },
+    "01-milestone-mls-p5": {
+      "conceptId": "01-milestone-mls-p5",
+      "family": "milestone",
+      "title": "Say it naturally — milestone instead of long phrases",
+      "alt": "Say it naturally — milestone instead of long phrases",
+      "src": "patterns/milestone/01-milestone-mls-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "milestone",
+        "mls-p5"
+      ],
+      "lessonId": "nb-milestone",
+      "source": "ChatGPT Images",
+      "sectionId": "mls-p5"
+    },
+    "01-milestone-mls-speaking": {
+      "conceptId": "01-milestone-mls-speaking",
+      "family": "milestone",
+      "title": "Build natural stand-up sentences with MILESTONE",
+      "alt": "Build natural stand-up sentences with MILESTONE",
+      "src": "patterns/milestone/01-milestone-mls-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "milestone",
+        "mls-speaking"
+      ],
+      "lessonId": "nb-milestone",
+      "source": "ChatGPT Images",
+      "sectionId": "mls-speaking"
+    },
+    "01-milestone-contrast": {
+      "conceptId": "01-milestone-contrast",
+      "family": "milestone",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/milestone/01-milestone-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "milestone",
+        "contrast"
+      ],
+      "lessonId": "nb-milestone",
+      "source": "ChatGPT Images"
+    },
+    "01-handover-overview": {
+      "conceptId": "01-handover-overview",
+      "family": "handover",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/handover/01-handover-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "handover",
+        "overview"
+      ],
+      "lessonId": "nb-handover",
+      "source": "ChatGPT Images"
+    },
+    "01-handover-han-p1": {
+      "conceptId": "01-handover-han-p1",
+      "family": "handover",
+      "title": "a handover · a handover note · do a handover",
+      "alt": "a handover · a handover note · do a handover",
+      "src": "patterns/handover/01-handover-han-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "handover",
+        "han-p1"
+      ],
+      "lessonId": "nb-handover",
+      "source": "ChatGPT Images",
+      "sectionId": "han-p1"
+    },
+    "01-handover-han-p2": {
+      "conceptId": "01-handover-han-p2",
+      "family": "handover",
+      "title": "hand over · hand it over to · take over",
+      "alt": "hand over · hand it over to · take over",
+      "src": "patterns/handover/01-handover-han-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "handover",
+        "han-p2"
+      ],
+      "lessonId": "nb-handover",
+      "source": "ChatGPT Images",
+      "sectionId": "han-p2"
+    },
+    "01-handover-han-p3": {
+      "conceptId": "01-handover-han-p3",
+      "family": "handover",
+      "title": "Hand over, delegate or take over? — choosing the word",
+      "alt": "Hand over, delegate or take over? — choosing the word",
+      "src": "patterns/handover/01-handover-han-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "handover",
+        "han-p3"
+      ],
+      "lessonId": "nb-handover",
+      "source": "ChatGPT Images",
+      "sectionId": "han-p3"
+    },
+    "01-handover-han-p4": {
+      "conceptId": "01-handover-han-p4",
+      "family": "handover",
+      "title": "walk someone through · overlap · open items",
+      "alt": "walk someone through · overlap · open items",
+      "src": "patterns/handover/01-handover-han-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "handover",
+        "han-p4"
+      ],
+      "lessonId": "nb-handover",
+      "source": "ChatGPT Images",
+      "sectionId": "han-p4"
+    },
+    "01-handover-han-p5": {
+      "conceptId": "01-handover-han-p5",
+      "family": "handover",
+      "title": "Say it naturally — handover instead of long phrases",
+      "alt": "Say it naturally — handover instead of long phrases",
+      "src": "patterns/handover/01-handover-han-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "handover",
+        "han-p5"
+      ],
+      "lessonId": "nb-handover",
+      "source": "ChatGPT Images",
+      "sectionId": "han-p5"
+    },
+    "01-handover-han-speaking": {
+      "conceptId": "01-handover-han-speaking",
+      "family": "handover",
+      "title": "Build a natural HANDOVER, one frame at a time",
+      "alt": "Build a natural HANDOVER, one frame at a time",
+      "src": "patterns/handover/01-handover-han-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "handover",
+        "han-speaking"
+      ],
+      "lessonId": "nb-handover",
+      "source": "ChatGPT Images",
+      "sectionId": "han-speaking"
+    },
+    "01-handover-contrast": {
+      "conceptId": "01-handover-contrast",
+      "family": "handover",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/handover/01-handover-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "handover",
+        "contrast"
+      ],
+      "lessonId": "nb-handover",
+      "source": "ChatGPT Images"
+    },
+    "01-hybrid-overview": {
+      "conceptId": "01-hybrid-overview",
+      "family": "hybrid",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/hybrid/01-hybrid-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "hybrid",
+        "overview"
+      ],
+      "lessonId": "nb-hybrid",
+      "source": "ChatGPT Images"
+    },
+    "01-hybrid-hyb-p1": {
+      "conceptId": "01-hybrid-hyb-p1",
+      "family": "hybrid",
+      "title": "hybrid · we’re hybrid · a hybrid team",
+      "alt": "hybrid · we’re hybrid · a hybrid team",
+      "src": "patterns/hybrid/01-hybrid-hyb-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hybrid",
+        "hyb-p1"
+      ],
+      "lessonId": "nb-hybrid",
+      "source": "ChatGPT Images",
+      "sectionId": "hyb-p1"
+    },
+    "01-hybrid-hyb-p2": {
+      "conceptId": "01-hybrid-hyb-p2",
+      "family": "hybrid",
+      "title": "office days · home days · go in",
+      "alt": "office days · home days · go in",
+      "src": "patterns/hybrid/01-hybrid-hyb-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hybrid",
+        "hyb-p2"
+      ],
+      "lessonId": "nb-hybrid",
+      "source": "ChatGPT Images",
+      "sectionId": "hyb-p2"
+    },
+    "01-hybrid-hyb-p3": {
+      "conceptId": "01-hybrid-hyb-p3",
+      "family": "hybrid",
+      "title": "Hybrid, fully remote or office-based? — choosing the word",
+      "alt": "Hybrid, fully remote or office-based? — choosing the word",
+      "src": "patterns/hybrid/01-hybrid-hyb-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hybrid",
+        "hyb-p3"
+      ],
+      "lessonId": "nb-hybrid",
+      "source": "ChatGPT Images",
+      "sectionId": "hyb-p3"
+    },
+    "01-hybrid-hyb-p4": {
+      "conceptId": "01-hybrid-hyb-p4",
+      "family": "hybrid",
+      "title": "make hybrid work · save meetings for office days · protect home days for focus",
+      "alt": "make hybrid work · save meetings for office days · protect home days for focus",
+      "src": "patterns/hybrid/01-hybrid-hyb-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hybrid",
+        "hyb-p4"
+      ],
+      "lessonId": "nb-hybrid",
+      "source": "ChatGPT Images",
+      "sectionId": "hyb-p4"
+    },
+    "01-hybrid-hyb-p5": {
+      "conceptId": "01-hybrid-hyb-p5",
+      "family": "hybrid",
+      "title": "Say it naturally — hybrid instead of long phrases",
+      "alt": "Say it naturally — hybrid instead of long phrases",
+      "src": "patterns/hybrid/01-hybrid-hyb-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hybrid",
+        "hyb-p5"
+      ],
+      "lessonId": "nb-hybrid",
+      "source": "ChatGPT Images",
+      "sectionId": "hyb-p5"
+    },
+    "01-hybrid-hyb-speaking": {
+      "conceptId": "01-hybrid-hyb-speaking",
+      "family": "hybrid",
+      "title": "Explain your hybrid setup to a new joiner, naturally",
+      "alt": "Explain your hybrid setup to a new joiner, naturally",
+      "src": "patterns/hybrid/01-hybrid-hyb-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "hybrid",
+        "hyb-speaking"
+      ],
+      "lessonId": "nb-hybrid",
+      "source": "ChatGPT Images",
+      "sectionId": "hyb-speaking"
+    },
+    "01-hybrid-contrast": {
+      "conceptId": "01-hybrid-contrast",
+      "family": "hybrid",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/hybrid/01-hybrid-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "hybrid",
+        "contrast"
+      ],
+      "lessonId": "nb-hybrid",
+      "source": "ChatGPT Images"
+    },
+    "01-compromise-overview": {
+      "conceptId": "01-compromise-overview",
+      "family": "compromise",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/compromise/01-compromise-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "compromise",
+        "overview"
+      ],
+      "lessonId": "nb-compromise",
+      "source": "ChatGPT Images"
+    },
+    "01-compromise-cmz-reach": {
+      "conceptId": "01-compromise-cmz-reach",
+      "family": "compromise",
+      "title": "reach a compromise — both sides give a little",
+      "alt": "reach a compromise — both sides give a little",
+      "src": "patterns/compromise/01-compromise-cmz-reach.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "compromise",
+        "cmz-reach"
+      ],
+      "lessonId": "nb-compromise",
+      "source": "ChatGPT Images",
+      "sectionId": "cmz-reach"
+    },
+    "01-compromise-cmz-middle": {
+      "conceptId": "01-compromise-cmz-middle",
+      "family": "compromise",
+      "title": "meet halfway / split the difference / middle ground / give and take",
+      "alt": "meet halfway / split the difference / middle ground / give and take",
+      "src": "patterns/compromise/01-compromise-cmz-middle.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "compromise",
+        "cmz-middle"
+      ],
+      "lessonId": "nb-compromise",
+      "source": "ChatGPT Images",
+      "sectionId": "cmz-middle"
+    },
+    "01-compromise-cmz-on": {
+      "conceptId": "01-compromise-cmz-on",
+      "family": "compromise",
+      "title": "compromise ON — accepting a little less (or refusing to)",
+      "alt": "compromise ON — accepting a little less (or refusing to)",
+      "src": "patterns/compromise/01-compromise-cmz-on.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "compromise",
+        "cmz-on"
+      ],
+      "lessonId": "nb-compromise",
+      "source": "ChatGPT Images",
+      "sectionId": "cmz-on"
+    },
+    "01-compromise-cmz-risk": {
+      "conceptId": "01-compromise-cmz-risk",
+      "family": "compromise",
+      "title": "compromised — weakened, at risk, hacked",
+      "alt": "compromised — weakened, at risk, hacked",
+      "src": "patterns/compromise/01-compromise-cmz-risk.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "compromise",
+        "cmz-risk"
+      ],
+      "lessonId": "nb-compromise",
+      "source": "ChatGPT Images",
+      "sectionId": "cmz-risk"
+    },
+    "01-compromise-cmz-natural": {
+      "conceptId": "01-compromise-cmz-natural",
+      "family": "compromise",
+      "title": "Say it naturally — I can live with that / works for me / a win-win / flexibility",
+      "alt": "Say it naturally — I can live with that / works for me / a win-win / flexibility",
+      "src": "patterns/compromise/01-compromise-cmz-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "compromise",
+        "cmz-natural"
+      ],
+      "lessonId": "nb-compromise",
+      "source": "ChatGPT Images",
+      "sectionId": "cmz-natural"
+    },
+    "01-compromise-cmz-speaking": {
+      "conceptId": "01-compromise-cmz-speaking",
+      "family": "compromise",
+      "title": "Build natural stand-up sentences with COMPROMISE",
+      "alt": "Build natural stand-up sentences with COMPROMISE",
+      "src": "patterns/compromise/01-compromise-cmz-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "compromise",
+        "cmz-speaking"
+      ],
+      "lessonId": "nb-compromise",
+      "source": "ChatGPT Images",
+      "sectionId": "cmz-speaking"
+    },
+    "01-compromise-contrast": {
+      "conceptId": "01-compromise-contrast",
+      "family": "compromise",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/compromise/01-compromise-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "compromise",
+        "contrast"
+      ],
+      "lessonId": "nb-compromise",
+      "source": "ChatGPT Images"
+    },
+    "01-align-overview": {
+      "conceptId": "01-align-overview",
+      "family": "align",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/align/01-align-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "align",
+        "overview"
+      ],
+      "lessonId": "nb-align",
+      "source": "ChatGPT Images"
+    },
+    "01-align-aln-with": {
+      "conceptId": "01-align-aln-with",
+      "family": "align",
+      "title": "align with — fit goals, needs and values",
+      "alt": "align with — fit goals, needs and values",
+      "src": "patterns/align/01-align-aln-with.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "align",
+        "aln-with"
+      ],
+      "lessonId": "nb-align",
+      "source": "ChatGPT Images",
+      "sectionId": "aln-with"
+    },
+    "01-align-aln-on": {
+      "conceptId": "01-align-aln-on",
+      "family": "align",
+      "title": "align on · be aligned · get aligned",
+      "alt": "align on · be aligned · get aligned",
+      "src": "patterns/align/01-align-aln-on.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "align",
+        "aln-on"
+      ],
+      "lessonId": "nb-align",
+      "source": "ChatGPT Images",
+      "sectionId": "aln-on"
+    },
+    "01-align-aln-vs": {
+      "conceptId": "01-align-aln-vs",
+      "family": "align",
+      "title": "align vs agree vs match vs coordinate",
+      "alt": "align vs agree vs match vs coordinate",
+      "src": "patterns/align/01-align-aln-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "align",
+        "aln-vs"
+      ],
+      "lessonId": "nb-align",
+      "source": "ChatGPT Images",
+      "sectionId": "aln-vs"
+    },
+    "01-align-aln-physical": {
+      "conceptId": "01-align-aln-physical",
+      "family": "align",
+      "title": "align pictures & text · wheel alignment · line up",
+      "alt": "align pictures & text · wheel alignment · line up",
+      "src": "patterns/align/01-align-aln-physical.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "align",
+        "aln-physical"
+      ],
+      "lessonId": "nb-align",
+      "source": "ChatGPT Images",
+      "sectionId": "aln-physical"
+    },
+    "01-align-aln-natural": {
+      "conceptId": "01-align-aln-natural",
+      "family": "align",
+      "title": "Say it naturally — meetings & family plans",
+      "alt": "Say it naturally — meetings & family plans",
+      "src": "patterns/align/01-align-aln-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "align",
+        "aln-natural"
+      ],
+      "lessonId": "nb-align",
+      "source": "ChatGPT Images",
+      "sectionId": "aln-natural"
+    },
+    "01-align-aln-speaking": {
+      "conceptId": "01-align-aln-speaking",
+      "family": "align",
+      "title": "Build natural stand-up sentences with ALIGN",
+      "alt": "Build natural stand-up sentences with ALIGN",
+      "src": "patterns/align/01-align-aln-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "align",
+        "aln-speaking"
+      ],
+      "lessonId": "nb-align",
+      "source": "ChatGPT Images",
+      "sectionId": "aln-speaking"
+    },
+    "01-align-contrast": {
+      "conceptId": "01-align-contrast",
+      "family": "align",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/align/01-align-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "align",
+        "contrast"
+      ],
+      "lessonId": "nb-align",
+      "source": "ChatGPT Images"
     }
   }
 }
