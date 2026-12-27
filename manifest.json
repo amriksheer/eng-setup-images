@@ -39277,6 +39277,148 @@
       ],
       "lessonId": "nb-overall",
       "source": "ChatGPT Images"
+    },
+    "01-assume-overview": {
+      "conceptId": "01-assume-overview",
+      "family": "assume",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/assume/01-assume-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "assume",
+        "overview"
+      ],
+      "lessonId": "nb-assume",
+      "source": "ChatGPT Images"
+    },
+    "01-assume-asm-clause": {
+      "conceptId": "01-assume-asm-clause",
+      "family": "assume",
+      "title": "assume (that) + clause — thinking something without checking",
+      "alt": "assume (that) + clause — thinking something without checking",
+      "src": "patterns/assume/01-assume-asm-clause.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "assume",
+        "asm-clause"
+      ],
+      "lessonId": "nb-assume",
+      "source": "ChatGPT Images",
+      "sectionId": "asm-clause"
+    },
+    "01-assume-asm-plan": {
+      "conceptId": "01-assume-asm-plan",
+      "family": "assume",
+      "title": "Let’s assume & Assuming that — planning and “what if”",
+      "alt": "Let’s assume & Assuming that — planning and “what if”",
+      "src": "patterns/assume/01-assume-asm-plan.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "assume",
+        "asm-plan"
+      ],
+      "lessonId": "nb-assume",
+      "source": "ChatGPT Images",
+      "sectionId": "asm-plan"
+    },
+    "01-assume-asm-noun": {
+      "conceptId": "01-assume-asm-noun",
+      "family": "assume",
+      "title": "assumption (noun) & assume responsibility — fixed partners",
+      "alt": "assumption (noun) & assume responsibility — fixed partners",
+      "src": "patterns/assume/01-assume-asm-noun.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "assume",
+        "asm-noun"
+      ],
+      "lessonId": "nb-assume",
+      "source": "ChatGPT Images",
+      "sectionId": "asm-noun"
+    },
+    "01-assume-asm-chooser": {
+      "conceptId": "01-assume-asm-chooser",
+      "family": "assume",
+      "title": "assume, guess, suppose or presume?",
+      "alt": "assume, guess, suppose or presume?",
+      "src": "patterns/assume/01-assume-asm-chooser.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "assume",
+        "asm-chooser"
+      ],
+      "lessonId": "nb-assume",
+      "source": "ChatGPT Images",
+      "sectionId": "asm-chooser"
+    },
+    "01-assume-asm-natural": {
+      "conceptId": "01-assume-asm-natural",
+      "family": "assume",
+      "title": "Say it naturally — take for granted / jump to conclusions / safe to say",
+      "alt": "Say it naturally — take for granted / jump to conclusions / safe to say",
+      "src": "patterns/assume/01-assume-asm-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "assume",
+        "asm-natural"
+      ],
+      "lessonId": "nb-assume",
+      "source": "ChatGPT Images",
+      "sectionId": "asm-natural"
+    },
+    "01-assume-asm-speaking": {
+      "conceptId": "01-assume-asm-speaking",
+      "family": "assume",
+      "title": "Build natural stand-up sentences with ASSUME",
+      "alt": "Build natural stand-up sentences with ASSUME",
+      "src": "patterns/assume/01-assume-asm-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "assume",
+        "asm-speaking"
+      ],
+      "lessonId": "nb-assume",
+      "source": "ChatGPT Images",
+      "sectionId": "asm-speaking"
+    },
+    "01-assume-contrast": {
+      "conceptId": "01-assume-contrast",
+      "family": "assume",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/assume/01-assume-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "assume",
+        "contrast"
+      ],
+      "lessonId": "nb-assume",
+      "source": "ChatGPT Images"
     }
   }
 }
