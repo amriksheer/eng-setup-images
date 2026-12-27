@@ -31041,6 +31041,574 @@
       ],
       "lessonId": "nb-client-firm",
       "source": "ChatGPT Images"
+    },
+    "01-ten-x-overview": {
+      "conceptId": "01-ten-x-overview",
+      "family": "ten-x",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/ten-x/01-ten-x-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "ten-x",
+        "overview"
+      ],
+      "lessonId": "nb-ten-x",
+      "source": "ChatGPT Images"
+    },
+    "01-ten-x-tnx-tenx": {
+      "conceptId": "01-ten-x-tnx-tenx",
+      "family": "ten-x",
+      "title": "10x (“ten-ex”) — ten times better, faster, an improvement",
+      "alt": "10x (“ten-ex”) — ten times better, faster, an improvement",
+      "src": "patterns/ten-x/01-ten-x-tnx-tenx.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ten-x",
+        "tnx-tenx"
+      ],
+      "lessonId": "nb-ten-x",
+      "source": "ChatGPT Images",
+      "sectionId": "tnx-tenx"
+    },
+    "01-ten-x-tnx-times": {
+      "conceptId": "01-ten-x-tnx-times",
+      "family": "ten-x",
+      "title": "Comparing with numbers — half as, as… as, twice as, ten times",
+      "alt": "Comparing with numbers — half as, as… as, twice as, ten times",
+      "src": "patterns/ten-x/01-ten-x-tnx-times.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ten-x",
+        "tnx-times"
+      ],
+      "lessonId": "nb-ten-x",
+      "source": "ChatGPT Images",
+      "sectionId": "tnx-times"
+    },
+    "01-ten-x-tnx-much": {
+      "conceptId": "01-ten-x-tnx-much",
+      "family": "ten-x",
+      "title": "much / far / way / a bit better — making “better” bigger or smaller",
+      "alt": "much / far / way / a bit better — making “better” bigger or smaller",
+      "src": "patterns/ten-x/01-ten-x-tnx-much.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ten-x",
+        "tnx-much"
+      ],
+      "lessonId": "nb-ten-x",
+      "source": "ChatGPT Images",
+      "sectionId": "tnx-much"
+    },
+    "01-ten-x-tnx-product": {
+      "conceptId": "01-ten-x-tnx-product",
+      "family": "ten-x",
+      "title": "Product talk — ship, outperform, dramatically better, iterate",
+      "alt": "Product talk — ship, outperform, dramatically better, iterate",
+      "src": "patterns/ten-x/01-ten-x-tnx-product.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ten-x",
+        "tnx-product"
+      ],
+      "lessonId": "nb-ten-x",
+      "source": "ChatGPT Images",
+      "sectionId": "tnx-product"
+    },
+    "01-ten-x-tnx-natural": {
+      "conceptId": "01-ten-x-tnx-natural",
+      "family": "ten-x",
+      "title": "Say it naturally — night and day / a step change / an order of magnitude / a game-changer",
+      "alt": "Say it naturally — night and day / a step change / an order of magnitude / a game-changer",
+      "src": "patterns/ten-x/01-ten-x-tnx-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ten-x",
+        "tnx-natural"
+      ],
+      "lessonId": "nb-ten-x",
+      "source": "ChatGPT Images",
+      "sectionId": "tnx-natural"
+    },
+    "01-ten-x-tnx-speaking": {
+      "conceptId": "01-ten-x-tnx-speaking",
+      "family": "ten-x",
+      "title": "Build natural stand-up sentences with 10X",
+      "alt": "Build natural stand-up sentences with 10X",
+      "src": "patterns/ten-x/01-ten-x-tnx-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ten-x",
+        "tnx-speaking"
+      ],
+      "lessonId": "nb-ten-x",
+      "source": "ChatGPT Images",
+      "sectionId": "tnx-speaking"
+    },
+    "01-ten-x-contrast": {
+      "conceptId": "01-ten-x-contrast",
+      "family": "ten-x",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/ten-x/01-ten-x-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "ten-x",
+        "contrast"
+      ],
+      "lessonId": "nb-ten-x",
+      "source": "ChatGPT Images"
+    },
+    "01-ambiguous-overview": {
+      "conceptId": "01-ambiguous-overview",
+      "family": "ambiguous",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/ambiguous/01-ambiguous-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "ambiguous",
+        "overview"
+      ],
+      "lessonId": "nb-ambiguous",
+      "source": "ChatGPT Images"
+    },
+    "01-ambiguous-amb-what": {
+      "conceptId": "01-ambiguous-amb-what",
+      "family": "ambiguous",
+      "title": "is ambiguous · a bit ambiguous · ambiguous about",
+      "alt": "is ambiguous · a bit ambiguous · ambiguous about",
+      "src": "patterns/ambiguous/01-ambiguous-amb-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ambiguous",
+        "amb-what"
+      ],
+      "lessonId": "nb-ambiguous",
+      "source": "ChatGPT Images",
+      "sectionId": "amb-what"
+    },
+    "01-ambiguous-amb-noun": {
+      "conceptId": "01-ambiguous-amb-noun",
+      "family": "ambiguous",
+      "title": "some ambiguity · remove the ambiguity · unambiguous · without ambiguity",
+      "alt": "some ambiguity · remove the ambiguity · unambiguous · without ambiguity",
+      "src": "patterns/ambiguous/01-ambiguous-amb-noun.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ambiguous",
+        "amb-noun"
+      ],
+      "lessonId": "nb-ambiguous",
+      "source": "ChatGPT Images",
+      "sectionId": "amb-noun"
+    },
+    "01-ambiguous-amb-vs": {
+      "conceptId": "01-ambiguous-amb-vs",
+      "family": "ambiguous",
+      "title": "ambiguous vs vague vs unclear vs confusing",
+      "alt": "ambiguous vs vague vs unclear vs confusing",
+      "src": "patterns/ambiguous/01-ambiguous-amb-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ambiguous",
+        "amb-vs"
+      ],
+      "lessonId": "nb-ambiguous",
+      "source": "ChatGPT Images",
+      "sectionId": "amb-vs"
+    },
+    "01-ambiguous-amb-ask": {
+      "conceptId": "01-ambiguous-amb-ask",
+      "family": "ambiguous",
+      "title": "it could mean two things · X or Y? · open to interpretation · what exactly do you mean by",
+      "alt": "it could mean two things · X or Y? · open to interpretation · what exactly do you mean by",
+      "src": "patterns/ambiguous/01-ambiguous-amb-ask.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ambiguous",
+        "amb-ask"
+      ],
+      "lessonId": "nb-ambiguous",
+      "source": "ChatGPT Images",
+      "sectionId": "amb-ask"
+    },
+    "01-ambiguous-amb-natural": {
+      "conceptId": "01-ambiguous-amb-natural",
+      "family": "ambiguous",
+      "title": "Say it naturally — read two ways · just to be sure · spell it out · on the same page",
+      "alt": "Say it naturally — read two ways · just to be sure · spell it out · on the same page",
+      "src": "patterns/ambiguous/01-ambiguous-amb-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ambiguous",
+        "amb-natural"
+      ],
+      "lessonId": "nb-ambiguous",
+      "source": "ChatGPT Images",
+      "sectionId": "amb-natural"
+    },
+    "01-ambiguous-amb-speaking": {
+      "conceptId": "01-ambiguous-amb-speaking",
+      "family": "ambiguous",
+      "title": "Build natural stand-up sentences with ambiguous",
+      "alt": "Build natural stand-up sentences with ambiguous",
+      "src": "patterns/ambiguous/01-ambiguous-amb-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "ambiguous",
+        "amb-speaking"
+      ],
+      "lessonId": "nb-ambiguous",
+      "source": "ChatGPT Images",
+      "sectionId": "amb-speaking"
+    },
+    "01-ambiguous-contrast": {
+      "conceptId": "01-ambiguous-contrast",
+      "family": "ambiguous",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/ambiguous/01-ambiguous-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "ambiguous",
+        "contrast"
+      ],
+      "lessonId": "nb-ambiguous",
+      "source": "ChatGPT Images"
+    },
+    "01-besides-overview": {
+      "conceptId": "01-besides-overview",
+      "family": "besides",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/besides/01-besides-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "besides",
+        "overview"
+      ],
+      "lessonId": "nb-besides",
+      "source": "ChatGPT Images"
+    },
+    "01-besides-bsd-p1": {
+      "conceptId": "01-besides-bsd-p1",
+      "family": "besides",
+      "title": "Besides, … · one reason, then besides · and besides",
+      "alt": "Besides, … · one reason, then besides · and besides",
+      "src": "patterns/besides/01-besides-bsd-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "besides",
+        "bsd-p1"
+      ],
+      "lessonId": "nb-besides",
+      "source": "ChatGPT Images",
+      "sectionId": "bsd-p1"
+    },
+    "01-besides-bsd-p2": {
+      "conceptId": "01-besides-bsd-p2",
+      "family": "besides",
+      "title": "besides + noun · besides that · besides + -ing",
+      "alt": "besides + noun · besides that · besides + -ing",
+      "src": "patterns/besides/01-besides-bsd-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "besides",
+        "bsd-p2"
+      ],
+      "lessonId": "nb-besides",
+      "source": "ChatGPT Images",
+      "sectionId": "bsd-p2"
+    },
+    "01-besides-bsd-p3": {
+      "conceptId": "01-besides-bsd-p3",
+      "family": "besides",
+      "title": "Besides, beside or except? — choosing the word",
+      "alt": "Besides, beside or except? — choosing the word",
+      "src": "patterns/besides/01-besides-bsd-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "besides",
+        "bsd-p3"
+      ],
+      "lessonId": "nb-besides",
+      "source": "ChatGPT Images",
+      "sectionId": "bsd-p3"
+    },
+    "01-besides-bsd-p4": {
+      "conceptId": "01-besides-bsd-p4",
+      "family": "besides",
+      "title": "also · on top of that · plus",
+      "alt": "also · on top of that · plus",
+      "src": "patterns/besides/01-besides-bsd-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "besides",
+        "bsd-p4"
+      ],
+      "lessonId": "nb-besides",
+      "source": "ChatGPT Images",
+      "sectionId": "bsd-p4"
+    },
+    "01-besides-bsd-p5": {
+      "conceptId": "01-besides-bsd-p5",
+      "family": "besides",
+      "title": "Say it naturally — besides instead of long phrases",
+      "alt": "Say it naturally — besides instead of long phrases",
+      "src": "patterns/besides/01-besides-bsd-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "besides",
+        "bsd-p5"
+      ],
+      "lessonId": "nb-besides",
+      "source": "ChatGPT Images",
+      "sectionId": "bsd-p5"
+    },
+    "01-besides-bsd-speaking": {
+      "conceptId": "01-besides-bsd-speaking",
+      "family": "besides",
+      "title": "Push back with two good reasons, naturally",
+      "alt": "Push back with two good reasons, naturally",
+      "src": "patterns/besides/01-besides-bsd-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "besides",
+        "bsd-speaking"
+      ],
+      "lessonId": "nb-besides",
+      "source": "ChatGPT Images",
+      "sectionId": "bsd-speaking"
+    },
+    "01-besides-contrast": {
+      "conceptId": "01-besides-contrast",
+      "family": "besides",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/besides/01-besides-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "besides",
+        "contrast"
+      ],
+      "lessonId": "nb-besides",
+      "source": "ChatGPT Images"
+    },
+    "01-presumably-overview": {
+      "conceptId": "01-presumably-overview",
+      "family": "presumably",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/presumably/01-presumably-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "presumably",
+        "overview"
+      ],
+      "lessonId": "nb-presumably",
+      "source": "ChatGPT Images"
+    },
+    "01-presumably-prs-p1": {
+      "conceptId": "01-presumably-prs-p1",
+      "family": "presumably",
+      "title": "Presumably, … · … presumably + verb · …, presumably?",
+      "alt": "Presumably, … · … presumably + verb · …, presumably?",
+      "src": "patterns/presumably/01-presumably-prs-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "presumably",
+        "prs-p1"
+      ],
+      "lessonId": "nb-presumably",
+      "source": "ChatGPT Images",
+      "sectionId": "prs-p1"
+    },
+    "01-presumably-prs-p2": {
+      "conceptId": "01-presumably-prs-p2",
+      "family": "presumably",
+      "title": "Judging by …, … · I’m assuming … · let me check",
+      "alt": "Judging by …, … · I’m assuming … · let me check",
+      "src": "patterns/presumably/01-presumably-prs-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "presumably",
+        "prs-p2"
+      ],
+      "lessonId": "nb-presumably",
+      "source": "ChatGPT Images",
+      "sectionId": "prs-p2"
+    },
+    "01-presumably-prs-p3": {
+      "conceptId": "01-presumably-prs-p3",
+      "family": "presumably",
+      "title": "Presumably, apparently or definitely? — choosing the word",
+      "alt": "Presumably, apparently or definitely? — choosing the word",
+      "src": "patterns/presumably/01-presumably-prs-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "presumably",
+        "prs-p3"
+      ],
+      "lessonId": "nb-presumably",
+      "source": "ChatGPT Images",
+      "sectionId": "prs-p3"
+    },
+    "01-presumably-prs-p4": {
+      "conceptId": "01-presumably-prs-p4",
+      "family": "presumably",
+      "title": "I take it … · I’d imagine … · must have + V3",
+      "alt": "I take it … · I’d imagine … · must have + V3",
+      "src": "patterns/presumably/01-presumably-prs-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "presumably",
+        "prs-p4"
+      ],
+      "lessonId": "nb-presumably",
+      "source": "ChatGPT Images",
+      "sectionId": "prs-p4"
+    },
+    "01-presumably-prs-p5": {
+      "conceptId": "01-presumably-prs-p5",
+      "family": "presumably",
+      "title": "Say it naturally — presumably instead of long phrases",
+      "alt": "Say it naturally — presumably instead of long phrases",
+      "src": "patterns/presumably/01-presumably-prs-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "presumably",
+        "prs-p5"
+      ],
+      "lessonId": "nb-presumably",
+      "source": "ChatGPT Images",
+      "sectionId": "prs-p5"
+    },
+    "01-presumably-prs-speaking": {
+      "conceptId": "01-presumably-prs-speaking",
+      "family": "presumably",
+      "title": "Cover for an absent colleague at stand-up, naturally",
+      "alt": "Cover for an absent colleague at stand-up, naturally",
+      "src": "patterns/presumably/01-presumably-prs-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "presumably",
+        "prs-speaking"
+      ],
+      "lessonId": "nb-presumably",
+      "source": "ChatGPT Images",
+      "sectionId": "prs-speaking"
+    },
+    "01-presumably-contrast": {
+      "conceptId": "01-presumably-contrast",
+      "family": "presumably",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/presumably/01-presumably-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "presumably",
+        "contrast"
+      ],
+      "lessonId": "nb-presumably",
+      "source": "ChatGPT Images"
     }
   }
 }
