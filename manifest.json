@@ -40555,6 +40555,148 @@
       ],
       "lessonId": "nb-thoughtful",
       "source": "ChatGPT Images"
+    },
+    "01-technical-spike-overview": {
+      "conceptId": "01-technical-spike-overview",
+      "family": "technical-spike",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/technical-spike/01-technical-spike-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "technical-spike",
+        "overview"
+      ],
+      "lessonId": "nb-technical-spike",
+      "source": "ChatGPT Images"
+    },
+    "01-technical-spike-tec-p1": {
+      "conceptId": "01-technical-spike-tec-p1",
+      "family": "technical-spike",
+      "title": "a (technical) spike · do a spike on + question",
+      "alt": "a (technical) spike · do a spike on + question",
+      "src": "patterns/technical-spike/01-technical-spike-tec-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "technical-spike",
+        "tec-p1"
+      ],
+      "lessonId": "nb-technical-spike",
+      "source": "ChatGPT Images",
+      "sectionId": "tec-p1"
+    },
+    "01-technical-spike-tec-p2": {
+      "conceptId": "01-technical-spike-tec-p2",
+      "family": "technical-spike",
+      "title": "time-boxed · a two-day spike · find out",
+      "alt": "time-boxed · a two-day spike · find out",
+      "src": "patterns/technical-spike/01-technical-spike-tec-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "technical-spike",
+        "tec-p2"
+      ],
+      "lessonId": "nb-technical-spike",
+      "source": "ChatGPT Images",
+      "sectionId": "tec-p2"
+    },
+    "01-technical-spike-tec-p3": {
+      "conceptId": "01-technical-spike-tec-p3",
+      "family": "technical-spike",
+      "title": "spike, proof of concept or estimate? — choosing the right word",
+      "alt": "spike, proof of concept or estimate? — choosing the right word",
+      "src": "patterns/technical-spike/01-technical-spike-tec-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "technical-spike",
+        "tec-p3"
+      ],
+      "lessonId": "nb-technical-spike",
+      "source": "ChatGPT Images",
+      "sectionId": "tec-p3"
+    },
+    "01-technical-spike-tec-p4": {
+      "conceptId": "01-technical-spike-tec-p4",
+      "family": "technical-spike",
+      "title": "the result · the spike showed that… · throwaway code",
+      "alt": "the result · the spike showed that… · throwaway code",
+      "src": "patterns/technical-spike/01-technical-spike-tec-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "technical-spike",
+        "tec-p4"
+      ],
+      "lessonId": "nb-technical-spike",
+      "source": "ChatGPT Images",
+      "sectionId": "tec-p4"
+    },
+    "01-technical-spike-tec-p5": {
+      "conceptId": "01-technical-spike-tec-p5",
+      "family": "technical-spike",
+      "title": "Say it naturally — spike instead of long phrases",
+      "alt": "Say it naturally — spike instead of long phrases",
+      "src": "patterns/technical-spike/01-technical-spike-tec-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "technical-spike",
+        "tec-p5"
+      ],
+      "lessonId": "nb-technical-spike",
+      "source": "ChatGPT Images",
+      "sectionId": "tec-p5"
+    },
+    "01-technical-spike-tec-speaking": {
+      "conceptId": "01-technical-spike-tec-speaking",
+      "family": "technical-spike",
+      "title": "Build natural stand-up sentences with SPIKE",
+      "alt": "Build natural stand-up sentences with SPIKE",
+      "src": "patterns/technical-spike/01-technical-spike-tec-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "technical-spike",
+        "tec-speaking"
+      ],
+      "lessonId": "nb-technical-spike",
+      "source": "ChatGPT Images",
+      "sectionId": "tec-speaking"
+    },
+    "01-technical-spike-contrast": {
+      "conceptId": "01-technical-spike-contrast",
+      "family": "technical-spike",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/technical-spike/01-technical-spike-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "technical-spike",
+        "contrast"
+      ],
+      "lessonId": "nb-technical-spike",
+      "source": "ChatGPT Images"
     }
   }
 }
