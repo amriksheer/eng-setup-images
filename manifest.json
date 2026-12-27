@@ -39703,6 +39703,148 @@
       ],
       "lessonId": "nb-insist",
       "source": "ChatGPT Images"
+    },
+    "01-justify-overview": {
+      "conceptId": "01-justify-overview",
+      "family": "justify",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/justify/01-justify-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "justify",
+        "overview"
+      ],
+      "lessonId": "nb-justify",
+      "source": "ChatGPT Images"
+    },
+    "01-justify-jst-what": {
+      "conceptId": "01-justify-jst-what",
+      "family": "justify",
+      "title": "justify the cost · how do you justify …? · justify it to someone",
+      "alt": "justify the cost · how do you justify …? · justify it to someone",
+      "src": "patterns/justify/01-justify-jst-what.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "justify",
+        "jst-what"
+      ],
+      "lessonId": "nb-justify",
+      "source": "ChatGPT Images",
+      "sectionId": "jst-what"
+    },
+    "01-justify-jst-judge": {
+      "conceptId": "01-justify-jst-judge",
+      "family": "justify",
+      "title": "hard to justify · justified · the justification for · unjustified",
+      "alt": "hard to justify · justified · the justification for · unjustified",
+      "src": "patterns/justify/01-justify-jst-judge.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "justify",
+        "jst-judge"
+      ],
+      "lessonId": "nb-justify",
+      "source": "ChatGPT Images",
+      "sectionId": "jst-judge"
+    },
+    "01-justify-jst-vs": {
+      "conceptId": "01-justify-jst-vs",
+      "family": "justify",
+      "title": "justify vs explain vs excuse vs defend",
+      "alt": "justify vs explain vs excuse vs defend",
+      "src": "patterns/justify/01-justify-jst-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "justify",
+        "jst-vs"
+      ],
+      "lessonId": "nb-justify",
+      "source": "ChatGPT Images",
+      "sectionId": "jst-vs"
+    },
+    "01-justify-jst-case": {
+      "conceptId": "01-justify-jst-case",
+      "family": "justify",
+      "title": "make the case for · worth it because · the business case · pays for itself",
+      "alt": "make the case for · worth it because · the business case · pays for itself",
+      "src": "patterns/justify/01-justify-jst-case.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "justify",
+        "jst-case"
+      ],
+      "lessonId": "nb-justify",
+      "source": "ChatGPT Images",
+      "sectionId": "jst-case"
+    },
+    "01-justify-jst-natural": {
+      "conceptId": "01-justify-jst-natural",
+      "family": "justify",
+      "title": "Say it naturally — the reasoning behind it · worth it? · back it up · fair enough",
+      "alt": "Say it naturally — the reasoning behind it · worth it? · back it up · fair enough",
+      "src": "patterns/justify/01-justify-jst-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "justify",
+        "jst-natural"
+      ],
+      "lessonId": "nb-justify",
+      "source": "ChatGPT Images",
+      "sectionId": "jst-natural"
+    },
+    "01-justify-jst-speaking": {
+      "conceptId": "01-justify-jst-speaking",
+      "family": "justify",
+      "title": "Build natural stand-up sentences with justify",
+      "alt": "Build natural stand-up sentences with justify",
+      "src": "patterns/justify/01-justify-jst-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "justify",
+        "jst-speaking"
+      ],
+      "lessonId": "nb-justify",
+      "source": "ChatGPT Images",
+      "sectionId": "jst-speaking"
+    },
+    "01-justify-contrast": {
+      "conceptId": "01-justify-contrast",
+      "family": "justify",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/justify/01-justify-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "justify",
+        "contrast"
+      ],
+      "lessonId": "nb-justify",
+      "source": "ChatGPT Images"
     }
   }
 }
