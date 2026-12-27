@@ -30331,6 +30331,716 @@
       ],
       "lessonId": "nb-democratize",
       "source": "ChatGPT Images"
+    },
+    "01-moratorium-overview": {
+      "conceptId": "01-moratorium-overview",
+      "family": "moratorium",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/moratorium/01-moratorium-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "moratorium",
+        "overview"
+      ],
+      "lessonId": "nb-moratorium",
+      "source": "ChatGPT Images"
+    },
+    "01-moratorium-mrt-on": {
+      "conceptId": "01-moratorium-mrt-on",
+      "family": "moratorium",
+      "title": "a moratorium on + noun / -ing — an official stop for now",
+      "alt": "a moratorium on + noun / -ing — an official stop for now",
+      "src": "patterns/moratorium/01-moratorium-mrt-on.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "moratorium",
+        "mrt-on"
+      ],
+      "lessonId": "nb-moratorium",
+      "source": "ChatGPT Images",
+      "sectionId": "mrt-on"
+    },
+    "01-moratorium-mrt-start": {
+      "conceptId": "01-moratorium-mrt-start",
+      "family": "moratorium",
+      "title": "impose / put / call for / announce a moratorium — starting the stop",
+      "alt": "impose / put / call for / announce a moratorium — starting the stop",
+      "src": "patterns/moratorium/01-moratorium-mrt-start.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "moratorium",
+        "mrt-start"
+      ],
+      "lessonId": "nb-moratorium",
+      "source": "ChatGPT Images",
+      "sectionId": "mrt-start"
+    },
+    "01-moratorium-mrt-lift": {
+      "conceptId": "01-moratorium-mrt-lift",
+      "family": "moratorium",
+      "title": "in place / extend / lift — the life of a moratorium",
+      "alt": "in place / extend / lift — the life of a moratorium",
+      "src": "patterns/moratorium/01-moratorium-mrt-lift.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "moratorium",
+        "mrt-lift"
+      ],
+      "lessonId": "nb-moratorium",
+      "source": "ChatGPT Images",
+      "sectionId": "mrt-lift"
+    },
+    "01-moratorium-mrt-tech": {
+      "conceptId": "01-moratorium-mrt-tech",
+      "family": "moratorium",
+      "title": "Moratorium, freeze, ban or pause? — stops in a tech team",
+      "alt": "Moratorium, freeze, ban or pause? — stops in a tech team",
+      "src": "patterns/moratorium/01-moratorium-mrt-tech.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "moratorium",
+        "mrt-tech"
+      ],
+      "lessonId": "nb-moratorium",
+      "source": "ChatGPT Images",
+      "sectionId": "mrt-tech"
+    },
+    "01-moratorium-mrt-natural": {
+      "conceptId": "01-moratorium-mrt-natural",
+      "family": "moratorium",
+      "title": "Say it naturally — moratorium in writing, hold off on in chat",
+      "alt": "Say it naturally — moratorium in writing, hold off on in chat",
+      "src": "patterns/moratorium/01-moratorium-mrt-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "moratorium",
+        "mrt-natural"
+      ],
+      "lessonId": "nb-moratorium",
+      "source": "ChatGPT Images",
+      "sectionId": "mrt-natural"
+    },
+    "01-moratorium-mrt-speaking": {
+      "conceptId": "01-moratorium-mrt-speaking",
+      "family": "moratorium",
+      "title": "Build natural stand-up sentences with MORATORIUM",
+      "alt": "Build natural stand-up sentences with MORATORIUM",
+      "src": "patterns/moratorium/01-moratorium-mrt-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "moratorium",
+        "mrt-speaking"
+      ],
+      "lessonId": "nb-moratorium",
+      "source": "ChatGPT Images",
+      "sectionId": "mrt-speaking"
+    },
+    "01-moratorium-contrast": {
+      "conceptId": "01-moratorium-contrast",
+      "family": "moratorium",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/moratorium/01-moratorium-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "moratorium",
+        "contrast"
+      ],
+      "lessonId": "nb-moratorium",
+      "source": "ChatGPT Images"
+    },
+    "01-the-bar-overview": {
+      "conceptId": "01-the-bar-overview",
+      "family": "the-bar",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/the-bar/01-the-bar-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "the-bar",
+        "overview"
+      ],
+      "lessonId": "nb-the-bar",
+      "source": "ChatGPT Images"
+    },
+    "01-the-bar-tbr-saying": {
+      "conceptId": "01-the-bar-tbr-saying",
+      "family": "the-bar",
+      "title": "The bar is the bar (is the bar) — the standard does not move",
+      "alt": "The bar is the bar (is the bar) — the standard does not move",
+      "src": "patterns/the-bar/01-the-bar-tbr-saying.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "the-bar",
+        "tbr-saying"
+      ],
+      "lessonId": "nb-the-bar",
+      "source": "ChatGPT Images",
+      "sectionId": "tbr-saying"
+    },
+    "01-the-bar-tbr-xisx": {
+      "conceptId": "01-the-bar-tbr-xisx",
+      "family": "the-bar",
+      "title": "X is X — a deal is a deal, a promise is a promise, rules are rules",
+      "alt": "X is X — a deal is a deal, a promise is a promise, rules are rules",
+      "src": "patterns/the-bar/01-the-bar-tbr-xisx.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "the-bar",
+        "tbr-xisx"
+      ],
+      "lessonId": "nb-the-bar",
+      "source": "ChatGPT Images",
+      "sectionId": "tbr-xisx"
+    },
+    "01-the-bar-tbr-move": {
+      "conceptId": "01-the-bar-tbr-move",
+      "family": "the-bar",
+      "title": "set / raise / lower the bar — moving the standard",
+      "alt": "set / raise / lower the bar — moving the standard",
+      "src": "patterns/the-bar/01-the-bar-tbr-move.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "the-bar",
+        "tbr-move"
+      ],
+      "lessonId": "nb-the-bar",
+      "source": "ChatGPT Images",
+      "sectionId": "tbr-move"
+    },
+    "01-the-bar-tbr-reach": {
+      "conceptId": "01-the-bar-tbr-reach",
+      "family": "the-bar",
+      "title": "meet / clear / fall short of the bar — does the work reach it?",
+      "alt": "meet / clear / fall short of the bar — does the work reach it?",
+      "src": "patterns/the-bar/01-the-bar-tbr-reach.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "the-bar",
+        "tbr-reach"
+      ],
+      "lessonId": "nb-the-bar",
+      "source": "ChatGPT Images",
+      "sectionId": "tbr-reach"
+    },
+    "01-the-bar-tbr-natural": {
+      "conceptId": "01-the-bar-tbr-natural",
+      "family": "the-bar",
+      "title": "Say it naturally — a high bar / the bar is low / sets the bar",
+      "alt": "Say it naturally — a high bar / the bar is low / sets the bar",
+      "src": "patterns/the-bar/01-the-bar-tbr-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "the-bar",
+        "tbr-natural"
+      ],
+      "lessonId": "nb-the-bar",
+      "source": "ChatGPT Images",
+      "sectionId": "tbr-natural"
+    },
+    "01-the-bar-tbr-speaking": {
+      "conceptId": "01-the-bar-tbr-speaking",
+      "family": "the-bar",
+      "title": "Build natural stand-up sentences with THE BAR",
+      "alt": "Build natural stand-up sentences with THE BAR",
+      "src": "patterns/the-bar/01-the-bar-tbr-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "the-bar",
+        "tbr-speaking"
+      ],
+      "lessonId": "nb-the-bar",
+      "source": "ChatGPT Images",
+      "sectionId": "tbr-speaking"
+    },
+    "01-the-bar-contrast": {
+      "conceptId": "01-the-bar-contrast",
+      "family": "the-bar",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/the-bar/01-the-bar-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "the-bar",
+        "contrast"
+      ],
+      "lessonId": "nb-the-bar",
+      "source": "ChatGPT Images"
+    },
+    "01-right-thing-overview": {
+      "conceptId": "01-right-thing-overview",
+      "family": "right-thing",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/right-thing/01-right-thing-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "right-thing",
+        "overview"
+      ],
+      "lessonId": "nb-right-thing",
+      "source": "ChatGPT Images"
+    },
+    "01-right-thing-drt-do": {
+      "conceptId": "01-right-thing-drt-do",
+      "family": "right-thing",
+      "title": "Always do the right thing — the honest choice, every time",
+      "alt": "Always do the right thing — the honest choice, every time",
+      "src": "patterns/right-thing/01-right-thing-drt-do.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "right-thing",
+        "drt-do"
+      ],
+      "lessonId": "nb-right-thing",
+      "source": "ChatGPT Images",
+      "sectionId": "drt-do"
+    },
+    "01-right-thing-drt-todo": {
+      "conceptId": "01-right-thing-drt-todo",
+      "family": "right-thing",
+      "title": "It’s the right thing to do — naming the honest choice",
+      "alt": "It’s the right thing to do — naming the honest choice",
+      "src": "patterns/right-thing/01-right-thing-drt-todo.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "right-thing",
+        "drt-todo"
+      ],
+      "lessonId": "nb-right-thing",
+      "source": "ChatGPT Images",
+      "sectionId": "drt-todo"
+    },
+    "01-right-thing-drt-even": {
+      "conceptId": "01-right-thing-drt-even",
+      "family": "right-thing",
+      "title": "even when / even if / even though / whether or not — whatever happens",
+      "alt": "even when / even if / even though / whether or not — whatever happens",
+      "src": "patterns/right-thing/01-right-thing-drt-even.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "right-thing",
+        "drt-even"
+      ],
+      "lessonId": "nb-right-thing",
+      "source": "ChatGPT Images",
+      "sectionId": "drt-even"
+    },
+    "01-right-thing-drt-right": {
+      "conceptId": "01-right-thing-drt-right",
+      "family": "right-thing",
+      "title": "right, correct or properly? — Punjabi in English",
+      "alt": "right, correct or properly? — Punjabi in English",
+      "src": "patterns/right-thing/01-right-thing-drt-right.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "right-thing",
+        "drt-right"
+      ],
+      "lessonId": "nb-right-thing",
+      "source": "ChatGPT Images",
+      "sectionId": "drt-right"
+    },
+    "01-right-thing-drt-natural": {
+      "conceptId": "01-right-thing-drt-natural",
+      "family": "right-thing",
+      "title": "Say it naturally — the right call / do right by / own up to / the decent thing",
+      "alt": "Say it naturally — the right call / do right by / own up to / the decent thing",
+      "src": "patterns/right-thing/01-right-thing-drt-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "right-thing",
+        "drt-natural"
+      ],
+      "lessonId": "nb-right-thing",
+      "source": "ChatGPT Images",
+      "sectionId": "drt-natural"
+    },
+    "01-right-thing-drt-speaking": {
+      "conceptId": "01-right-thing-drt-speaking",
+      "family": "right-thing",
+      "title": "Build natural stand-up sentences with THE RIGHT THING",
+      "alt": "Build natural stand-up sentences with THE RIGHT THING",
+      "src": "patterns/right-thing/01-right-thing-drt-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "right-thing",
+        "drt-speaking"
+      ],
+      "lessonId": "nb-right-thing",
+      "source": "ChatGPT Images",
+      "sectionId": "drt-speaking"
+    },
+    "01-right-thing-contrast": {
+      "conceptId": "01-right-thing-contrast",
+      "family": "right-thing",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/right-thing/01-right-thing-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "right-thing",
+        "contrast"
+      ],
+      "lessonId": "nb-right-thing",
+      "source": "ChatGPT Images"
+    },
+    "01-dissent-overview": {
+      "conceptId": "01-dissent-overview",
+      "family": "dissent",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/dissent/01-dissent-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "dissent",
+        "overview"
+      ],
+      "lessonId": "nb-dissent",
+      "source": "ChatGPT Images"
+    },
+    "01-dissent-dsn-oblig": {
+      "conceptId": "01-dissent-dsn-oblig",
+      "family": "dissent",
+      "title": "obligation — have an obligation to / under no obligation / felt obliged to",
+      "alt": "obligation — have an obligation to / under no obligation / felt obliged to",
+      "src": "patterns/dissent/01-dissent-dsn-oblig.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dissent",
+        "dsn-oblig"
+      ],
+      "lessonId": "nb-dissent",
+      "source": "ChatGPT Images",
+      "sectionId": "dsn-oblig"
+    },
+    "01-dissent-dsn-dissent": {
+      "conceptId": "01-dissent-dsn-dissent",
+      "family": "dissent",
+      "title": "dissent — the noun, the formal verb, a dissenting voice",
+      "alt": "dissent — the noun, the formal verb, a dissenting voice",
+      "src": "patterns/dissent/01-dissent-dsn-dissent.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dissent",
+        "dsn-dissent"
+      ],
+      "lessonId": "nb-dissent",
+      "source": "ChatGPT Images",
+      "sectionId": "dsn-dissent"
+    },
+    "01-dissent-dsn-polite": {
+      "conceptId": "01-dissent-dsn-polite",
+      "family": "dissent",
+      "title": "Disagreeing politely — from “I see it differently” to “Can I push back?”",
+      "alt": "Disagreeing politely — from “I see it differently” to “Can I push back?”",
+      "src": "patterns/dissent/01-dissent-dsn-polite.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dissent",
+        "dsn-polite"
+      ],
+      "lessonId": "nb-dissent",
+      "source": "ChatGPT Images",
+      "sectionId": "dsn-polite"
+    },
+    "01-dissent-dsn-speak": {
+      "conceptId": "01-dissent-dsn-speak",
+      "family": "dissent",
+      "title": "speak up / raise a concern / disagree with — saying it out loud",
+      "alt": "speak up / raise a concern / disagree with — saying it out loud",
+      "src": "patterns/dissent/01-dissent-dsn-speak.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dissent",
+        "dsn-speak"
+      ],
+      "lessonId": "nb-dissent",
+      "source": "ChatGPT Images",
+      "sectionId": "dsn-speak"
+    },
+    "01-dissent-dsn-natural": {
+      "conceptId": "01-dissent-dsn-natural",
+      "family": "dissent",
+      "title": "Say it naturally — disagree and commit / devil’s advocate / I hear you, but…",
+      "alt": "Say it naturally — disagree and commit / devil’s advocate / I hear you, but…",
+      "src": "patterns/dissent/01-dissent-dsn-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dissent",
+        "dsn-natural"
+      ],
+      "lessonId": "nb-dissent",
+      "source": "ChatGPT Images",
+      "sectionId": "dsn-natural"
+    },
+    "01-dissent-dsn-speaking": {
+      "conceptId": "01-dissent-dsn-speaking",
+      "family": "dissent",
+      "title": "Build natural stand-up sentences with DISSENT",
+      "alt": "Build natural stand-up sentences with DISSENT",
+      "src": "patterns/dissent/01-dissent-dsn-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "dissent",
+        "dsn-speaking"
+      ],
+      "lessonId": "nb-dissent",
+      "source": "ChatGPT Images",
+      "sectionId": "dsn-speaking"
+    },
+    "01-dissent-contrast": {
+      "conceptId": "01-dissent-contrast",
+      "family": "dissent",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/dissent/01-dissent-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "dissent",
+        "contrast"
+      ],
+      "lessonId": "nb-dissent",
+      "source": "ChatGPT Images"
+    },
+    "01-client-firm-overview": {
+      "conceptId": "01-client-firm-overview",
+      "family": "client-firm",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/client-firm/01-client-firm-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "client-firm",
+        "overview"
+      ],
+      "lessonId": "nb-client-firm",
+      "source": "ChatGPT Images"
+    },
+    "01-client-firm-cft-order": {
+      "conceptId": "01-client-firm-cft-order",
+      "family": "client-firm",
+      "title": "Client, firm, team, individual — in that order (comes first / comes last)",
+      "alt": "Client, firm, team, individual — in that order (comes first / comes last)",
+      "src": "patterns/client-firm/01-client-firm-cft-order.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "client-firm",
+        "cft-order"
+      ],
+      "lessonId": "nb-client-firm",
+      "source": "ChatGPT Images",
+      "sectionId": "cft-order"
+    },
+    "01-client-firm-cft-put": {
+      "conceptId": "01-client-firm-cft-put",
+      "family": "client-firm",
+      "title": "put X first / ahead of / before / choose X over Y — ranking",
+      "alt": "put X first / ahead of / before / choose X over Y — ranking",
+      "src": "patterns/client-firm/01-client-firm-cft-put.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "client-firm",
+        "cft-put"
+      ],
+      "lessonId": "nb-client-firm",
+      "source": "ChatGPT Images",
+      "sectionId": "cft-put"
+    },
+    "01-client-firm-cft-firm": {
+      "conceptId": "01-client-firm-cft-firm",
+      "family": "client-firm",
+      "title": "firm — a company, and “fixed” (a firm deadline, firmly)",
+      "alt": "firm — a company, and “fixed” (a firm deadline, firmly)",
+      "src": "patterns/client-firm/01-client-firm-cft-firm.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "client-firm",
+        "cft-firm"
+      ],
+      "lessonId": "nb-client-firm",
+      "source": "ChatGPT Images",
+      "sectionId": "cft-firm"
+    },
+    "01-client-firm-cft-cost": {
+      "conceptId": "01-client-firm-cft-cost",
+      "family": "client-firm",
+      "title": "at the expense of / for the sake of / in the client’s best interest",
+      "alt": "at the expense of / for the sake of / in the client’s best interest",
+      "src": "patterns/client-firm/01-client-firm-cft-cost.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "client-firm",
+        "cft-cost"
+      ],
+      "lessonId": "nb-client-firm",
+      "source": "ChatGPT Images",
+      "sectionId": "cft-cost"
+    },
+    "01-client-firm-cft-natural": {
+      "conceptId": "01-client-firm-cft-natural",
+      "family": "client-firm",
+      "title": "Say it naturally — team player / it’s not about me / the bigger picture",
+      "alt": "Say it naturally — team player / it’s not about me / the bigger picture",
+      "src": "patterns/client-firm/01-client-firm-cft-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "client-firm",
+        "cft-natural"
+      ],
+      "lessonId": "nb-client-firm",
+      "source": "ChatGPT Images",
+      "sectionId": "cft-natural"
+    },
+    "01-client-firm-cft-speaking": {
+      "conceptId": "01-client-firm-cft-speaking",
+      "family": "client-firm",
+      "title": "Build natural stand-up sentences with CLIENT, FIRM, TEAM, INDIVIDUAL",
+      "alt": "Build natural stand-up sentences with CLIENT, FIRM, TEAM, INDIVIDUAL",
+      "src": "patterns/client-firm/01-client-firm-cft-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "client-firm",
+        "cft-speaking"
+      ],
+      "lessonId": "nb-client-firm",
+      "source": "ChatGPT Images",
+      "sectionId": "cft-speaking"
+    },
+    "01-client-firm-contrast": {
+      "conceptId": "01-client-firm-contrast",
+      "family": "client-firm",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/client-firm/01-client-firm-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "client-firm",
+        "contrast"
+      ],
+      "lessonId": "nb-client-firm",
+      "source": "ChatGPT Images"
     }
   }
 }
