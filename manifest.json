@@ -25433,6 +25433,1354 @@
       ],
       "lessonId": "nb-review",
       "sourceUrl": "https://share.gemini.google/ivs0yZMQwHuX"
+    },
+    "01-c-both-either-neither-overview": {
+      "conceptId": "01-c-both-either-neither-overview",
+      "family": "c-both-either-neither",
+      "title": "the core meaning of \"both, either, neither, each & every\" and all its uses together.",
+      "alt": "the core meaning of \"both, either, neither, each & every\" and all its uses together.",
+      "src": "patterns/c-both-either-neither/01-c-both-either-neither-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "c-both-either-neither",
+        "overview"
+      ],
+      "lessonId": "c-both-either-neither",
+      "source": "ChatGPT Images"
+    },
+    "01-c-both-either-neither-two-things": {
+      "conceptId": "01-c-both-either-neither-two-things",
+      "family": "c-both-either-neither",
+      "title": "Talking about two things: both, either, neither",
+      "alt": "Talking about two things: both, either, neither",
+      "src": "patterns/c-both-either-neither/01-c-both-either-neither-two-things.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "c-both-either-neither",
+        "two-things"
+      ],
+      "lessonId": "c-both-either-neither",
+      "source": "ChatGPT Images",
+      "sectionId": "two-things"
+    },
+    "01-c-both-either-neither-each-every": {
+      "conceptId": "01-c-both-either-neither-each-every",
+      "family": "c-both-either-neither",
+      "title": "each & every (always singular verb)",
+      "alt": "each & every (always singular verb)",
+      "src": "patterns/c-both-either-neither/01-c-both-either-neither-each-every.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "c-both-either-neither",
+        "each-every"
+      ],
+      "lessonId": "c-both-either-neither",
+      "source": "ChatGPT Images",
+      "sectionId": "each-every"
+    },
+    "01-c-both-either-neither-contrast": {
+      "conceptId": "01-c-both-either-neither-contrast",
+      "family": "c-both-either-neither",
+      "title": "related words to \"both, either, neither, each & every\" for contrast only, include visual comparisons with closely related or commonly confused words.",
+      "alt": "related words to \"both, either, neither, each & every\" for contrast only, include visual comparisons with closely related or commonly confused words.",
+      "src": "patterns/c-both-either-neither/01-c-both-either-neither-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "c-both-either-neither",
+        "contrast"
+      ],
+      "lessonId": "c-both-either-neither",
+      "source": "ChatGPT Images"
+    },
+    "01-whole-overview": {
+      "conceptId": "01-whole-overview",
+      "family": "whole",
+      "title": "the core meaning of \"Whole\" and all its uses together.",
+      "alt": "the core meaning of \"Whole\" and all its uses together.",
+      "src": "patterns/whole/01-whole-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "whole",
+        "overview"
+      ],
+      "lessonId": "nb-whole",
+      "source": "ChatGPT Images"
+    },
+    "01-whole-whl-the": {
+      "conceptId": "01-whole-whl-the",
+      "family": "whole",
+      "title": "the whole + noun — one complete thing, no piece missing",
+      "alt": "the whole + noun — one complete thing, no piece missing",
+      "src": "patterns/whole/01-whole-whl-the.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "whole",
+        "whl-the"
+      ],
+      "lessonId": "nb-whole",
+      "source": "ChatGPT Images",
+      "sectionId": "whl-the"
+    },
+    "01-whole-whl-all": {
+      "conceptId": "01-whole-whl-all",
+      "family": "whole",
+      "title": "whole or all? — ONE thing vs a heap, a plural, or people",
+      "alt": "whole or all? — ONE thing vs a heap, a plural, or people",
+      "src": "patterns/whole/01-whole-whl-all.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "whole",
+        "whl-all"
+      ],
+      "lessonId": "nb-whole",
+      "source": "ChatGPT Images",
+      "sectionId": "whl-all"
+    },
+    "01-whole-whl-a": {
+      "conceptId": "01-whole-whl-a",
+      "family": "whole",
+      "title": "a whole hour! / a whole new… / the whole thing — emphasis and surprise",
+      "alt": "a whole hour! / a whole new… / the whole thing — emphasis and surprise",
+      "src": "patterns/whole/01-whole-whl-a.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "whole",
+        "whl-a"
+      ],
+      "lessonId": "nb-whole",
+      "source": "ChatGPT Images",
+      "sectionId": "whl-a"
+    },
+    "01-whole-whl-chunks": {
+      "conceptId": "01-whole-whl-chunks",
+      "family": "whole",
+      "title": "on the whole / as a whole / the whole point — fixed chunks",
+      "alt": "on the whole / as a whole / the whole point — fixed chunks",
+      "src": "patterns/whole/01-whole-whl-chunks.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "whole",
+        "whl-chunks"
+      ],
+      "lessonId": "nb-whole",
+      "source": "ChatGPT Images",
+      "sectionId": "whl-chunks"
+    },
+    "01-whole-whl-natural": {
+      "conceptId": "01-whole-whl-natural",
+      "family": "whole",
+      "title": "Say it naturally — all night, the whole village, his whole life",
+      "alt": "Say it naturally — all night, the whole village, his whole life",
+      "src": "patterns/whole/01-whole-whl-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "whole",
+        "whl-natural"
+      ],
+      "lessonId": "nb-whole",
+      "source": "ChatGPT Images",
+      "sectionId": "whl-natural"
+    },
+    "01-whole-whl-speaking": {
+      "conceptId": "01-whole-whl-speaking",
+      "family": "whole",
+      "title": "Build natural stand-up sentences with WHOLE",
+      "alt": "Build natural stand-up sentences with WHOLE",
+      "src": "patterns/whole/01-whole-whl-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "whole",
+        "whl-speaking"
+      ],
+      "lessonId": "nb-whole",
+      "source": "ChatGPT Images",
+      "sectionId": "whl-speaking"
+    },
+    "01-whole-contrast": {
+      "conceptId": "01-whole-contrast",
+      "family": "whole",
+      "title": "related words to \"Whole\" for contrast only, include visual comparisons with closely related or commonly confused words.",
+      "alt": "related words to \"Whole\" for contrast only, include visual comparisons with closely related or commonly confused words.",
+      "src": "patterns/whole/01-whole-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "whole",
+        "contrast"
+      ],
+      "lessonId": "nb-whole",
+      "source": "ChatGPT Images"
+    },
+    "01-pretend-overview": {
+      "conceptId": "01-pretend-overview",
+      "family": "pretend",
+      "title": "the core meaning of \"Pretend\" and all its uses together.",
+      "alt": "the core meaning of \"Pretend\" and all its uses together.",
+      "src": "patterns/pretend/01-pretend-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "pretend",
+        "overview"
+      ],
+      "lessonId": "nb-pretend",
+      "source": "ChatGPT Images"
+    },
+    "01-pretend-pnd-to": {
+      "conceptId": "01-pretend-pnd-to",
+      "family": "pretend",
+      "title": "pretend to / to be / not to — acting as if",
+      "alt": "pretend to / to be / not to — acting as if",
+      "src": "patterns/pretend/01-pretend-pnd-to.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pretend",
+        "pnd-to"
+      ],
+      "lessonId": "nb-pretend",
+      "source": "ChatGPT Images",
+      "sectionId": "pnd-to"
+    },
+    "01-pretend-pnd-that": {
+      "conceptId": "01-pretend-pnd-that",
+      "family": "pretend",
+      "title": "pretend (that) + clause — let’s pretend, I won’t pretend",
+      "alt": "pretend (that) + clause — let’s pretend, I won’t pretend",
+      "src": "patterns/pretend/01-pretend-pnd-that.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pretend",
+        "pnd-that"
+      ],
+      "lessonId": "nb-pretend",
+      "source": "ChatGPT Images",
+      "sectionId": "pnd-that"
+    },
+    "01-pretend-pnd-which": {
+      "conceptId": "01-pretend-pnd-which",
+      "family": "pretend",
+      "title": "pretend, fake, act like or put on?",
+      "alt": "pretend, fake, act like or put on?",
+      "src": "patterns/pretend/01-pretend-pnd-which.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pretend",
+        "pnd-which"
+      ],
+      "lessonId": "nb-pretend",
+      "source": "ChatGPT Images",
+      "sectionId": "pnd-which"
+    },
+    "01-pretend-pnd-drama": {
+      "conceptId": "01-pretend-pnd-drama",
+      "family": "pretend",
+      "title": "The family — putting it on, just an act, playing dumb",
+      "alt": "The family — putting it on, just an act, playing dumb",
+      "src": "patterns/pretend/01-pretend-pnd-drama.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pretend",
+        "pnd-drama"
+      ],
+      "lessonId": "nb-pretend",
+      "source": "ChatGPT Images",
+      "sectionId": "pnd-drama"
+    },
+    "01-pretend-pnd-natural": {
+      "conceptId": "01-pretend-pnd-natural",
+      "family": "pretend",
+      "title": "Say it naturally — a brave face / fake it till you make it / going through the motions",
+      "alt": "Say it naturally — a brave face / fake it till you make it / going through the motions",
+      "src": "patterns/pretend/01-pretend-pnd-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pretend",
+        "pnd-natural"
+      ],
+      "lessonId": "nb-pretend",
+      "source": "ChatGPT Images",
+      "sectionId": "pnd-natural"
+    },
+    "01-pretend-pnd-speaking": {
+      "conceptId": "01-pretend-pnd-speaking",
+      "family": "pretend",
+      "title": "Build natural stand-up sentences with PRETEND",
+      "alt": "Build natural stand-up sentences with PRETEND",
+      "src": "patterns/pretend/01-pretend-pnd-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pretend",
+        "pnd-speaking"
+      ],
+      "lessonId": "nb-pretend",
+      "source": "ChatGPT Images",
+      "sectionId": "pnd-speaking"
+    },
+    "01-pretend-contrast": {
+      "conceptId": "01-pretend-contrast",
+      "family": "pretend",
+      "title": "related words to \"Pretend\" for contrast only, include visual comparisons with closely related or commonly confused words.",
+      "alt": "related words to \"Pretend\" for contrast only, include visual comparisons with closely related or commonly confused words.",
+      "src": "patterns/pretend/01-pretend-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "pretend",
+        "contrast"
+      ],
+      "lessonId": "nb-pretend",
+      "source": "ChatGPT Images"
+    },
+    "01-quite-overview": {
+      "conceptId": "01-quite-overview",
+      "family": "quite",
+      "title": "the core meaning of \"Quite\" and all its uses together.",
+      "alt": "the core meaning of \"Quite\" and all its uses together.",
+      "src": "patterns/quite/01-quite-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "quite",
+        "overview"
+      ],
+      "lessonId": "nb-quite",
+      "source": "ChatGPT Images"
+    },
+    "01-quite-qut-scale": {
+      "conceptId": "01-quite-qut-scale",
+      "family": "quite",
+      "title": "quite + adjective — “fairly, noticeably”",
+      "alt": "quite + adjective — “fairly, noticeably”",
+      "src": "patterns/quite/01-quite-qut-scale.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "quite",
+        "qut-scale"
+      ],
+      "lessonId": "nb-quite",
+      "source": "ChatGPT Images",
+      "sectionId": "qut-scale"
+    },
+    "01-quite-qut-noun": {
+      "conceptId": "01-quite-qut-noun",
+      "family": "quite",
+      "title": "quite a + noun & quite a lot / a few — word order and amounts",
+      "alt": "quite a + noun & quite a lot / a few — word order and amounts",
+      "src": "patterns/quite/01-quite-qut-noun.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "quite",
+        "qut-noun"
+      ],
+      "lessonId": "nb-quite",
+      "source": "ChatGPT Images",
+      "sectionId": "qut-noun"
+    },
+    "01-quite-qut-not-sure": {
+      "conceptId": "01-quite-qut-not-sure",
+      "family": "quite",
+      "title": "not quite (90%) & quite right / sure (100%)",
+      "alt": "not quite (90%) & quite right / sure (100%)",
+      "src": "patterns/quite/01-quite-qut-not-sure.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "quite",
+        "qut-not-sure"
+      ],
+      "lessonId": "nb-quite",
+      "source": "ChatGPT Images",
+      "sectionId": "qut-not-sure"
+    },
+    "01-quite-qut-quiet": {
+      "conceptId": "01-quite-qut-quiet",
+      "family": "quite",
+      "title": "quite vs quiet vs rather — spelling and tone",
+      "alt": "quite vs quiet vs rather — spelling and tone",
+      "src": "patterns/quite/01-quite-qut-quiet.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "quite",
+        "qut-quiet"
+      ],
+      "lessonId": "nb-quite",
+      "source": "ChatGPT Images",
+      "sectionId": "qut-quiet"
+    },
+    "01-quite-qut-natural": {
+      "conceptId": "01-quite-qut-natural",
+      "family": "quite",
+      "title": "Say it naturally — quite the opposite / quite honestly / quite alright",
+      "alt": "Say it naturally — quite the opposite / quite honestly / quite alright",
+      "src": "patterns/quite/01-quite-qut-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "quite",
+        "qut-natural"
+      ],
+      "lessonId": "nb-quite",
+      "source": "ChatGPT Images",
+      "sectionId": "qut-natural"
+    },
+    "01-quite-qut-speaking": {
+      "conceptId": "01-quite-qut-speaking",
+      "family": "quite",
+      "title": "Build natural stand-up sentences with QUITE",
+      "alt": "Build natural stand-up sentences with QUITE",
+      "src": "patterns/quite/01-quite-qut-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "quite",
+        "qut-speaking"
+      ],
+      "lessonId": "nb-quite",
+      "source": "ChatGPT Images",
+      "sectionId": "qut-speaking"
+    },
+    "01-quite-contrast": {
+      "conceptId": "01-quite-contrast",
+      "family": "quite",
+      "title": "related words to \"Quite\" for contrast only, include visual comparisons with closely related or commonly confused words.",
+      "alt": "related words to \"Quite\" for contrast only, include visual comparisons with closely related or commonly confused words.",
+      "src": "patterns/quite/01-quite-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "quite",
+        "contrast"
+      ],
+      "lessonId": "nb-quite",
+      "source": "ChatGPT Images"
+    },
+    "01-bump-overview": {
+      "conceptId": "01-bump-overview",
+      "family": "bump",
+      "title": "the core meaning of \"Bump\" and all its uses together.",
+      "alt": "the core meaning of \"Bump\" and all its uses together.",
+      "src": "patterns/bump/01-bump-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "bump",
+        "overview"
+      ],
+      "lessonId": "nb-bump",
+      "source": "ChatGPT Images"
+    },
+    "01-bump-bmp-into": {
+      "conceptId": "01-bump-bmp-into",
+      "family": "bump",
+      "title": "bump INTO — unexpected meetings & clumsy knocks",
+      "alt": "bump INTO — unexpected meetings & clumsy knocks",
+      "src": "patterns/bump/01-bump-bmp-into.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bump",
+        "bmp-into"
+      ],
+      "lessonId": "nb-bump",
+      "source": "ChatGPT Images",
+      "sectionId": "bmp-into"
+    },
+    "01-bump-bmp-body": {
+      "conceptId": "01-bump-bmp-body",
+      "family": "bump",
+      "title": "bump my head ON & speed bump",
+      "alt": "bump my head ON & speed bump",
+      "src": "patterns/bump/01-bump-bmp-body.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bump",
+        "bmp-body"
+      ],
+      "lessonId": "nb-bump",
+      "source": "ChatGPT Images",
+      "sectionId": "bmp-body"
+    },
+    "01-bump-bmp-up": {
+      "conceptId": "01-bump-bmp-up",
+      "family": "bump",
+      "title": "bump UP & bump BACK — office & tech superpowers",
+      "alt": "bump UP & bump BACK — office & tech superpowers",
+      "src": "patterns/bump/01-bump-bmp-up.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bump",
+        "bmp-up"
+      ],
+      "lessonId": "nb-bump",
+      "source": "ChatGPT Images",
+      "sectionId": "bmp-up"
+    },
+    "01-bump-bmp-vs": {
+      "conceptId": "01-bump-bmp-vs",
+      "family": "bump",
+      "title": "bump into vs meet vs crash",
+      "alt": "bump into vs meet vs crash",
+      "src": "patterns/bump/01-bump-bmp-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bump",
+        "bmp-vs"
+      ],
+      "lessonId": "nb-bump",
+      "source": "ChatGPT Images",
+      "sectionId": "bmp-vs"
+    },
+    "01-bump-bmp-natural": {
+      "conceptId": "01-bump-bmp-natural",
+      "family": "bump",
+      "title": "Say it naturally — “a bump in the road” & “bumpy ride”",
+      "alt": "Say it naturally — “a bump in the road” & “bumpy ride”",
+      "src": "patterns/bump/01-bump-bmp-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bump",
+        "bmp-natural"
+      ],
+      "lessonId": "nb-bump",
+      "source": "ChatGPT Images",
+      "sectionId": "bmp-natural"
+    },
+    "01-bump-bmp-speaking": {
+      "conceptId": "01-bump-bmp-speaking",
+      "family": "bump",
+      "title": "Build natural stand-up sentences with BUMP",
+      "alt": "Build natural stand-up sentences with BUMP",
+      "src": "patterns/bump/01-bump-bmp-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "bump",
+        "bmp-speaking"
+      ],
+      "lessonId": "nb-bump",
+      "source": "ChatGPT Images",
+      "sectionId": "bmp-speaking"
+    },
+    "01-bump-contrast": {
+      "conceptId": "01-bump-contrast",
+      "family": "bump",
+      "title": "related words to \"Bump\" for contrast only, include visual comparisons with closely related or commonly confused words.",
+      "alt": "related words to \"Bump\" for contrast only, include visual comparisons with closely related or commonly confused words.",
+      "src": "patterns/bump/01-bump-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "bump",
+        "contrast"
+      ],
+      "lessonId": "nb-bump",
+      "source": "ChatGPT Images"
+    },
+    "01-overwhelming-overview": {
+      "conceptId": "01-overwhelming-overview",
+      "family": "overwhelming",
+      "title": "the core meaning of \"Overwhelming\" and all its uses together.",
+      "alt": "the core meaning of \"Overwhelming\" and all its uses together.",
+      "src": "patterns/overwhelming/01-overwhelming-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "overwhelming",
+        "overview"
+      ],
+      "lessonId": "nb-overwhelming",
+      "source": "ChatGPT Images"
+    },
+    "01-overwhelming-ovw-ing": {
+      "conceptId": "01-overwhelming-ovw-ing",
+      "family": "overwhelming",
+      "title": "overwhelming (-ing) — huge workload, response, or support",
+      "alt": "overwhelming (-ing) — huge workload, response, or support",
+      "src": "patterns/overwhelming/01-overwhelming-ovw-ing.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "overwhelming",
+        "ovw-ing"
+      ],
+      "lessonId": "nb-overwhelming",
+      "source": "ChatGPT Images",
+      "sectionId": "ovw-ing"
+    },
+    "01-overwhelming-ovw-ed": {
+      "conceptId": "01-overwhelming-ovw-ed",
+      "family": "overwhelming",
+      "title": "overwhelmed (-ed) — how YOU feel under too much",
+      "alt": "overwhelmed (-ed) — how YOU feel under too much",
+      "src": "patterns/overwhelming/01-overwhelming-ovw-ed.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "overwhelming",
+        "ovw-ed"
+      ],
+      "lessonId": "nb-overwhelming",
+      "source": "ChatGPT Images",
+      "sectionId": "ovw-ed"
+    },
+    "01-overwhelming-ovw-adv": {
+      "conceptId": "01-overwhelming-ovw-adv",
+      "family": "overwhelming",
+      "title": "overwhelmingly & overwhelm — the adverb and verb",
+      "alt": "overwhelmingly & overwhelm — the adverb and verb",
+      "src": "patterns/overwhelming/01-overwhelming-ovw-adv.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "overwhelming",
+        "ovw-adv"
+      ],
+      "lessonId": "nb-overwhelming",
+      "source": "ChatGPT Images",
+      "sectionId": "ovw-adv"
+    },
+    "01-overwhelming-ovw-chooser": {
+      "conceptId": "01-overwhelming-ovw-chooser",
+      "family": "overwhelming",
+      "title": "overwhelmed, exhausted, massive or swamped?",
+      "alt": "overwhelmed, exhausted, massive or swamped?",
+      "src": "patterns/overwhelming/01-overwhelming-ovw-chooser.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "overwhelming",
+        "ovw-chooser"
+      ],
+      "lessonId": "nb-overwhelming",
+      "source": "ChatGPT Images",
+      "sectionId": "ovw-chooser"
+    },
+    "01-overwhelming-ovw-natural": {
+      "conceptId": "01-overwhelming-ovw-natural",
+      "family": "overwhelming",
+      "title": "Say it naturally — snowed under / a lot on my plate / one thing at a time",
+      "alt": "Say it naturally — snowed under / a lot on my plate / one thing at a time",
+      "src": "patterns/overwhelming/01-overwhelming-ovw-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "overwhelming",
+        "ovw-natural"
+      ],
+      "lessonId": "nb-overwhelming",
+      "source": "ChatGPT Images",
+      "sectionId": "ovw-natural"
+    },
+    "01-overwhelming-ovw-speaking": {
+      "conceptId": "01-overwhelming-ovw-speaking",
+      "family": "overwhelming",
+      "title": "Build natural stand-up sentences with OVERWHELMING",
+      "alt": "Build natural stand-up sentences with OVERWHELMING",
+      "src": "patterns/overwhelming/01-overwhelming-ovw-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "overwhelming",
+        "ovw-speaking"
+      ],
+      "lessonId": "nb-overwhelming",
+      "source": "ChatGPT Images",
+      "sectionId": "ovw-speaking"
+    },
+    "01-overwhelming-contrast": {
+      "conceptId": "01-overwhelming-contrast",
+      "family": "overwhelming",
+      "title": "related words to \"Overwhelming\" for contrast only, include visual comparisons with closely related or commonly confused words.",
+      "alt": "related words to \"Overwhelming\" for contrast only, include visual comparisons with closely related or commonly confused words.",
+      "src": "patterns/overwhelming/01-overwhelming-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "overwhelming",
+        "contrast"
+      ],
+      "lessonId": "nb-overwhelming",
+      "source": "ChatGPT Images"
+    },
+    "01-generous-overview": {
+      "conceptId": "01-generous-overview",
+      "family": "generous",
+      "title": "the core meaning of \"Generous\" and all its uses together.",
+      "alt": "the core meaning of \"Generous\" and all its uses together.",
+      "src": "patterns/generous/01-generous-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "generous",
+        "overview"
+      ],
+      "lessonId": "nb-generous",
+      "source": "ChatGPT Images"
+    },
+    "01-generous-gnr-with-to": {
+      "conceptId": "01-generous-gnr-with-to",
+      "family": "generous",
+      "title": "generous WITH (what you give) & TO (who receives)",
+      "alt": "generous WITH (what you give) & TO (who receives)",
+      "src": "patterns/generous/01-generous-gnr-with-to.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "generous",
+        "gnr-with-to"
+      ],
+      "lessonId": "nb-generous",
+      "source": "ChatGPT Images",
+      "sectionId": "gnr-with-to"
+    },
+    "01-generous-gnr-of": {
+      "conceptId": "01-generous-gnr-of",
+      "family": "generous",
+      "title": "“That’s very generous OF you!” — never “from you”",
+      "alt": "“That’s very generous OF you!” — never “from you”",
+      "src": "patterns/generous/01-generous-gnr-of.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "generous",
+        "gnr-of"
+      ],
+      "lessonId": "nb-generous",
+      "source": "ChatGPT Images",
+      "sectionId": "gnr-of"
+    },
+    "01-generous-gnr-vs": {
+      "conceptId": "01-generous-gnr-vs",
+      "family": "generous",
+      "title": "generous vs kind vs fair",
+      "alt": "generous vs kind vs fair",
+      "src": "patterns/generous/01-generous-gnr-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "generous",
+        "gnr-vs"
+      ],
+      "lessonId": "nb-generous",
+      "source": "ChatGPT Images",
+      "sectionId": "gnr-vs"
+    },
+    "01-generous-gnr-size": {
+      "conceptId": "01-generous-gnr-size",
+      "family": "generous",
+      "title": "generous portion, offer & estimate — more than enough",
+      "alt": "generous portion, offer & estimate — more than enough",
+      "src": "patterns/generous/01-generous-gnr-size.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "generous",
+        "gnr-size"
+      ],
+      "lessonId": "nb-generous",
+      "source": "ChatGPT Images",
+      "sectionId": "gnr-size"
+    },
+    "01-generous-gnr-word": {
+      "conceptId": "01-generous-gnr-word",
+      "family": "generous",
+      "title": "generosity & generously — Say it naturally",
+      "alt": "generosity & generously — Say it naturally",
+      "src": "patterns/generous/01-generous-gnr-word.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "generous",
+        "gnr-word"
+      ],
+      "lessonId": "nb-generous",
+      "source": "ChatGPT Images",
+      "sectionId": "gnr-word"
+    },
+    "01-generous-gnr-speaking": {
+      "conceptId": "01-generous-gnr-speaking",
+      "family": "generous",
+      "title": "Build natural stand-up sentences with GENEROUS",
+      "alt": "Build natural stand-up sentences with GENEROUS",
+      "src": "patterns/generous/01-generous-gnr-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "generous",
+        "gnr-speaking"
+      ],
+      "lessonId": "nb-generous",
+      "source": "ChatGPT Images",
+      "sectionId": "gnr-speaking"
+    },
+    "01-generous-contrast": {
+      "conceptId": "01-generous-contrast",
+      "family": "generous",
+      "title": "related words to \"Generous\" for contrast only, include visual comparisons with closely related or commonly confused words.",
+      "alt": "related words to \"Generous\" for contrast only, include visual comparisons with closely related or commonly confused words.",
+      "src": "patterns/generous/01-generous-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "generous",
+        "contrast"
+      ],
+      "lessonId": "nb-generous",
+      "source": "ChatGPT Images"
+    },
+    "01-messy-overview": {
+      "conceptId": "01-messy-overview",
+      "family": "messy",
+      "title": "the core meaning of \"Messy\" and all its uses together.",
+      "alt": "the core meaning of \"Messy\" and all its uses together.",
+      "src": "patterns/messy/01-messy-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "messy",
+        "overview"
+      ],
+      "lessonId": "nb-messy",
+      "source": "ChatGPT Images"
+    },
+    "01-messy-msy-phys": {
+      "conceptId": "01-messy-msy-phys",
+      "family": "messy",
+      "title": "messy desk, hair & handwriting — physical untidiness",
+      "alt": "messy desk, hair & handwriting — physical untidiness",
+      "src": "patterns/messy/01-messy-msy-phys.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "messy",
+        "msy-phys"
+      ],
+      "lessonId": "nb-messy",
+      "source": "ChatGPT Images",
+      "sectionId": "msy-phys"
+    },
+    "01-messy-msy-work": {
+      "conceptId": "01-messy-msy-work",
+      "family": "messy",
+      "title": "messy code & “things get messy” — tangled work or life",
+      "alt": "messy code & “things get messy” — tangled work or life",
+      "src": "patterns/messy/01-messy-msy-work.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "messy",
+        "msy-work"
+      ],
+      "lessonId": "nb-messy",
+      "source": "ChatGPT Images",
+      "sectionId": "msy-work"
+    },
+    "01-messy-msy-vs": {
+      "conceptId": "01-messy-msy-vs",
+      "family": "messy",
+      "title": "messy vs dirty vs chaotic",
+      "alt": "messy vs dirty vs chaotic",
+      "src": "patterns/messy/01-messy-msy-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "messy",
+        "msy-vs"
+      ],
+      "lessonId": "nb-messy",
+      "source": "ChatGPT Images",
+      "sectionId": "msy-vs"
+    },
+    "01-messy-msy-noun": {
+      "conceptId": "01-messy-msy-noun",
+      "family": "messy",
+      "title": "make a mess · clean up the mess · in a mess",
+      "alt": "make a mess · clean up the mess · in a mess",
+      "src": "patterns/messy/01-messy-msy-noun.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "messy",
+        "msy-noun"
+      ],
+      "lessonId": "nb-messy",
+      "source": "ChatGPT Images",
+      "sectionId": "msy-noun"
+    },
+    "01-messy-msy-natural": {
+      "conceptId": "01-messy-msy-natural",
+      "family": "messy",
+      "title": "Say it naturally — “I messed up!” (mess up)",
+      "alt": "Say it naturally — “I messed up!” (mess up)",
+      "src": "patterns/messy/01-messy-msy-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "messy",
+        "msy-natural"
+      ],
+      "lessonId": "nb-messy",
+      "source": "ChatGPT Images",
+      "sectionId": "msy-natural"
+    },
+    "01-messy-msy-speaking": {
+      "conceptId": "01-messy-msy-speaking",
+      "family": "messy",
+      "title": "Build natural stand-up sentences with MESSY",
+      "alt": "Build natural stand-up sentences with MESSY",
+      "src": "patterns/messy/01-messy-msy-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "messy",
+        "msy-speaking"
+      ],
+      "lessonId": "nb-messy",
+      "source": "ChatGPT Images",
+      "sectionId": "msy-speaking"
+    },
+    "01-messy-contrast": {
+      "conceptId": "01-messy-contrast",
+      "family": "messy",
+      "title": "related words to \"Messy\" for contrast only, include visual comparisons with closely related or commonly confused words.",
+      "alt": "related words to \"Messy\" for contrast only, include visual comparisons with closely related or commonly confused words.",
+      "src": "patterns/messy/01-messy-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "messy",
+        "contrast"
+      ],
+      "lessonId": "nb-messy",
+      "source": "ChatGPT Images"
+    },
+    "01-massive-overview": {
+      "conceptId": "01-massive-overview",
+      "family": "massive",
+      "title": "the core meaning of \"Massive\" and all its uses together.",
+      "alt": "the core meaning of \"Massive\" and all its uses together.",
+      "src": "patterns/massive/01-massive-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "massive",
+        "overview"
+      ],
+      "lessonId": "nb-massive",
+      "source": "ChatGPT Images"
+    },
+    "01-massive-msv-size": {
+      "conceptId": "01-massive-msv-size",
+      "family": "massive",
+      "title": "massive + noun — giant size & weight (stronger than “very massive”)",
+      "alt": "massive + noun — giant size & weight (stronger than “very massive”)",
+      "src": "patterns/massive/01-massive-msv-size.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "massive",
+        "msv-size"
+      ],
+      "lessonId": "nb-massive",
+      "source": "ChatGPT Images",
+      "sectionId": "msv-size"
+    },
+    "01-massive-msv-impact": {
+      "conceptId": "01-massive-msv-impact",
+      "family": "massive",
+      "title": "make a massive difference, win & relief — giant impact",
+      "alt": "make a massive difference, win & relief — giant impact",
+      "src": "patterns/massive/01-massive-msv-impact.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "massive",
+        "msv-impact"
+      ],
+      "lessonId": "nb-massive",
+      "source": "ChatGPT Images",
+      "sectionId": "msv-impact"
+    },
+    "01-massive-msv-vs": {
+      "conceptId": "01-massive-msv-vs",
+      "family": "massive",
+      "title": "big vs huge vs massive",
+      "alt": "big vs huge vs massive",
+      "src": "patterns/massive/01-massive-msv-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "massive",
+        "msv-vs"
+      ],
+      "lessonId": "nb-massive",
+      "source": "ChatGPT Images",
+      "sectionId": "msv-vs"
+    },
+    "01-massive-msv-word": {
+      "conceptId": "01-massive-msv-word",
+      "family": "massive",
+      "title": "massively & “on a massive scale” — word family",
+      "alt": "massively & “on a massive scale” — word family",
+      "src": "patterns/massive/01-massive-msv-word.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "massive",
+        "msv-word"
+      ],
+      "lessonId": "nb-massive",
+      "source": "ChatGPT Images",
+      "sectionId": "msv-word"
+    },
+    "01-massive-msv-natural": {
+      "conceptId": "01-massive-msv-natural",
+      "family": "massive",
+      "title": "Say it naturally — “a massive fan of” & “massive thanks”",
+      "alt": "Say it naturally — “a massive fan of” & “massive thanks”",
+      "src": "patterns/massive/01-massive-msv-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "massive",
+        "msv-natural"
+      ],
+      "lessonId": "nb-massive",
+      "source": "ChatGPT Images",
+      "sectionId": "msv-natural"
+    },
+    "01-massive-msv-speaking": {
+      "conceptId": "01-massive-msv-speaking",
+      "family": "massive",
+      "title": "Build natural stand-up sentences with MASSIVE",
+      "alt": "Build natural stand-up sentences with MASSIVE",
+      "src": "patterns/massive/01-massive-msv-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "massive",
+        "msv-speaking"
+      ],
+      "lessonId": "nb-massive",
+      "source": "ChatGPT Images",
+      "sectionId": "msv-speaking"
+    },
+    "01-massive-contrast": {
+      "conceptId": "01-massive-contrast",
+      "family": "massive",
+      "title": "related words to \"Massive\" for contrast only, include visual comparisons with closely related or commonly confused words.",
+      "alt": "related words to \"Massive\" for contrast only, include visual comparisons with closely related or commonly confused words.",
+      "src": "patterns/massive/01-massive-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "massive",
+        "contrast"
+      ],
+      "lessonId": "nb-massive",
+      "source": "ChatGPT Images"
+    },
+    "01-quiet-overview": {
+      "conceptId": "01-quiet-overview",
+      "family": "quiet",
+      "title": "the core meaning of \"Quiet\" and all its uses together.",
+      "alt": "the core meaning of \"Quiet\" and all its uses together.",
+      "src": "patterns/quiet/01-quiet-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "quiet",
+        "overview"
+      ],
+      "lessonId": "nb-quiet",
+      "source": "ChatGPT Images"
+    },
+    "01-quiet-qet-state": {
+      "conceptId": "01-quiet-qet-state",
+      "family": "quiet",
+      "title": "keep / stay quiet & quiet places (never “do silence”)",
+      "alt": "keep / stay quiet & quiet places (never “do silence”)",
+      "src": "patterns/quiet/01-quiet-qet-state.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "quiet",
+        "qet-state"
+      ],
+      "lessonId": "nb-quiet",
+      "source": "ChatGPT Images",
+      "sectionId": "qet-state"
+    },
+    "01-quiet-qet-down": {
+      "conceptId": "01-quiet-qet-down",
+      "family": "quiet",
+      "title": "quiet DOWN — when noise or busy hours drop off",
+      "alt": "quiet DOWN — when noise or busy hours drop off",
+      "src": "patterns/quiet/01-quiet-qet-down.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "quiet",
+        "qet-down"
+      ],
+      "lessonId": "nb-quiet",
+      "source": "ChatGPT Images",
+      "sectionId": "qet-down"
+    },
+    "01-quiet-qet-vs": {
+      "conceptId": "01-quiet-qet-vs",
+      "family": "quiet",
+      "title": "QUIET vs SILENT vs QUITE vs PEACEFUL",
+      "alt": "QUIET vs SILENT vs QUITE vs PEACEFUL",
+      "src": "patterns/quiet/01-quiet-qet-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "quiet",
+        "qet-vs"
+      ],
+      "lessonId": "nb-quiet",
+      "source": "ChatGPT Images",
+      "sectionId": "qet-vs"
+    },
+    "01-quiet-qet-ly": {
+      "conceptId": "01-quiet-qet-ly",
+      "family": "quiet",
+      "title": "QUIETLY — acting softly without making noise",
+      "alt": "QUIETLY — acting softly without making noise",
+      "src": "patterns/quiet/01-quiet-qet-ly.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "quiet",
+        "qet-ly"
+      ],
+      "lessonId": "nb-quiet",
+      "source": "ChatGPT Images",
+      "sectionId": "qet-ly"
+    },
+    "01-quiet-qet-natural": {
+      "conceptId": "01-quiet-qet-natural",
+      "family": "quiet",
+      "title": "Say it naturally — “peace and quiet” & “a quiet word”",
+      "alt": "Say it naturally — “peace and quiet” & “a quiet word”",
+      "src": "patterns/quiet/01-quiet-qet-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "quiet",
+        "qet-natural"
+      ],
+      "lessonId": "nb-quiet",
+      "source": "ChatGPT Images",
+      "sectionId": "qet-natural"
+    },
+    "01-quiet-qet-speaking": {
+      "conceptId": "01-quiet-qet-speaking",
+      "family": "quiet",
+      "title": "Build natural stand-up sentences with QUIET",
+      "alt": "Build natural stand-up sentences with QUIET",
+      "src": "patterns/quiet/01-quiet-qet-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "quiet",
+        "qet-speaking"
+      ],
+      "lessonId": "nb-quiet",
+      "source": "ChatGPT Images",
+      "sectionId": "qet-speaking"
+    },
+    "01-quiet-contrast": {
+      "conceptId": "01-quiet-contrast",
+      "family": "quiet",
+      "title": "related words to \"Quiet\" for contrast only, include visual comparisons with closely related or commonly confused words.",
+      "alt": "related words to \"Quiet\" for contrast only, include visual comparisons with closely related or commonly confused words.",
+      "src": "patterns/quiet/01-quiet-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "quiet",
+        "contrast"
+      ],
+      "lessonId": "nb-quiet",
+      "source": "ChatGPT Images"
     }
   }
 }
