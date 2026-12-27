@@ -40413,6 +40413,148 @@
       ],
       "lessonId": "nb-clunky",
       "source": "ChatGPT Images"
+    },
+    "01-impractical-overview": {
+      "conceptId": "01-impractical-overview",
+      "family": "impractical",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/impractical/01-impractical-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "impractical",
+        "overview"
+      ],
+      "lessonId": "nb-impractical",
+      "source": "ChatGPT Images"
+    },
+    "01-impractical-ipr-p1": {
+      "conceptId": "01-impractical-ipr-p1",
+      "family": "impractical",
+      "title": "an impractical idea / plan / design",
+      "alt": "an impractical idea / plan / design",
+      "src": "patterns/impractical/01-impractical-ipr-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "impractical",
+        "ipr-p1"
+      ],
+      "lessonId": "nb-impractical",
+      "source": "ChatGPT Images",
+      "sectionId": "ipr-p1"
+    },
+    "01-impractical-ipr-p2": {
+      "conceptId": "01-impractical-ipr-p2",
+      "family": "impractical",
+      "title": "impractical for us · it would be impractical to…",
+      "alt": "impractical for us · it would be impractical to…",
+      "src": "patterns/impractical/01-impractical-ipr-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "impractical",
+        "ipr-p2"
+      ],
+      "lessonId": "nb-impractical",
+      "source": "ChatGPT Images",
+      "sectionId": "ipr-p2"
+    },
+    "01-impractical-ipr-p3": {
+      "conceptId": "01-impractical-ipr-p3",
+      "family": "impractical",
+      "title": "impractical vs impossible vs unrealistic vs practical",
+      "alt": "impractical vs impossible vs unrealistic vs practical",
+      "src": "patterns/impractical/01-impractical-ipr-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "impractical",
+        "ipr-p3"
+      ],
+      "lessonId": "nb-impractical",
+      "source": "ChatGPT Images",
+      "sectionId": "ipr-p3"
+    },
+    "01-impractical-ipr-p4": {
+      "conceptId": "01-impractical-ipr-p4",
+      "family": "impractical",
+      "title": "in theory … in practice · practical · practically",
+      "alt": "in theory … in practice · practical · practically",
+      "src": "patterns/impractical/01-impractical-ipr-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "impractical",
+        "ipr-p4"
+      ],
+      "lessonId": "nb-impractical",
+      "source": "ChatGPT Images",
+      "sectionId": "ipr-p4"
+    },
+    "01-impractical-ipr-p5": {
+      "conceptId": "01-impractical-ipr-p5",
+      "family": "impractical",
+      "title": "Say it naturally — nice idea, but… · who’s going to clean it? · that’ll never work here",
+      "alt": "Say it naturally — nice idea, but… · who’s going to clean it? · that’ll never work here",
+      "src": "patterns/impractical/01-impractical-ipr-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "impractical",
+        "ipr-p5"
+      ],
+      "lessonId": "nb-impractical",
+      "source": "ChatGPT Images",
+      "sectionId": "ipr-p5"
+    },
+    "01-impractical-ipr-speaking": {
+      "conceptId": "01-impractical-ipr-speaking",
+      "family": "impractical",
+      "title": "Build natural stand-up sentences with IMPRACTICAL",
+      "alt": "Build natural stand-up sentences with IMPRACTICAL",
+      "src": "patterns/impractical/01-impractical-ipr-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "impractical",
+        "ipr-speaking"
+      ],
+      "lessonId": "nb-impractical",
+      "source": "ChatGPT Images",
+      "sectionId": "ipr-speaking"
+    },
+    "01-impractical-contrast": {
+      "conceptId": "01-impractical-contrast",
+      "family": "impractical",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/impractical/01-impractical-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "impractical",
+        "contrast"
+      ],
+      "lessonId": "nb-impractical",
+      "source": "ChatGPT Images"
     }
   }
 }
