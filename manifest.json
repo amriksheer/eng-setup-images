@@ -40697,6 +40697,148 @@
       ],
       "lessonId": "nb-short-sighted",
       "source": "ChatGPT Images"
+    },
+    "01-sweet-spot-overview": {
+      "conceptId": "01-sweet-spot-overview",
+      "family": "sweet-spot",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/sweet-spot/01-sweet-spot-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sweet-spot",
+        "overview"
+      ],
+      "lessonId": "nb-sweet-spot",
+      "source": "ChatGPT Images"
+    },
+    "01-sweet-spot-sws-p1": {
+      "conceptId": "01-sweet-spot-sws-p1",
+      "family": "sweet-spot",
+      "title": "the sweet spot (for…)",
+      "alt": "the sweet spot (for…)",
+      "src": "patterns/sweet-spot/01-sweet-spot-sws-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sweet-spot",
+        "sws-p1"
+      ],
+      "lessonId": "nb-sweet-spot",
+      "source": "ChatGPT Images",
+      "sectionId": "sws-p1"
+    },
+    "01-sweet-spot-sws-p2": {
+      "conceptId": "01-sweet-spot-sws-p2",
+      "family": "sweet-spot",
+      "title": "find / hit the sweet spot",
+      "alt": "find / hit the sweet spot",
+      "src": "patterns/sweet-spot/01-sweet-spot-sws-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sweet-spot",
+        "sws-p2"
+      ],
+      "lessonId": "nb-sweet-spot",
+      "source": "ChatGPT Images",
+      "sectionId": "sws-p2"
+    },
+    "01-sweet-spot-sws-p3": {
+      "conceptId": "01-sweet-spot-sws-p3",
+      "family": "sweet-spot",
+      "title": "sweet spot vs compromise vs trade-off vs threshold",
+      "alt": "sweet spot vs compromise vs trade-off vs threshold",
+      "src": "patterns/sweet-spot/01-sweet-spot-sws-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sweet-spot",
+        "sws-p3"
+      ],
+      "lessonId": "nb-sweet-spot",
+      "source": "ChatGPT Images",
+      "sectionId": "sws-p3"
+    },
+    "01-sweet-spot-sws-p4": {
+      "conceptId": "01-sweet-spot-sws-p4",
+      "family": "sweet-spot",
+      "title": "the sweet spot between A and B",
+      "alt": "the sweet spot between A and B",
+      "src": "patterns/sweet-spot/01-sweet-spot-sws-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sweet-spot",
+        "sws-p4"
+      ],
+      "lessonId": "nb-sweet-spot",
+      "source": "ChatGPT Images",
+      "sectionId": "sws-p4"
+    },
+    "01-sweet-spot-sws-p5": {
+      "conceptId": "01-sweet-spot-sws-p5",
+      "family": "sweet-spot",
+      "title": "Say it naturally — just right · spot on · not too much, not too little",
+      "alt": "Say it naturally — just right · spot on · not too much, not too little",
+      "src": "patterns/sweet-spot/01-sweet-spot-sws-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sweet-spot",
+        "sws-p5"
+      ],
+      "lessonId": "nb-sweet-spot",
+      "source": "ChatGPT Images",
+      "sectionId": "sws-p5"
+    },
+    "01-sweet-spot-sws-speaking": {
+      "conceptId": "01-sweet-spot-sws-speaking",
+      "family": "sweet-spot",
+      "title": "Build natural stand-up sentences with SWEET SPOT",
+      "alt": "Build natural stand-up sentences with SWEET SPOT",
+      "src": "patterns/sweet-spot/01-sweet-spot-sws-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sweet-spot",
+        "sws-speaking"
+      ],
+      "lessonId": "nb-sweet-spot",
+      "source": "ChatGPT Images",
+      "sectionId": "sws-speaking"
+    },
+    "01-sweet-spot-contrast": {
+      "conceptId": "01-sweet-spot-contrast",
+      "family": "sweet-spot",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/sweet-spot/01-sweet-spot-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sweet-spot",
+        "contrast"
+      ],
+      "lessonId": "nb-sweet-spot",
+      "source": "ChatGPT Images"
     }
   }
 }
