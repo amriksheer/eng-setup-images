@@ -40839,6 +40839,184 @@
       ],
       "lessonId": "nb-enabler",
       "source": "ChatGPT Images"
+    },
+    "01-sense-overview": {
+      "conceptId": "01-sense-overview",
+      "family": "sense",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/sense/01-sense-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sense",
+        "overview"
+      ],
+      "lessonId": "nb-sense",
+      "source": "ChatGPT Images"
+    },
+    "01-sense-sense-make-sense": {
+      "conceptId": "01-sense-sense-make-sense",
+      "family": "sense",
+      "title": "make sense · It makes sense to + V1 — clear, logical, smart to do",
+      "alt": "make sense · It makes sense to + V1 — clear, logical, smart to do",
+      "src": "patterns/sense/01-sense-sense-make-sense.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sense",
+        "sense-make-sense"
+      ],
+      "lessonId": "nb-sense",
+      "source": "ChatGPT Images",
+      "sectionId": "sense-make-sense"
+    },
+    "01-sense-sense-of-of": {
+      "conceptId": "01-sense-sense-of-of",
+      "family": "sense",
+      "title": "make sense of + something — figure out something confusing",
+      "alt": "make sense of + something — figure out something confusing",
+      "src": "patterns/sense/01-sense-sense-of-of.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sense",
+        "sense-of-of"
+      ],
+      "lessonId": "nb-sense",
+      "source": "ChatGPT Images",
+      "sectionId": "sense-of-of"
+    },
+    "01-sense-sense-verb": {
+      "conceptId": "01-sense-sense-verb",
+      "family": "sense",
+      "title": "sense (verb) — pick up a mood, danger, or unspoken feeling",
+      "alt": "sense (verb) — pick up a mood, danger, or unspoken feeling",
+      "src": "patterns/sense/01-sense-sense-verb.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sense",
+        "sense-verb"
+      ],
+      "lessonId": "nb-sense",
+      "source": "ChatGPT Images",
+      "sectionId": "sense-verb"
+    },
+    "01-sense-sense-of-noun": {
+      "conceptId": "01-sense-sense-of-noun",
+      "family": "sense",
+      "title": "a sense of … · common sense — inner feelings and practical wisdom",
+      "alt": "a sense of … · common sense — inner feelings and practical wisdom",
+      "src": "patterns/sense/01-sense-sense-of-noun.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sense",
+        "sense-of-noun"
+      ],
+      "lessonId": "nb-sense",
+      "source": "ChatGPT Images",
+      "sectionId": "sense-of-noun"
+    },
+    "01-sense-sense-in-a-sense": {
+      "conceptId": "01-sense-sense-in-a-sense",
+      "family": "sense",
+      "title": "in a sense · in every sense — partly true vs completely true",
+      "alt": "in a sense · in every sense — partly true vs completely true",
+      "src": "patterns/sense/01-sense-sense-in-a-sense.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sense",
+        "sense-in-a-sense"
+      ],
+      "lessonId": "nb-sense",
+      "source": "ChatGPT Images",
+      "sectionId": "sense-in-a-sense"
+    },
+    "01-sense-sense-sensible-sensitive": {
+      "conceptId": "01-sense-sense-sensible-sensitive",
+      "family": "sense",
+      "title": "sensible vs sensitive — practical & wise vs reactive & delicate",
+      "alt": "sensible vs sensitive — practical & wise vs reactive & delicate",
+      "src": "patterns/sense/01-sense-sense-sensible-sensitive.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sense",
+        "sense-sensible-sensitive"
+      ],
+      "lessonId": "nb-sense",
+      "source": "ChatGPT Images",
+      "sectionId": "sense-sensible-sensitive"
+    },
+    "01-sense-sense-say-naturally": {
+      "conceptId": "01-sense-sense-say-naturally",
+      "family": "sense",
+      "title": "Say it naturally — everyday “sense” lines people actually use",
+      "alt": "Say it naturally — everyday “sense” lines people actually use",
+      "src": "patterns/sense/01-sense-sense-say-naturally.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sense",
+        "sense-say-naturally"
+      ],
+      "lessonId": "nb-sense",
+      "source": "ChatGPT Images",
+      "sectionId": "sense-say-naturally"
+    },
+    "01-sense-sns-speaking": {
+      "conceptId": "01-sense-sns-speaking",
+      "family": "sense",
+      "title": "Build natural stand-up sentences with SENSE",
+      "alt": "Build natural stand-up sentences with SENSE",
+      "src": "patterns/sense/01-sense-sns-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "sense",
+        "sns-speaking"
+      ],
+      "lessonId": "nb-sense",
+      "source": "ChatGPT Images",
+      "sectionId": "sns-speaking"
+    },
+    "01-sense-contrast": {
+      "conceptId": "01-sense-contrast",
+      "family": "sense",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/sense/01-sense-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sense",
+        "contrast"
+      ],
+      "lessonId": "nb-sense",
+      "source": "ChatGPT Images"
     }
   }
 }
