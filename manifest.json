@@ -39419,6 +39419,148 @@
       ],
       "lessonId": "nb-assume",
       "source": "ChatGPT Images"
+    },
+    "01-consider-overview": {
+      "conceptId": "01-consider-overview",
+      "family": "consider",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/consider/01-consider-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "consider",
+        "overview"
+      ],
+      "lessonId": "nb-consider",
+      "source": "ChatGPT Images"
+    },
+    "01-consider-cns-ing": {
+      "conceptId": "01-consider-cns-ing",
+      "family": "consider",
+      "title": "consider + V-ing — never “consider to”",
+      "alt": "consider + V-ing — never “consider to”",
+      "src": "patterns/consider/01-consider-cns-ing.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "consider",
+        "cns-ing"
+      ],
+      "lessonId": "nb-consider",
+      "source": "ChatGPT Images",
+      "sectionId": "cns-ing"
+    },
+    "01-consider-cns-label": {
+      "conceptId": "01-consider-cns-label",
+      "family": "consider",
+      "title": "consider X Y & “Consider it done!” — no “as” needed",
+      "alt": "consider X Y & “Consider it done!” — no “as” needed",
+      "src": "patterns/consider/01-consider-cns-label.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "consider",
+        "cns-label"
+      ],
+      "lessonId": "nb-consider",
+      "source": "ChatGPT Images",
+      "sectionId": "cns-label"
+    },
+    "01-consider-cns-weigh": {
+      "conceptId": "01-consider-cns-weigh",
+      "family": "consider",
+      "title": "consider the cost / whether — weighing every side",
+      "alt": "consider the cost / whether — weighing every side",
+      "src": "patterns/consider/01-consider-cns-weigh.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "consider",
+        "cns-weigh"
+      ],
+      "lessonId": "nb-consider",
+      "source": "ChatGPT Images",
+      "sectionId": "cns-weigh"
+    },
+    "01-consider-cns-vs": {
+      "conceptId": "01-consider-cns-vs",
+      "family": "consider",
+      "title": "consider vs think about vs regard",
+      "alt": "consider vs think about vs regard",
+      "src": "patterns/consider/01-consider-cns-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "consider",
+        "cns-vs"
+      ],
+      "lessonId": "nb-consider",
+      "source": "ChatGPT Images",
+      "sectionId": "cns-vs"
+    },
+    "01-consider-cns-word": {
+      "conceptId": "01-consider-cns-word",
+      "family": "consider",
+      "title": "consideration & considerate — Say it naturally",
+      "alt": "consideration & considerate — Say it naturally",
+      "src": "patterns/consider/01-consider-cns-word.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "consider",
+        "cns-word"
+      ],
+      "lessonId": "nb-consider",
+      "source": "ChatGPT Images",
+      "sectionId": "cns-word"
+    },
+    "01-consider-cns-speaking": {
+      "conceptId": "01-consider-cns-speaking",
+      "family": "consider",
+      "title": "Build natural stand-up sentences with CONSIDER",
+      "alt": "Build natural stand-up sentences with CONSIDER",
+      "src": "patterns/consider/01-consider-cns-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "consider",
+        "cns-speaking"
+      ],
+      "lessonId": "nb-consider",
+      "source": "ChatGPT Images",
+      "sectionId": "cns-speaking"
+    },
+    "01-consider-contrast": {
+      "conceptId": "01-consider-contrast",
+      "family": "consider",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/consider/01-consider-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "consider",
+        "contrast"
+      ],
+      "lessonId": "nb-consider",
+      "source": "ChatGPT Images"
     }
   }
 }
