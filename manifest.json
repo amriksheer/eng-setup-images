@@ -42579,6 +42579,148 @@
       ],
       "lessonId": "nb-coincidence",
       "source": "ChatGPT Images"
+    },
+    "01-culprit-overview": {
+      "conceptId": "01-culprit-overview",
+      "family": "culprit",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/culprit/01-culprit-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "culprit",
+        "overview"
+      ],
+      "lessonId": "nb-culprit",
+      "source": "ChatGPT Images"
+    },
+    "01-culprit-clp-p1": {
+      "conceptId": "01-culprit-clp-p1",
+      "family": "culprit",
+      "title": "The culprit was an old cache",
+      "alt": "The culprit was an old cache",
+      "src": "patterns/culprit/01-culprit-clp-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "culprit",
+        "clp-p1"
+      ],
+      "lessonId": "nb-culprit",
+      "source": "ChatGPT Images",
+      "sectionId": "clp-p1"
+    },
+    "01-culprit-clp-p2": {
+      "conceptId": "01-culprit-clp-p2",
+      "family": "culprit",
+      "title": "the likely culprit · the main culprit · the real culprit",
+      "alt": "the likely culprit · the main culprit · the real culprit",
+      "src": "patterns/culprit/01-culprit-clp-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "culprit",
+        "clp-p2"
+      ],
+      "lessonId": "nb-culprit",
+      "source": "ChatGPT Images",
+      "sectionId": "clp-p2"
+    },
+    "01-culprit-clp-p3": {
+      "conceptId": "01-culprit-clp-p3",
+      "family": "culprit",
+      "title": "culprit vs suspect vs victim vs cause",
+      "alt": "culprit vs suspect vs victim vs cause",
+      "src": "patterns/culprit/01-culprit-clp-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "culprit",
+        "clp-p3"
+      ],
+      "lessonId": "nb-culprit",
+      "source": "ChatGPT Images",
+      "sectionId": "clp-p3"
+    },
+    "01-culprit-clp-p4": {
+      "conceptId": "01-culprit-clp-p4",
+      "family": "culprit",
+      "title": "the usual culprits · X is to blame · X is behind it",
+      "alt": "the usual culprits · X is to blame · X is behind it",
+      "src": "patterns/culprit/01-culprit-clp-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "culprit",
+        "clp-p4"
+      ],
+      "lessonId": "nb-culprit",
+      "source": "ChatGPT Images",
+      "sectionId": "clp-p4"
+    },
+    "01-culprit-clp-p5": {
+      "conceptId": "01-culprit-clp-p5",
+      "family": "culprit",
+      "title": "Say it naturally — found it! · it was the cache all along · guilty!",
+      "alt": "Say it naturally — found it! · it was the cache all along · guilty!",
+      "src": "patterns/culprit/01-culprit-clp-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "culprit",
+        "clp-p5"
+      ],
+      "lessonId": "nb-culprit",
+      "source": "ChatGPT Images",
+      "sectionId": "clp-p5"
+    },
+    "01-culprit-clp-speaking": {
+      "conceptId": "01-culprit-clp-speaking",
+      "family": "culprit",
+      "title": "Build natural stand-up sentences with CULPRIT",
+      "alt": "Build natural stand-up sentences with CULPRIT",
+      "src": "patterns/culprit/01-culprit-clp-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "culprit",
+        "clp-speaking"
+      ],
+      "lessonId": "nb-culprit",
+      "source": "ChatGPT Images",
+      "sectionId": "clp-speaking"
+    },
+    "01-culprit-contrast": {
+      "conceptId": "01-culprit-contrast",
+      "family": "culprit",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/culprit/01-culprit-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "culprit",
+        "contrast"
+      ],
+      "lessonId": "nb-culprit",
+      "source": "ChatGPT Images"
     }
   }
 }
