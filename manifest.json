@@ -36579,6 +36579,716 @@
       ],
       "lessonId": "nb-jet-lag",
       "source": "ChatGPT Images"
+    },
+    "01-allergy-overview": {
+      "conceptId": "01-allergy-overview",
+      "family": "allergy",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/allergy/01-allergy-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "allergy",
+        "overview"
+      ],
+      "lessonId": "nb-allergy",
+      "source": "ChatGPT Images"
+    },
+    "01-allergy-llr-p1": {
+      "conceptId": "01-allergy-llr-p1",
+      "family": "allergy",
+      "title": "allergy · allergic to · trigger",
+      "alt": "allergy · allergic to · trigger",
+      "src": "patterns/allergy/01-allergy-llr-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "allergy",
+        "llr-p1"
+      ],
+      "lessonId": "nb-allergy",
+      "source": "ChatGPT Images",
+      "sectionId": "llr-p1"
+    },
+    "01-allergy-llr-p2": {
+      "conceptId": "01-allergy-llr-p2",
+      "family": "allergy",
+      "title": "How strong: mild · severe · reaction",
+      "alt": "How strong: mild · severe · reaction",
+      "src": "patterns/allergy/01-allergy-llr-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "allergy",
+        "llr-p2"
+      ],
+      "lessonId": "nb-allergy",
+      "source": "ChatGPT Images",
+      "sectionId": "llr-p2"
+    },
+    "01-allergy-llr-p3": {
+      "conceptId": "01-allergy-llr-p3",
+      "family": "allergy",
+      "title": "Allergy, intolerance or preference? — choosing the word",
+      "alt": "Allergy, intolerance or preference? — choosing the word",
+      "src": "patterns/allergy/01-allergy-llr-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "allergy",
+        "llr-p3"
+      ],
+      "lessonId": "nb-allergy",
+      "source": "ChatGPT Images",
+      "sectionId": "llr-p3"
+    },
+    "01-allergy-llr-p4": {
+      "conceptId": "01-allergy-llr-p4",
+      "family": "allergy",
+      "title": "Keeping safe: avoid · contain · carry",
+      "alt": "Keeping safe: avoid · contain · carry",
+      "src": "patterns/allergy/01-allergy-llr-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "allergy",
+        "llr-p4"
+      ],
+      "lessonId": "nb-allergy",
+      "source": "ChatGPT Images",
+      "sectionId": "llr-p4"
+    },
+    "01-allergy-llr-p5": {
+      "conceptId": "01-allergy-llr-p5",
+      "family": "allergy",
+      "title": "Say it naturally — allergy instead of long phrases",
+      "alt": "Say it naturally — allergy instead of long phrases",
+      "src": "patterns/allergy/01-allergy-llr-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "allergy",
+        "llr-p5"
+      ],
+      "lessonId": "nb-allergy",
+      "source": "ChatGPT Images",
+      "sectionId": "llr-p5"
+    },
+    "01-allergy-llr-speaking": {
+      "conceptId": "01-allergy-llr-speaking",
+      "family": "allergy",
+      "title": "Tell a host or restaurant about an allergy, naturally",
+      "alt": "Tell a host or restaurant about an allergy, naturally",
+      "src": "patterns/allergy/01-allergy-llr-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "allergy",
+        "llr-speaking"
+      ],
+      "lessonId": "nb-allergy",
+      "source": "ChatGPT Images",
+      "sectionId": "llr-speaking"
+    },
+    "01-allergy-contrast": {
+      "conceptId": "01-allergy-contrast",
+      "family": "allergy",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/allergy/01-allergy-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "allergy",
+        "contrast"
+      ],
+      "lessonId": "nb-allergy",
+      "source": "ChatGPT Images"
+    },
+    "01-fatigue-overview": {
+      "conceptId": "01-fatigue-overview",
+      "family": "fatigue",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/fatigue/01-fatigue-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "fatigue",
+        "overview"
+      ],
+      "lessonId": "nb-fatigue",
+      "source": "ChatGPT Images"
+    },
+    "01-fatigue-ftg-p1": {
+      "conceptId": "01-fatigue-ftg-p1",
+      "family": "fatigue",
+      "title": "fatigue · extreme / constant fatigue",
+      "alt": "fatigue · extreme / constant fatigue",
+      "src": "patterns/fatigue/01-fatigue-ftg-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fatigue",
+        "ftg-p1"
+      ],
+      "lessonId": "nb-fatigue",
+      "source": "ChatGPT Images",
+      "sectionId": "ftg-p1"
+    },
+    "01-fatigue-ftg-p2": {
+      "conceptId": "01-fatigue-ftg-p2",
+      "family": "fatigue",
+      "title": "feel fatigued · signs of fatigue",
+      "alt": "feel fatigued · signs of fatigue",
+      "src": "patterns/fatigue/01-fatigue-ftg-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fatigue",
+        "ftg-p2"
+      ],
+      "lessonId": "nb-fatigue",
+      "source": "ChatGPT Images",
+      "sectionId": "ftg-p2"
+    },
+    "01-fatigue-ftg-p3": {
+      "conceptId": "01-fatigue-ftg-p3",
+      "family": "fatigue",
+      "title": "fatigue vs tiredness vs exhaustion vs sleepiness",
+      "alt": "fatigue vs tiredness vs exhaustion vs sleepiness",
+      "src": "patterns/fatigue/01-fatigue-ftg-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fatigue",
+        "ftg-p3"
+      ],
+      "lessonId": "nb-fatigue",
+      "source": "ChatGPT Images",
+      "sectionId": "ftg-p3"
+    },
+    "01-fatigue-ftg-p4": {
+      "conceptId": "01-fatigue-ftg-p4",
+      "family": "fatigue",
+      "title": "alert fatigue · decision fatigue · screen fatigue",
+      "alt": "alert fatigue · decision fatigue · screen fatigue",
+      "src": "patterns/fatigue/01-fatigue-ftg-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fatigue",
+        "ftg-p4"
+      ],
+      "lessonId": "nb-fatigue",
+      "source": "ChatGPT Images",
+      "sectionId": "ftg-p4"
+    },
+    "01-fatigue-ftg-p5": {
+      "conceptId": "01-fatigue-ftg-p5",
+      "family": "fatigue",
+      "title": "Say it naturally — I’m worn out · I’ve got no energy · I can’t keep my eyes open",
+      "alt": "Say it naturally — I’m worn out · I’ve got no energy · I can’t keep my eyes open",
+      "src": "patterns/fatigue/01-fatigue-ftg-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fatigue",
+        "ftg-p5"
+      ],
+      "lessonId": "nb-fatigue",
+      "source": "ChatGPT Images",
+      "sectionId": "ftg-p5"
+    },
+    "01-fatigue-ftg-speaking": {
+      "conceptId": "01-fatigue-ftg-speaking",
+      "family": "fatigue",
+      "title": "Build natural stand-up sentences with FATIGUE",
+      "alt": "Build natural stand-up sentences with FATIGUE",
+      "src": "patterns/fatigue/01-fatigue-ftg-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "fatigue",
+        "ftg-speaking"
+      ],
+      "lessonId": "nb-fatigue",
+      "source": "ChatGPT Images",
+      "sectionId": "ftg-speaking"
+    },
+    "01-fatigue-contrast": {
+      "conceptId": "01-fatigue-contrast",
+      "family": "fatigue",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/fatigue/01-fatigue-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "fatigue",
+        "contrast"
+      ],
+      "lessonId": "nb-fatigue",
+      "source": "ChatGPT Images"
+    },
+    "01-contagious-overview": {
+      "conceptId": "01-contagious-overview",
+      "family": "contagious",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/contagious/01-contagious-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "contagious",
+        "overview"
+      ],
+      "lessonId": "nb-contagious",
+      "source": "ChatGPT Images"
+    },
+    "01-contagious-coa-p1": {
+      "conceptId": "01-contagious-coa-p1",
+      "family": "contagious",
+      "title": "be contagious · highly contagious · Is it contagious?",
+      "alt": "be contagious · highly contagious · Is it contagious?",
+      "src": "patterns/contagious/01-contagious-coa-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "contagious",
+        "coa-p1"
+      ],
+      "lessonId": "nb-contagious",
+      "source": "ChatGPT Images",
+      "sectionId": "coa-p1"
+    },
+    "01-contagious-coa-p2": {
+      "conceptId": "01-contagious-coa-p2",
+      "family": "contagious",
+      "title": "a contagious laugh / smile / energy",
+      "alt": "a contagious laugh / smile / energy",
+      "src": "patterns/contagious/01-contagious-coa-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "contagious",
+        "coa-p2"
+      ],
+      "lessonId": "nb-contagious",
+      "source": "ChatGPT Images",
+      "sectionId": "coa-p2"
+    },
+    "01-contagious-coa-p3": {
+      "conceptId": "01-contagious-coa-p3",
+      "family": "contagious",
+      "title": "contagious vs infectious vs viral vs toxic",
+      "alt": "contagious vs infectious vs viral vs toxic",
+      "src": "patterns/contagious/01-contagious-coa-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "contagious",
+        "coa-p3"
+      ],
+      "lessonId": "nb-contagious",
+      "source": "ChatGPT Images",
+      "sectionId": "coa-p3"
+    },
+    "01-contagious-coa-p4": {
+      "conceptId": "01-contagious-coa-p4",
+      "family": "contagious",
+      "title": "catch X from · give / pass / spread X to",
+      "alt": "catch X from · give / pass / spread X to",
+      "src": "patterns/contagious/01-contagious-coa-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "contagious",
+        "coa-p4"
+      ],
+      "lessonId": "nb-contagious",
+      "source": "ChatGPT Images",
+      "sectionId": "coa-p4"
+    },
+    "01-contagious-coa-p5": {
+      "conceptId": "01-contagious-coa-p5",
+      "family": "contagious",
+      "title": "Say it naturally — there’s something going around · don’t give it to me!",
+      "alt": "Say it naturally — there’s something going around · don’t give it to me!",
+      "src": "patterns/contagious/01-contagious-coa-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "contagious",
+        "coa-p5"
+      ],
+      "lessonId": "nb-contagious",
+      "source": "ChatGPT Images",
+      "sectionId": "coa-p5"
+    },
+    "01-contagious-coa-speaking": {
+      "conceptId": "01-contagious-coa-speaking",
+      "family": "contagious",
+      "title": "Build natural work sentences with CONTAGIOUS",
+      "alt": "Build natural work sentences with CONTAGIOUS",
+      "src": "patterns/contagious/01-contagious-coa-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "contagious",
+        "coa-speaking"
+      ],
+      "lessonId": "nb-contagious",
+      "source": "ChatGPT Images",
+      "sectionId": "coa-speaking"
+    },
+    "01-contagious-contrast": {
+      "conceptId": "01-contagious-contrast",
+      "family": "contagious",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/contagious/01-contagious-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "contagious",
+        "contrast"
+      ],
+      "lessonId": "nb-contagious",
+      "source": "ChatGPT Images"
+    },
+    "01-frustrated-overview": {
+      "conceptId": "01-frustrated-overview",
+      "family": "frustrated",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/frustrated/01-frustrated-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "frustrated",
+        "overview"
+      ],
+      "lessonId": "nb-frustrated",
+      "source": "ChatGPT Images"
+    },
+    "01-frustrated-frs-ed": {
+      "conceptId": "01-frustrated-frs-ed",
+      "family": "frustrated",
+      "title": "frustrated WITH / BY — never “from” or “I am frustrating”",
+      "alt": "frustrated WITH / BY — never “from” or “I am frustrating”",
+      "src": "patterns/frustrated/01-frustrated-frs-ed.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "frustrated",
+        "frs-ed"
+      ],
+      "lessonId": "nb-frustrated",
+      "source": "ChatGPT Images",
+      "sectionId": "frs-ed"
+    },
+    "01-frustrated-frs-ing": {
+      "conceptId": "01-frustrated-frs-ing",
+      "family": "frustrated",
+      "title": "frustrating (-ing) — describing the annoying cause",
+      "alt": "frustrating (-ing) — describing the annoying cause",
+      "src": "patterns/frustrated/01-frustrated-frs-ing.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "frustrated",
+        "frs-ing"
+      ],
+      "lessonId": "nb-frustrated",
+      "source": "ChatGPT Images",
+      "sectionId": "frs-ing"
+    },
+    "01-frustrated-frs-vs": {
+      "conceptId": "01-frustrated-frs-vs",
+      "family": "frustrated",
+      "title": "frustrated vs angry vs annoyed",
+      "alt": "frustrated vs angry vs annoyed",
+      "src": "patterns/frustrated/01-frustrated-frs-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "frustrated",
+        "frs-vs"
+      ],
+      "lessonId": "nb-frustrated",
+      "source": "ChatGPT Images",
+      "sectionId": "frs-vs"
+    },
+    "01-frustrated-frs-word": {
+      "conceptId": "01-frustrated-frs-word",
+      "family": "frustrated",
+      "title": "frustration — “out of frustration” & “source of frustration”",
+      "alt": "frustration — “out of frustration” & “source of frustration”",
+      "src": "patterns/frustrated/01-frustrated-frs-word.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "frustrated",
+        "frs-word"
+      ],
+      "lessonId": "nb-frustrated",
+      "source": "ChatGPT Images",
+      "sectionId": "frs-word"
+    },
+    "01-frustrated-frs-natural": {
+      "conceptId": "01-frustrated-frs-natural",
+      "family": "frustrated",
+      "title": "Say it naturally — “beyond frustrating” & “hit a wall”",
+      "alt": "Say it naturally — “beyond frustrating” & “hit a wall”",
+      "src": "patterns/frustrated/01-frustrated-frs-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "frustrated",
+        "frs-natural"
+      ],
+      "lessonId": "nb-frustrated",
+      "source": "ChatGPT Images",
+      "sectionId": "frs-natural"
+    },
+    "01-frustrated-frs-speaking": {
+      "conceptId": "01-frustrated-frs-speaking",
+      "family": "frustrated",
+      "title": "Build natural stand-up sentences with FRUSTRATED",
+      "alt": "Build natural stand-up sentences with FRUSTRATED",
+      "src": "patterns/frustrated/01-frustrated-frs-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "frustrated",
+        "frs-speaking"
+      ],
+      "lessonId": "nb-frustrated",
+      "source": "ChatGPT Images",
+      "sectionId": "frs-speaking"
+    },
+    "01-frustrated-contrast": {
+      "conceptId": "01-frustrated-contrast",
+      "family": "frustrated",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/frustrated/01-frustrated-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "frustrated",
+        "contrast"
+      ],
+      "lessonId": "nb-frustrated",
+      "source": "ChatGPT Images"
+    },
+    "01-calm-overview": {
+      "conceptId": "01-calm-overview",
+      "family": "calm",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/calm/01-calm-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "calm",
+        "overview"
+      ],
+      "lessonId": "nb-calm",
+      "source": "ChatGPT Images"
+    },
+    "01-calm-clm-stay": {
+      "conceptId": "01-calm-clm-stay",
+      "family": "calm",
+      "title": "stay / keep CALM — steady under pressure (silent L!)",
+      "alt": "stay / keep CALM — steady under pressure (silent L!)",
+      "src": "patterns/calm/01-calm-clm-stay.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "calm",
+        "clm-stay"
+      ],
+      "lessonId": "nb-calm",
+      "source": "ChatGPT Images",
+      "sectionId": "clm-stay"
+    },
+    "01-calm-clm-down": {
+      "conceptId": "01-calm-clm-down",
+      "family": "calm",
+      "title": "calm DOWN — cooling anger, crying, or panic (separable!)",
+      "alt": "calm DOWN — cooling anger, crying, or panic (separable!)",
+      "src": "patterns/calm/01-calm-clm-down.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "calm",
+        "clm-down"
+      ],
+      "lessonId": "nb-calm",
+      "source": "ChatGPT Images",
+      "sectionId": "clm-down"
+    },
+    "01-calm-clm-vs": {
+      "conceptId": "01-calm-clm-vs",
+      "family": "calm",
+      "title": "calm vs quiet vs peaceful vs relaxed",
+      "alt": "calm vs quiet vs peaceful vs relaxed",
+      "src": "patterns/calm/01-calm-clm-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "calm",
+        "clm-vs"
+      ],
+      "lessonId": "nb-calm",
+      "source": "ChatGPT Images",
+      "sectionId": "clm-vs"
+    },
+    "01-calm-clm-ly": {
+      "conceptId": "01-calm-clm-ly",
+      "family": "calm",
+      "title": "calmly (-ly) & calm your nerves",
+      "alt": "calmly (-ly) & calm your nerves",
+      "src": "patterns/calm/01-calm-clm-ly.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "calm",
+        "clm-ly"
+      ],
+      "lessonId": "nb-calm",
+      "source": "ChatGPT Images",
+      "sectionId": "clm-ly"
+    },
+    "01-calm-clm-natural": {
+      "conceptId": "01-calm-clm-natural",
+      "family": "calm",
+      "title": "Say it naturally — “calm before the storm” & poise",
+      "alt": "Say it naturally — “calm before the storm” & poise",
+      "src": "patterns/calm/01-calm-clm-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "calm",
+        "clm-natural"
+      ],
+      "lessonId": "nb-calm",
+      "source": "ChatGPT Images",
+      "sectionId": "clm-natural"
+    },
+    "01-calm-clm-speaking": {
+      "conceptId": "01-calm-clm-speaking",
+      "family": "calm",
+      "title": "Build natural stand-up sentences with CALM",
+      "alt": "Build natural stand-up sentences with CALM",
+      "src": "patterns/calm/01-calm-clm-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "calm",
+        "clm-speaking"
+      ],
+      "lessonId": "nb-calm",
+      "source": "ChatGPT Images",
+      "sectionId": "clm-speaking"
+    },
+    "01-calm-contrast": {
+      "conceptId": "01-calm-contrast",
+      "family": "calm",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/calm/01-calm-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "calm",
+        "contrast"
+      ],
+      "lessonId": "nb-calm",
+      "source": "ChatGPT Images"
     }
   }
 }
