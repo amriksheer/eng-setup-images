@@ -39987,6 +39987,148 @@
       ],
       "lessonId": "nb-intuitive",
       "source": "ChatGPT Images"
+    },
+    "01-user-friendly-overview": {
+      "conceptId": "01-user-friendly-overview",
+      "family": "user-friendly",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/user-friendly/01-user-friendly-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "user-friendly",
+        "overview"
+      ],
+      "lessonId": "nb-user-friendly",
+      "source": "ChatGPT Images"
+    },
+    "01-user-friendly-ufr-p1": {
+      "conceptId": "01-user-friendly-ufr-p1",
+      "family": "user-friendly",
+      "title": "a user-friendly app / form / website",
+      "alt": "a user-friendly app / form / website",
+      "src": "patterns/user-friendly/01-user-friendly-ufr-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "user-friendly",
+        "ufr-p1"
+      ],
+      "lessonId": "nb-user-friendly",
+      "source": "ChatGPT Images",
+      "sectionId": "ufr-p1"
+    },
+    "01-user-friendly-ufr-p2": {
+      "conceptId": "01-user-friendly-ufr-p2",
+      "family": "user-friendly",
+      "title": "make it more user-friendly · user-friendliness",
+      "alt": "make it more user-friendly · user-friendliness",
+      "src": "patterns/user-friendly/01-user-friendly-ufr-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "user-friendly",
+        "ufr-p2"
+      ],
+      "lessonId": "nb-user-friendly",
+      "source": "ChatGPT Images",
+      "sectionId": "ufr-p2"
+    },
+    "01-user-friendly-ufr-p3": {
+      "conceptId": "01-user-friendly-ufr-p3",
+      "family": "user-friendly",
+      "title": "user-friendly vs intuitive vs accessible vs convenient",
+      "alt": "user-friendly vs intuitive vs accessible vs convenient",
+      "src": "patterns/user-friendly/01-user-friendly-ufr-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "user-friendly",
+        "ufr-p3"
+      ],
+      "lessonId": "nb-user-friendly",
+      "source": "ChatGPT Images",
+      "sectionId": "ufr-p3"
+    },
+    "01-user-friendly-ufr-p4": {
+      "conceptId": "01-user-friendly-ufr-p4",
+      "family": "user-friendly",
+      "title": "beginner-friendly · family-friendly · eco-friendly · mobile-friendly",
+      "alt": "beginner-friendly · family-friendly · eco-friendly · mobile-friendly",
+      "src": "patterns/user-friendly/01-user-friendly-ufr-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "user-friendly",
+        "ufr-p4"
+      ],
+      "lessonId": "nb-user-friendly",
+      "source": "ChatGPT Images",
+      "sectionId": "ufr-p4"
+    },
+    "01-user-friendly-ufr-p5": {
+      "conceptId": "01-user-friendly-ufr-p5",
+      "family": "user-friendly",
+      "title": "Say it naturally — it’s easy to use · it’s a pain to use · whoever designed this…",
+      "alt": "Say it naturally — it’s easy to use · it’s a pain to use · whoever designed this…",
+      "src": "patterns/user-friendly/01-user-friendly-ufr-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "user-friendly",
+        "ufr-p5"
+      ],
+      "lessonId": "nb-user-friendly",
+      "source": "ChatGPT Images",
+      "sectionId": "ufr-p5"
+    },
+    "01-user-friendly-ufr-speaking": {
+      "conceptId": "01-user-friendly-ufr-speaking",
+      "family": "user-friendly",
+      "title": "Build natural stand-up sentences with USER-FRIENDLY",
+      "alt": "Build natural stand-up sentences with USER-FRIENDLY",
+      "src": "patterns/user-friendly/01-user-friendly-ufr-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "user-friendly",
+        "ufr-speaking"
+      ],
+      "lessonId": "nb-user-friendly",
+      "source": "ChatGPT Images",
+      "sectionId": "ufr-speaking"
+    },
+    "01-user-friendly-contrast": {
+      "conceptId": "01-user-friendly-contrast",
+      "family": "user-friendly",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/user-friendly/01-user-friendly-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "user-friendly",
+        "contrast"
+      ],
+      "lessonId": "nb-user-friendly",
+      "source": "ChatGPT Images"
     }
   }
 }
