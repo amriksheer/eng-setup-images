@@ -40555,6 +40555,148 @@
       ],
       "lessonId": "nb-impractical",
       "source": "ChatGPT Images"
+    },
+    "01-short-sighted-overview": {
+      "conceptId": "01-short-sighted-overview",
+      "family": "short-sighted",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/short-sighted/01-short-sighted-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "short-sighted",
+        "overview"
+      ],
+      "lessonId": "nb-short-sighted",
+      "source": "ChatGPT Images"
+    },
+    "01-short-sighted-shs-p1": {
+      "conceptId": "01-short-sighted-shs-p1",
+      "family": "short-sighted",
+      "title": "a short-sighted decision / policy / cut",
+      "alt": "a short-sighted decision / policy / cut",
+      "src": "patterns/short-sighted/01-short-sighted-shs-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "short-sighted",
+        "shs-p1"
+      ],
+      "lessonId": "nb-short-sighted",
+      "source": "ChatGPT Images",
+      "sectionId": "shs-p1"
+    },
+    "01-short-sighted-shs-p2": {
+      "conceptId": "01-short-sighted-shs-p2",
+      "family": "short-sighted",
+      "title": "it’s short-sighted to… · a bit short-sighted",
+      "alt": "it’s short-sighted to… · a bit short-sighted",
+      "src": "patterns/short-sighted/01-short-sighted-shs-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "short-sighted",
+        "shs-p2"
+      ],
+      "lessonId": "nb-short-sighted",
+      "source": "ChatGPT Images",
+      "sectionId": "shs-p2"
+    },
+    "01-short-sighted-shs-p3": {
+      "conceptId": "01-short-sighted-shs-p3",
+      "family": "short-sighted",
+      "title": "short-sighted vs short-term vs hasty vs far-sighted",
+      "alt": "short-sighted vs short-term vs hasty vs far-sighted",
+      "src": "patterns/short-sighted/01-short-sighted-shs-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "short-sighted",
+        "shs-p3"
+      ],
+      "lessonId": "nb-short-sighted",
+      "source": "ChatGPT Images",
+      "sectionId": "shs-p3"
+    },
+    "01-short-sighted-shs-p4": {
+      "conceptId": "01-short-sighted-shs-p4",
+      "family": "short-sighted",
+      "title": "I’m short-sighted (eyes) · short-sightedness",
+      "alt": "I’m short-sighted (eyes) · short-sightedness",
+      "src": "patterns/short-sighted/01-short-sighted-shs-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "short-sighted",
+        "shs-p4"
+      ],
+      "lessonId": "nb-short-sighted",
+      "source": "ChatGPT Images",
+      "sectionId": "shs-p4"
+    },
+    "01-short-sighted-shs-p5": {
+      "conceptId": "01-short-sighted-shs-p5",
+      "family": "short-sighted",
+      "title": "Say it naturally — that’ll cost us later · penny wise, pound foolish · think ahead",
+      "alt": "Say it naturally — that’ll cost us later · penny wise, pound foolish · think ahead",
+      "src": "patterns/short-sighted/01-short-sighted-shs-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "short-sighted",
+        "shs-p5"
+      ],
+      "lessonId": "nb-short-sighted",
+      "source": "ChatGPT Images",
+      "sectionId": "shs-p5"
+    },
+    "01-short-sighted-shs-speaking": {
+      "conceptId": "01-short-sighted-shs-speaking",
+      "family": "short-sighted",
+      "title": "Build natural stand-up sentences with SHORT-SIGHTED",
+      "alt": "Build natural stand-up sentences with SHORT-SIGHTED",
+      "src": "patterns/short-sighted/01-short-sighted-shs-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "short-sighted",
+        "shs-speaking"
+      ],
+      "lessonId": "nb-short-sighted",
+      "source": "ChatGPT Images",
+      "sectionId": "shs-speaking"
+    },
+    "01-short-sighted-contrast": {
+      "conceptId": "01-short-sighted-contrast",
+      "family": "short-sighted",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/short-sighted/01-short-sighted-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "short-sighted",
+        "contrast"
+      ],
+      "lessonId": "nb-short-sighted",
+      "source": "ChatGPT Images"
     }
   }
 }
