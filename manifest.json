@@ -39419,6 +39419,148 @@
       ],
       "lessonId": "nb-assume",
       "source": "ChatGPT Images"
+    },
+    "01-backfire-overview": {
+      "conceptId": "01-backfire-overview",
+      "family": "backfire",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/backfire/01-backfire-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "backfire",
+        "overview"
+      ],
+      "lessonId": "nb-backfire",
+      "source": "ChatGPT Images"
+    },
+    "01-backfire-bkf-p1": {
+      "conceptId": "01-backfire-bkf-p1",
+      "family": "backfire",
+      "title": "The plan backfired",
+      "alt": "The plan backfired",
+      "src": "patterns/backfire/01-backfire-bkf-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "backfire",
+        "bkf-p1"
+      ],
+      "lessonId": "nb-backfire",
+      "source": "ChatGPT Images",
+      "sectionId": "bkf-p1"
+    },
+    "01-backfire-bkf-p2": {
+      "conceptId": "01-backfire-bkf-p2",
+      "family": "backfire",
+      "title": "It backfired on us · It could backfire",
+      "alt": "It backfired on us · It could backfire",
+      "src": "patterns/backfire/01-backfire-bkf-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "backfire",
+        "bkf-p2"
+      ],
+      "lessonId": "nb-backfire",
+      "source": "ChatGPT Images",
+      "sectionId": "bkf-p2"
+    },
+    "01-backfire-bkf-p3": {
+      "conceptId": "01-backfire-bkf-p3",
+      "family": "backfire",
+      "title": "backfire vs fail vs side effect vs pay off",
+      "alt": "backfire vs fail vs side effect vs pay off",
+      "src": "patterns/backfire/01-backfire-bkf-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "backfire",
+        "bkf-p3"
+      ],
+      "lessonId": "nb-backfire",
+      "source": "ChatGPT Images",
+      "sectionId": "bkf-p3"
+    },
+    "01-backfire-bkf-p4": {
+      "conceptId": "01-backfire-bkf-p4",
+      "family": "backfire",
+      "title": "have the opposite effect · make things worse · do more harm than good",
+      "alt": "have the opposite effect · make things worse · do more harm than good",
+      "src": "patterns/backfire/01-backfire-bkf-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "backfire",
+        "bkf-p4"
+      ],
+      "lessonId": "nb-backfire",
+      "source": "ChatGPT Images",
+      "sectionId": "bkf-p4"
+    },
+    "01-backfire-bkf-p5": {
+      "conceptId": "01-backfire-bkf-p5",
+      "family": "backfire",
+      "title": "Say it naturally — that didn’t go as planned · it came back to bite me · me and my big mouth!",
+      "alt": "Say it naturally — that didn’t go as planned · it came back to bite me · me and my big mouth!",
+      "src": "patterns/backfire/01-backfire-bkf-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "backfire",
+        "bkf-p5"
+      ],
+      "lessonId": "nb-backfire",
+      "source": "ChatGPT Images",
+      "sectionId": "bkf-p5"
+    },
+    "01-backfire-bkf-speaking": {
+      "conceptId": "01-backfire-bkf-speaking",
+      "family": "backfire",
+      "title": "Build natural stand-up sentences with BACKFIRE",
+      "alt": "Build natural stand-up sentences with BACKFIRE",
+      "src": "patterns/backfire/01-backfire-bkf-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "backfire",
+        "bkf-speaking"
+      ],
+      "lessonId": "nb-backfire",
+      "source": "ChatGPT Images",
+      "sectionId": "bkf-speaking"
+    },
+    "01-backfire-contrast": {
+      "conceptId": "01-backfire-contrast",
+      "family": "backfire",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/backfire/01-backfire-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "backfire",
+        "contrast"
+      ],
+      "lessonId": "nb-backfire",
+      "source": "ChatGPT Images"
     }
   }
 }
