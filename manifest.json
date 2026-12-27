@@ -41159,6 +41159,148 @@
       ],
       "lessonId": "nb-probably",
       "source": "ChatGPT Images"
+    },
+    "01-obviously-overview": {
+      "conceptId": "01-obviously-overview",
+      "family": "obviously",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/obviously/01-obviously-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "obviously",
+        "overview"
+      ],
+      "lessonId": "nb-obviously",
+      "source": "ChatGPT Images"
+    },
+    "01-obviously-obv-front": {
+      "conceptId": "01-obviously-obv-front",
+      "family": "obviously",
+      "title": "Obviously, + clause — what everyone already knows",
+      "alt": "Obviously, + clause — what everyone already knows",
+      "src": "patterns/obviously/01-obviously-obv-front.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "obviously",
+        "obv-front"
+      ],
+      "lessonId": "nb-obviously",
+      "source": "ChatGPT Images",
+      "sectionId": "obv-front"
+    },
+    "01-obviously-obv-mid": {
+      "conceptId": "01-obviously-obv-mid",
+      "family": "obviously",
+      "title": "she’s obviously tired / Obviously not — what you can see",
+      "alt": "she’s obviously tired / Obviously not — what you can see",
+      "src": "patterns/obviously/01-obviously-obv-mid.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "obviously",
+        "obv-mid"
+      ],
+      "lessonId": "nb-obviously",
+      "source": "ChatGPT Images",
+      "sectionId": "obv-mid"
+    },
+    "01-obviously-obv-adj": {
+      "conceptId": "01-obviously-obv-adj",
+      "family": "obviously",
+      "title": "obvious (adjective) — it’s obvious that, the obvious choice, state the obvious",
+      "alt": "obvious (adjective) — it’s obvious that, the obvious choice, state the obvious",
+      "src": "patterns/obviously/01-obviously-obv-adj.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "obviously",
+        "obv-adj"
+      ],
+      "lessonId": "nb-obviously",
+      "source": "ChatGPT Images",
+      "sectionId": "obv-adj"
+    },
+    "01-obviously-obv-which": {
+      "conceptId": "01-obviously-obv-which",
+      "family": "obviously",
+      "title": "obviously, clearly, of course or naturally?",
+      "alt": "obviously, clearly, of course or naturally?",
+      "src": "patterns/obviously/01-obviously-obv-which.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "obviously",
+        "obv-which"
+      ],
+      "lessonId": "nb-obviously",
+      "source": "ChatGPT Images",
+      "sectionId": "obv-which"
+    },
+    "01-obviously-obv-natural": {
+      "conceptId": "01-obviously-obv-natural",
+      "family": "obviously",
+      "title": "Say it naturally — as you know / it goes without saying / a no-brainer",
+      "alt": "Say it naturally — as you know / it goes without saying / a no-brainer",
+      "src": "patterns/obviously/01-obviously-obv-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "obviously",
+        "obv-natural"
+      ],
+      "lessonId": "nb-obviously",
+      "source": "ChatGPT Images",
+      "sectionId": "obv-natural"
+    },
+    "01-obviously-obv-speaking": {
+      "conceptId": "01-obviously-obv-speaking",
+      "family": "obviously",
+      "title": "Build natural stand-up sentences with OBVIOUSLY",
+      "alt": "Build natural stand-up sentences with OBVIOUSLY",
+      "src": "patterns/obviously/01-obviously-obv-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "obviously",
+        "obv-speaking"
+      ],
+      "lessonId": "nb-obviously",
+      "source": "ChatGPT Images",
+      "sectionId": "obv-speaking"
+    },
+    "01-obviously-contrast": {
+      "conceptId": "01-obviously-contrast",
+      "family": "obviously",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/obviously/01-obviously-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "obviously",
+        "contrast"
+      ],
+      "lessonId": "nb-obviously",
+      "source": "ChatGPT Images"
     }
   }
 }
