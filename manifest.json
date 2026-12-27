@@ -39845,6 +39845,148 @@
       ],
       "lessonId": "nb-robust",
       "source": "ChatGPT Images"
+    },
+    "01-intuitive-overview": {
+      "conceptId": "01-intuitive-overview",
+      "family": "intuitive",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/intuitive/01-intuitive-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "intuitive",
+        "overview"
+      ],
+      "lessonId": "nb-intuitive",
+      "source": "ChatGPT Images"
+    },
+    "01-intuitive-itv-p1": {
+      "conceptId": "01-intuitive-itv-p1",
+      "family": "intuitive",
+      "title": "an intuitive app / design / layout / name",
+      "alt": "an intuitive app / design / layout / name",
+      "src": "patterns/intuitive/01-intuitive-itv-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "intuitive",
+        "itv-p1"
+      ],
+      "lessonId": "nb-intuitive",
+      "source": "ChatGPT Images",
+      "sectionId": "itv-p1"
+    },
+    "01-intuitive-itv-p2": {
+      "conceptId": "01-intuitive-itv-p2",
+      "family": "intuitive",
+      "title": "intuitive to use · I find it intuitive · not very intuitive",
+      "alt": "intuitive to use · I find it intuitive · not very intuitive",
+      "src": "patterns/intuitive/01-intuitive-itv-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "intuitive",
+        "itv-p2"
+      ],
+      "lessonId": "nb-intuitive",
+      "source": "ChatGPT Images",
+      "sectionId": "itv-p2"
+    },
+    "01-intuitive-itv-p3": {
+      "conceptId": "01-intuitive-itv-p3",
+      "family": "intuitive",
+      "title": "intuitive vs familiar vs obvious vs counterintuitive",
+      "alt": "intuitive vs familiar vs obvious vs counterintuitive",
+      "src": "patterns/intuitive/01-intuitive-itv-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "intuitive",
+        "itv-p3"
+      ],
+      "lessonId": "nb-intuitive",
+      "source": "ChatGPT Images",
+      "sectionId": "itv-p3"
+    },
+    "01-intuitive-itv-p4": {
+      "conceptId": "01-intuitive-itv-p4",
+      "family": "intuitive",
+      "title": "intuition · trust your intuition · know intuitively",
+      "alt": "intuition · trust your intuition · know intuitively",
+      "src": "patterns/intuitive/01-intuitive-itv-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "intuitive",
+        "itv-p4"
+      ],
+      "lessonId": "nb-intuitive",
+      "source": "ChatGPT Images",
+      "sectionId": "itv-p4"
+    },
+    "01-intuitive-itv-p5": {
+      "conceptId": "01-intuitive-itv-p5",
+      "family": "intuitive",
+      "title": "Say it naturally — it just makes sense · you can’t go wrong · how was I supposed to know?",
+      "alt": "Say it naturally — it just makes sense · you can’t go wrong · how was I supposed to know?",
+      "src": "patterns/intuitive/01-intuitive-itv-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "intuitive",
+        "itv-p5"
+      ],
+      "lessonId": "nb-intuitive",
+      "source": "ChatGPT Images",
+      "sectionId": "itv-p5"
+    },
+    "01-intuitive-itv-speaking": {
+      "conceptId": "01-intuitive-itv-speaking",
+      "family": "intuitive",
+      "title": "Build natural stand-up sentences with INTUITIVE",
+      "alt": "Build natural stand-up sentences with INTUITIVE",
+      "src": "patterns/intuitive/01-intuitive-itv-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "intuitive",
+        "itv-speaking"
+      ],
+      "lessonId": "nb-intuitive",
+      "source": "ChatGPT Images",
+      "sectionId": "itv-speaking"
+    },
+    "01-intuitive-contrast": {
+      "conceptId": "01-intuitive-contrast",
+      "family": "intuitive",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/intuitive/01-intuitive-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "intuitive",
+        "contrast"
+      ],
+      "lessonId": "nb-intuitive",
+      "source": "ChatGPT Images"
     }
   }
 }
