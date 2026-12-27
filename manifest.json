@@ -40129,6 +40129,148 @@
       ],
       "lessonId": "nb-user-friendly",
       "source": "ChatGPT Images"
+    },
+    "01-cumbersome-overview": {
+      "conceptId": "01-cumbersome-overview",
+      "family": "cumbersome",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/cumbersome/01-cumbersome-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "cumbersome",
+        "overview"
+      ],
+      "lessonId": "nb-cumbersome",
+      "source": "ChatGPT Images"
+    },
+    "01-cumbersome-cbs-p1": {
+      "conceptId": "01-cumbersome-cbs-p1",
+      "family": "cumbersome",
+      "title": "a cumbersome process / system",
+      "alt": "a cumbersome process / system",
+      "src": "patterns/cumbersome/01-cumbersome-cbs-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "cumbersome",
+        "cbs-p1"
+      ],
+      "lessonId": "nb-cumbersome",
+      "source": "ChatGPT Images",
+      "sectionId": "cbs-p1"
+    },
+    "01-cumbersome-cbs-p2": {
+      "conceptId": "01-cumbersome-cbs-p2",
+      "family": "cumbersome",
+      "title": "cumbersome to carry / use · make it less cumbersome",
+      "alt": "cumbersome to carry / use · make it less cumbersome",
+      "src": "patterns/cumbersome/01-cumbersome-cbs-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "cumbersome",
+        "cbs-p2"
+      ],
+      "lessonId": "nb-cumbersome",
+      "source": "ChatGPT Images",
+      "sectionId": "cbs-p2"
+    },
+    "01-cumbersome-cbs-p3": {
+      "conceptId": "01-cumbersome-cbs-p3",
+      "family": "cumbersome",
+      "title": "cumbersome vs heavy vs bulky vs tedious",
+      "alt": "cumbersome vs heavy vs bulky vs tedious",
+      "src": "patterns/cumbersome/01-cumbersome-cbs-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "cumbersome",
+        "cbs-p3"
+      ],
+      "lessonId": "nb-cumbersome",
+      "source": "ChatGPT Images",
+      "sectionId": "cbs-p3"
+    },
+    "01-cumbersome-cbs-p4": {
+      "conceptId": "01-cumbersome-cbs-p4",
+      "family": "cumbersome",
+      "title": "red tape · go through the hoops · unwieldy",
+      "alt": "red tape · go through the hoops · unwieldy",
+      "src": "patterns/cumbersome/01-cumbersome-cbs-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "cumbersome",
+        "cbs-p4"
+      ],
+      "lessonId": "nb-cumbersome",
+      "source": "ChatGPT Images",
+      "sectionId": "cbs-p4"
+    },
+    "01-cumbersome-cbs-p5": {
+      "conceptId": "01-cumbersome-cbs-p5",
+      "family": "cumbersome",
+      "title": "Say it naturally — it’s such a hassle · do we really need all these steps? · there must be an easier way",
+      "alt": "Say it naturally — it’s such a hassle · do we really need all these steps? · there must be an easier way",
+      "src": "patterns/cumbersome/01-cumbersome-cbs-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "cumbersome",
+        "cbs-p5"
+      ],
+      "lessonId": "nb-cumbersome",
+      "source": "ChatGPT Images",
+      "sectionId": "cbs-p5"
+    },
+    "01-cumbersome-cbs-speaking": {
+      "conceptId": "01-cumbersome-cbs-speaking",
+      "family": "cumbersome",
+      "title": "Build natural stand-up sentences with CUMBERSOME",
+      "alt": "Build natural stand-up sentences with CUMBERSOME",
+      "src": "patterns/cumbersome/01-cumbersome-cbs-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "cumbersome",
+        "cbs-speaking"
+      ],
+      "lessonId": "nb-cumbersome",
+      "source": "ChatGPT Images",
+      "sectionId": "cbs-speaking"
+    },
+    "01-cumbersome-contrast": {
+      "conceptId": "01-cumbersome-contrast",
+      "family": "cumbersome",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/cumbersome/01-cumbersome-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "cumbersome",
+        "contrast"
+      ],
+      "lessonId": "nb-cumbersome",
+      "source": "ChatGPT Images"
     }
   }
 }
