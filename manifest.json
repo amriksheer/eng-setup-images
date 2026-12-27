@@ -39845,6 +39845,148 @@
       ],
       "lessonId": "nb-justify",
       "source": "ChatGPT Images"
+    },
+    "01-appreciate-overview": {
+      "conceptId": "01-appreciate-overview",
+      "family": "appreciate",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/appreciate/01-appreciate-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "appreciate",
+        "overview"
+      ],
+      "lessonId": "nb-appreciate",
+      "source": "ChatGPT Images"
+    },
+    "01-appreciate-apc-thing": {
+      "conceptId": "01-appreciate-apc-thing",
+      "family": "appreciate",
+      "title": "appreciate + noun / it — thanking warmly",
+      "alt": "appreciate + noun / it — thanking warmly",
+      "src": "patterns/appreciate/01-appreciate-apc-thing.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "appreciate",
+        "apc-thing"
+      ],
+      "lessonId": "nb-appreciate",
+      "source": "ChatGPT Images",
+      "sectionId": "apc-thing"
+    },
+    "01-appreciate-apc-ing": {
+      "conceptId": "01-appreciate-apc-ing",
+      "family": "appreciate",
+      "title": "appreciate + someone + -ing — thanking for an action",
+      "alt": "appreciate + someone + -ing — thanking for an action",
+      "src": "patterns/appreciate/01-appreciate-apc-ing.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "appreciate",
+        "apc-ing"
+      ],
+      "lessonId": "nb-appreciate",
+      "source": "ChatGPT Images",
+      "sectionId": "apc-ing"
+    },
+    "01-appreciate-apc-if": {
+      "conceptId": "01-appreciate-apc-if",
+      "family": "appreciate",
+      "title": "I’d appreciate it if… — polite work requests",
+      "alt": "I’d appreciate it if… — polite work requests",
+      "src": "patterns/appreciate/01-appreciate-apc-if.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "appreciate",
+        "apc-if"
+      ],
+      "lessonId": "nb-appreciate",
+      "source": "ChatGPT Images",
+      "sectionId": "apc-if"
+    },
+    "01-appreciate-apc-pushback": {
+      "conceptId": "01-appreciate-apc-pushback",
+      "family": "appreciate",
+      "title": "I appreciate the offer / point, but… — polite pushback",
+      "alt": "I appreciate the offer / point, but… — polite pushback",
+      "src": "patterns/appreciate/01-appreciate-apc-pushback.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "appreciate",
+        "apc-pushback"
+      ],
+      "lessonId": "nb-appreciate",
+      "source": "ChatGPT Images",
+      "sectionId": "apc-pushback"
+    },
+    "01-appreciate-apc-natural": {
+      "conceptId": "01-appreciate-apc-natural",
+      "family": "appreciate",
+      "title": "Say it naturally — Much appreciated! / Thank you so much",
+      "alt": "Say it naturally — Much appreciated! / Thank you so much",
+      "src": "patterns/appreciate/01-appreciate-apc-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "appreciate",
+        "apc-natural"
+      ],
+      "lessonId": "nb-appreciate",
+      "source": "ChatGPT Images",
+      "sectionId": "apc-natural"
+    },
+    "01-appreciate-apc-speaking": {
+      "conceptId": "01-appreciate-apc-speaking",
+      "family": "appreciate",
+      "title": "Build natural stand-up sentences with APPRECIATE",
+      "alt": "Build natural stand-up sentences with APPRECIATE",
+      "src": "patterns/appreciate/01-appreciate-apc-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "appreciate",
+        "apc-speaking"
+      ],
+      "lessonId": "nb-appreciate",
+      "source": "ChatGPT Images",
+      "sectionId": "apc-speaking"
+    },
+    "01-appreciate-contrast": {
+      "conceptId": "01-appreciate-contrast",
+      "family": "appreciate",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/appreciate/01-appreciate-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "appreciate",
+        "contrast"
+      ],
+      "lessonId": "nb-appreciate",
+      "source": "ChatGPT Images"
     }
   }
 }
