@@ -40697,6 +40697,148 @@
       ],
       "lessonId": "nb-technical-spike",
       "source": "ChatGPT Images"
+    },
+    "01-enabler-overview": {
+      "conceptId": "01-enabler-overview",
+      "family": "enabler",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/enabler/01-enabler-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "enabler",
+        "overview"
+      ],
+      "lessonId": "nb-enabler",
+      "source": "ChatGPT Images"
+    },
+    "01-enabler-enabler-key": {
+      "conceptId": "01-enabler-enabler-key",
+      "family": "enabler",
+      "title": "a key / major enabler — what unlocks a team or project",
+      "alt": "a key / major enabler — what unlocks a team or project",
+      "src": "patterns/enabler/01-enabler-enabler-key.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "enabler",
+        "enabler-key"
+      ],
+      "lessonId": "nb-enabler",
+      "source": "ChatGPT Images",
+      "sectionId": "enabler-key"
+    },
+    "01-enabler-enabler-verb": {
+      "conceptId": "01-enabler-enabler-verb",
+      "family": "enabler",
+      "title": "enable + someone + to + V1 — giving power to act",
+      "alt": "enable + someone + to + V1 — giving power to act",
+      "src": "patterns/enabler/01-enabler-enabler-verb.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "enabler",
+        "enabler-verb"
+      ],
+      "lessonId": "nb-enabler",
+      "source": "ChatGPT Images",
+      "sectionId": "enabler-verb"
+    },
+    "01-enabler-enabler-tech": {
+      "conceptId": "01-enabler-enabler-tech",
+      "family": "enabler",
+      "title": "enable vs disable — switching features and settings on or off",
+      "alt": "enable vs disable — switching features and settings on or off",
+      "src": "patterns/enabler/01-enabler-enabler-tech.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "enabler",
+        "enabler-tech"
+      ],
+      "lessonId": "nb-enabler",
+      "source": "ChatGPT Images",
+      "sectionId": "enabler-tech"
+    },
+    "01-enabler-enabler-trap": {
+      "conceptId": "01-enabler-enabler-trap",
+      "family": "enabler",
+      "title": "Context trap! — “being an enabler” in personal life & team habits",
+      "alt": "Context trap! — “being an enabler” in personal life & team habits",
+      "src": "patterns/enabler/01-enabler-enabler-trap.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "enabler",
+        "enabler-trap"
+      ],
+      "lessonId": "nb-enabler",
+      "source": "ChatGPT Images",
+      "sectionId": "enabler-trap"
+    },
+    "01-enabler-enabler-natural": {
+      "conceptId": "01-enabler-enabler-natural",
+      "family": "enabler",
+      "title": "Say it naturally — crisp executive & office phrasing",
+      "alt": "Say it naturally — crisp executive & office phrasing",
+      "src": "patterns/enabler/01-enabler-enabler-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "enabler",
+        "enabler-natural"
+      ],
+      "lessonId": "nb-enabler",
+      "source": "ChatGPT Images",
+      "sectionId": "enabler-natural"
+    },
+    "01-enabler-enabler-speaking": {
+      "conceptId": "01-enabler-enabler-speaking",
+      "family": "enabler",
+      "title": "Build natural stand-up sentences with ENABLER",
+      "alt": "Build natural stand-up sentences with ENABLER",
+      "src": "patterns/enabler/01-enabler-enabler-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "enabler",
+        "enabler-speaking"
+      ],
+      "lessonId": "nb-enabler",
+      "source": "ChatGPT Images",
+      "sectionId": "enabler-speaking"
+    },
+    "01-enabler-contrast": {
+      "conceptId": "01-enabler-contrast",
+      "family": "enabler",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/enabler/01-enabler-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "enabler",
+        "contrast"
+      ],
+      "lessonId": "nb-enabler",
+      "source": "ChatGPT Images"
     }
   }
 }
