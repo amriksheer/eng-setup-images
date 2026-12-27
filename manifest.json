@@ -42153,6 +42153,148 @@
       ],
       "lessonId": "nb-comb-through",
       "source": "ChatGPT Images"
+    },
+    "01-rule-out-overview": {
+      "conceptId": "01-rule-out-overview",
+      "family": "rule-out",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/rule-out/01-rule-out-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "rule-out",
+        "overview"
+      ],
+      "lessonId": "nb-rule-out",
+      "source": "ChatGPT Images"
+    },
+    "01-rule-out-rul-p1": {
+      "conceptId": "01-rule-out-rul-p1",
+      "family": "rule-out",
+      "title": "We’ve ruled out the network · Let’s rule it out",
+      "alt": "We’ve ruled out the network · Let’s rule it out",
+      "src": "patterns/rule-out/01-rule-out-rul-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rule-out",
+        "rul-p1"
+      ],
+      "lessonId": "nb-rule-out",
+      "source": "ChatGPT Images",
+      "sectionId": "rul-p1"
+    },
+    "01-rule-out-rul-p2": {
+      "conceptId": "01-rule-out-rul-p2",
+      "family": "rule-out",
+      "title": "We can’t rule it out · We haven’t ruled out… yet",
+      "alt": "We can’t rule it out · We haven’t ruled out… yet",
+      "src": "patterns/rule-out/01-rule-out-rul-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rule-out",
+        "rul-p2"
+      ],
+      "lessonId": "nb-rule-out",
+      "source": "ChatGPT Images",
+      "sectionId": "rul-p2"
+    },
+    "01-rule-out-rul-p3": {
+      "conceptId": "01-rule-out-rul-p3",
+      "family": "rule-out",
+      "title": "rule out vs reject vs ignore vs leave out",
+      "alt": "rule out vs reject vs ignore vs leave out",
+      "src": "patterns/rule-out/01-rule-out-rul-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rule-out",
+        "rul-p3"
+      ],
+      "lessonId": "nb-rule-out",
+      "source": "ChatGPT Images",
+      "sectionId": "rul-p3"
+    },
+    "01-rule-out-rul-p4": {
+      "conceptId": "01-rule-out-rul-p4",
+      "family": "rule-out",
+      "title": "to rule out anything serious · rule out one option at a time",
+      "alt": "to rule out anything serious · rule out one option at a time",
+      "src": "patterns/rule-out/01-rule-out-rul-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rule-out",
+        "rul-p4"
+      ],
+      "lessonId": "nb-rule-out",
+      "source": "ChatGPT Images",
+      "sectionId": "rul-p4"
+    },
+    "01-rule-out-rul-p5": {
+      "conceptId": "01-rule-out-rul-p5",
+      "family": "rule-out",
+      "title": "Say it naturally — it’s not that · cross it off · it can’t be that",
+      "alt": "Say it naturally — it’s not that · cross it off · it can’t be that",
+      "src": "patterns/rule-out/01-rule-out-rul-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rule-out",
+        "rul-p5"
+      ],
+      "lessonId": "nb-rule-out",
+      "source": "ChatGPT Images",
+      "sectionId": "rul-p5"
+    },
+    "01-rule-out-rul-speaking": {
+      "conceptId": "01-rule-out-rul-speaking",
+      "family": "rule-out",
+      "title": "Build natural stand-up sentences with RULE OUT",
+      "alt": "Build natural stand-up sentences with RULE OUT",
+      "src": "patterns/rule-out/01-rule-out-rul-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "rule-out",
+        "rul-speaking"
+      ],
+      "lessonId": "nb-rule-out",
+      "source": "ChatGPT Images",
+      "sectionId": "rul-speaking"
+    },
+    "01-rule-out-contrast": {
+      "conceptId": "01-rule-out-contrast",
+      "family": "rule-out",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/rule-out/01-rule-out-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "rule-out",
+        "contrast"
+      ],
+      "lessonId": "nb-rule-out",
+      "source": "ChatGPT Images"
     }
   }
 }
