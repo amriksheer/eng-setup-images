@@ -41869,6 +41869,148 @@
       ],
       "lessonId": "nb-isolated-case",
       "source": "ChatGPT Images"
+    },
+    "01-suspect-overview": {
+      "conceptId": "01-suspect-overview",
+      "family": "suspect",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/suspect/01-suspect-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "suspect",
+        "overview"
+      ],
+      "lessonId": "nb-suspect",
+      "source": "ChatGPT Images"
+    },
+    "01-suspect-ssp-p1": {
+      "conceptId": "01-suspect-ssp-p1",
+      "family": "suspect",
+      "title": "I suspect (that) it’s the cache · We suspect a leak",
+      "alt": "I suspect (that) it’s the cache · We suspect a leak",
+      "src": "patterns/suspect/01-suspect-ssp-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "suspect",
+        "ssp-p1"
+      ],
+      "lessonId": "nb-suspect",
+      "source": "ChatGPT Images",
+      "sectionId": "ssp-p1"
+    },
+    "01-suspect-ssp-p2": {
+      "conceptId": "01-suspect-ssp-p2",
+      "family": "suspect",
+      "title": "the main suspect · a suspected leak · something suspicious",
+      "alt": "the main suspect · a suspected leak · something suspicious",
+      "src": "patterns/suspect/01-suspect-ssp-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "suspect",
+        "ssp-p2"
+      ],
+      "lessonId": "nb-suspect",
+      "source": "ChatGPT Images",
+      "sectionId": "ssp-p2"
+    },
+    "01-suspect-ssp-p3": {
+      "conceptId": "01-suspect-ssp-p3",
+      "family": "suspect",
+      "title": "suspect vs doubt vs assume vs know",
+      "alt": "suspect vs doubt vs assume vs know",
+      "src": "patterns/suspect/01-suspect-ssp-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "suspect",
+        "ssp-p3"
+      ],
+      "lessonId": "nb-suspect",
+      "source": "ChatGPT Images",
+      "sectionId": "ssp-p3"
+    },
+    "01-suspect-ssp-p4": {
+      "conceptId": "01-suspect-ssp-p4",
+      "family": "suspect",
+      "title": "suspect him of taking it · have a suspicion · as I suspected",
+      "alt": "suspect him of taking it · have a suspicion · as I suspected",
+      "src": "patterns/suspect/01-suspect-ssp-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "suspect",
+        "ssp-p4"
+      ],
+      "lessonId": "nb-suspect",
+      "source": "ChatGPT Images",
+      "sectionId": "ssp-p4"
+    },
+    "01-suspect-ssp-p5": {
+      "conceptId": "01-suspect-ssp-p5",
+      "family": "suspect",
+      "title": "Say it naturally — my guess is… · I have a feeling… · I’ve got a hunch",
+      "alt": "Say it naturally — my guess is… · I have a feeling… · I’ve got a hunch",
+      "src": "patterns/suspect/01-suspect-ssp-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "suspect",
+        "ssp-p5"
+      ],
+      "lessonId": "nb-suspect",
+      "source": "ChatGPT Images",
+      "sectionId": "ssp-p5"
+    },
+    "01-suspect-ssp-speaking": {
+      "conceptId": "01-suspect-ssp-speaking",
+      "family": "suspect",
+      "title": "Build natural stand-up sentences with SUSPECT",
+      "alt": "Build natural stand-up sentences with SUSPECT",
+      "src": "patterns/suspect/01-suspect-ssp-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "suspect",
+        "ssp-speaking"
+      ],
+      "lessonId": "nb-suspect",
+      "source": "ChatGPT Images",
+      "sectionId": "ssp-speaking"
+    },
+    "01-suspect-contrast": {
+      "conceptId": "01-suspect-contrast",
+      "family": "suspect",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/suspect/01-suspect-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "suspect",
+        "contrast"
+      ],
+      "lessonId": "nb-suspect",
+      "source": "ChatGPT Images"
     }
   }
 }
