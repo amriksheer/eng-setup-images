@@ -41443,6 +41443,148 @@
       ],
       "lessonId": "nb-eventually",
       "source": "ChatGPT Images"
+    },
+    "01-garbled-overview": {
+      "conceptId": "01-garbled-overview",
+      "family": "garbled",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/garbled/01-garbled-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "garbled",
+        "overview"
+      ],
+      "lessonId": "nb-garbled",
+      "source": "ChatGPT Images"
+    },
+    "01-garbled-grb-p1": {
+      "conceptId": "01-garbled-grb-p1",
+      "family": "garbled",
+      "title": "The text is garbled · The audio was garbled",
+      "alt": "The text is garbled · The audio was garbled",
+      "src": "patterns/garbled/01-garbled-grb-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "garbled",
+        "grb-p1"
+      ],
+      "lessonId": "nb-garbled",
+      "source": "ChatGPT Images",
+      "sectionId": "grb-p1"
+    },
+    "01-garbled-grb-p2": {
+      "conceptId": "01-garbled-grb-p2",
+      "family": "garbled",
+      "title": "It came out garbled · It came through garbled",
+      "alt": "It came out garbled · It came through garbled",
+      "src": "patterns/garbled/01-garbled-grb-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "garbled",
+        "grb-p2"
+      ],
+      "lessonId": "nb-garbled",
+      "source": "ChatGPT Images",
+      "sectionId": "grb-p2"
+    },
+    "01-garbled-grb-p3": {
+      "conceptId": "01-garbled-grb-p3",
+      "family": "garbled",
+      "title": "garbled vs corrupted vs unclear vs muffled",
+      "alt": "garbled vs corrupted vs unclear vs muffled",
+      "src": "patterns/garbled/01-garbled-grb-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "garbled",
+        "grb-p3"
+      ],
+      "lessonId": "nb-garbled",
+      "source": "ChatGPT Images",
+      "sectionId": "grb-p3"
+    },
+    "01-garbled-grb-p4": {
+      "conceptId": "01-garbled-grb-p4",
+      "family": "garbled",
+      "title": "a garbled message · garbled text · a garbled version of the story",
+      "alt": "a garbled message · garbled text · a garbled version of the story",
+      "src": "patterns/garbled/01-garbled-grb-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "garbled",
+        "grb-p4"
+      ],
+      "lessonId": "nb-garbled",
+      "source": "ChatGPT Images",
+      "sectionId": "grb-p4"
+    },
+    "01-garbled-grb-p5": {
+      "conceptId": "01-garbled-grb-p5",
+      "family": "garbled",
+      "title": "Say it naturally — you’re breaking up · I can’t make it out · it’s all mixed up",
+      "alt": "Say it naturally — you’re breaking up · I can’t make it out · it’s all mixed up",
+      "src": "patterns/garbled/01-garbled-grb-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "garbled",
+        "grb-p5"
+      ],
+      "lessonId": "nb-garbled",
+      "source": "ChatGPT Images",
+      "sectionId": "grb-p5"
+    },
+    "01-garbled-grb-speaking": {
+      "conceptId": "01-garbled-grb-speaking",
+      "family": "garbled",
+      "title": "Build natural stand-up sentences with GARBLED",
+      "alt": "Build natural stand-up sentences with GARBLED",
+      "src": "patterns/garbled/01-garbled-grb-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "garbled",
+        "grb-speaking"
+      ],
+      "lessonId": "nb-garbled",
+      "source": "ChatGPT Images",
+      "sectionId": "grb-speaking"
+    },
+    "01-garbled-contrast": {
+      "conceptId": "01-garbled-contrast",
+      "family": "garbled",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/garbled/01-garbled-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "garbled",
+        "contrast"
+      ],
+      "lessonId": "nb-garbled",
+      "source": "ChatGPT Images"
     }
   }
 }
