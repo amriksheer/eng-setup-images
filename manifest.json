@@ -39561,6 +39561,148 @@
       ],
       "lessonId": "nb-backfire",
       "source": "ChatGPT Images"
+    },
+    "01-straightforward-overview": {
+      "conceptId": "01-straightforward-overview",
+      "family": "straightforward",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/straightforward/01-straightforward-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "straightforward",
+        "overview"
+      ],
+      "lessonId": "nb-straightforward",
+      "source": "ChatGPT Images"
+    },
+    "01-straightforward-sfw-p1": {
+      "conceptId": "01-straightforward-sfw-p1",
+      "family": "straightforward",
+      "title": "a straightforward fix / question / process",
+      "alt": "a straightforward fix / question / process",
+      "src": "patterns/straightforward/01-straightforward-sfw-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "straightforward",
+        "sfw-p1"
+      ],
+      "lessonId": "nb-straightforward",
+      "source": "ChatGPT Images",
+      "sectionId": "sfw-p1"
+    },
+    "01-straightforward-sfw-p2": {
+      "conceptId": "01-straightforward-sfw-p2",
+      "family": "straightforward",
+      "title": "It’s pretty straightforward · straightforward to set up",
+      "alt": "It’s pretty straightforward · straightforward to set up",
+      "src": "patterns/straightforward/01-straightforward-sfw-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "straightforward",
+        "sfw-p2"
+      ],
+      "lessonId": "nb-straightforward",
+      "source": "ChatGPT Images",
+      "sectionId": "sfw-p2"
+    },
+    "01-straightforward-sfw-p3": {
+      "conceptId": "01-straightforward-sfw-p3",
+      "family": "straightforward",
+      "title": "straightforward vs easy vs simple vs complicated",
+      "alt": "straightforward vs easy vs simple vs complicated",
+      "src": "patterns/straightforward/01-straightforward-sfw-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "straightforward",
+        "sfw-p3"
+      ],
+      "lessonId": "nb-straightforward",
+      "source": "ChatGPT Images",
+      "sectionId": "sfw-p3"
+    },
+    "01-straightforward-sfw-p4": {
+      "conceptId": "01-straightforward-sfw-p4",
+      "family": "straightforward",
+      "title": "a straightforward person · straightforward with me",
+      "alt": "a straightforward person · straightforward with me",
+      "src": "patterns/straightforward/01-straightforward-sfw-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "straightforward",
+        "sfw-p4"
+      ],
+      "lessonId": "nb-straightforward",
+      "source": "ChatGPT Images",
+      "sectionId": "sfw-p4"
+    },
+    "01-straightforward-sfw-p5": {
+      "conceptId": "01-straightforward-sfw-p5",
+      "family": "straightforward",
+      "title": "Say it naturally — nothing fancy · there’s nothing to it · it does what it says",
+      "alt": "Say it naturally — nothing fancy · there’s nothing to it · it does what it says",
+      "src": "patterns/straightforward/01-straightforward-sfw-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "straightforward",
+        "sfw-p5"
+      ],
+      "lessonId": "nb-straightforward",
+      "source": "ChatGPT Images",
+      "sectionId": "sfw-p5"
+    },
+    "01-straightforward-sfw-speaking": {
+      "conceptId": "01-straightforward-sfw-speaking",
+      "family": "straightforward",
+      "title": "Build natural stand-up sentences with STRAIGHTFORWARD",
+      "alt": "Build natural stand-up sentences with STRAIGHTFORWARD",
+      "src": "patterns/straightforward/01-straightforward-sfw-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "straightforward",
+        "sfw-speaking"
+      ],
+      "lessonId": "nb-straightforward",
+      "source": "ChatGPT Images",
+      "sectionId": "sfw-speaking"
+    },
+    "01-straightforward-contrast": {
+      "conceptId": "01-straightforward-contrast",
+      "family": "straightforward",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/straightforward/01-straightforward-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "straightforward",
+        "contrast"
+      ],
+      "lessonId": "nb-straightforward",
+      "source": "ChatGPT Images"
     }
   }
 }
