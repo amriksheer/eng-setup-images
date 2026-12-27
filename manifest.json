@@ -42295,6 +42295,148 @@
       ],
       "lessonId": "nb-rule-out",
       "source": "ChatGPT Images"
+    },
+    "01-pinpoint-overview": {
+      "conceptId": "01-pinpoint-overview",
+      "family": "pinpoint",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/pinpoint/01-pinpoint-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "pinpoint",
+        "overview"
+      ],
+      "lessonId": "nb-pinpoint",
+      "source": "ChatGPT Images"
+    },
+    "01-pinpoint-pnt-p1": {
+      "conceptId": "01-pinpoint-pnt-p1",
+      "family": "pinpoint",
+      "title": "pinpoint the cause · We’ve pinpointed the problem",
+      "alt": "pinpoint the cause · We’ve pinpointed the problem",
+      "src": "patterns/pinpoint/01-pinpoint-pnt-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pinpoint",
+        "pnt-p1"
+      ],
+      "lessonId": "nb-pinpoint",
+      "source": "ChatGPT Images",
+      "sectionId": "pnt-p1"
+    },
+    "01-pinpoint-pnt-p2": {
+      "conceptId": "01-pinpoint-pnt-p2",
+      "family": "pinpoint",
+      "title": "pinpoint exactly where / when it started · hard to pinpoint",
+      "alt": "pinpoint exactly where / when it started · hard to pinpoint",
+      "src": "patterns/pinpoint/01-pinpoint-pnt-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pinpoint",
+        "pnt-p2"
+      ],
+      "lessonId": "nb-pinpoint",
+      "source": "ChatGPT Images",
+      "sectionId": "pnt-p2"
+    },
+    "01-pinpoint-pnt-p3": {
+      "conceptId": "01-pinpoint-pnt-p3",
+      "family": "pinpoint",
+      "title": "pinpoint vs narrow down vs identify vs point out",
+      "alt": "pinpoint vs narrow down vs identify vs point out",
+      "src": "patterns/pinpoint/01-pinpoint-pnt-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pinpoint",
+        "pnt-p3"
+      ],
+      "lessonId": "nb-pinpoint",
+      "source": "ChatGPT Images",
+      "sectionId": "pnt-p3"
+    },
+    "01-pinpoint-pnt-p4": {
+      "conceptId": "01-pinpoint-pnt-p4",
+      "family": "pinpoint",
+      "title": "with pinpoint accuracy · pinpoint the moment · to a pinpoint",
+      "alt": "with pinpoint accuracy · pinpoint the moment · to a pinpoint",
+      "src": "patterns/pinpoint/01-pinpoint-pnt-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pinpoint",
+        "pnt-p4"
+      ],
+      "lessonId": "nb-pinpoint",
+      "source": "ChatGPT Images",
+      "sectionId": "pnt-p4"
+    },
+    "01-pinpoint-pnt-p5": {
+      "conceptId": "01-pinpoint-pnt-p5",
+      "family": "pinpoint",
+      "title": "Say it naturally — I can’t put my finger on it · narrow it down · that’s the one",
+      "alt": "Say it naturally — I can’t put my finger on it · narrow it down · that’s the one",
+      "src": "patterns/pinpoint/01-pinpoint-pnt-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pinpoint",
+        "pnt-p5"
+      ],
+      "lessonId": "nb-pinpoint",
+      "source": "ChatGPT Images",
+      "sectionId": "pnt-p5"
+    },
+    "01-pinpoint-pnt-speaking": {
+      "conceptId": "01-pinpoint-pnt-speaking",
+      "family": "pinpoint",
+      "title": "Build natural stand-up sentences with PINPOINT",
+      "alt": "Build natural stand-up sentences with PINPOINT",
+      "src": "patterns/pinpoint/01-pinpoint-pnt-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "pinpoint",
+        "pnt-speaking"
+      ],
+      "lessonId": "nb-pinpoint",
+      "source": "ChatGPT Images",
+      "sectionId": "pnt-speaking"
+    },
+    "01-pinpoint-contrast": {
+      "conceptId": "01-pinpoint-contrast",
+      "family": "pinpoint",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/pinpoint/01-pinpoint-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "pinpoint",
+        "contrast"
+      ],
+      "lessonId": "nb-pinpoint",
+      "source": "ChatGPT Images"
     }
   }
 }
