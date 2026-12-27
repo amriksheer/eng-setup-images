@@ -42437,6 +42437,148 @@
       ],
       "lessonId": "nb-pinpoint",
       "source": "ChatGPT Images"
+    },
+    "01-coincidence-overview": {
+      "conceptId": "01-coincidence-overview",
+      "family": "coincidence",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/coincidence/01-coincidence-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "coincidence",
+        "overview"
+      ],
+      "lessonId": "nb-coincidence",
+      "source": "ChatGPT Images"
+    },
+    "01-coincidence-cdc-p1": {
+      "conceptId": "01-coincidence-cdc-p1",
+      "family": "coincidence",
+      "title": "It’s just a coincidence · pure coincidence",
+      "alt": "It’s just a coincidence · pure coincidence",
+      "src": "patterns/coincidence/01-coincidence-cdc-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "coincidence",
+        "cdc-p1"
+      ],
+      "lessonId": "nb-coincidence",
+      "source": "ChatGPT Images",
+      "sectionId": "cdc-p1"
+    },
+    "01-coincidence-cdc-p2": {
+      "conceptId": "01-coincidence-cdc-p2",
+      "family": "coincidence",
+      "title": "What a coincidence! · by coincidence",
+      "alt": "What a coincidence! · by coincidence",
+      "src": "patterns/coincidence/01-coincidence-cdc-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "coincidence",
+        "cdc-p2"
+      ],
+      "lessonId": "nb-coincidence",
+      "source": "ChatGPT Images",
+      "sectionId": "cdc-p2"
+    },
+    "01-coincidence-cdc-p3": {
+      "conceptId": "01-coincidence-cdc-p3",
+      "family": "coincidence",
+      "title": "coincidence vs cause vs accident vs on purpose",
+      "alt": "coincidence vs cause vs accident vs on purpose",
+      "src": "patterns/coincidence/01-coincidence-cdc-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "coincidence",
+        "cdc-p3"
+      ],
+      "lessonId": "nb-coincidence",
+      "source": "ChatGPT Images",
+      "sectionId": "cdc-p3"
+    },
+    "01-coincidence-cdc-p4": {
+      "conceptId": "01-coincidence-cdc-p4",
+      "family": "coincidence",
+      "title": "it’s no coincidence that… · coincide with",
+      "alt": "it’s no coincidence that… · coincide with",
+      "src": "patterns/coincidence/01-coincidence-cdc-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "coincidence",
+        "cdc-p4"
+      ],
+      "lessonId": "nb-coincidence",
+      "source": "ChatGPT Images",
+      "sectionId": "cdc-p4"
+    },
+    "01-coincidence-cdc-p5": {
+      "conceptId": "01-coincidence-cdc-p5",
+      "family": "coincidence",
+      "title": "Say it naturally — it just so happened · funny you should say that · small world!",
+      "alt": "Say it naturally — it just so happened · funny you should say that · small world!",
+      "src": "patterns/coincidence/01-coincidence-cdc-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "coincidence",
+        "cdc-p5"
+      ],
+      "lessonId": "nb-coincidence",
+      "source": "ChatGPT Images",
+      "sectionId": "cdc-p5"
+    },
+    "01-coincidence-cdc-speaking": {
+      "conceptId": "01-coincidence-cdc-speaking",
+      "family": "coincidence",
+      "title": "Build natural stand-up sentences with COINCIDENCE",
+      "alt": "Build natural stand-up sentences with COINCIDENCE",
+      "src": "patterns/coincidence/01-coincidence-cdc-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "coincidence",
+        "cdc-speaking"
+      ],
+      "lessonId": "nb-coincidence",
+      "source": "ChatGPT Images",
+      "sectionId": "cdc-speaking"
+    },
+    "01-coincidence-contrast": {
+      "conceptId": "01-coincidence-contrast",
+      "family": "coincidence",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/coincidence/01-coincidence-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "coincidence",
+        "contrast"
+      ],
+      "lessonId": "nb-coincidence",
+      "source": "ChatGPT Images"
     }
   }
 }
