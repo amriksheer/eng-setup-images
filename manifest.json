@@ -32319,6 +32319,716 @@
       ],
       "lessonId": "nb-specifically",
       "source": "ChatGPT Images"
+    },
+    "01-typically-overview": {
+      "conceptId": "01-typically-overview",
+      "family": "typically",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/typically/01-typically-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "typically",
+        "overview"
+      ],
+      "lessonId": "nb-typically",
+      "source": "ChatGPT Images"
+    },
+    "01-typically-typ-p1": {
+      "conceptId": "01-typically-typ-p1",
+      "family": "typically",
+      "title": "Typically, … · it typically takes … · subject + typically + verb",
+      "alt": "Typically, … · it typically takes … · subject + typically + verb",
+      "src": "patterns/typically/01-typically-typ-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "typically",
+        "typ-p1"
+      ],
+      "lessonId": "nb-typically",
+      "source": "ChatGPT Images",
+      "sectionId": "typ-p1"
+    },
+    "01-typically-typ-p2": {
+      "conceptId": "01-typically-typ-p2",
+      "family": "typically",
+      "title": "Typically …, except … · unless … · a typical + noun",
+      "alt": "Typically …, except … · unless … · a typical + noun",
+      "src": "patterns/typically/01-typically-typ-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "typically",
+        "typ-p2"
+      ],
+      "lessonId": "nb-typically",
+      "source": "ChatGPT Images",
+      "sectionId": "typ-p2"
+    },
+    "01-typically-typ-p3": {
+      "conceptId": "01-typically-typ-p3",
+      "family": "typically",
+      "title": "Typically, always or occasionally? — choosing the word",
+      "alt": "Typically, always or occasionally? — choosing the word",
+      "src": "patterns/typically/01-typically-typ-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "typically",
+        "typ-p3"
+      ],
+      "lessonId": "nb-typically",
+      "source": "ChatGPT Images",
+      "sectionId": "typ-p3"
+    },
+    "01-typically-typ-p4": {
+      "conceptId": "01-typically-typ-p4",
+      "family": "typically",
+      "title": "As a rule · more often than not · nine times out of ten",
+      "alt": "As a rule · more often than not · nine times out of ten",
+      "src": "patterns/typically/01-typically-typ-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "typically",
+        "typ-p4"
+      ],
+      "lessonId": "nb-typically",
+      "source": "ChatGPT Images",
+      "sectionId": "typ-p4"
+    },
+    "01-typically-typ-p5": {
+      "conceptId": "01-typically-typ-p5",
+      "family": "typically",
+      "title": "Say it naturally — typically instead of long phrases",
+      "alt": "Say it naturally — typically instead of long phrases",
+      "src": "patterns/typically/01-typically-typ-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "typically",
+        "typ-p5"
+      ],
+      "lessonId": "nb-typically",
+      "source": "ChatGPT Images",
+      "sectionId": "typ-p5"
+    },
+    "01-typically-typ-speaking": {
+      "conceptId": "01-typically-typ-speaking",
+      "family": "typically",
+      "title": "Set expectations for a new colleague, naturally",
+      "alt": "Set expectations for a new colleague, naturally",
+      "src": "patterns/typically/01-typically-typ-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "typically",
+        "typ-speaking"
+      ],
+      "lessonId": "nb-typically",
+      "source": "ChatGPT Images",
+      "sectionId": "typ-speaking"
+    },
+    "01-typically-contrast": {
+      "conceptId": "01-typically-contrast",
+      "family": "typically",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/typically/01-typically-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "typically",
+        "contrast"
+      ],
+      "lessonId": "nb-typically",
+      "source": "ChatGPT Images"
+    },
+    "01-admittedly-overview": {
+      "conceptId": "01-admittedly-overview",
+      "family": "admittedly",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/admittedly/01-admittedly-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "admittedly",
+        "overview"
+      ],
+      "lessonId": "nb-admittedly",
+      "source": "ChatGPT Images"
+    },
+    "01-admittedly-dmt-p1": {
+      "conceptId": "01-admittedly-dmt-p1",
+      "family": "admittedly",
+      "title": "Admittedly, …, but … · … is admittedly + adjective",
+      "alt": "Admittedly, …, but … · … is admittedly + adjective",
+      "src": "patterns/admittedly/01-admittedly-dmt-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "admittedly",
+        "dmt-p1"
+      ],
+      "lessonId": "nb-admittedly",
+      "source": "ChatGPT Images",
+      "sectionId": "dmt-p1"
+    },
+    "01-admittedly-dmt-p2": {
+      "conceptId": "01-admittedly-dmt-p2",
+      "family": "admittedly",
+      "title": "I admit (that) … · To be fair, … · I’ll give you that",
+      "alt": "I admit (that) … · To be fair, … · I’ll give you that",
+      "src": "patterns/admittedly/01-admittedly-dmt-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "admittedly",
+        "dmt-p2"
+      ],
+      "lessonId": "nb-admittedly",
+      "source": "ChatGPT Images",
+      "sectionId": "dmt-p2"
+    },
+    "01-admittedly-dmt-p3": {
+      "conceptId": "01-admittedly-dmt-p3",
+      "family": "admittedly",
+      "title": "Admittedly, although or that said? — choosing the word",
+      "alt": "Admittedly, although or that said? — choosing the word",
+      "src": "patterns/admittedly/01-admittedly-dmt-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "admittedly",
+        "dmt-p3"
+      ],
+      "lessonId": "nb-admittedly",
+      "source": "ChatGPT Images",
+      "sectionId": "dmt-p3"
+    },
+    "01-admittedly-dmt-p4": {
+      "conceptId": "01-admittedly-dmt-p4",
+      "family": "admittedly",
+      "title": "The main point after: but … · still, … · even so, …",
+      "alt": "The main point after: but … · still, … · even so, …",
+      "src": "patterns/admittedly/01-admittedly-dmt-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "admittedly",
+        "dmt-p4"
+      ],
+      "lessonId": "nb-admittedly",
+      "source": "ChatGPT Images",
+      "sectionId": "dmt-p4"
+    },
+    "01-admittedly-dmt-p5": {
+      "conceptId": "01-admittedly-dmt-p5",
+      "family": "admittedly",
+      "title": "Say it naturally — admittedly instead of long phrases",
+      "alt": "Say it naturally — admittedly instead of long phrases",
+      "src": "patterns/admittedly/01-admittedly-dmt-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "admittedly",
+        "dmt-p5"
+      ],
+      "lessonId": "nb-admittedly",
+      "source": "ChatGPT Images",
+      "sectionId": "dmt-p5"
+    },
+    "01-admittedly-dmt-speaking": {
+      "conceptId": "01-admittedly-dmt-speaking",
+      "family": "admittedly",
+      "title": "Defend your choice in a design review, naturally",
+      "alt": "Defend your choice in a design review, naturally",
+      "src": "patterns/admittedly/01-admittedly-dmt-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "admittedly",
+        "dmt-speaking"
+      ],
+      "lessonId": "nb-admittedly",
+      "source": "ChatGPT Images",
+      "sectionId": "dmt-speaking"
+    },
+    "01-admittedly-contrast": {
+      "conceptId": "01-admittedly-contrast",
+      "family": "admittedly",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/admittedly/01-admittedly-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "admittedly",
+        "contrast"
+      ],
+      "lessonId": "nb-admittedly",
+      "source": "ChatGPT Images"
+    },
+    "01-unfortunately-overview": {
+      "conceptId": "01-unfortunately-overview",
+      "family": "unfortunately",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/unfortunately/01-unfortunately-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "unfortunately",
+        "overview"
+      ],
+      "lessonId": "nb-unfortunately",
+      "source": "ChatGPT Images"
+    },
+    "01-unfortunately-nfr-p1": {
+      "conceptId": "01-unfortunately-nfr-p1",
+      "family": "unfortunately",
+      "title": "Unfortunately, … · … unfortunately + verb · …, unfortunately",
+      "alt": "Unfortunately, … · … unfortunately + verb · …, unfortunately",
+      "src": "patterns/unfortunately/01-unfortunately-nfr-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "unfortunately",
+        "nfr-p1"
+      ],
+      "lessonId": "nb-unfortunately",
+      "source": "ChatGPT Images",
+      "sectionId": "nfr-p1"
+    },
+    "01-unfortunately-nfr-p2": {
+      "conceptId": "01-unfortunately-nfr-p2",
+      "family": "unfortunately",
+      "title": "I’m afraid … · I’m sorry to say … · sadly, …",
+      "alt": "I’m afraid … · I’m sorry to say … · sadly, …",
+      "src": "patterns/unfortunately/01-unfortunately-nfr-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "unfortunately",
+        "nfr-p2"
+      ],
+      "lessonId": "nb-unfortunately",
+      "source": "ChatGPT Images",
+      "sectionId": "nfr-p2"
+    },
+    "01-unfortunately-nfr-p3": {
+      "conceptId": "01-unfortunately-nfr-p3",
+      "family": "unfortunately",
+      "title": "Unfortunately, fortunately or sadly? — choosing the word",
+      "alt": "Unfortunately, fortunately or sadly? — choosing the word",
+      "src": "patterns/unfortunately/01-unfortunately-nfr-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "unfortunately",
+        "nfr-p3"
+      ],
+      "lessonId": "nb-unfortunately",
+      "source": "ChatGPT Images",
+      "sectionId": "nfr-p3"
+    },
+    "01-unfortunately-nfr-p4": {
+      "conceptId": "01-unfortunately-nfr-p4",
+      "family": "unfortunately",
+      "title": "After the cushion: the new date is … · what we can do is … · in the meantime, …",
+      "alt": "After the cushion: the new date is … · what we can do is … · in the meantime, …",
+      "src": "patterns/unfortunately/01-unfortunately-nfr-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "unfortunately",
+        "nfr-p4"
+      ],
+      "lessonId": "nb-unfortunately",
+      "source": "ChatGPT Images",
+      "sectionId": "nfr-p4"
+    },
+    "01-unfortunately-nfr-p5": {
+      "conceptId": "01-unfortunately-nfr-p5",
+      "family": "unfortunately",
+      "title": "Say it naturally — unfortunately instead of long phrases",
+      "alt": "Say it naturally — unfortunately instead of long phrases",
+      "src": "patterns/unfortunately/01-unfortunately-nfr-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "unfortunately",
+        "nfr-p5"
+      ],
+      "lessonId": "nb-unfortunately",
+      "source": "ChatGPT Images",
+      "sectionId": "nfr-p5"
+    },
+    "01-unfortunately-nfr-speaking": {
+      "conceptId": "01-unfortunately-nfr-speaking",
+      "family": "unfortunately",
+      "title": "Tell a client about a delay, naturally",
+      "alt": "Tell a client about a delay, naturally",
+      "src": "patterns/unfortunately/01-unfortunately-nfr-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "unfortunately",
+        "nfr-speaking"
+      ],
+      "lessonId": "nb-unfortunately",
+      "source": "ChatGPT Images",
+      "sectionId": "nfr-speaking"
+    },
+    "01-unfortunately-contrast": {
+      "conceptId": "01-unfortunately-contrast",
+      "family": "unfortunately",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/unfortunately/01-unfortunately-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "unfortunately",
+        "contrast"
+      ],
+      "lessonId": "nb-unfortunately",
+      "source": "ChatGPT Images"
+    },
+    "01-surprisingly-overview": {
+      "conceptId": "01-surprisingly-overview",
+      "family": "surprisingly",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/surprisingly/01-surprisingly-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "surprisingly",
+        "overview"
+      ],
+      "lessonId": "nb-surprisingly",
+      "source": "ChatGPT Images"
+    },
+    "01-surprisingly-srp-p1": {
+      "conceptId": "01-surprisingly-srp-p1",
+      "family": "surprisingly",
+      "title": "Surprisingly, … · surprisingly + adjective · Not surprisingly, …",
+      "alt": "Surprisingly, … · surprisingly + adjective · Not surprisingly, …",
+      "src": "patterns/surprisingly/01-surprisingly-srp-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "surprisingly",
+        "srp-p1"
+      ],
+      "lessonId": "nb-surprisingly",
+      "source": "ChatGPT Images",
+      "sectionId": "srp-p1"
+    },
+    "01-surprisingly-srp-p2": {
+      "conceptId": "01-surprisingly-srp-p2",
+      "family": "surprisingly",
+      "title": "It turned out … · to my surprise · I was surprised to …",
+      "alt": "It turned out … · to my surprise · I was surprised to …",
+      "src": "patterns/surprisingly/01-surprisingly-srp-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "surprisingly",
+        "srp-p2"
+      ],
+      "lessonId": "nb-surprisingly",
+      "source": "ChatGPT Images",
+      "sectionId": "srp-p2"
+    },
+    "01-surprisingly-srp-p3": {
+      "conceptId": "01-surprisingly-srp-p3",
+      "family": "surprisingly",
+      "title": "Surprisingly, as expected or interestingly? — choosing the word",
+      "alt": "Surprisingly, as expected or interestingly? — choosing the word",
+      "src": "patterns/surprisingly/01-surprisingly-srp-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "surprisingly",
+        "srp-p3"
+      ],
+      "lessonId": "nb-surprisingly",
+      "source": "ChatGPT Images",
+      "sectionId": "srp-p3"
+    },
+    "01-surprisingly-srp-p4": {
+      "conceptId": "01-surprisingly-srp-p4",
+      "family": "surprisingly",
+      "title": "Against your guess: … than expected · I didn’t expect … · nothing like …",
+      "alt": "Against your guess: … than expected · I didn’t expect … · nothing like …",
+      "src": "patterns/surprisingly/01-surprisingly-srp-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "surprisingly",
+        "srp-p4"
+      ],
+      "lessonId": "nb-surprisingly",
+      "source": "ChatGPT Images",
+      "sectionId": "srp-p4"
+    },
+    "01-surprisingly-srp-p5": {
+      "conceptId": "01-surprisingly-srp-p5",
+      "family": "surprisingly",
+      "title": "Say it naturally — surprisingly instead of long phrases",
+      "alt": "Say it naturally — surprisingly instead of long phrases",
+      "src": "patterns/surprisingly/01-surprisingly-srp-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "surprisingly",
+        "srp-p5"
+      ],
+      "lessonId": "nb-surprisingly",
+      "source": "ChatGPT Images",
+      "sectionId": "srp-p5"
+    },
+    "01-surprisingly-srp-speaking": {
+      "conceptId": "01-surprisingly-srp-speaking",
+      "family": "surprisingly",
+      "title": "Share a surprising finding from the data, naturally",
+      "alt": "Share a surprising finding from the data, naturally",
+      "src": "patterns/surprisingly/01-surprisingly-srp-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "surprisingly",
+        "srp-speaking"
+      ],
+      "lessonId": "nb-surprisingly",
+      "source": "ChatGPT Images",
+      "sectionId": "srp-speaking"
+    },
+    "01-surprisingly-contrast": {
+      "conceptId": "01-surprisingly-contrast",
+      "family": "surprisingly",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/surprisingly/01-surprisingly-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "surprisingly",
+        "contrast"
+      ],
+      "lessonId": "nb-surprisingly",
+      "source": "ChatGPT Images"
+    },
+    "01-seriously-overview": {
+      "conceptId": "01-seriously-overview",
+      "family": "seriously",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/seriously/01-seriously-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "seriously",
+        "overview"
+      ],
+      "lessonId": "nb-seriously",
+      "source": "ChatGPT Images"
+    },
+    "01-seriously-srs-p1": {
+      "conceptId": "01-seriously-srs-p1",
+      "family": "seriously",
+      "title": "take … seriously · seriously + verb · seriously + adjective",
+      "alt": "take … seriously · seriously + verb · seriously + adjective",
+      "src": "patterns/seriously/01-seriously-srs-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "seriously",
+        "srs-p1"
+      ],
+      "lessonId": "nb-seriously",
+      "source": "ChatGPT Images",
+      "sectionId": "srs-p1"
+    },
+    "01-seriously-srs-p2": {
+      "conceptId": "01-seriously-srs-p2",
+      "family": "seriously",
+      "title": "Seriously? · But seriously, … · Are you serious?",
+      "alt": "Seriously? · But seriously, … · Are you serious?",
+      "src": "patterns/seriously/01-seriously-srs-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "seriously",
+        "srs-p2"
+      ],
+      "lessonId": "nb-seriously",
+      "source": "ChatGPT Images",
+      "sectionId": "srs-p2"
+    },
+    "01-seriously-srs-p3": {
+      "conceptId": "01-seriously-srs-p3",
+      "family": "seriously",
+      "title": "Seriously?, Really? or Are you sure? — choosing the word",
+      "alt": "Seriously?, Really? or Are you sure? — choosing the word",
+      "src": "patterns/seriously/01-seriously-srs-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "seriously",
+        "srs-p3"
+      ],
+      "lessonId": "nb-seriously",
+      "source": "ChatGPT Images",
+      "sectionId": "srs-p3"
+    },
+    "01-seriously-srs-p4": {
+      "conceptId": "01-seriously-srs-p4",
+      "family": "seriously",
+      "title": "I mean it · This is no joke · a serious + noun",
+      "alt": "I mean it · This is no joke · a serious + noun",
+      "src": "patterns/seriously/01-seriously-srs-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "seriously",
+        "srs-p4"
+      ],
+      "lessonId": "nb-seriously",
+      "source": "ChatGPT Images",
+      "sectionId": "srs-p4"
+    },
+    "01-seriously-srs-p5": {
+      "conceptId": "01-seriously-srs-p5",
+      "family": "seriously",
+      "title": "Say it naturally — seriously instead of long phrases",
+      "alt": "Say it naturally — seriously instead of long phrases",
+      "src": "patterns/seriously/01-seriously-srs-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "seriously",
+        "srs-p5"
+      ],
+      "lessonId": "nb-seriously",
+      "source": "ChatGPT Images",
+      "sectionId": "srs-p5"
+    },
+    "01-seriously-srs-speaking": {
+      "conceptId": "01-seriously-srs-speaking",
+      "family": "seriously",
+      "title": "Raise a security worry in a team call, naturally",
+      "alt": "Raise a security worry in a team call, naturally",
+      "src": "patterns/seriously/01-seriously-srs-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "seriously",
+        "srs-speaking"
+      ],
+      "lessonId": "nb-seriously",
+      "source": "ChatGPT Images",
+      "sectionId": "srs-speaking"
+    },
+    "01-seriously-contrast": {
+      "conceptId": "01-seriously-contrast",
+      "family": "seriously",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/seriously/01-seriously-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "seriously",
+        "contrast"
+      ],
+      "lessonId": "nb-seriously",
+      "source": "ChatGPT Images"
     }
   }
 }
