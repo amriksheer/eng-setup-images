@@ -37289,6 +37289,716 @@
       ],
       "lessonId": "nb-calm",
       "source": "ChatGPT Images"
+    },
+    "01-grateful-overview": {
+      "conceptId": "01-grateful-overview",
+      "family": "grateful",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/grateful/01-grateful-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "grateful",
+        "overview"
+      ],
+      "lessonId": "nb-grateful",
+      "source": "ChatGPT Images"
+    },
+    "01-grateful-gtf-to": {
+      "conceptId": "01-grateful-gtf-to",
+      "family": "grateful",
+      "title": "grateful TO + person & grateful FOR + gift",
+      "alt": "grateful TO + person & grateful FOR + gift",
+      "src": "patterns/grateful/01-grateful-gtf-to.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "grateful",
+        "gtf-to"
+      ],
+      "lessonId": "nb-grateful",
+      "source": "ChatGPT Images",
+      "sectionId": "gtf-to"
+    },
+    "01-grateful-gtf-email": {
+      "conceptId": "01-grateful-gtf-email",
+      "family": "grateful",
+      "title": "Polite requests (“I’d be grateful if…”) & grateful THAT",
+      "alt": "Polite requests (“I’d be grateful if…”) & grateful THAT",
+      "src": "patterns/grateful/01-grateful-gtf-email.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "grateful",
+        "gtf-email"
+      ],
+      "lessonId": "nb-grateful",
+      "source": "ChatGPT Images",
+      "sectionId": "gtf-email"
+    },
+    "01-grateful-gtf-vs": {
+      "conceptId": "01-grateful-gtf-vs",
+      "family": "grateful",
+      "title": "grateful vs thankful vs appreciate vs indebted",
+      "alt": "grateful vs thankful vs appreciate vs indebted",
+      "src": "patterns/grateful/01-grateful-gtf-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "grateful",
+        "gtf-vs"
+      ],
+      "lessonId": "nb-grateful",
+      "source": "ChatGPT Images",
+      "sectionId": "gtf-vs"
+    },
+    "01-grateful-gtf-noun": {
+      "conceptId": "01-grateful-gtf-noun",
+      "family": "grateful",
+      "title": "gratitude (noun) & ungrateful",
+      "alt": "gratitude (noun) & ungrateful",
+      "src": "patterns/grateful/01-grateful-gtf-noun.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "grateful",
+        "gtf-noun"
+      ],
+      "lessonId": "nb-grateful",
+      "source": "ChatGPT Images",
+      "sectionId": "gtf-noun"
+    },
+    "01-grateful-gtf-natural": {
+      "conceptId": "01-grateful-gtf-natural",
+      "family": "grateful",
+      "title": "Say it naturally — heartfelt everyday gratitude",
+      "alt": "Say it naturally — heartfelt everyday gratitude",
+      "src": "patterns/grateful/01-grateful-gtf-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "grateful",
+        "gtf-natural"
+      ],
+      "lessonId": "nb-grateful",
+      "source": "ChatGPT Images",
+      "sectionId": "gtf-natural"
+    },
+    "01-grateful-gtf-speaking": {
+      "conceptId": "01-grateful-gtf-speaking",
+      "family": "grateful",
+      "title": "Build natural stand-up sentences with GRATEFUL",
+      "alt": "Build natural stand-up sentences with GRATEFUL",
+      "src": "patterns/grateful/01-grateful-gtf-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "grateful",
+        "gtf-speaking"
+      ],
+      "lessonId": "nb-grateful",
+      "source": "ChatGPT Images",
+      "sectionId": "gtf-speaking"
+    },
+    "01-grateful-contrast": {
+      "conceptId": "01-grateful-contrast",
+      "family": "grateful",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/grateful/01-grateful-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "grateful",
+        "contrast"
+      ],
+      "lessonId": "nb-grateful",
+      "source": "ChatGPT Images"
+    },
+    "01-commute-overview": {
+      "conceptId": "01-commute-overview",
+      "family": "commute",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/commute/01-commute-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "commute",
+        "overview"
+      ],
+      "lessonId": "nb-commute",
+      "source": "ChatGPT Images"
+    },
+    "01-commute-cmt-verb": {
+      "conceptId": "01-commute-cmt-verb",
+      "family": "commute",
+      "title": "commute TO work · commute BY train / bus",
+      "alt": "commute TO work · commute BY train / bus",
+      "src": "patterns/commute/01-commute-cmt-verb.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "commute",
+        "cmt-verb"
+      ],
+      "lessonId": "nb-commute",
+      "source": "ChatGPT Images",
+      "sectionId": "cmt-verb"
+    },
+    "01-commute-cmt-noun": {
+      "conceptId": "01-commute-cmt-noun",
+      "family": "commute",
+      "title": "Noun forms — a 40-minute commute · commuters",
+      "alt": "Noun forms — a 40-minute commute · commuters",
+      "src": "patterns/commute/01-commute-cmt-noun.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "commute",
+        "cmt-noun"
+      ],
+      "lessonId": "nb-commute",
+      "source": "ChatGPT Images",
+      "sectionId": "cmt-noun"
+    },
+    "01-commute-cmt-vs": {
+      "conceptId": "01-commute-cmt-vs",
+      "family": "commute",
+      "title": "commute vs travel vs trip vs journey",
+      "alt": "commute vs travel vs trip vs journey",
+      "src": "patterns/commute/01-commute-cmt-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "commute",
+        "cmt-vs"
+      ],
+      "lessonId": "nb-commute",
+      "source": "ChatGPT Images",
+      "sectionId": "cmt-vs"
+    },
+    "01-commute-cmt-time": {
+      "conceptId": "01-commute-cmt-time",
+      "family": "commute",
+      "title": "spend time commuting · during the commute",
+      "alt": "spend time commuting · during the commute",
+      "src": "patterns/commute/01-commute-cmt-time.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "commute",
+        "cmt-time"
+      ],
+      "lessonId": "nb-commute",
+      "source": "ChatGPT Images",
+      "sectionId": "cmt-time"
+    },
+    "01-commute-cmt-natural": {
+      "conceptId": "01-commute-cmt-natural",
+      "family": "commute",
+      "title": "Say it naturally — skip the commute / rush-hour commute",
+      "alt": "Say it naturally — skip the commute / rush-hour commute",
+      "src": "patterns/commute/01-commute-cmt-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "commute",
+        "cmt-natural"
+      ],
+      "lessonId": "nb-commute",
+      "source": "ChatGPT Images",
+      "sectionId": "cmt-natural"
+    },
+    "01-commute-cmt-speaking": {
+      "conceptId": "01-commute-cmt-speaking",
+      "family": "commute",
+      "title": "Build natural stand-up sentences with COMMUTE",
+      "alt": "Build natural stand-up sentences with COMMUTE",
+      "src": "patterns/commute/01-commute-cmt-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "commute",
+        "cmt-speaking"
+      ],
+      "lessonId": "nb-commute",
+      "source": "ChatGPT Images",
+      "sectionId": "cmt-speaking"
+    },
+    "01-commute-contrast": {
+      "conceptId": "01-commute-contrast",
+      "family": "commute",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/commute/01-commute-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "commute",
+        "contrast"
+      ],
+      "lessonId": "nb-commute",
+      "source": "ChatGPT Images"
+    },
+    "01-replace-overview": {
+      "conceptId": "01-replace-overview",
+      "family": "replace",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/replace/01-replace-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "replace",
+        "overview"
+      ],
+      "lessonId": "nb-replace",
+      "source": "ChatGPT Images"
+    },
+    "01-replace-rpl-part": {
+      "conceptId": "01-replace-rpl-part",
+      "family": "replace",
+      "title": "replace a flat battery / worn part / lost card",
+      "alt": "replace a flat battery / worn part / lost card",
+      "src": "patterns/replace/01-replace-rpl-part.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "replace",
+        "rpl-part"
+      ],
+      "lessonId": "nb-replace",
+      "source": "ChatGPT Images",
+      "sectionId": "rpl-part"
+    },
+    "01-replace-rpl-with": {
+      "conceptId": "01-replace-rpl-with",
+      "family": "replace",
+      "title": "replace A WITH B (never “from” or “to”)",
+      "alt": "replace A WITH B (never “from” or “to”)",
+      "src": "patterns/replace/01-replace-rpl-with.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "replace",
+        "rpl-with"
+      ],
+      "lessonId": "nb-replace",
+      "source": "ChatGPT Images",
+      "sectionId": "rpl-with"
+    },
+    "01-replace-rpl-vs": {
+      "conceptId": "01-replace-rpl-vs",
+      "family": "replace",
+      "title": "replace vs exchange vs swap vs repair",
+      "alt": "replace vs exchange vs swap vs repair",
+      "src": "patterns/replace/01-replace-rpl-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "replace",
+        "rpl-vs"
+      ],
+      "lessonId": "nb-replace",
+      "source": "ChatGPT Images",
+      "sectionId": "rpl-vs"
+    },
+    "01-replace-rpl-noun": {
+      "conceptId": "01-replace-rpl-noun",
+      "family": "replace",
+      "title": "replacement · find a replacement · irreplaceable",
+      "alt": "replacement · find a replacement · irreplaceable",
+      "src": "patterns/replace/01-replace-rpl-noun.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "replace",
+        "rpl-noun"
+      ],
+      "lessonId": "nb-replace",
+      "source": "ChatGPT Images",
+      "sectionId": "rpl-noun"
+    },
+    "01-replace-rpl-natural": {
+      "conceptId": "01-replace-rpl-natural",
+      "family": "replace",
+      "title": "Say it naturally — “needs replacing” & heartfelt English",
+      "alt": "Say it naturally — “needs replacing” & heartfelt English",
+      "src": "patterns/replace/01-replace-rpl-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "replace",
+        "rpl-natural"
+      ],
+      "lessonId": "nb-replace",
+      "source": "ChatGPT Images",
+      "sectionId": "rpl-natural"
+    },
+    "01-replace-rpl-speaking": {
+      "conceptId": "01-replace-rpl-speaking",
+      "family": "replace",
+      "title": "Build natural stand-up sentences with REPLACE",
+      "alt": "Build natural stand-up sentences with REPLACE",
+      "src": "patterns/replace/01-replace-rpl-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "replace",
+        "rpl-speaking"
+      ],
+      "lessonId": "nb-replace",
+      "source": "ChatGPT Images",
+      "sectionId": "rpl-speaking"
+    },
+    "01-replace-contrast": {
+      "conceptId": "01-replace-contrast",
+      "family": "replace",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/replace/01-replace-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "replace",
+        "contrast"
+      ],
+      "lessonId": "nb-replace",
+      "source": "ChatGPT Images"
+    },
+    "01-symptom-overview": {
+      "conceptId": "01-symptom-overview",
+      "family": "symptom",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/symptom/01-symptom-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "symptom",
+        "overview"
+      ],
+      "lessonId": "nb-symptom",
+      "source": "ChatGPT Images"
+    },
+    "01-symptom-sym-body": {
+      "conceptId": "01-symptom-sym-body",
+      "family": "symptom",
+      "title": "Health clues — early / mild symptoms OF an illness",
+      "alt": "Health clues — early / mild symptoms OF an illness",
+      "src": "patterns/symptom/01-symptom-sym-body.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "symptom",
+        "sym-body"
+      ],
+      "lessonId": "nb-symptom",
+      "source": "ChatGPT Images",
+      "sectionId": "sym-body"
+    },
+    "01-symptom-sym-doctor": {
+      "conceptId": "01-symptom-sym-doctor",
+      "family": "symptom",
+      "title": "At the clinic — describe / ease / treat the symptoms",
+      "alt": "At the clinic — describe / ease / treat the symptoms",
+      "src": "patterns/symptom/01-symptom-sym-doctor.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "symptom",
+        "sym-doctor"
+      ],
+      "lessonId": "nb-symptom",
+      "source": "ChatGPT Images",
+      "sectionId": "sym-doctor"
+    },
+    "01-symptom-sym-vs": {
+      "conceptId": "01-symptom-sym-vs",
+      "family": "symptom",
+      "title": "symptom vs cause vs illness vs side effect",
+      "alt": "symptom vs cause vs illness vs side effect",
+      "src": "patterns/symptom/01-symptom-sym-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "symptom",
+        "sym-vs"
+      ],
+      "lessonId": "nb-symptom",
+      "source": "ChatGPT Images",
+      "sectionId": "sym-vs"
+    },
+    "01-symptom-sym-tech": {
+      "conceptId": "01-symptom-sym-tech",
+      "family": "symptom",
+      "title": "At work & tech — a symptom of a deeper problem",
+      "alt": "At work & tech — a symptom of a deeper problem",
+      "src": "patterns/symptom/01-symptom-sym-tech.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "symptom",
+        "sym-tech"
+      ],
+      "lessonId": "nb-symptom",
+      "source": "ChatGPT Images",
+      "sectionId": "sym-tech"
+    },
+    "01-symptom-sym-natural": {
+      "conceptId": "01-symptom-sym-natural",
+      "family": "symptom",
+      "title": "Say it naturally — watch for symptoms / clear up / classic symptom",
+      "alt": "Say it naturally — watch for symptoms / clear up / classic symptom",
+      "src": "patterns/symptom/01-symptom-sym-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "symptom",
+        "sym-natural"
+      ],
+      "lessonId": "nb-symptom",
+      "source": "ChatGPT Images",
+      "sectionId": "sym-natural"
+    },
+    "01-symptom-sym-speaking": {
+      "conceptId": "01-symptom-sym-speaking",
+      "family": "symptom",
+      "title": "Build natural stand-up sentences with SYMPTOM",
+      "alt": "Build natural stand-up sentences with SYMPTOM",
+      "src": "patterns/symptom/01-symptom-sym-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "symptom",
+        "sym-speaking"
+      ],
+      "lessonId": "nb-symptom",
+      "source": "ChatGPT Images",
+      "sectionId": "sym-speaking"
+    },
+    "01-symptom-contrast": {
+      "conceptId": "01-symptom-contrast",
+      "family": "symptom",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/symptom/01-symptom-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "symptom",
+        "contrast"
+      ],
+      "lessonId": "nb-symptom",
+      "source": "ChatGPT Images"
+    },
+    "01-priority-overview": {
+      "conceptId": "01-priority-overview",
+      "family": "priority",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/priority/01-priority-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "priority",
+        "overview"
+      ],
+      "lessonId": "nb-priority",
+      "source": "ChatGPT Images"
+    },
+    "01-priority-prt-level": {
+      "conceptId": "01-priority-prt-level",
+      "family": "priority",
+      "title": "top / high / low priority — how soon does it go?",
+      "alt": "top / high / low priority — how soon does it go?",
+      "src": "patterns/priority/01-priority-prt-level.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "priority",
+        "prt-level"
+      ],
+      "lessonId": "nb-priority",
+      "source": "ChatGPT Images",
+      "sectionId": "prt-level"
+    },
+    "01-priority-prt-make": {
+      "conceptId": "01-priority-prt-make",
+      "family": "priority",
+      "title": "make X a priority / take priority over — putting one thing first",
+      "alt": "make X a priority / take priority over — putting one thing first",
+      "src": "patterns/priority/01-priority-prt-make.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "priority",
+        "prt-make"
+      ],
+      "lessonId": "nb-priority",
+      "source": "ChatGPT Images",
+      "sectionId": "prt-make"
+    },
+    "01-priority-prt-verb": {
+      "conceptId": "01-priority-prt-verb",
+      "family": "priority",
+      "title": "prioritize / deprioritize — putting tasks in order (verb)",
+      "alt": "prioritize / deprioritize — putting tasks in order (verb)",
+      "src": "patterns/priority/01-priority-prt-verb.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "priority",
+        "prt-verb"
+      ],
+      "lessonId": "nb-priority",
+      "source": "ChatGPT Images",
+      "sectionId": "prt-verb"
+    },
+    "01-priority-prt-plural": {
+      "conceptId": "01-priority-prt-plural",
+      "family": "priority",
+      "title": "priorities — competing, shifting, straight, top three",
+      "alt": "priorities — competing, shifting, straight, top three",
+      "src": "patterns/priority/01-priority-prt-plural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "priority",
+        "prt-plural"
+      ],
+      "lessonId": "nb-priority",
+      "source": "ChatGPT Images",
+      "sectionId": "prt-plural"
+    },
+    "01-priority-prt-natural": {
+      "conceptId": "01-priority-prt-natural",
+      "family": "priority",
+      "title": "Say it naturally — first things first, this can wait, push back",
+      "alt": "Say it naturally — first things first, this can wait, push back",
+      "src": "patterns/priority/01-priority-prt-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "priority",
+        "prt-natural"
+      ],
+      "lessonId": "nb-priority",
+      "source": "ChatGPT Images",
+      "sectionId": "prt-natural"
+    },
+    "01-priority-prt-speaking": {
+      "conceptId": "01-priority-prt-speaking",
+      "family": "priority",
+      "title": "Build natural stand-up sentences with PRIORITY",
+      "alt": "Build natural stand-up sentences with PRIORITY",
+      "src": "patterns/priority/01-priority-prt-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "priority",
+        "prt-speaking"
+      ],
+      "lessonId": "nb-priority",
+      "source": "ChatGPT Images",
+      "sectionId": "prt-speaking"
+    },
+    "01-priority-contrast": {
+      "conceptId": "01-priority-contrast",
+      "family": "priority",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/priority/01-priority-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "priority",
+        "contrast"
+      ],
+      "lessonId": "nb-priority",
+      "source": "ChatGPT Images"
     }
   }
 }
