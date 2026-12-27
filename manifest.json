@@ -42863,6 +42863,148 @@
       ],
       "lessonId": "nb-stem-from",
       "source": "ChatGPT Images"
+    },
+    "01-partly-to-blame-overview": {
+      "conceptId": "01-partly-to-blame-overview",
+      "family": "partly-to-blame",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/partly-to-blame/01-partly-to-blame-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "partly-to-blame",
+        "overview"
+      ],
+      "lessonId": "nb-partly-to-blame",
+      "source": "ChatGPT Images"
+    },
+    "01-partly-to-blame-ptb-p1": {
+      "conceptId": "01-partly-to-blame-ptb-p1",
+      "family": "partly-to-blame",
+      "title": "X was partly to blame (for Y)",
+      "alt": "X was partly to blame (for Y)",
+      "src": "patterns/partly-to-blame/01-partly-to-blame-ptb-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "partly-to-blame",
+        "ptb-p1"
+      ],
+      "lessonId": "nb-partly-to-blame",
+      "source": "ChatGPT Images",
+      "sectionId": "ptb-p1"
+    },
+    "01-partly-to-blame-ptb-p2": {
+      "conceptId": "01-partly-to-blame-ptb-p2",
+      "family": "partly-to-blame",
+      "title": "partly because… , and partly because… · mostly",
+      "alt": "partly because… , and partly because… · mostly",
+      "src": "patterns/partly-to-blame/01-partly-to-blame-ptb-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "partly-to-blame",
+        "ptb-p2"
+      ],
+      "lessonId": "nb-partly-to-blame",
+      "source": "ChatGPT Images",
+      "sectionId": "ptb-p2"
+    },
+    "01-partly-to-blame-ptb-p3": {
+      "conceptId": "01-partly-to-blame-ptb-p3",
+      "family": "partly-to-blame",
+      "title": "partly to blame vs my fault vs blame vs take the blame",
+      "alt": "partly to blame vs my fault vs blame vs take the blame",
+      "src": "patterns/partly-to-blame/01-partly-to-blame-ptb-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "partly-to-blame",
+        "ptb-p3"
+      ],
+      "lessonId": "nb-partly-to-blame",
+      "source": "ChatGPT Images",
+      "sectionId": "ptb-p3"
+    },
+    "01-partly-to-blame-ptb-p4": {
+      "conceptId": "01-partly-to-blame-ptb-p4",
+      "family": "partly-to-blame",
+      "title": "a contributing factor · X played a part in it · share the blame",
+      "alt": "a contributing factor · X played a part in it · share the blame",
+      "src": "patterns/partly-to-blame/01-partly-to-blame-ptb-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "partly-to-blame",
+        "ptb-p4"
+      ],
+      "lessonId": "nb-partly-to-blame",
+      "source": "ChatGPT Images",
+      "sectionId": "ptb-p4"
+    },
+    "01-partly-to-blame-ptb-p5": {
+      "conceptId": "01-partly-to-blame-ptb-p5",
+      "family": "partly-to-blame",
+      "title": "Say it naturally — it was partly my fault · bit of both · it takes two",
+      "alt": "Say it naturally — it was partly my fault · bit of both · it takes two",
+      "src": "patterns/partly-to-blame/01-partly-to-blame-ptb-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "partly-to-blame",
+        "ptb-p5"
+      ],
+      "lessonId": "nb-partly-to-blame",
+      "source": "ChatGPT Images",
+      "sectionId": "ptb-p5"
+    },
+    "01-partly-to-blame-ptb-speaking": {
+      "conceptId": "01-partly-to-blame-ptb-speaking",
+      "family": "partly-to-blame",
+      "title": "Build natural stand-up sentences with PARTLY TO BLAME",
+      "alt": "Build natural stand-up sentences with PARTLY TO BLAME",
+      "src": "patterns/partly-to-blame/01-partly-to-blame-ptb-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "partly-to-blame",
+        "ptb-speaking"
+      ],
+      "lessonId": "nb-partly-to-blame",
+      "source": "ChatGPT Images",
+      "sectionId": "ptb-speaking"
+    },
+    "01-partly-to-blame-contrast": {
+      "conceptId": "01-partly-to-blame-contrast",
+      "family": "partly-to-blame",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/partly-to-blame/01-partly-to-blame-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "partly-to-blame",
+        "contrast"
+      ],
+      "lessonId": "nb-partly-to-blame",
+      "source": "ChatGPT Images"
     }
   }
 }
