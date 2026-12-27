@@ -40413,6 +40413,148 @@
       ],
       "lessonId": "nb-humble",
       "source": "ChatGPT Images"
+    },
+    "01-thoughtful-overview": {
+      "conceptId": "01-thoughtful-overview",
+      "family": "thoughtful",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/thoughtful/01-thoughtful-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "thoughtful",
+        "overview"
+      ],
+      "lessonId": "nb-thoughtful",
+      "source": "ChatGPT Images"
+    },
+    "01-thoughtful-thg-p1": {
+      "conceptId": "01-thoughtful-thg-p1",
+      "family": "thoughtful",
+      "title": "thoughtful · thoughtfully · thoughtful of you",
+      "alt": "thoughtful · thoughtfully · thoughtful of you",
+      "src": "patterns/thoughtful/01-thoughtful-thg-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "thoughtful",
+        "thg-p1"
+      ],
+      "lessonId": "nb-thoughtful",
+      "source": "ChatGPT Images",
+      "sectionId": "thg-p1"
+    },
+    "01-thoughtful-thg-p2": {
+      "conceptId": "01-thoughtful-thg-p2",
+      "family": "thoughtful",
+      "title": "Thinking it over: give it some thought · on reflection · weigh both sides",
+      "alt": "Thinking it over: give it some thought · on reflection · weigh both sides",
+      "src": "patterns/thoughtful/01-thoughtful-thg-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "thoughtful",
+        "thg-p2"
+      ],
+      "lessonId": "nb-thoughtful",
+      "source": "ChatGPT Images",
+      "sectionId": "thg-p2"
+    },
+    "01-thoughtful-thg-p3": {
+      "conceptId": "01-thoughtful-thg-p3",
+      "family": "thoughtful",
+      "title": "Thoughtful, considerate or generous? — choosing the word",
+      "alt": "Thoughtful, considerate or generous? — choosing the word",
+      "src": "patterns/thoughtful/01-thoughtful-thg-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "thoughtful",
+        "thg-p3"
+      ],
+      "lessonId": "nb-thoughtful",
+      "source": "ChatGPT Images",
+      "sectionId": "thg-p3"
+    },
+    "01-thoughtful-thg-p4": {
+      "conceptId": "01-thoughtful-thg-p4",
+      "family": "thoughtful",
+      "title": "Thoughtfulness in action: remember · check in on · note down",
+      "alt": "Thoughtfulness in action: remember · check in on · note down",
+      "src": "patterns/thoughtful/01-thoughtful-thg-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "thoughtful",
+        "thg-p4"
+      ],
+      "lessonId": "nb-thoughtful",
+      "source": "ChatGPT Images",
+      "sectionId": "thg-p4"
+    },
+    "01-thoughtful-thg-p5": {
+      "conceptId": "01-thoughtful-thg-p5",
+      "family": "thoughtful",
+      "title": "Say it naturally — thoughtful instead of long phrases",
+      "alt": "Say it naturally — thoughtful instead of long phrases",
+      "src": "patterns/thoughtful/01-thoughtful-thg-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "thoughtful",
+        "thg-p5"
+      ],
+      "lessonId": "nb-thoughtful",
+      "source": "ChatGPT Images",
+      "sectionId": "thg-p5"
+    },
+    "01-thoughtful-thg-speaking": {
+      "conceptId": "01-thoughtful-thg-speaking",
+      "family": "thoughtful",
+      "title": "Give a thoughtful answer in a meeting, naturally",
+      "alt": "Give a thoughtful answer in a meeting, naturally",
+      "src": "patterns/thoughtful/01-thoughtful-thg-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "thoughtful",
+        "thg-speaking"
+      ],
+      "lessonId": "nb-thoughtful",
+      "source": "ChatGPT Images",
+      "sectionId": "thg-speaking"
+    },
+    "01-thoughtful-contrast": {
+      "conceptId": "01-thoughtful-contrast",
+      "family": "thoughtful",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/thoughtful/01-thoughtful-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "thoughtful",
+        "contrast"
+      ],
+      "lessonId": "nb-thoughtful",
+      "source": "ChatGPT Images"
     }
   }
 }
