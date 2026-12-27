@@ -39987,6 +39987,148 @@
       ],
       "lessonId": "nb-appreciate",
       "source": "ChatGPT Images"
+    },
+    "01-flexible-overview": {
+      "conceptId": "01-flexible-overview",
+      "family": "flexible",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/flexible/01-flexible-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "flexible",
+        "overview"
+      ],
+      "lessonId": "nb-flexible",
+      "source": "ChatGPT Images"
+    },
+    "01-flexible-flx-about": {
+      "conceptId": "01-flexible-flx-about",
+      "family": "flexible",
+      "title": "flexible ABOUT + timing & flexible hours",
+      "alt": "flexible ABOUT + timing & flexible hours",
+      "src": "patterns/flexible/01-flexible-flx-about.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "flexible",
+        "flx-about"
+      ],
+      "lessonId": "nb-flexible",
+      "source": "ChatGPT Images",
+      "sectionId": "flx-about"
+    },
+    "01-flexible-flx-noun": {
+      "conceptId": "01-flexible-flx-noun",
+      "family": "flexible",
+      "title": "flexibility (noun) & flexibly (-ly)",
+      "alt": "flexibility (noun) & flexibly (-ly)",
+      "src": "patterns/flexible/01-flexible-flx-noun.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "flexible",
+        "flx-noun"
+      ],
+      "lessonId": "nb-flexible",
+      "source": "ChatGPT Images",
+      "sectionId": "flx-noun"
+    },
+    "01-flexible-flx-vs": {
+      "conceptId": "01-flexible-flx-vs",
+      "family": "flexible",
+      "title": "flexible vs adaptable vs lenient vs rigid",
+      "alt": "flexible vs adaptable vs lenient vs rigid",
+      "src": "patterns/flexible/01-flexible-flx-vs.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "flexible",
+        "flx-vs"
+      ],
+      "lessonId": "nb-flexible",
+      "source": "ChatGPT Images",
+      "sectionId": "flx-vs"
+    },
+    "01-flexible-flx-in": {
+      "conceptId": "01-flexible-flx-in",
+      "family": "flexible",
+      "title": "inflexible (never “unflexible”!) & staying flexible",
+      "alt": "inflexible (never “unflexible”!) & staying flexible",
+      "src": "patterns/flexible/01-flexible-flx-in.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "flexible",
+        "flx-in"
+      ],
+      "lessonId": "nb-flexible",
+      "source": "ChatGPT Images",
+      "sectionId": "flx-in"
+    },
+    "01-flexible-flx-natural": {
+      "conceptId": "01-flexible-flx-natural",
+      "family": "flexible",
+      "title": "Say it naturally — “happy to be flexible”",
+      "alt": "Say it naturally — “happy to be flexible”",
+      "src": "patterns/flexible/01-flexible-flx-natural.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "flexible",
+        "flx-natural"
+      ],
+      "lessonId": "nb-flexible",
+      "source": "ChatGPT Images",
+      "sectionId": "flx-natural"
+    },
+    "01-flexible-flx-speaking": {
+      "conceptId": "01-flexible-flx-speaking",
+      "family": "flexible",
+      "title": "Build natural stand-up sentences with FLEXIBLE",
+      "alt": "Build natural stand-up sentences with FLEXIBLE",
+      "src": "patterns/flexible/01-flexible-flx-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "flexible",
+        "flx-speaking"
+      ],
+      "lessonId": "nb-flexible",
+      "source": "ChatGPT Images",
+      "sectionId": "flx-speaking"
+    },
+    "01-flexible-contrast": {
+      "conceptId": "01-flexible-contrast",
+      "family": "flexible",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/flexible/01-flexible-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "flexible",
+        "contrast"
+      ],
+      "lessonId": "nb-flexible",
+      "source": "ChatGPT Images"
     }
   }
 }
