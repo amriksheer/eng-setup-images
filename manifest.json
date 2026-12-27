@@ -39135,6 +39135,148 @@
       ],
       "lessonId": "nb-handle",
       "source": "ChatGPT Images"
+    },
+    "01-overall-overview": {
+      "conceptId": "01-overall-overview",
+      "family": "overall",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/overall/01-overall-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "overall",
+        "overview"
+      ],
+      "lessonId": "nb-overall",
+      "source": "ChatGPT Images"
+    },
+    "01-overall-vrl-p1": {
+      "conceptId": "01-overall-vrl-p1",
+      "family": "overall",
+      "title": "Overall, … · the overall cost · … overall",
+      "alt": "Overall, … · the overall cost · … overall",
+      "src": "patterns/overall/01-overall-vrl-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "overall",
+        "vrl-p1"
+      ],
+      "lessonId": "nb-overall",
+      "source": "ChatGPT Images",
+      "sectionId": "vrl-p1"
+    },
+    "01-overall-vrl-p2": {
+      "conceptId": "01-overall-vrl-p2",
+      "family": "overall",
+      "title": "Apart from …, … · a few …, but overall … · mostly …",
+      "alt": "Apart from …, … · a few …, but overall … · mostly …",
+      "src": "patterns/overall/01-overall-vrl-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "overall",
+        "vrl-p2"
+      ],
+      "lessonId": "nb-overall",
+      "source": "ChatGPT Images",
+      "sectionId": "vrl-p2"
+    },
+    "01-overall-vrl-p3": {
+      "conceptId": "01-overall-vrl-p3",
+      "family": "overall",
+      "title": "Overall, in total or generally? — choosing the word",
+      "alt": "Overall, in total or generally? — choosing the word",
+      "src": "patterns/overall/01-overall-vrl-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "overall",
+        "vrl-p3"
+      ],
+      "lessonId": "nb-overall",
+      "source": "ChatGPT Images",
+      "sectionId": "vrl-p3"
+    },
+    "01-overall-vrl-p4": {
+      "conceptId": "01-overall-vrl-p4",
+      "family": "overall",
+      "title": "All in all · on the whole · taking everything into account",
+      "alt": "All in all · on the whole · taking everything into account",
+      "src": "patterns/overall/01-overall-vrl-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "overall",
+        "vrl-p4"
+      ],
+      "lessonId": "nb-overall",
+      "source": "ChatGPT Images",
+      "sectionId": "vrl-p4"
+    },
+    "01-overall-vrl-p5": {
+      "conceptId": "01-overall-vrl-p5",
+      "family": "overall",
+      "title": "Say it naturally — overall instead of long phrases",
+      "alt": "Say it naturally — overall instead of long phrases",
+      "src": "patterns/overall/01-overall-vrl-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "overall",
+        "vrl-p5"
+      ],
+      "lessonId": "nb-overall",
+      "source": "ChatGPT Images",
+      "sectionId": "vrl-p5"
+    },
+    "01-overall-vrl-speaking": {
+      "conceptId": "01-overall-vrl-speaking",
+      "family": "overall",
+      "title": "Sum up a sprint in a retro, naturally",
+      "alt": "Sum up a sprint in a retro, naturally",
+      "src": "patterns/overall/01-overall-vrl-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "overall",
+        "vrl-speaking"
+      ],
+      "lessonId": "nb-overall",
+      "source": "ChatGPT Images",
+      "sectionId": "vrl-speaking"
+    },
+    "01-overall-contrast": {
+      "conceptId": "01-overall-contrast",
+      "family": "overall",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/overall/01-overall-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "overall",
+        "contrast"
+      ],
+      "lessonId": "nb-overall",
+      "source": "ChatGPT Images"
     }
   }
 }
