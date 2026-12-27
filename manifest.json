@@ -41727,6 +41727,148 @@
       ],
       "lessonId": "nb-sporadic",
       "source": "ChatGPT Images"
+    },
+    "01-isolated-case-overview": {
+      "conceptId": "01-isolated-case-overview",
+      "family": "isolated-case",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/isolated-case/01-isolated-case-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "isolated-case",
+        "overview"
+      ],
+      "lessonId": "nb-isolated-case",
+      "source": "ChatGPT Images"
+    },
+    "01-isolated-case-isc-p1": {
+      "conceptId": "01-isolated-case-isc-p1",
+      "family": "isolated-case",
+      "title": "It’s an isolated case · It was an isolated incident",
+      "alt": "It’s an isolated case · It was an isolated incident",
+      "src": "patterns/isolated-case/01-isolated-case-isc-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "isolated-case",
+        "isc-p1"
+      ],
+      "lessonId": "nb-isolated-case",
+      "source": "ChatGPT Images",
+      "sectionId": "isc-p1"
+    },
+    "01-isolated-case-isc-p2": {
+      "conceptId": "01-isolated-case-isc-p2",
+      "family": "isolated-case",
+      "title": "isolated to one server · limited to one region",
+      "alt": "isolated to one server · limited to one region",
+      "src": "patterns/isolated-case/01-isolated-case-isc-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "isolated-case",
+        "isc-p2"
+      ],
+      "lessonId": "nb-isolated-case",
+      "source": "ChatGPT Images",
+      "sectionId": "isc-p2"
+    },
+    "01-isolated-case-isc-p3": {
+      "conceptId": "01-isolated-case-isc-p3",
+      "family": "isolated-case",
+      "title": "isolated case vs pattern vs exception vs edge case",
+      "alt": "isolated case vs pattern vs exception vs edge case",
+      "src": "patterns/isolated-case/01-isolated-case-isc-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "isolated-case",
+        "isc-p3"
+      ],
+      "lessonId": "nb-isolated-case",
+      "source": "ChatGPT Images",
+      "sectionId": "isc-p3"
+    },
+    "01-isolated-case-isc-p4": {
+      "conceptId": "01-isolated-case-isc-p4",
+      "family": "isolated-case",
+      "title": "isolate the problem · feel isolated · a few isolated cases",
+      "alt": "isolate the problem · feel isolated · a few isolated cases",
+      "src": "patterns/isolated-case/01-isolated-case-isc-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "isolated-case",
+        "isc-p4"
+      ],
+      "lessonId": "nb-isolated-case",
+      "source": "ChatGPT Images",
+      "sectionId": "isc-p4"
+    },
+    "01-isolated-case-isc-p5": {
+      "conceptId": "01-isolated-case-isc-p5",
+      "family": "isolated-case",
+      "title": "Say it naturally — it’s a one-off · it’s just the one · it was a fluke",
+      "alt": "Say it naturally — it’s a one-off · it’s just the one · it was a fluke",
+      "src": "patterns/isolated-case/01-isolated-case-isc-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "isolated-case",
+        "isc-p5"
+      ],
+      "lessonId": "nb-isolated-case",
+      "source": "ChatGPT Images",
+      "sectionId": "isc-p5"
+    },
+    "01-isolated-case-isc-speaking": {
+      "conceptId": "01-isolated-case-isc-speaking",
+      "family": "isolated-case",
+      "title": "Build natural stand-up sentences with ISOLATED CASE",
+      "alt": "Build natural stand-up sentences with ISOLATED CASE",
+      "src": "patterns/isolated-case/01-isolated-case-isc-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "isolated-case",
+        "isc-speaking"
+      ],
+      "lessonId": "nb-isolated-case",
+      "source": "ChatGPT Images",
+      "sectionId": "isc-speaking"
+    },
+    "01-isolated-case-contrast": {
+      "conceptId": "01-isolated-case-contrast",
+      "family": "isolated-case",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/isolated-case/01-isolated-case-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "isolated-case",
+        "contrast"
+      ],
+      "lessonId": "nb-isolated-case",
+      "source": "ChatGPT Images"
     }
   }
 }
