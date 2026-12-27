@@ -40271,6 +40271,148 @@
       ],
       "lessonId": "nb-reliable",
       "source": "ChatGPT Images"
+    },
+    "01-humble-overview": {
+      "conceptId": "01-humble-overview",
+      "family": "humble",
+      "title": "Overview",
+      "alt": "Overview",
+      "src": "patterns/humble/01-humble-overview.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "humble",
+        "overview"
+      ],
+      "lessonId": "nb-humble",
+      "source": "ChatGPT Images"
+    },
+    "01-humble-hmb-p1": {
+      "conceptId": "01-humble-hmb-p1",
+      "family": "humble",
+      "title": "stay humble · humility · humbly",
+      "alt": "stay humble · humility · humbly",
+      "src": "patterns/humble/01-humble-hmb-p1.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "humble",
+        "hmb-p1"
+      ],
+      "lessonId": "nb-humble",
+      "source": "ChatGPT Images",
+      "sectionId": "hmb-p1"
+    },
+    "01-humble-hmb-p2": {
+      "conceptId": "01-humble-hmb-p2",
+      "family": "humble",
+      "title": "Sounding humble: I could be wrong, but … · I’m still learning · I don’t know, let me check",
+      "alt": "Sounding humble: I could be wrong, but … · I’m still learning · I don’t know, let me check",
+      "src": "patterns/humble/01-humble-hmb-p2.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "humble",
+        "hmb-p2"
+      ],
+      "lessonId": "nb-humble",
+      "source": "ChatGPT Images",
+      "sectionId": "hmb-p2"
+    },
+    "01-humble-hmb-p3": {
+      "conceptId": "01-humble-hmb-p3",
+      "family": "humble",
+      "title": "Humble, modest or shy? — choosing the word",
+      "alt": "Humble, modest or shy? — choosing the word",
+      "src": "patterns/humble/01-humble-hmb-p3.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "humble",
+        "hmb-p3"
+      ],
+      "lessonId": "nb-humble",
+      "source": "ChatGPT Images",
+      "sectionId": "hmb-p3"
+    },
+    "01-humble-hmb-p4": {
+      "conceptId": "01-humble-hmb-p4",
+      "family": "humble",
+      "title": "Humility in action: give credit to · admit · ask for feedback",
+      "alt": "Humility in action: give credit to · admit · ask for feedback",
+      "src": "patterns/humble/01-humble-hmb-p4.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "humble",
+        "hmb-p4"
+      ],
+      "lessonId": "nb-humble",
+      "source": "ChatGPT Images",
+      "sectionId": "hmb-p4"
+    },
+    "01-humble-hmb-p5": {
+      "conceptId": "01-humble-hmb-p5",
+      "family": "humble",
+      "title": "Say it naturally — humble instead of long phrases",
+      "alt": "Say it naturally — humble instead of long phrases",
+      "src": "patterns/humble/01-humble-hmb-p5.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "humble",
+        "hmb-p5"
+      ],
+      "lessonId": "nb-humble",
+      "source": "ChatGPT Images",
+      "sectionId": "hmb-p5"
+    },
+    "01-humble-hmb-speaking": {
+      "conceptId": "01-humble-hmb-speaking",
+      "family": "humble",
+      "title": "Accept praise in a meeting humbly, naturally",
+      "alt": "Accept praise in a meeting humbly, naturally",
+      "src": "patterns/humble/01-humble-hmb-speaking.webp",
+      "roles": [
+        "learning-visual",
+        "mental-model"
+      ],
+      "tags": [
+        "humble",
+        "hmb-speaking"
+      ],
+      "lessonId": "nb-humble",
+      "source": "ChatGPT Images",
+      "sectionId": "hmb-speaking"
+    },
+    "01-humble-contrast": {
+      "conceptId": "01-humble-contrast",
+      "family": "humble",
+      "title": "Contrast",
+      "alt": "Contrast",
+      "src": "patterns/humble/01-humble-contrast.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "humble",
+        "contrast"
+      ],
+      "lessonId": "nb-humble",
+      "source": "ChatGPT Images"
     }
   }
 }
