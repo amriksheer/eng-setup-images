@@ -45309,6 +45309,23 @@
       ],
       "lessonId": "nb-schedule",
       "source": "ChatGPT Images"
+    },
+    "02-streamline-in-short": {
+      "conceptId": "02-streamline-in-short",
+      "family": "streamline",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/streamline/02-streamline-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "streamline",
+        "in-short"
+      ],
+      "lessonId": "nb-streamline",
+      "source": "ChatGPT Images"
     }
   }
 }
