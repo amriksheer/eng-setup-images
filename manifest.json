@@ -45224,6 +45224,23 @@
       ],
       "lessonId": "nb-budget",
       "source": "ChatGPT Images"
+    },
+    "01-urgent-in-short": {
+      "conceptId": "01-urgent-in-short",
+      "family": "urgent",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/urgent/01-urgent-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "urgent",
+        "in-short"
+      ],
+      "lessonId": "nb-urgent",
+      "source": "ChatGPT Images"
     }
   }
 }
