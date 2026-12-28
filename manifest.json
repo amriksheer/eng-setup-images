@@ -46159,6 +46159,23 @@
       ],
       "lessonId": "nb-action-item",
       "source": "ChatGPT Images"
+    },
+    "02-takeaway-in-short": {
+      "conceptId": "02-takeaway-in-short",
+      "family": "takeaway",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/takeaway/02-takeaway-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "takeaway",
+        "in-short"
+      ],
+      "lessonId": "nb-takeaway",
+      "source": "ChatGPT Images"
     }
   }
 }
