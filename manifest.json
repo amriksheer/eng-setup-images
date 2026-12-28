@@ -123,7 +123,7 @@
       "conceptId": "01-get-over-realistic",
       "family": "get",
       "title": "Get over — workplace setback",
-      "alt": "A software engineer moves past a failed release and begins planning again.",
+      "alt": "Someone moves past a failed release and begins planning again.",
       "src": "concepts/get/01-get-over-realistic.webp",
       "roles": [
         "learning-visual"
@@ -221,7 +221,7 @@
       "conceptId": "01-could-do-with",
       "family": "do",
       "title": "Could do with",
-      "alt": "A tired engineer reaches for coffee.",
+      "alt": "A tired worker reaches for coffee.",
       "src": "concepts/do/01-could-do-with.webp",
       "roles": [
         "learning-visual"
@@ -333,7 +333,7 @@
       "conceptId": "01-do-task-workplace",
       "family": "do",
       "title": "Do + task — code review and dishes",
-      "alt": "An engineer reviews code and a person washes dishes.",
+      "alt": "One person reviews work and another person washes dishes.",
       "src": "concepts/do/01-do-task-workplace.webp",
       "roles": [
         "learning-visual"
@@ -636,7 +636,7 @@
       "conceptId": "01-get-over-disappointment-recovery",
       "family": "get",
       "title": "Get over — recover from disappointment",
-      "alt": "A developer moves beyond disappointment and resumes work with confidence.",
+      "alt": "Someone moves beyond disappointment and resumes work with confidence.",
       "src": "concepts/get/01-get-over-disappointment-recovery.webp",
       "roles": [
         "learning-visual",
@@ -670,7 +670,7 @@
       "conceptId": "01-get-back-reply-later",
       "family": "get",
       "title": "Get back to — respond later",
-      "alt": "An engineer receives a question, checks information and replies to the original colleague.",
+      "alt": "Someone receives a question, checks information and replies to a colleague.",
       "src": "concepts/get/01-get-back-reply-later.webp",
       "roles": [
         "learning-visual",
@@ -704,7 +704,7 @@
       "conceptId": "01-get-through-workload",
       "family": "get",
       "title": "Get through — complete the workload",
-      "alt": "An engineer progresses from pending work to completed tickets.",
+      "alt": "Someone progresses from pending tasks to completed work.",
       "src": "concepts/get/01-get-through-workload.webp",
       "roles": [
         "learning-visual",
@@ -772,7 +772,7 @@
       "conceptId": "01-get-rid-of-remove-code",
       "family": "get",
       "title": "Get rid of — remove obsolete code",
-      "alt": "An engineer removes a legacy login module while the remaining application works.",
+      "alt": "Someone removes an old module while the rest of the system works.",
       "src": "concepts/get/01-get-rid-of-remove-code.webp",
       "roles": [
         "learning-visual",
@@ -806,7 +806,7 @@
       "conceptId": "01-get-away-with-skipping-tests",
       "family": "get",
       "title": "Get away with — skipping tests",
-      "alt": "A developer escapes immediate consequences of skipping tests but faces accountability after a later failure.",
+      "alt": "Someone escapes immediate consequences of skipping checks but faces accountability after a later failure.",
       "src": "concepts/get/01-get-away-with-skipping-tests.webp",
       "roles": [
         "learning-visual",
@@ -891,7 +891,7 @@
       "conceptId": "01-camera-2-person-conference",
       "family": "camera-2",
       "title": "Who did you meet at the conference?",
-      "alt": "Ravi meets another engineer at a conference; the question asks the identity of the person he met.",
+      "alt": "Ravi meets a colleague at a conference; the question asks the identity of the person he met.",
       "src": "patterns/camera-2/01-camera-2-person-conference.webp",
       "roles": [
         "learning-visual",
@@ -1035,7 +1035,7 @@
       "conceptId": "01-camera-2-current-activity-pair-programming",
       "family": "camera-2",
       "title": "Who are you working with on this project?",
-      "alt": "Ravi pair-programs with another engineer; the question asks who is working with him now.",
+      "alt": "Ravi works alongside a colleague; the question asks who is working with him now.",
       "src": "patterns/camera-2/01-camera-2-current-activity-pair-programming.webp",
       "roles": [
         "learning-visual",
@@ -1323,7 +1323,7 @@
       "conceptId": "01-take-word-take-off-succeed",
       "family": "take-word",
       "title": "Our new app really took off.",
-      "alt": "Engineers celebrate a sharply rising app usage graph.",
+      "alt": "A team celebrates a sharply rising app usage graph.",
       "src": "patterns/take-word/01-take-word-take-off-succeed.webp",
       "roles": [
         "learning-visual",
@@ -1408,7 +1408,7 @@
       "conceptId": "01-take-word-take-on-work",
       "family": "take-word",
       "title": "I can't take on more work.",
-      "alt": "A busy engineer declines additional tasks.",
+      "alt": "A busy team member declines additional tasks.",
       "src": "patterns/take-word/01-take-word-take-on-work.webp",
       "roles": [
         "learning-visual",
@@ -1424,8 +1424,8 @@
     "01-take-word-take-on-hiring": {
       "conceptId": "01-take-word-take-on-hiring",
       "family": "take-word",
-      "title": "Taking on new developers",
-      "alt": "A manager introduces two newly hired developers.",
+      "title": "Taking on new staff",
+      "alt": "A manager introduces two new team members.",
       "src": "patterns/take-word/01-take-word-take-on-hiring.webp",
       "roles": [
         "learning-visual",
@@ -1598,7 +1598,7 @@
       "conceptId": "01-over-uses-over-more-2",
       "family": "over-uses",
       "title": "Over two hours — more than a duration",
-      "alt": "A developer fixing a bug beside a clock showing more than two hours.",
+      "alt": "Someone working on a problem beside a clock showing more than two hours.",
       "src": "patterns/over-uses/01-over-uses-over-more-2.webp",
       "roles": [
         "learning-visual",
@@ -1734,7 +1734,7 @@
       "conceptId": "01-over-uses-over-done-3",
       "family": "over-uses",
       "title": "Over and over — repeatedly",
-      "alt": "A developer sees a recurring bug represented by a loop on the monitor.",
+      "alt": "Someone sees a recurring problem represented by a loop on the monitor.",
       "src": "patterns/over-uses/01-over-uses-over-done-3.webp",
       "roles": [
         "learning-visual",
@@ -1996,7 +1996,7 @@
       "conceptId": "01-to-uses-to-person-1",
       "family": "to-uses",
       "title": "Explain to me",
-      "alt": "Two engineers discuss a formula at a computer, with an arrow connecting speaker and listener.",
+      "alt": "Two colleagues discuss a formula at a computer, with an arrow connecting speaker and listener.",
       "src": "patterns/to-uses/01-to-uses-to-person-1.webp",
       "roles": [
         "technical-visual"
@@ -2070,7 +2070,7 @@
       "conceptId": "01-to-uses-to-ing-1",
       "family": "to-uses",
       "title": "Look forward to seeing you",
-      "alt": "A smiling engineer types a message about a meetup next week, illustrating to followed by -ing.",
+      "alt": "Someone smiles while typing a message about a meetup next week, illustrating to followed by -ing.",
       "src": "patterns/to-uses/01-to-uses-to-ing-1.webp",
       "roles": [
         "real-life-example"
@@ -2088,7 +2088,7 @@
       "conceptId": "01-to-uses-to-adj-1",
       "family": "to-uses",
       "title": "According to the logs",
-      "alt": "An engineer inspects server logs at night to establish the restart time.",
+      "alt": "Someone inspects records at night to establish the restart time.",
       "src": "patterns/to-uses/01-to-uses-to-adj-1.webp",
       "roles": [
         "technical-visual"
@@ -5469,7 +5469,7 @@
       "conceptId": "01-move-word-overview-1",
       "family": "move-word",
       "title": "MOVE + WORD (1/2)",
-      "alt": "MOVE + WORD (1/2) — The bug is fixed, so let’s move on. To move forward, we need one more developer. Nina moved up to team lead in two years.",
+      "alt": "MOVE + WORD (1/2) — The issue is fixed, so let’s move on. To move forward, we need one more person on the team. Nina moved up to team lead in two years.",
       "src": "patterns/move-word/01-move-word-overview-1.webp",
       "roles": [
         "learning-visual",
@@ -6699,7 +6699,7 @@
       "conceptId": "01-as-well-as-overview",
       "family": "as-well-as",
       "title": "AS WELL AS",
-      "alt": "We need a designer as well as two developers. As well as leading the team, Ravi still writes code. The manager, as well as the team, is happy with the result. The new laptop is light as well as fast.",
+      "alt": "We need a designer as well as two helpers. As well as leading the team, Ravi still helps with daily tasks. The manager, as well as the team, is happy with the result. The new laptop is light as well as fast.",
       "src": "patterns/as-well-as/01-as-well-as-overview.webp",
       "roles": [
         "learning-visual",
@@ -6715,8 +6715,8 @@
     "01-as-well-as-swl-p1": {
       "conceptId": "01-as-well-as-swl-p1",
       "family": "as-well-as",
-      "title": "X AS WELL AS Y — tests / phones / a designer + as well as + code / laptops / two developers",
-      "alt": "She writes tests as well as code.",
+      "title": "X AS WELL AS Y — notes / phones / a designer + as well as + tasks / laptops / two helpers",
+      "alt": "She writes notes as well as tasks.",
       "src": "patterns/as-well-as/01-as-well-as-swl-p1.webp",
       "roles": [
         "learning-visual",
