@@ -48437,6 +48437,23 @@
       ],
       "lessonId": "nb-homesick",
       "source": "ChatGPT Images"
+    },
+    "02-eager-in-short": {
+      "conceptId": "02-eager-in-short",
+      "family": "eager",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/eager/02-eager-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "eager",
+        "in-short"
+      ],
+      "lessonId": "nb-eager",
+      "source": "ChatGPT Images"
     }
   }
 }
