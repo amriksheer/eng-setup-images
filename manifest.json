@@ -45632,6 +45632,23 @@
       ],
       "lessonId": "nb-bully",
       "source": "ChatGPT Images"
+    },
+    "02-harass-in-short": {
+      "conceptId": "02-harass-in-short",
+      "family": "harass",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/harass/02-harass-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "harass",
+        "in-short"
+      ],
+      "lessonId": "nb-harass",
+      "source": "ChatGPT Images"
     }
   }
 }
