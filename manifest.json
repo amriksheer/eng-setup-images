@@ -46414,6 +46414,23 @@
       ],
       "lessonId": "nb-sense",
       "source": "ChatGPT Images"
+    },
+    "02-enabler-in-short": {
+      "conceptId": "02-enabler-in-short",
+      "family": "enabler",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/enabler/02-enabler-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "enabler",
+        "in-short"
+      ],
+      "lessonId": "nb-enabler",
+      "source": "ChatGPT Images"
     }
   }
 }
