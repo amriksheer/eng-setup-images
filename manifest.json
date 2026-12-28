@@ -47179,6 +47179,23 @@
       ],
       "lessonId": "nb-taper-off",
       "source": "ChatGPT Images"
+    },
+    "01-bounce-back-in-short": {
+      "conceptId": "01-bounce-back-in-short",
+      "family": "bounce-back",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/bounce-back/01-bounce-back-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "bounce-back",
+        "in-short"
+      ],
+      "lessonId": "nb-bounce-back",
+      "source": "ChatGPT Images"
     }
   }
 }
