@@ -45853,6 +45853,23 @@
       ],
       "lessonId": "nb-confirm",
       "source": "ChatGPT Images"
+    },
+    "01-feedback-in-short": {
+      "conceptId": "01-feedback-in-short",
+      "family": "feedback",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/feedback/01-feedback-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "feedback",
+        "in-short"
+      ],
+      "lessonId": "nb-feedback",
+      "source": "ChatGPT Images"
     }
   }
 }
