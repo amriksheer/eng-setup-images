@@ -47825,6 +47825,23 @@
       ],
       "lessonId": "nb-explain",
       "source": "ChatGPT Images"
+    },
+    "01-avoid-in-short": {
+      "conceptId": "01-avoid-in-short",
+      "family": "avoid",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/avoid/01-avoid-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "avoid",
+        "in-short"
+      ],
+      "lessonId": "nb-avoid",
+      "source": "ChatGPT Images"
     }
   }
 }
