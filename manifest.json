@@ -44680,6 +44680,23 @@
       ],
       "lessonId": "nb-circle-back",
       "source": "ChatGPT Images"
+    },
+    "02-loop-in-in-short": {
+      "conceptId": "02-loop-in-in-short",
+      "family": "loop-in",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/loop-in/02-loop-in-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "loop-in",
+        "in-short"
+      ],
+      "lessonId": "nb-loop-in",
+      "source": "ChatGPT Images"
     }
   }
 }
