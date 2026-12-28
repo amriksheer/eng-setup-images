@@ -44425,6 +44425,74 @@
       ],
       "lessonId": "nb-sweet-spot",
       "source": "ChatGPT Images"
+    },
+    "02-backfire-in-short": {
+      "conceptId": "02-backfire-in-short",
+      "family": "backfire",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/backfire/02-backfire-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "backfire",
+        "in-short"
+      ],
+      "lessonId": "nb-backfire",
+      "source": "ChatGPT Images"
+    },
+    "02-apparently-in-short": {
+      "conceptId": "02-apparently-in-short",
+      "family": "apparently",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/apparently/02-apparently-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "apparently",
+        "in-short"
+      ],
+      "lessonId": "nb-apparently",
+      "source": "ChatGPT Images"
+    },
+    "02-reliable-in-short": {
+      "conceptId": "02-reliable-in-short",
+      "family": "reliable",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/reliable/02-reliable-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "reliable",
+        "in-short"
+      ],
+      "lessonId": "nb-reliable",
+      "source": "ChatGPT Images"
+    },
+    "02-hassle-in-short": {
+      "conceptId": "02-hassle-in-short",
+      "family": "hassle",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/hassle/02-hassle-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "hassle",
+        "in-short"
+      ],
+      "lessonId": "nb-hassle",
+      "source": "ChatGPT Images"
     }
   }
 }
