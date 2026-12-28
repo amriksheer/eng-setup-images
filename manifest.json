@@ -45496,6 +45496,23 @@
       ],
       "lessonId": "nb-user-story",
       "source": "ChatGPT Images"
+    },
+    "02-rule-of-thumb-in-short": {
+      "conceptId": "02-rule-of-thumb-in-short",
+      "family": "rule-of-thumb",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/rule-of-thumb/02-rule-of-thumb-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "rule-of-thumb",
+        "in-short"
+      ],
+      "lessonId": "nb-rule-of-thumb",
+      "source": "ChatGPT Images"
     }
   }
 }
