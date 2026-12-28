@@ -46873,6 +46873,23 @@
       ],
       "lessonId": "nb-overall",
       "source": "ChatGPT Images"
+    },
+    "02-typically-in-short": {
+      "conceptId": "02-typically-in-short",
+      "family": "typically",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/typically/02-typically-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "typically",
+        "in-short"
+      ],
+      "lessonId": "nb-typically",
+      "source": "ChatGPT Images"
     }
   }
 }
