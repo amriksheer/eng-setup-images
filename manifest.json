@@ -46635,6 +46635,23 @@
       ],
       "lessonId": "nb-honestly",
       "source": "ChatGPT Images"
+    },
+    "01-basically-in-short": {
+      "conceptId": "01-basically-in-short",
+      "family": "basically",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/basically/01-basically-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "basically",
+        "in-short"
+      ],
+      "lessonId": "nb-basically",
+      "source": "ChatGPT Images"
     }
   }
 }
