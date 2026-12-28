@@ -44935,6 +44935,23 @@
       ],
       "lessonId": "nb-bug",
       "source": "ChatGPT Images"
+    },
+    "02-release-in-short": {
+      "conceptId": "02-release-in-short",
+      "family": "release",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/release/02-release-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "release",
+        "in-short"
+      ],
+      "lessonId": "nb-release",
+      "source": "ChatGPT Images"
     }
   }
 }
