@@ -48301,6 +48301,23 @@
       ],
       "lessonId": "nb-calm",
       "source": "ChatGPT Images"
+    },
+    "02-grateful-in-short": {
+      "conceptId": "02-grateful-in-short",
+      "family": "grateful",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/grateful/02-grateful-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "grateful",
+        "in-short"
+      ],
+      "lessonId": "nb-grateful",
+      "source": "ChatGPT Images"
     }
   }
 }
