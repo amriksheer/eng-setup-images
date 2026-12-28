@@ -46006,6 +46006,23 @@
       ],
       "lessonId": "nb-update",
       "source": "ChatGPT Images"
+    },
+    "01-properly-in-short": {
+      "conceptId": "01-properly-in-short",
+      "family": "properly",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/properly/01-properly-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "properly",
+        "in-short"
+      ],
+      "lessonId": "nb-properly",
+      "source": "ChatGPT Images"
     }
   }
 }
