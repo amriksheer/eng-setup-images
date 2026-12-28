@@ -46550,6 +46550,23 @@
       ],
       "lessonId": "nb-pain-point",
       "source": "ChatGPT Images"
+    },
+    "02-probably-in-short": {
+      "conceptId": "02-probably-in-short",
+      "family": "probably",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/probably/02-probably-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "probably",
+        "in-short"
+      ],
+      "lessonId": "nb-probably",
+      "source": "ChatGPT Images"
     }
   }
 }
