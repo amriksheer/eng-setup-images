@@ -47485,6 +47485,23 @@
       ],
       "lessonId": "nb-consider",
       "source": "ChatGPT Images"
+    },
+    "01-expect-in-short": {
+      "conceptId": "01-expect-in-short",
+      "family": "expect",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/expect/01-expect-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "expect",
+        "in-short"
+      ],
+      "lessonId": "nb-expect",
+      "source": "ChatGPT Images"
     }
   }
 }
