@@ -48216,6 +48216,23 @@
       ],
       "lessonId": "nb-resentful",
       "source": "ChatGPT Images"
+    },
+    "01-relieved-in-short": {
+      "conceptId": "01-relieved-in-short",
+      "family": "relieved",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/relieved/01-relieved-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "relieved",
+        "in-short"
+      ],
+      "lessonId": "nb-relieved",
+      "source": "ChatGPT Images"
     }
   }
 }
