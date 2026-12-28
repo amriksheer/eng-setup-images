@@ -47740,6 +47740,23 @@
       ],
       "lessonId": "nb-appreciate",
       "source": "ChatGPT Images"
+    },
+    "01-hesitate-in-short": {
+      "conceptId": "01-hesitate-in-short",
+      "family": "hesitate",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/hesitate/01-hesitate-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "hesitate",
+        "in-short"
+      ],
+      "lessonId": "nb-hesitate",
+      "source": "ChatGPT Images"
     }
   }
 }
