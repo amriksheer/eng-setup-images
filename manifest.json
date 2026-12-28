@@ -44544,6 +44544,23 @@
       ],
       "lessonId": "nb-be-supposed-to",
       "source": "ChatGPT Images"
+    },
+    "02-might-as-well-in-short": {
+      "conceptId": "02-might-as-well-in-short",
+      "family": "might-as-well",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/might-as-well/02-might-as-well-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "might-as-well",
+        "in-short"
+      ],
+      "lessonId": "nb-might-as-well",
+      "source": "ChatGPT Images"
     }
   }
 }
