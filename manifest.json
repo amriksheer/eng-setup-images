@@ -46431,6 +46431,23 @@
       ],
       "lessonId": "nb-enabler",
       "source": "ChatGPT Images"
+    },
+    "02-democratize-in-short": {
+      "conceptId": "02-democratize-in-short",
+      "family": "democratize",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/democratize/02-democratize-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "democratize",
+        "in-short"
+      ],
+      "lessonId": "nb-democratize",
+      "source": "ChatGPT Images"
     }
   }
 }
