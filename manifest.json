@@ -45836,6 +45836,23 @@
       ],
       "lessonId": "nb-approval",
       "source": "ChatGPT Images"
+    },
+    "01-confirm-in-short": {
+      "conceptId": "01-confirm-in-short",
+      "family": "confirm",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/confirm/01-confirm-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "confirm",
+        "in-short"
+      ],
+      "lessonId": "nb-confirm",
+      "source": "ChatGPT Images"
     }
   }
 }
