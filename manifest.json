@@ -48029,6 +48029,23 @@
       ],
       "lessonId": "nb-exhausted",
       "source": "ChatGPT Images"
+    },
+    "01-overwhelmed-in-short": {
+      "conceptId": "01-overwhelmed-in-short",
+      "family": "overwhelmed",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/overwhelmed/01-overwhelmed-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "overwhelmed",
+        "in-short"
+      ],
+      "lessonId": "nb-overwhelmed",
+      "source": "ChatGPT Images"
     }
   }
 }
