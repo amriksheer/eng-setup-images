@@ -47145,6 +47145,23 @@
       ],
       "lessonId": "nb-plateau",
       "source": "ChatGPT Images"
+    },
+    "01-fluctuate-in-short": {
+      "conceptId": "01-fluctuate-in-short",
+      "family": "fluctuate",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/fluctuate/01-fluctuate-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "fluctuate",
+        "in-short"
+      ],
+      "lessonId": "nb-fluctuate",
+      "source": "ChatGPT Images"
     }
   }
 }
