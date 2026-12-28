@@ -45547,6 +45547,23 @@
       ],
       "lessonId": "nb-appraisal",
       "source": "ChatGPT Images"
+    },
+    "01-promotion-in-short": {
+      "conceptId": "01-promotion-in-short",
+      "family": "promotion",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/promotion/01-promotion-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "promotion",
+        "in-short"
+      ],
+      "lessonId": "nb-promotion",
+      "source": "ChatGPT Images"
     }
   }
 }
