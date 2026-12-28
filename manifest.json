@@ -45649,6 +45649,23 @@
       ],
       "lessonId": "nb-harass",
       "source": "ChatGPT Images"
+    },
+    "02-intimidate-in-short": {
+      "conceptId": "02-intimidate-in-short",
+      "family": "intimidate",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/intimidate/02-intimidate-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "intimidate",
+        "in-short"
+      ],
+      "lessonId": "nb-intimidate",
+      "source": "ChatGPT Images"
     }
   }
 }
