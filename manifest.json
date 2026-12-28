@@ -45105,6 +45105,23 @@
       ],
       "lessonId": "nb-escalate",
       "source": "ChatGPT Images"
+    },
+    "01-estimate-in-short": {
+      "conceptId": "01-estimate-in-short",
+      "family": "estimate",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/estimate/01-estimate-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "estimate",
+        "in-short"
+      ],
+      "lessonId": "nb-estimate",
+      "source": "ChatGPT Images"
     }
   }
 }
