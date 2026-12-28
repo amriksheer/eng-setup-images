@@ -48080,6 +48080,23 @@
       ],
       "lessonId": "nb-frustrated",
       "source": "ChatGPT Images"
+    },
+    "01-tired-in-short": {
+      "conceptId": "01-tired-in-short",
+      "family": "tired",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/tired/01-tired-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tired",
+        "in-short"
+      ],
+      "lessonId": "nb-tired",
+      "source": "ChatGPT Images"
     }
   }
 }
