@@ -45156,6 +45156,23 @@
       ],
       "lessonId": "nb-agenda",
       "source": "ChatGPT Images"
+    },
+    "02-priority-in-short": {
+      "conceptId": "02-priority-in-short",
+      "family": "priority",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/priority/02-priority-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "priority",
+        "in-short"
+      ],
+      "lessonId": "nb-priority",
+      "source": "ChatGPT Images"
     }
   }
 }
