@@ -44561,6 +44561,23 @@
       ],
       "lessonId": "nb-might-as-well",
       "source": "ChatGPT Images"
+    },
+    "02-no-matter-in-short": {
+      "conceptId": "02-no-matter-in-short",
+      "family": "no-matter",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/no-matter/02-no-matter-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "no-matter",
+        "in-short"
+      ],
+      "lessonId": "nb-no-matter",
+      "source": "ChatGPT Images"
     }
   }
 }
