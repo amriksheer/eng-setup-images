@@ -44493,6 +44493,23 @@
       ],
       "lessonId": "nb-hassle",
       "source": "ChatGPT Images"
+    },
+    "02-had-better-in-short": {
+      "conceptId": "02-had-better-in-short",
+      "family": "had-better",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/had-better/02-had-better-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "had-better",
+        "in-short"
+      ],
+      "lessonId": "nb-had-better",
+      "source": "ChatGPT Images"
     }
   }
 }
