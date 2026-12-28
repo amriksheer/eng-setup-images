@@ -44884,6 +44884,23 @@
       ],
       "lessonId": "nb-blocker",
       "source": "ChatGPT Images"
+    },
+    "02-workaround-in-short": {
+      "conceptId": "02-workaround-in-short",
+      "family": "workaround",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/workaround/02-workaround-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "workaround",
+        "in-short"
+      ],
+      "lessonId": "nb-workaround",
+      "source": "ChatGPT Images"
     }
   }
 }
