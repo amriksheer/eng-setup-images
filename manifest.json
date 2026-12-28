@@ -46312,6 +46312,23 @@
       ],
       "lessonId": "nb-ballpark-figure",
       "source": "ChatGPT Images"
+    },
+    "02-timebox-in-short": {
+      "conceptId": "02-timebox-in-short",
+      "family": "timebox",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/timebox/02-timebox-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "timebox",
+        "in-short"
+      ],
+      "lessonId": "nb-timebox",
+      "source": "ChatGPT Images"
     }
   }
 }
