@@ -45921,6 +45921,23 @@
       ],
       "lessonId": "nb-consensus",
       "source": "ChatGPT Images"
+    },
+    "02-pushback-in-short": {
+      "conceptId": "02-pushback-in-short",
+      "family": "pushback",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/pushback/02-pushback-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "pushback",
+        "in-short"
+      ],
+      "lessonId": "nb-pushback",
+      "source": "ChatGPT Images"
     }
   }
 }
