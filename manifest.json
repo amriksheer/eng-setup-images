@@ -48182,6 +48182,23 @@
       ],
       "lessonId": "nb-drained",
       "source": "ChatGPT Images"
+    },
+    "01-restless-in-short": {
+      "conceptId": "01-restless-in-short",
+      "family": "restless",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/restless/01-restless-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "restless",
+        "in-short"
+      ],
+      "lessonId": "nb-restless",
+      "source": "ChatGPT Images"
     }
   }
 }
