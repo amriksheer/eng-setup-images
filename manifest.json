@@ -47502,6 +47502,23 @@
       ],
       "lessonId": "nb-expect",
       "source": "ChatGPT Images"
+    },
+    "01-aware-in-short": {
+      "conceptId": "01-aware-in-short",
+      "family": "aware",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/aware/01-aware-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "aware",
+        "in-short"
+      ],
+      "lessonId": "nb-aware",
+      "source": "ChatGPT Images"
     }
   }
 }
