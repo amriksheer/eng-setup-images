@@ -46601,6 +46601,23 @@
       ],
       "lessonId": "nb-obviously",
       "source": "ChatGPT Images"
+    },
+    "02-pretend-in-short": {
+      "conceptId": "02-pretend-in-short",
+      "family": "pretend",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/pretend/02-pretend-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "pretend",
+        "in-short"
+      ],
+      "lessonId": "nb-pretend",
+      "source": "ChatGPT Images"
     }
   }
 }
