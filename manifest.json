@@ -47196,6 +47196,23 @@
       ],
       "lessonId": "nb-bounce-back",
       "source": "ChatGPT Images"
+    },
+    "01-triple-in-short": {
+      "conceptId": "01-triple-in-short",
+      "family": "triple",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/triple/01-triple-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "triple",
+        "in-short"
+      ],
+      "lessonId": "nb-triple",
+      "source": "ChatGPT Images"
     }
   }
 }
