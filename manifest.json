@@ -44697,6 +44697,23 @@
       ],
       "lessonId": "nb-loop-in",
       "source": "ChatGPT Images"
+    },
+    "02-heads-up-in-short": {
+      "conceptId": "02-heads-up-in-short",
+      "family": "heads-up",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/heads-up/02-heads-up-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "heads-up",
+        "in-short"
+      ],
+      "lessonId": "nb-heads-up",
+      "source": "ChatGPT Images"
     }
   }
 }
