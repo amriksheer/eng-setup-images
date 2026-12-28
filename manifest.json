@@ -46856,6 +46856,23 @@
       ],
       "lessonId": "nb-essentially",
       "source": "ChatGPT Images"
+    },
+    "02-overall-in-short": {
+      "conceptId": "02-overall-in-short",
+      "family": "overall",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/overall/02-overall-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "overall",
+        "in-short"
+      ],
+      "lessonId": "nb-overall",
+      "source": "ChatGPT Images"
     }
   }
 }
