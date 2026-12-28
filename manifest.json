@@ -44867,6 +44867,23 @@
       ],
       "lessonId": "nb-in-a-nutshell",
       "source": "ChatGPT Images"
+    },
+    "02-blocker-in-short": {
+      "conceptId": "02-blocker-in-short",
+      "family": "blocker",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/blocker/02-blocker-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "blocker",
+        "in-short"
+      ],
+      "lessonId": "nb-blocker",
+      "source": "ChatGPT Images"
     }
   }
 }
