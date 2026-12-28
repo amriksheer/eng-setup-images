@@ -46193,6 +46193,23 @@
       ],
       "lessonId": "nb-visibility",
       "source": "ChatGPT Images"
+    },
+    "02-one-on-one-in-short": {
+      "conceptId": "02-one-on-one-in-short",
+      "family": "one-on-one",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/one-on-one/02-one-on-one-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "one-on-one",
+        "in-short"
+      ],
+      "lessonId": "nb-one-on-one",
+      "source": "ChatGPT Images"
     }
   }
 }
