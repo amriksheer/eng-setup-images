@@ -45207,6 +45207,23 @@
       ],
       "lessonId": "nb-deadline",
       "source": "ChatGPT Images"
+    },
+    "01-budget-in-short": {
+      "conceptId": "01-budget-in-short",
+      "family": "budget",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/budget/01-budget-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "budget",
+        "in-short"
+      ],
+      "lessonId": "nb-budget",
+      "source": "ChatGPT Images"
     }
   }
 }
