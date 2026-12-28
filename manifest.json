@@ -45394,6 +45394,23 @@
       ],
       "lessonId": "nb-handover",
       "source": "ChatGPT Images"
+    },
+    "01-accountability-in-short": {
+      "conceptId": "01-accountability-in-short",
+      "family": "accountability",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/accountability/01-accountability-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "accountability",
+        "in-short"
+      ],
+      "lessonId": "nb-accountability",
+      "source": "ChatGPT Images"
     }
   }
 }
