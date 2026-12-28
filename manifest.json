@@ -47400,6 +47400,23 @@
       ],
       "lessonId": "nb-assume",
       "source": "ChatGPT Images"
+    },
+    "01-doubt-in-short": {
+      "conceptId": "01-doubt-in-short",
+      "family": "doubt",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/doubt/01-doubt-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "doubt",
+        "in-short"
+      ],
+      "lessonId": "nb-doubt",
+      "source": "ChatGPT Images"
     }
   }
 }
