@@ -44442,6 +44442,23 @@
       ],
       "lessonId": "nb-backfire",
       "source": "ChatGPT Images"
+    },
+    "02-apparently-in-short": {
+      "conceptId": "02-apparently-in-short",
+      "family": "apparently",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/apparently/02-apparently-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "apparently",
+        "in-short"
+      ],
+      "lessonId": "nb-apparently",
+      "source": "ChatGPT Images"
     }
   }
 }
