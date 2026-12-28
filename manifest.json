@@ -45615,6 +45615,23 @@
       ],
       "lessonId": "nb-initiative",
       "source": "ChatGPT Images"
+    },
+    "02-bully-in-short": {
+      "conceptId": "02-bully-in-short",
+      "family": "bully",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/bully/02-bully-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "bully",
+        "in-short"
+      ],
+      "lessonId": "nb-bully",
+      "source": "ChatGPT Images"
     }
   }
 }
