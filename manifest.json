@@ -45955,6 +45955,23 @@
       ],
       "lessonId": "nb-proposal",
       "source": "ChatGPT Images"
+    },
+    "02-contradict-in-short": {
+      "conceptId": "02-contradict-in-short",
+      "family": "contradict",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/contradict/02-contradict-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "contradict",
+        "in-short"
+      ],
+      "lessonId": "nb-contradict",
+      "source": "ChatGPT Images"
     }
   }
 }
