@@ -47621,6 +47621,23 @@
       ],
       "lessonId": "nb-shall",
       "source": "ChatGPT Images"
+    },
+    "02-insist-in-short": {
+      "conceptId": "02-insist-in-short",
+      "family": "insist",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/insist/02-insist-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "insist",
+        "in-short"
+      ],
+      "lessonId": "nb-insist",
+      "source": "ChatGPT Images"
     }
   }
 }
