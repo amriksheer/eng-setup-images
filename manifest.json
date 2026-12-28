@@ -44510,6 +44510,23 @@
       ],
       "lessonId": "nb-had-better",
       "source": "ChatGPT Images"
+    },
+    "02-have-got-to-in-short": {
+      "conceptId": "02-have-got-to-in-short",
+      "family": "have-got-to",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/have-got-to/02-have-got-to-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "have-got-to",
+        "in-short"
+      ],
+      "lessonId": "nb-have-got-to",
+      "source": "ChatGPT Images"
     }
   }
 }
