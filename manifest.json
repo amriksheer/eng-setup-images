@@ -46448,6 +46448,23 @@
       ],
       "lessonId": "nb-democratize",
       "source": "ChatGPT Images"
+    },
+    "02-moratorium-in-short": {
+      "conceptId": "02-moratorium-in-short",
+      "family": "moratorium",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/moratorium/02-moratorium-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "moratorium",
+        "in-short"
+      ],
+      "lessonId": "nb-moratorium",
+      "source": "ChatGPT Images"
     }
   }
 }
