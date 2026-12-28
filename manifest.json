@@ -46839,6 +46839,23 @@
       ],
       "lessonId": "nb-ideally",
       "source": "ChatGPT Images"
+    },
+    "02-essentially-in-short": {
+      "conceptId": "02-essentially-in-short",
+      "family": "essentially",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/essentially/02-essentially-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "essentially",
+        "in-short"
+      ],
+      "lessonId": "nb-essentially",
+      "source": "ChatGPT Images"
     }
   }
 }
