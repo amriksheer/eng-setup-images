@@ -47213,6 +47213,23 @@
       ],
       "lessonId": "nb-triple",
       "source": "ChatGPT Images"
+    },
+    "01-halve-in-short": {
+      "conceptId": "01-halve-in-short",
+      "family": "halve",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/halve/01-halve-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "halve",
+        "in-short"
+      ],
+      "lessonId": "nb-halve",
+      "source": "ChatGPT Images"
     }
   }
 }
