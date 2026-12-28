@@ -47366,6 +47366,23 @@
       ],
       "lessonId": "nb-outlier",
       "source": "ChatGPT Images"
+    },
+    "01-skewed-in-short": {
+      "conceptId": "01-skewed-in-short",
+      "family": "skewed",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/skewed/01-skewed-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "skewed",
+        "in-short"
+      ],
+      "lessonId": "nb-skewed",
+      "source": "ChatGPT Images"
     }
   }
 }
