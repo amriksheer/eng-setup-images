@@ -45462,6 +45462,23 @@
       ],
       "lessonId": "nb-hybrid",
       "source": "ChatGPT Images"
+    },
+    "02-constraint-in-short": {
+      "conceptId": "02-constraint-in-short",
+      "family": "constraint",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/constraint/02-constraint-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "constraint",
+        "in-short"
+      ],
+      "lessonId": "nb-constraint",
+      "source": "ChatGPT Images"
     }
   }
 }
