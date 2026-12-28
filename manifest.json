@@ -44850,6 +44850,23 @@
       ],
       "lessonId": "nb-at-the-end-of-the-day",
       "source": "ChatGPT Images"
+    },
+    "02-in-a-nutshell-in-short": {
+      "conceptId": "02-in-a-nutshell-in-short",
+      "family": "in-a-nutshell",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/in-a-nutshell/02-in-a-nutshell-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "in-a-nutshell",
+        "in-short"
+      ],
+      "lessonId": "nb-in-a-nutshell",
+      "source": "ChatGPT Images"
     }
   }
 }
