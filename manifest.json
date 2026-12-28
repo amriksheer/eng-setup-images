@@ -47995,6 +47995,23 @@
       ],
       "lessonId": "nb-nervous",
       "source": "ChatGPT Images"
+    },
+    "02-overwhelming-in-short": {
+      "conceptId": "02-overwhelming-in-short",
+      "family": "overwhelming",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/overwhelming/02-overwhelming-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "overwhelming",
+        "in-short"
+      ],
+      "lessonId": "nb-overwhelming",
+      "source": "ChatGPT Images"
     }
   }
 }
