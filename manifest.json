@@ -46686,6 +46686,23 @@
       ],
       "lessonId": "nb-quite",
       "source": "ChatGPT Images"
+    },
+    "02-specifically-in-short": {
+      "conceptId": "02-specifically-in-short",
+      "family": "specifically",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/specifically/02-specifically-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "specifically",
+        "in-short"
+      ],
+      "lessonId": "nb-specifically",
+      "source": "ChatGPT Images"
     }
   }
 }
