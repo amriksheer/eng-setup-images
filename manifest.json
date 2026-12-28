@@ -47944,6 +47944,23 @@
       ],
       "lessonId": "nb-coherent",
       "source": "ChatGPT Images"
+    },
+    "02-elaborate-in-short": {
+      "conceptId": "02-elaborate-in-short",
+      "family": "elaborate",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/elaborate/02-elaborate-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "elaborate",
+        "in-short"
+      ],
+      "lessonId": "nb-elaborate",
+      "source": "ChatGPT Images"
     }
   }
 }
