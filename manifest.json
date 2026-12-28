@@ -45292,6 +45292,23 @@
       ],
       "lessonId": "nb-progress",
       "source": "ChatGPT Images"
+    },
+    "01-schedule-in-short": {
+      "conceptId": "01-schedule-in-short",
+      "family": "schedule",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/schedule/01-schedule-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "schedule",
+        "in-short"
+      ],
+      "lessonId": "nb-schedule",
+      "source": "ChatGPT Images"
     }
   }
 }
