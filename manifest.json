@@ -47757,6 +47757,23 @@
       ],
       "lessonId": "nb-hesitate",
       "source": "ChatGPT Images"
+    },
+    "01-ignore-in-short": {
+      "conceptId": "01-ignore-in-short",
+      "family": "ignore",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/ignore/01-ignore-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "ignore",
+        "in-short"
+      ],
+      "lessonId": "nb-ignore",
+      "source": "ChatGPT Images"
     }
   }
 }
