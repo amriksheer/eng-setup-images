@@ -48522,6 +48522,23 @@
       ],
       "lessonId": "nb-boundary",
       "source": "ChatGPT Images"
+    },
+    "01-commitment-in-short": {
+      "conceptId": "01-commitment-in-short",
+      "family": "commitment",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/commitment/01-commitment-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "commitment",
+        "in-short"
+      ],
+      "lessonId": "nb-commitment",
+      "source": "ChatGPT Images"
     }
   }
 }
