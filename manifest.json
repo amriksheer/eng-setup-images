@@ -48386,6 +48386,23 @@
       ],
       "lessonId": "nb-skeptical",
       "source": "ChatGPT Images"
+    },
+    "02-embarrassed-in-short": {
+      "conceptId": "02-embarrassed-in-short",
+      "family": "embarrassed",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/embarrassed/02-embarrassed-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "embarrassed",
+        "in-short"
+      ],
+      "lessonId": "nb-embarrassed",
+      "source": "ChatGPT Images"
     }
   }
 }
