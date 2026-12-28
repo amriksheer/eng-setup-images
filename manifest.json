@@ -45326,6 +45326,23 @@
       ],
       "lessonId": "nb-streamline",
       "source": "ChatGPT Images"
+    },
+    "02-anticipate-in-short": {
+      "conceptId": "02-anticipate-in-short",
+      "family": "anticipate",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/anticipate/02-anticipate-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "anticipate",
+        "in-short"
+      ],
+      "lessonId": "nb-anticipate",
+      "source": "ChatGPT Images"
     }
   }
 }
