@@ -45683,6 +45683,23 @@
       ],
       "lessonId": "nb-belittle",
       "source": "ChatGPT Images"
+    },
+    "02-undermine-in-short": {
+      "conceptId": "02-undermine-in-short",
+      "family": "undermine",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/undermine/02-undermine-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "undermine",
+        "in-short"
+      ],
+      "lessonId": "nb-undermine",
+      "source": "ChatGPT Images"
     }
   }
 }
