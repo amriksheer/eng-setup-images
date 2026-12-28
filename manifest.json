@@ -47553,6 +47553,23 @@
       ],
       "lessonId": "nb-overlook",
       "source": "ChatGPT Images"
+    },
+    "02-phenomena-in-short": {
+      "conceptId": "02-phenomena-in-short",
+      "family": "phenomena",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/phenomena/02-phenomena-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "phenomena",
+        "in-short"
+      ],
+      "lessonId": "nb-phenomena",
+      "source": "ChatGPT Images"
     }
   }
 }
