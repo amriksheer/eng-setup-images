@@ -48352,6 +48352,23 @@
       ],
       "lessonId": "nb-disappointed",
       "source": "ChatGPT Images"
+    },
+    "02-reluctant-in-short": {
+      "conceptId": "02-reluctant-in-short",
+      "family": "reluctant",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/reluctant/02-reluctant-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "reluctant",
+        "in-short"
+      ],
+      "lessonId": "nb-reluctant",
+      "source": "ChatGPT Images"
     }
   }
 }
