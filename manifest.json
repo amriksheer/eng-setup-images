@@ -48284,6 +48284,23 @@
       ],
       "lessonId": "nb-confused",
       "source": "ChatGPT Images"
+    },
+    "02-calm-in-short": {
+      "conceptId": "02-calm-in-short",
+      "family": "calm",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/calm/02-calm-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "calm",
+        "in-short"
+      ],
+      "lessonId": "nb-calm",
+      "source": "ChatGPT Images"
     }
   }
 }
