@@ -48046,6 +48046,23 @@
       ],
       "lessonId": "nb-overwhelmed",
       "source": "ChatGPT Images"
+    },
+    "01-anxious-in-short": {
+      "conceptId": "01-anxious-in-short",
+      "family": "anxious",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/anxious/01-anxious-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "anxious",
+        "in-short"
+      ],
+      "lessonId": "nb-anxious",
+      "source": "ChatGPT Images"
     }
   }
 }
