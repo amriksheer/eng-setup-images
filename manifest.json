@@ -45513,6 +45513,23 @@
       ],
       "lessonId": "nb-rule-of-thumb",
       "source": "ChatGPT Images"
+    },
+    "02-sanity-check-in-short": {
+      "conceptId": "02-sanity-check-in-short",
+      "family": "sanity-check",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/sanity-check/02-sanity-check-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sanity-check",
+        "in-short"
+      ],
+      "lessonId": "nb-sanity-check",
+      "source": "ChatGPT Images"
     }
   }
 }
