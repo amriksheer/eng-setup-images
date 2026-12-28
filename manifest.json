@@ -46023,6 +46023,23 @@
       ],
       "lessonId": "nb-properly",
       "source": "ChatGPT Images"
+    },
+    "02-manage-in-short": {
+      "conceptId": "02-manage-in-short",
+      "family": "manage",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/manage/02-manage-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "manage",
+        "in-short"
+      ],
+      "lessonId": "nb-manage",
+      "source": "ChatGPT Images"
     }
   }
 }
