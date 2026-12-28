@@ -47842,6 +47842,23 @@
       ],
       "lessonId": "nb-avoid",
       "source": "ChatGPT Images"
+    },
+    "01-remind-in-short": {
+      "conceptId": "01-remind-in-short",
+      "family": "remind",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/remind/01-remind-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "remind",
+        "in-short"
+      ],
+      "lessonId": "nb-remind",
+      "source": "ChatGPT Images"
     }
   }
 }
