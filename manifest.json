@@ -48539,6 +48539,23 @@
       ],
       "lessonId": "nb-commitment",
       "source": "ChatGPT Images"
+    },
+    "01-discipline-in-short": {
+      "conceptId": "01-discipline-in-short",
+      "family": "discipline",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/discipline/01-discipline-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "discipline",
+        "in-short"
+      ],
+      "lessonId": "nb-discipline",
+      "source": "ChatGPT Images"
     }
   }
 }
