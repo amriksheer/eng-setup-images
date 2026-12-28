@@ -46465,6 +46465,23 @@
       ],
       "lessonId": "nb-moratorium",
       "source": "ChatGPT Images"
+    },
+    "02-whole-in-short": {
+      "conceptId": "02-whole-in-short",
+      "family": "whole",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/whole/02-whole-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "whole",
+        "in-short"
+      ],
+      "lessonId": "nb-whole",
+      "source": "ChatGPT Images"
     }
   }
 }
