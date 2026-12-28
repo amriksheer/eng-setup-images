@@ -44476,6 +44476,23 @@
       ],
       "lessonId": "nb-reliable",
       "source": "ChatGPT Images"
+    },
+    "02-hassle-in-short": {
+      "conceptId": "02-hassle-in-short",
+      "family": "hassle",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/hassle/02-hassle-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "hassle",
+        "in-short"
+      ],
+      "lessonId": "nb-hassle",
+      "source": "ChatGPT Images"
     }
   }
 }
