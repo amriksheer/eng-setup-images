@@ -46958,6 +46958,23 @@
       ],
       "lessonId": "nb-surprisingly",
       "source": "ChatGPT Images"
+    },
+    "02-seriously-in-short": {
+      "conceptId": "02-seriously-in-short",
+      "family": "seriously",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/seriously/02-seriously-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "seriously",
+        "in-short"
+      ],
+      "lessonId": "nb-seriously",
+      "source": "ChatGPT Images"
     }
   }
 }
