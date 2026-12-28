@@ -46890,6 +46890,23 @@
       ],
       "lessonId": "nb-typically",
       "source": "ChatGPT Images"
+    },
+    "02-presumably-in-short": {
+      "conceptId": "02-presumably-in-short",
+      "family": "presumably",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/presumably/02-presumably-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "presumably",
+        "in-short"
+      ],
+      "lessonId": "nb-presumably",
+      "source": "ChatGPT Images"
     }
   }
 }
