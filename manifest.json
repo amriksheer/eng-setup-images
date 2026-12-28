@@ -46754,6 +46754,23 @@
       ],
       "lessonId": "nb-ambiguous",
       "source": "ChatGPT Images"
+    },
+    "01-technically-in-short": {
+      "conceptId": "01-technically-in-short",
+      "family": "technically",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/technically/01-technically-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "technically",
+        "in-short"
+      ],
+      "lessonId": "nb-technically",
+      "source": "ChatGPT Images"
     }
   }
 }
