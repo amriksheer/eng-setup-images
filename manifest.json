@@ -45802,6 +45802,23 @@
       ],
       "lessonId": "nb-compromise",
       "source": "ChatGPT Images"
+    },
+    "01-decision-in-short": {
+      "conceptId": "01-decision-in-short",
+      "family": "decision",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/decision/01-decision-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "decision",
+        "in-short"
+      ],
+      "lessonId": "nb-decision",
+      "source": "ChatGPT Images"
     }
   }
 }
