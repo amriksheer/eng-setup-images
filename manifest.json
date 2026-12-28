@@ -45904,6 +45904,23 @@
       ],
       "lessonId": "nb-sign-off",
       "source": "ChatGPT Images"
+    },
+    "02-consensus-in-short": {
+      "conceptId": "02-consensus-in-short",
+      "family": "consensus",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/consensus/02-consensus-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "consensus",
+        "in-short"
+      ],
+      "lessonId": "nb-consensus",
+      "source": "ChatGPT Images"
     }
   }
 }
