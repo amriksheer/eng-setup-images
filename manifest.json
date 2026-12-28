@@ -45717,6 +45717,23 @@
       ],
       "lessonId": "nb-micromanage",
       "source": "ChatGPT Images"
+    },
+    "02-sabotage-in-short": {
+      "conceptId": "02-sabotage-in-short",
+      "family": "sabotage",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/sabotage/02-sabotage-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sabotage",
+        "in-short"
+      ],
+      "lessonId": "nb-sabotage",
+      "source": "ChatGPT Images"
     }
   }
 }
