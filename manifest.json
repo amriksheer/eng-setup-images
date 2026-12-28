@@ -46533,6 +46533,686 @@
       ],
       "lessonId": "nb-negotiate",
       "source": "ChatGPT Images"
+    },
+    "02-pain-point-in-short": {
+      "conceptId": "02-pain-point-in-short",
+      "family": "pain-point",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/pain-point/02-pain-point-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "pain-point",
+        "in-short"
+      ],
+      "lessonId": "nb-pain-point",
+      "source": "ChatGPT Images"
+    },
+    "02-probably-in-short": {
+      "conceptId": "02-probably-in-short",
+      "family": "probably",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/probably/02-probably-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "probably",
+        "in-short"
+      ],
+      "lessonId": "nb-probably",
+      "source": "ChatGPT Images"
+    },
+    "01-definitely-in-short": {
+      "conceptId": "01-definitely-in-short",
+      "family": "definitely",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/definitely/01-definitely-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "definitely",
+        "in-short"
+      ],
+      "lessonId": "nb-definitely",
+      "source": "ChatGPT Images"
+    },
+    "02-obviously-in-short": {
+      "conceptId": "02-obviously-in-short",
+      "family": "obviously",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/obviously/02-obviously-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "obviously",
+        "in-short"
+      ],
+      "lessonId": "nb-obviously",
+      "source": "ChatGPT Images"
+    },
+    "02-pretend-in-short": {
+      "conceptId": "02-pretend-in-short",
+      "family": "pretend",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/pretend/02-pretend-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "pretend",
+        "in-short"
+      ],
+      "lessonId": "nb-pretend",
+      "source": "ChatGPT Images"
+    },
+    "01-honestly-in-short": {
+      "conceptId": "01-honestly-in-short",
+      "family": "honestly",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/honestly/01-honestly-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "honestly",
+        "in-short"
+      ],
+      "lessonId": "nb-honestly",
+      "source": "ChatGPT Images"
+    },
+    "01-basically-in-short": {
+      "conceptId": "01-basically-in-short",
+      "family": "basically",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/basically/01-basically-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "basically",
+        "in-short"
+      ],
+      "lessonId": "nb-basically",
+      "source": "ChatGPT Images"
+    },
+    "01-roughly-in-short": {
+      "conceptId": "01-roughly-in-short",
+      "family": "roughly",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/roughly/01-roughly-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "roughly",
+        "in-short"
+      ],
+      "lessonId": "nb-roughly",
+      "source": "ChatGPT Images"
+    },
+    "02-quite-in-short": {
+      "conceptId": "02-quite-in-short",
+      "family": "quite",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/quite/02-quite-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "quite",
+        "in-short"
+      ],
+      "lessonId": "nb-quite",
+      "source": "ChatGPT Images"
+    },
+    "02-specifically-in-short": {
+      "conceptId": "02-specifically-in-short",
+      "family": "specifically",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/specifically/02-specifically-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "specifically",
+        "in-short"
+      ],
+      "lessonId": "nb-specifically",
+      "source": "ChatGPT Images"
+    },
+    "02-eventually-in-short": {
+      "conceptId": "02-eventually-in-short",
+      "family": "eventually",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/eventually/02-eventually-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "eventually",
+        "in-short"
+      ],
+      "lessonId": "nb-eventually",
+      "source": "ChatGPT Images"
+    },
+    "01-actually-in-short": {
+      "conceptId": "01-actually-in-short",
+      "family": "actually",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/actually/01-actually-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "actually",
+        "in-short"
+      ],
+      "lessonId": "nb-actually",
+      "source": "ChatGPT Images"
+    },
+    "02-ambiguous-in-short": {
+      "conceptId": "02-ambiguous-in-short",
+      "family": "ambiguous",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/ambiguous/02-ambiguous-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "ambiguous",
+        "in-short"
+      ],
+      "lessonId": "nb-ambiguous",
+      "source": "ChatGPT Images"
+    },
+    "01-technically-in-short": {
+      "conceptId": "01-technically-in-short",
+      "family": "technically",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/technically/01-technically-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "technically",
+        "in-short"
+      ],
+      "lessonId": "nb-technically",
+      "source": "ChatGPT Images"
+    },
+    "01-anyway-in-short": {
+      "conceptId": "01-anyway-in-short",
+      "family": "anyway",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/anyway/01-anyway-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "anyway",
+        "in-short"
+      ],
+      "lessonId": "nb-anyway",
+      "source": "ChatGPT Images"
+    },
+    "02-besides-in-short": {
+      "conceptId": "02-besides-in-short",
+      "family": "besides",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/besides/02-besides-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "besides",
+        "in-short"
+      ],
+      "lessonId": "nb-besides",
+      "source": "ChatGPT Images"
+    },
+    "01-hopefully-in-short": {
+      "conceptId": "01-hopefully-in-short",
+      "family": "hopefully",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/hopefully/01-hopefully-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "hopefully",
+        "in-short"
+      ],
+      "lessonId": "nb-hopefully",
+      "source": "ChatGPT Images"
+    },
+    "02-ideally-in-short": {
+      "conceptId": "02-ideally-in-short",
+      "family": "ideally",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/ideally/02-ideally-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "ideally",
+        "in-short"
+      ],
+      "lessonId": "nb-ideally",
+      "source": "ChatGPT Images"
+    },
+    "02-essentially-in-short": {
+      "conceptId": "02-essentially-in-short",
+      "family": "essentially",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/essentially/02-essentially-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "essentially",
+        "in-short"
+      ],
+      "lessonId": "nb-essentially",
+      "source": "ChatGPT Images"
+    },
+    "02-overall-in-short": {
+      "conceptId": "02-overall-in-short",
+      "family": "overall",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/overall/02-overall-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "overall",
+        "in-short"
+      ],
+      "lessonId": "nb-overall",
+      "source": "ChatGPT Images"
+    },
+    "02-typically-in-short": {
+      "conceptId": "02-typically-in-short",
+      "family": "typically",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/typically/02-typically-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "typically",
+        "in-short"
+      ],
+      "lessonId": "nb-typically",
+      "source": "ChatGPT Images"
+    },
+    "02-presumably-in-short": {
+      "conceptId": "02-presumably-in-short",
+      "family": "presumably",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/presumably/02-presumably-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "presumably",
+        "in-short"
+      ],
+      "lessonId": "nb-presumably",
+      "source": "ChatGPT Images"
+    },
+    "02-admittedly-in-short": {
+      "conceptId": "02-admittedly-in-short",
+      "family": "admittedly",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/admittedly/02-admittedly-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "admittedly",
+        "in-short"
+      ],
+      "lessonId": "nb-admittedly",
+      "source": "ChatGPT Images"
+    },
+    "02-unfortunately-in-short": {
+      "conceptId": "02-unfortunately-in-short",
+      "family": "unfortunately",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/unfortunately/02-unfortunately-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "unfortunately",
+        "in-short"
+      ],
+      "lessonId": "nb-unfortunately",
+      "source": "ChatGPT Images"
+    },
+    "02-surprisingly-in-short": {
+      "conceptId": "02-surprisingly-in-short",
+      "family": "surprisingly",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/surprisingly/02-surprisingly-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "surprisingly",
+        "in-short"
+      ],
+      "lessonId": "nb-surprisingly",
+      "source": "ChatGPT Images"
+    },
+    "02-seriously-in-short": {
+      "conceptId": "02-seriously-in-short",
+      "family": "seriously",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/seriously/02-seriously-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "seriously",
+        "in-short"
+      ],
+      "lessonId": "nb-seriously",
+      "source": "ChatGPT Images"
+    },
+    "02-exactly-in-short": {
+      "conceptId": "02-exactly-in-short",
+      "family": "exactly",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/exactly/02-exactly-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "exactly",
+        "in-short"
+      ],
+      "lessonId": "nb-exactly",
+      "source": "ChatGPT Images"
+    },
+    "02-frankly-in-short": {
+      "conceptId": "02-frankly-in-short",
+      "family": "frankly",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/frankly/02-frankly-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "frankly",
+        "in-short"
+      ],
+      "lessonId": "nb-frankly",
+      "source": "ChatGPT Images"
+    },
+    "02-literally-in-short": {
+      "conceptId": "02-literally-in-short",
+      "family": "literally",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/literally/02-literally-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "literally",
+        "in-short"
+      ],
+      "lessonId": "nb-literally",
+      "source": "ChatGPT Images"
+    },
+    "02-regardless-in-short": {
+      "conceptId": "02-regardless-in-short",
+      "family": "regardless",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/regardless/02-regardless-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "regardless",
+        "in-short"
+      ],
+      "lessonId": "nb-regardless",
+      "source": "ChatGPT Images"
+    },
+    "02-barely-in-short": {
+      "conceptId": "02-barely-in-short",
+      "family": "barely",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/barely/02-barely-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "barely",
+        "in-short"
+      ],
+      "lessonId": "nb-barely",
+      "source": "ChatGPT Images"
+    },
+    "02-hardly-in-short": {
+      "conceptId": "02-hardly-in-short",
+      "family": "hardly",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/hardly/02-hardly-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "hardly",
+        "in-short"
+      ],
+      "lessonId": "nb-hardly",
+      "source": "ChatGPT Images"
+    },
+    "01-soar-in-short": {
+      "conceptId": "01-soar-in-short",
+      "family": "soar",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/soar/01-soar-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "soar",
+        "in-short"
+      ],
+      "lessonId": "nb-soar",
+      "source": "ChatGPT Images"
+    },
+    "01-plummet-in-short": {
+      "conceptId": "01-plummet-in-short",
+      "family": "plummet",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/plummet/01-plummet-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "plummet",
+        "in-short"
+      ],
+      "lessonId": "nb-plummet",
+      "source": "ChatGPT Images"
+    },
+    "01-level-off-in-short": {
+      "conceptId": "01-level-off-in-short",
+      "family": "level-off",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/level-off/01-level-off-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "level-off",
+        "in-short"
+      ],
+      "lessonId": "nb-level-off",
+      "source": "ChatGPT Images"
+    },
+    "01-plateau-in-short": {
+      "conceptId": "01-plateau-in-short",
+      "family": "plateau",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/plateau/01-plateau-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "plateau",
+        "in-short"
+      ],
+      "lessonId": "nb-plateau",
+      "source": "ChatGPT Images"
+    },
+    "01-fluctuate-in-short": {
+      "conceptId": "01-fluctuate-in-short",
+      "family": "fluctuate",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/fluctuate/01-fluctuate-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "fluctuate",
+        "in-short"
+      ],
+      "lessonId": "nb-fluctuate",
+      "source": "ChatGPT Images"
+    },
+    "01-taper-off-in-short": {
+      "conceptId": "01-taper-off-in-short",
+      "family": "taper-off",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/taper-off/01-taper-off-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "taper-off",
+        "in-short"
+      ],
+      "lessonId": "nb-taper-off",
+      "source": "ChatGPT Images"
+    },
+    "01-bounce-back-in-short": {
+      "conceptId": "01-bounce-back-in-short",
+      "family": "bounce-back",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/bounce-back/01-bounce-back-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "bounce-back",
+        "in-short"
+      ],
+      "lessonId": "nb-bounce-back",
+      "source": "ChatGPT Images"
+    },
+    "01-triple-in-short": {
+      "conceptId": "01-triple-in-short",
+      "family": "triple",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/triple/01-triple-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "triple",
+        "in-short"
+      ],
+      "lessonId": "nb-triple",
+      "source": "ChatGPT Images"
     }
   }
 }
