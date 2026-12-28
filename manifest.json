@@ -48250,6 +48250,23 @@
       ],
       "lessonId": "nb-peaceful",
       "source": "ChatGPT Images"
+    },
+    "01-confident-in-short": {
+      "conceptId": "01-confident-in-short",
+      "family": "confident",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/confident/01-confident-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "confident",
+        "in-short"
+      ],
+      "lessonId": "nb-confident",
+      "source": "ChatGPT Images"
     }
   }
 }
