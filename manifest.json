@@ -47604,6 +47604,23 @@
       ],
       "lessonId": "nb-favour",
       "source": "ChatGPT Images"
+    },
+    "02-shall-in-short": {
+      "conceptId": "02-shall-in-short",
+      "family": "shall",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/shall/02-shall-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "shall",
+        "in-short"
+      ],
+      "lessonId": "nb-shall",
+      "source": "ChatGPT Images"
     }
   }
 }
