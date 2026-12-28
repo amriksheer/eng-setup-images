@@ -45751,6 +45751,23 @@
       ],
       "lessonId": "nb-retaliate",
       "source": "ChatGPT Images"
+    },
+    "02-toxic-in-short": {
+      "conceptId": "02-toxic-in-short",
+      "family": "toxic",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/toxic/02-toxic-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "toxic",
+        "in-short"
+      ],
+      "lessonId": "nb-toxic",
+      "source": "ChatGPT Images"
     }
   }
 }
