@@ -45666,6 +45666,23 @@
       ],
       "lessonId": "nb-intimidate",
       "source": "ChatGPT Images"
+    },
+    "02-belittle-in-short": {
+      "conceptId": "02-belittle-in-short",
+      "family": "belittle",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/belittle/02-belittle-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "belittle",
+        "in-short"
+      ],
+      "lessonId": "nb-belittle",
+      "source": "ChatGPT Images"
     }
   }
 }
