@@ -47128,6 +47128,23 @@
       ],
       "lessonId": "nb-level-off",
       "source": "ChatGPT Images"
+    },
+    "01-plateau-in-short": {
+      "conceptId": "01-plateau-in-short",
+      "family": "plateau",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/plateau/01-plateau-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "plateau",
+        "in-short"
+      ],
+      "lessonId": "nb-plateau",
+      "source": "ChatGPT Images"
     }
   }
 }
