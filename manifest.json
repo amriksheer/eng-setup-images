@@ -46652,6 +46652,23 @@
       ],
       "lessonId": "nb-basically",
       "source": "ChatGPT Images"
+    },
+    "01-roughly-in-short": {
+      "conceptId": "01-roughly-in-short",
+      "family": "roughly",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/roughly/01-roughly-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "roughly",
+        "in-short"
+      ],
+      "lessonId": "nb-roughly",
+      "source": "ChatGPT Images"
     }
   }
 }
