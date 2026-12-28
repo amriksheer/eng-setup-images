@@ -47961,6 +47961,23 @@
       ],
       "lessonId": "nb-elaborate",
       "source": "ChatGPT Images"
+    },
+    "02-meanwhile-in-short": {
+      "conceptId": "02-meanwhile-in-short",
+      "family": "meanwhile",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/meanwhile/02-meanwhile-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "meanwhile",
+        "in-short"
+      ],
+      "lessonId": "nb-meanwhile",
+      "source": "ChatGPT Images"
     }
   }
 }
