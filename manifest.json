@@ -44918,6 +44918,23 @@
       ],
       "lessonId": "nb-bottleneck",
       "source": "ChatGPT Images"
+    },
+    "02-bug-in-short": {
+      "conceptId": "02-bug-in-short",
+      "family": "bug",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/bug/02-bug-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "bug",
+        "in-short"
+      ],
+      "lessonId": "nb-bug",
+      "source": "ChatGPT Images"
     }
   }
 }
