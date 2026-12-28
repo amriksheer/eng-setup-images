@@ -47978,6 +47978,23 @@
       ],
       "lessonId": "nb-meanwhile",
       "source": "ChatGPT Images"
+    },
+    "01-nervous-in-short": {
+      "conceptId": "01-nervous-in-short",
+      "family": "nervous",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/nervous/01-nervous-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "nervous",
+        "in-short"
+      ],
+      "lessonId": "nb-nervous",
+      "source": "ChatGPT Images"
     }
   }
 }
