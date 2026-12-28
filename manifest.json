@@ -47383,6 +47383,23 @@
       ],
       "lessonId": "nb-skewed",
       "source": "ChatGPT Images"
+    },
+    "02-assume-in-short": {
+      "conceptId": "02-assume-in-short",
+      "family": "assume",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/assume/02-assume-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "assume",
+        "in-short"
+      ],
+      "lessonId": "nb-assume",
+      "source": "ChatGPT Images"
     }
   }
 }
