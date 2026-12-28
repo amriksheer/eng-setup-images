@@ -46907,6 +46907,23 @@
       ],
       "lessonId": "nb-presumably",
       "source": "ChatGPT Images"
+    },
+    "02-admittedly-in-short": {
+      "conceptId": "02-admittedly-in-short",
+      "family": "admittedly",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/admittedly/02-admittedly-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "admittedly",
+        "in-short"
+      ],
+      "lessonId": "nb-admittedly",
+      "source": "ChatGPT Images"
     }
   }
 }
