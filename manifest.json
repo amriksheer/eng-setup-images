@@ -45071,6 +45071,23 @@
       ],
       "lessonId": "nb-viable",
       "source": "ChatGPT Images"
+    },
+    "02-outage-in-short": {
+      "conceptId": "02-outage-in-short",
+      "family": "outage",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/outage/02-outage-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "outage",
+        "in-short"
+      ],
+      "lessonId": "nb-outage",
+      "source": "ChatGPT Images"
     }
   }
 }
