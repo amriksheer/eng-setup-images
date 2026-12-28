@@ -45360,6 +45360,23 @@
       ],
       "lessonId": "nb-milestone",
       "source": "ChatGPT Images"
+    },
+    "01-workload-in-short": {
+      "conceptId": "01-workload-in-short",
+      "family": "workload",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/workload/01-workload-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "workload",
+        "in-short"
+      ],
+      "lessonId": "nb-workload",
+      "source": "ChatGPT Images"
     }
   }
 }
