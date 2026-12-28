@@ -44527,6 +44527,23 @@
       ],
       "lessonId": "nb-have-got-to",
       "source": "ChatGPT Images"
+    },
+    "02-be-supposed-to-in-short": {
+      "conceptId": "02-be-supposed-to-in-short",
+      "family": "be-supposed-to",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/be-supposed-to/02-be-supposed-to-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "be-supposed-to",
+        "in-short"
+      ],
+      "lessonId": "nb-be-supposed-to",
+      "source": "ChatGPT Images"
     }
   }
 }
