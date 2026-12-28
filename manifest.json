@@ -48556,6 +48556,23 @@
       ],
       "lessonId": "nb-discipline",
       "source": "ChatGPT Images"
+    },
+    "01-motivation-in-short": {
+      "conceptId": "01-motivation-in-short",
+      "family": "motivation",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/motivation/01-motivation-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "motivation",
+        "in-short"
+      ],
+      "lessonId": "nb-motivation",
+      "source": "ChatGPT Images"
     }
   }
 }
