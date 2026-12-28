@@ -46703,6 +46703,23 @@
       ],
       "lessonId": "nb-specifically",
       "source": "ChatGPT Images"
+    },
+    "02-eventually-in-short": {
+      "conceptId": "02-eventually-in-short",
+      "family": "eventually",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/eventually/02-eventually-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "eventually",
+        "in-short"
+      ],
+      "lessonId": "nb-eventually",
+      "source": "ChatGPT Images"
     }
   }
 }
