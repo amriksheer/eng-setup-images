@@ -48097,6 +48097,23 @@
       ],
       "lessonId": "nb-tired",
       "source": "ChatGPT Images"
+    },
+    "01-bored-in-short": {
+      "conceptId": "01-bored-in-short",
+      "family": "bored",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/bored/01-bored-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "bored",
+        "in-short"
+      ],
+      "lessonId": "nb-bored",
+      "source": "ChatGPT Images"
     }
   }
 }
