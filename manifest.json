@@ -46992,6 +46992,23 @@
       ],
       "lessonId": "nb-exactly",
       "source": "ChatGPT Images"
+    },
+    "02-frankly-in-short": {
+      "conceptId": "02-frankly-in-short",
+      "family": "frankly",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/frankly/02-frankly-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "frankly",
+        "in-short"
+      ],
+      "lessonId": "nb-frankly",
+      "source": "ChatGPT Images"
     }
   }
 }
