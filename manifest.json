@@ -46295,6 +46295,23 @@
       ],
       "lessonId": "nb-deep-dive",
       "source": "ChatGPT Images"
+    },
+    "02-ballpark-figure-in-short": {
+      "conceptId": "02-ballpark-figure-in-short",
+      "family": "ballpark-figure",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/ballpark-figure/02-ballpark-figure-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "ballpark-figure",
+        "in-short"
+      ],
+      "lessonId": "nb-ballpark-figure",
+      "source": "ChatGPT Images"
     }
   }
 }
