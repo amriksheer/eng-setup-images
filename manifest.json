@@ -47077,6 +47077,23 @@
       ],
       "lessonId": "nb-hardly",
       "source": "ChatGPT Images"
+    },
+    "01-soar-in-short": {
+      "conceptId": "01-soar-in-short",
+      "family": "soar",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/soar/01-soar-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "soar",
+        "in-short"
+      ],
+      "lessonId": "nb-soar",
+      "source": "ChatGPT Images"
     }
   }
 }
