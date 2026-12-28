@@ -46975,6 +46975,23 @@
       ],
       "lessonId": "nb-seriously",
       "source": "ChatGPT Images"
+    },
+    "02-exactly-in-short": {
+      "conceptId": "02-exactly-in-short",
+      "family": "exactly",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/exactly/02-exactly-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "exactly",
+        "in-short"
+      ],
+      "lessonId": "nb-exactly",
+      "source": "ChatGPT Images"
     }
   }
 }
