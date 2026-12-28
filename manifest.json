@@ -45972,6 +45972,23 @@
       ],
       "lessonId": "nb-contradict",
       "source": "ChatGPT Images"
+    },
+    "01-acknowledge-in-short": {
+      "conceptId": "01-acknowledge-in-short",
+      "family": "acknowledge",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/acknowledge/01-acknowledge-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "acknowledge",
+        "in-short"
+      ],
+      "lessonId": "nb-acknowledge",
+      "source": "ChatGPT Images"
     }
   }
 }
