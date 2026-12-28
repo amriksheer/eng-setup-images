@@ -47094,6 +47094,23 @@
       ],
       "lessonId": "nb-soar",
       "source": "ChatGPT Images"
+    },
+    "01-plummet-in-short": {
+      "conceptId": "01-plummet-in-short",
+      "family": "plummet",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/plummet/01-plummet-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "plummet",
+        "in-short"
+      ],
+      "lessonId": "nb-plummet",
+      "source": "ChatGPT Images"
     }
   }
 }
