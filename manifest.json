@@ -46567,6 +46567,23 @@
       ],
       "lessonId": "nb-probably",
       "source": "ChatGPT Images"
+    },
+    "01-definitely-in-short": {
+      "conceptId": "01-definitely-in-short",
+      "family": "definitely",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/definitely/01-definitely-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "definitely",
+        "in-short"
+      ],
+      "lessonId": "nb-definitely",
+      "source": "ChatGPT Images"
     }
   }
 }
