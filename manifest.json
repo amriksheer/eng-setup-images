@@ -48454,6 +48454,23 @@
       ],
       "lessonId": "nb-eager",
       "source": "ChatGPT Images"
+    },
+    "02-indifferent-in-short": {
+      "conceptId": "02-indifferent-in-short",
+      "family": "indifferent",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/indifferent/02-indifferent-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "indifferent",
+        "in-short"
+      ],
+      "lessonId": "nb-indifferent",
+      "source": "ChatGPT Images"
     }
   }
 }
