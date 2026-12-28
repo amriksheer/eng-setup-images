@@ -47723,6 +47723,23 @@
       ],
       "lessonId": "nb-justify",
       "source": "ChatGPT Images"
+    },
+    "02-appreciate-in-short": {
+      "conceptId": "02-appreciate-in-short",
+      "family": "appreciate",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/appreciate/02-appreciate-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "appreciate",
+        "in-short"
+      ],
+      "lessonId": "nb-appreciate",
+      "source": "ChatGPT Images"
     }
   }
 }
