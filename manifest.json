@@ -45122,6 +45122,23 @@
       ],
       "lessonId": "nb-estimate",
       "source": "ChatGPT Images"
+    },
+    "01-requirements-in-short": {
+      "conceptId": "01-requirements-in-short",
+      "family": "requirements",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/requirements/01-requirements-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "requirements",
+        "in-short"
+      ],
+      "lessonId": "nb-requirements",
+      "source": "ChatGPT Images"
     }
   }
 }
