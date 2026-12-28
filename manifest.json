@@ -45785,6 +45785,23 @@
       ],
       "lessonId": "nb-clarify",
       "source": "ChatGPT Images"
+    },
+    "02-compromise-in-short": {
+      "conceptId": "02-compromise-in-short",
+      "family": "compromise",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/compromise/02-compromise-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "compromise",
+        "in-short"
+      ],
+      "lessonId": "nb-compromise",
+      "source": "ChatGPT Images"
     }
   }
 }
