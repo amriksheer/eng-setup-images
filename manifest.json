@@ -47417,6 +47417,23 @@
       ],
       "lessonId": "nb-doubt",
       "source": "ChatGPT Images"
+    },
+    "01-realize-in-short": {
+      "conceptId": "01-realize-in-short",
+      "family": "realize",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/realize/01-realize-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "realize",
+        "in-short"
+      ],
+      "lessonId": "nb-realize",
+      "source": "ChatGPT Images"
     }
   }
 }
