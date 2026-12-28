@@ -47638,6 +47638,23 @@
       ],
       "lessonId": "nb-insist",
       "source": "ChatGPT Images"
+    },
+    "02-persuade-in-short": {
+      "conceptId": "02-persuade-in-short",
+      "family": "persuade",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/persuade/02-persuade-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "persuade",
+        "in-short"
+      ],
+      "lessonId": "nb-persuade",
+      "source": "ChatGPT Images"
     }
   }
 }
