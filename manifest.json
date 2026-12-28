@@ -47706,6 +47706,23 @@
       ],
       "lessonId": "nb-recommend",
       "source": "ChatGPT Images"
+    },
+    "02-justify-in-short": {
+      "conceptId": "02-justify-in-short",
+      "family": "justify",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/justify/02-justify-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "justify",
+        "in-short"
+      ],
+      "lessonId": "nb-justify",
+      "source": "ChatGPT Images"
     }
   }
 }
