@@ -44459,6 +44459,23 @@
       ],
       "lessonId": "nb-apparently",
       "source": "ChatGPT Images"
+    },
+    "02-reliable-in-short": {
+      "conceptId": "02-reliable-in-short",
+      "family": "reliable",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/reliable/02-reliable-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "reliable",
+        "in-short"
+      ],
+      "lessonId": "nb-reliable",
+      "source": "ChatGPT Images"
     }
   }
 }
