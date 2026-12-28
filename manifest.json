@@ -46142,6 +46142,23 @@
       ],
       "lessonId": "nb-retrospective",
       "source": "ChatGPT Images"
+    },
+    "01-action-item-in-short": {
+      "conceptId": "01-action-item-in-short",
+      "family": "action-item",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/action-item/01-action-item-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "action-item",
+        "in-short"
+      ],
+      "lessonId": "nb-action-item",
+      "source": "ChatGPT Images"
     }
   }
 }
