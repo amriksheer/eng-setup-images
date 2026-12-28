@@ -46363,6 +46363,23 @@
       ],
       "lessonId": "nb-time-zone",
       "source": "ChatGPT Images"
+    },
+    "01-asynchronous-in-short": {
+      "conceptId": "01-asynchronous-in-short",
+      "family": "asynchronous",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/asynchronous/01-asynchronous-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "asynchronous",
+        "in-short"
+      ],
+      "lessonId": "nb-asynchronous",
+      "source": "ChatGPT Images"
     }
   }
 }
