@@ -44629,6 +44629,23 @@
       ],
       "lessonId": "nb-reach-out",
       "source": "ChatGPT Images"
+    },
+    "02-make-sure-in-short": {
+      "conceptId": "02-make-sure-in-short",
+      "family": "make-sure",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/make-sure/02-make-sure-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "make-sure",
+        "in-short"
+      ],
+      "lessonId": "nb-make-sure",
+      "source": "ChatGPT Images"
     }
   }
 }
