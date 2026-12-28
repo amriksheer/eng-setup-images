@@ -48369,6 +48369,23 @@
       ],
       "lessonId": "nb-reluctant",
       "source": "ChatGPT Images"
+    },
+    "02-skeptical-in-short": {
+      "conceptId": "02-skeptical-in-short",
+      "family": "skeptical",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/skeptical/02-skeptical-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "skeptical",
+        "in-short"
+      ],
+      "lessonId": "nb-skeptical",
+      "source": "ChatGPT Images"
     }
   }
 }
