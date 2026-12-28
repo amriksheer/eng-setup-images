@@ -47111,6 +47111,23 @@
       ],
       "lessonId": "nb-plummet",
       "source": "ChatGPT Images"
+    },
+    "01-level-off-in-short": {
+      "conceptId": "01-level-off-in-short",
+      "family": "level-off",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/level-off/01-level-off-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "level-off",
+        "in-short"
+      ],
+      "lessonId": "nb-level-off",
+      "source": "ChatGPT Images"
     }
   }
 }
