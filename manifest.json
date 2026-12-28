@@ -48199,6 +48199,23 @@
       ],
       "lessonId": "nb-restless",
       "source": "ChatGPT Images"
+    },
+    "02-resentful-in-short": {
+      "conceptId": "02-resentful-in-short",
+      "family": "resentful",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/resentful/02-resentful-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "resentful",
+        "in-short"
+      ],
+      "lessonId": "nb-resentful",
+      "source": "ChatGPT Images"
     }
   }
 }
