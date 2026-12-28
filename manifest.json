@@ -44663,6 +44663,23 @@
       ],
       "lessonId": "nb-touch-base",
       "source": "ChatGPT Images"
+    },
+    "02-circle-back-in-short": {
+      "conceptId": "02-circle-back-in-short",
+      "family": "circle-back",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/circle-back/02-circle-back-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "circle-back",
+        "in-short"
+      ],
+      "lessonId": "nb-circle-back",
+      "source": "ChatGPT Images"
     }
   }
 }
