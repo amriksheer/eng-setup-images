@@ -44816,6 +44816,23 @@
       ],
       "lessonId": "nb-in-terms-of",
       "source": "ChatGPT Images"
+    },
+    "02-it-depends-in-short": {
+      "conceptId": "02-it-depends-in-short",
+      "family": "it-depends",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/it-depends/02-it-depends-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "it-depends",
+        "in-short"
+      ],
+      "lessonId": "nb-it-depends",
+      "source": "ChatGPT Images"
     }
   }
 }
