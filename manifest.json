@@ -47570,6 +47570,23 @@
       ],
       "lessonId": "nb-phenomena",
       "source": "ChatGPT Images"
+    },
+    "02-convince-in-short": {
+      "conceptId": "02-convince-in-short",
+      "family": "convince",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/convince/02-convince-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "convince",
+        "in-short"
+      ],
+      "lessonId": "nb-convince",
+      "source": "ChatGPT Images"
     }
   }
 }
