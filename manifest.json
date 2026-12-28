@@ -46380,6 +46380,23 @@
       ],
       "lessonId": "nb-asynchronous",
       "source": "ChatGPT Images"
+    },
+    "02-turnaround-time-in-short": {
+      "conceptId": "02-turnaround-time-in-short",
+      "family": "turnaround-time",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/turnaround-time/02-turnaround-time-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "turnaround-time",
+        "in-short"
+      ],
+      "lessonId": "nb-turnaround-time",
+      "source": "ChatGPT Images"
     }
   }
 }
