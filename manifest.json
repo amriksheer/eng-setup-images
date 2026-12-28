@@ -47230,6 +47230,23 @@
       ],
       "lessonId": "nb-halve",
       "source": "ChatGPT Images"
+    },
+    "01-outpace-in-short": {
+      "conceptId": "01-outpace-in-short",
+      "family": "outpace",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/outpace/01-outpace-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "outpace",
+        "in-short"
+      ],
+      "lessonId": "nb-outpace",
+      "source": "ChatGPT Images"
     }
   }
 }
