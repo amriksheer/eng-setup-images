@@ -46040,6 +46040,23 @@
       ],
       "lessonId": "nb-manage",
       "source": "ChatGPT Images"
+    },
+    "02-smoothly-in-short": {
+      "conceptId": "02-smoothly-in-short",
+      "family": "smoothly",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/smoothly/02-smoothly-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "smoothly",
+        "in-short"
+      ],
+      "lessonId": "nb-smoothly",
+      "source": "ChatGPT Images"
     }
   }
 }
