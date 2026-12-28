@@ -46278,6 +46278,23 @@
       ],
       "lessonId": "nb-walkthrough",
       "source": "ChatGPT Images"
+    },
+    "02-deep-dive-in-short": {
+      "conceptId": "02-deep-dive-in-short",
+      "family": "deep-dive",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/deep-dive/02-deep-dive-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "deep-dive",
+        "in-short"
+      ],
+      "lessonId": "nb-deep-dive",
+      "source": "ChatGPT Images"
     }
   }
 }
