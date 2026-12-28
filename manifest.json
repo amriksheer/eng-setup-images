@@ -46397,6 +46397,23 @@
       ],
       "lessonId": "nb-turnaround-time",
       "source": "ChatGPT Images"
+    },
+    "02-sense-in-short": {
+      "conceptId": "02-sense-in-short",
+      "family": "sense",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/sense/02-sense-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sense",
+        "in-short"
+      ],
+      "lessonId": "nb-sense",
+      "source": "ChatGPT Images"
     }
   }
 }
