@@ -47468,6 +47468,23 @@
       ],
       "lessonId": "nb-notice",
       "source": "ChatGPT Images"
+    },
+    "02-consider-in-short": {
+      "conceptId": "02-consider-in-short",
+      "family": "consider",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/consider/02-consider-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "consider",
+        "in-short"
+      ],
+      "lessonId": "nb-consider",
+      "source": "ChatGPT Images"
     }
   }
 }
