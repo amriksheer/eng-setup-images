@@ -47009,6 +47009,23 @@
       ],
       "lessonId": "nb-frankly",
       "source": "ChatGPT Images"
+    },
+    "02-literally-in-short": {
+      "conceptId": "02-literally-in-short",
+      "family": "literally",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/literally/02-literally-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "literally",
+        "in-short"
+      ],
+      "lessonId": "nb-literally",
+      "source": "ChatGPT Images"
     }
   }
 }
