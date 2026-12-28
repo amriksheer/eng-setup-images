@@ -46924,6 +46924,23 @@
       ],
       "lessonId": "nb-admittedly",
       "source": "ChatGPT Images"
+    },
+    "02-unfortunately-in-short": {
+      "conceptId": "02-unfortunately-in-short",
+      "family": "unfortunately",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/unfortunately/02-unfortunately-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "unfortunately",
+        "in-short"
+      ],
+      "lessonId": "nb-unfortunately",
+      "source": "ChatGPT Images"
     }
   }
 }
