@@ -47349,6 +47349,23 @@
       ],
       "lessonId": "nb-percentage-point",
       "source": "ChatGPT Images"
+    },
+    "01-outlier-in-short": {
+      "conceptId": "01-outlier-in-short",
+      "family": "outlier",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/outlier/01-outlier-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "outlier",
+        "in-short"
+      ],
+      "lessonId": "nb-outlier",
+      "source": "ChatGPT Images"
     }
   }
 }
