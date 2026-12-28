@@ -46125,6 +46125,23 @@
       ],
       "lessonId": "nb-delegate",
       "source": "ChatGPT Images"
+    },
+    "02-retrospective-in-short": {
+      "conceptId": "02-retrospective-in-short",
+      "family": "retrospective",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/retrospective/02-retrospective-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "retrospective",
+        "in-short"
+      ],
+      "lessonId": "nb-retrospective",
+      "source": "ChatGPT Images"
     }
   }
 }
