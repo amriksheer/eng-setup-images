@@ -47264,6 +47264,23 @@
       ],
       "lessonId": "nb-snapshot",
       "source": "ChatGPT Images"
+    },
+    "01-forecast-in-short": {
+      "conceptId": "01-forecast-in-short",
+      "family": "forecast",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/forecast/01-forecast-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "forecast",
+        "in-short"
+      ],
+      "lessonId": "nb-forecast",
+      "source": "ChatGPT Images"
     }
   }
 }
