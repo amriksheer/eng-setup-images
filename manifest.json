@@ -45989,6 +45989,23 @@
       ],
       "lessonId": "nb-acknowledge",
       "source": "ChatGPT Images"
+    },
+    "01-update-in-short": {
+      "conceptId": "01-update-in-short",
+      "family": "update",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/update/01-update-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "update",
+        "in-short"
+      ],
+      "lessonId": "nb-update",
+      "source": "ChatGPT Images"
     }
   }
 }
