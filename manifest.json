@@ -45819,6 +45819,23 @@
       ],
       "lessonId": "nb-decision",
       "source": "ChatGPT Images"
+    },
+    "01-approval-in-short": {
+      "conceptId": "01-approval-in-short",
+      "family": "approval",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/approval/01-approval-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "approval",
+        "in-short"
+      ],
+      "lessonId": "nb-approval",
+      "source": "ChatGPT Images"
     }
   }
 }
