@@ -45768,6 +45768,23 @@
       ],
       "lessonId": "nb-toxic",
       "source": "ChatGPT Images"
+    },
+    "01-clarify-in-short": {
+      "conceptId": "01-clarify-in-short",
+      "family": "clarify",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/clarify/01-clarify-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "clarify",
+        "in-short"
+      ],
+      "lessonId": "nb-clarify",
+      "source": "ChatGPT Images"
     }
   }
 }
