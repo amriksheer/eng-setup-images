@@ -44952,6 +44952,23 @@
       ],
       "lessonId": "nb-release",
       "source": "ChatGPT Images"
+    },
+    "02-review-in-short": {
+      "conceptId": "02-review-in-short",
+      "family": "review",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/review/02-review-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "review",
+        "in-short"
+      ],
+      "lessonId": "nb-review",
+      "source": "ChatGPT Images"
     }
   }
 }
