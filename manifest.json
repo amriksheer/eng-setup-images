@@ -47893,6 +47893,23 @@
       ],
       "lessonId": "nb-complain",
       "source": "ChatGPT Images"
+    },
+    "01-mention-in-short": {
+      "conceptId": "01-mention-in-short",
+      "family": "mention",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/mention/01-mention-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "mention",
+        "in-short"
+      ],
+      "lessonId": "nb-mention",
+      "source": "ChatGPT Images"
     }
   }
 }
