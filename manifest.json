@@ -45564,6 +45564,23 @@
       ],
       "lessonId": "nb-promotion",
       "source": "ChatGPT Images"
+    },
+    "01-notice-period-in-short": {
+      "conceptId": "01-notice-period-in-short",
+      "family": "notice-period",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/notice-period/01-notice-period-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "notice-period",
+        "in-short"
+      ],
+      "lessonId": "nb-notice-period",
+      "source": "ChatGPT Images"
     }
   }
 }
