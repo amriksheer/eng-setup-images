@@ -44833,6 +44833,346 @@
       ],
       "lessonId": "nb-it-depends",
       "source": "ChatGPT Images"
+    },
+    "02-at-the-end-of-the-day-in-short": {
+      "conceptId": "02-at-the-end-of-the-day-in-short",
+      "family": "at-the-end-of-the-day",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/at-the-end-of-the-day/02-at-the-end-of-the-day-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "at-the-end-of-the-day",
+        "in-short"
+      ],
+      "lessonId": "nb-at-the-end-of-the-day",
+      "source": "ChatGPT Images"
+    },
+    "02-in-a-nutshell-in-short": {
+      "conceptId": "02-in-a-nutshell-in-short",
+      "family": "in-a-nutshell",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/in-a-nutshell/02-in-a-nutshell-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "in-a-nutshell",
+        "in-short"
+      ],
+      "lessonId": "nb-in-a-nutshell",
+      "source": "ChatGPT Images"
+    },
+    "02-blocker-in-short": {
+      "conceptId": "02-blocker-in-short",
+      "family": "blocker",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/blocker/02-blocker-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "blocker",
+        "in-short"
+      ],
+      "lessonId": "nb-blocker",
+      "source": "ChatGPT Images"
+    },
+    "02-workaround-in-short": {
+      "conceptId": "02-workaround-in-short",
+      "family": "workaround",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/workaround/02-workaround-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "workaround",
+        "in-short"
+      ],
+      "lessonId": "nb-workaround",
+      "source": "ChatGPT Images"
+    },
+    "02-bottleneck-in-short": {
+      "conceptId": "02-bottleneck-in-short",
+      "family": "bottleneck",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/bottleneck/02-bottleneck-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "bottleneck",
+        "in-short"
+      ],
+      "lessonId": "nb-bottleneck",
+      "source": "ChatGPT Images"
+    },
+    "02-bug-in-short": {
+      "conceptId": "02-bug-in-short",
+      "family": "bug",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/bug/02-bug-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "bug",
+        "in-short"
+      ],
+      "lessonId": "nb-bug",
+      "source": "ChatGPT Images"
+    },
+    "02-release-in-short": {
+      "conceptId": "02-release-in-short",
+      "family": "release",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/release/02-release-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "release",
+        "in-short"
+      ],
+      "lessonId": "nb-release",
+      "source": "ChatGPT Images"
+    },
+    "02-review-in-short": {
+      "conceptId": "02-review-in-short",
+      "family": "review",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/review/02-review-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "review",
+        "in-short"
+      ],
+      "lessonId": "nb-review",
+      "source": "ChatGPT Images"
+    },
+    "01-ticket-in-short": {
+      "conceptId": "01-ticket-in-short",
+      "family": "ticket",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/ticket/01-ticket-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "ticket",
+        "in-short"
+      ],
+      "lessonId": "nb-ticket",
+      "source": "ChatGPT Images"
+    },
+    "01-deploy-in-short": {
+      "conceptId": "01-deploy-in-short",
+      "family": "deploy",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/deploy/01-deploy-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "deploy",
+        "in-short"
+      ],
+      "lessonId": "nb-deploy",
+      "source": "ChatGPT Images"
+    },
+    "01-feature-in-short": {
+      "conceptId": "01-feature-in-short",
+      "family": "feature",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/feature/01-feature-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "feature",
+        "in-short"
+      ],
+      "lessonId": "nb-feature",
+      "source": "ChatGPT Images"
+    },
+    "01-issue-in-short": {
+      "conceptId": "01-issue-in-short",
+      "family": "issue",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/issue/01-issue-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "issue",
+        "in-short"
+      ],
+      "lessonId": "nb-issue",
+      "source": "ChatGPT Images"
+    },
+    "01-backup-in-short": {
+      "conceptId": "01-backup-in-short",
+      "family": "backup",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/backup/01-backup-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "backup",
+        "in-short"
+      ],
+      "lessonId": "nb-backup",
+      "source": "ChatGPT Images"
+    },
+    "02-viable-in-short": {
+      "conceptId": "02-viable-in-short",
+      "family": "viable",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/viable/02-viable-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "viable",
+        "in-short"
+      ],
+      "lessonId": "nb-viable",
+      "source": "ChatGPT Images"
+    },
+    "02-outage-in-short": {
+      "conceptId": "02-outage-in-short",
+      "family": "outage",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/outage/02-outage-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "outage",
+        "in-short"
+      ],
+      "lessonId": "nb-outage",
+      "source": "ChatGPT Images"
+    },
+    "02-escalate-in-short": {
+      "conceptId": "02-escalate-in-short",
+      "family": "escalate",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/escalate/02-escalate-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "escalate",
+        "in-short"
+      ],
+      "lessonId": "nb-escalate",
+      "source": "ChatGPT Images"
+    },
+    "01-estimate-in-short": {
+      "conceptId": "01-estimate-in-short",
+      "family": "estimate",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/estimate/01-estimate-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "estimate",
+        "in-short"
+      ],
+      "lessonId": "nb-estimate",
+      "source": "ChatGPT Images"
+    },
+    "01-requirements-in-short": {
+      "conceptId": "01-requirements-in-short",
+      "family": "requirements",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/requirements/01-requirements-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "requirements",
+        "in-short"
+      ],
+      "lessonId": "nb-requirements",
+      "source": "ChatGPT Images"
+    },
+    "01-agenda-in-short": {
+      "conceptId": "01-agenda-in-short",
+      "family": "agenda",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/agenda/01-agenda-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "agenda",
+        "in-short"
+      ],
+      "lessonId": "nb-agenda",
+      "source": "ChatGPT Images"
+    },
+    "02-priority-in-short": {
+      "conceptId": "02-priority-in-short",
+      "family": "priority",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/priority/02-priority-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "priority",
+        "in-short"
+      ],
+      "lessonId": "nb-priority",
+      "source": "ChatGPT Images"
     }
   }
 }
