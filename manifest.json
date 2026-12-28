@@ -46210,6 +46210,23 @@
       ],
       "lessonId": "nb-one-on-one",
       "source": "ChatGPT Images"
+    },
+    "02-recap-in-short": {
+      "conceptId": "02-recap-in-short",
+      "family": "recap",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/recap/02-recap-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "recap",
+        "in-short"
+      ],
+      "lessonId": "nb-recap",
+      "source": "ChatGPT Images"
     }
   }
 }
