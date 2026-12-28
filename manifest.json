@@ -46227,6 +46227,23 @@
       ],
       "lessonId": "nb-recap",
       "source": "ChatGPT Images"
+    },
+    "02-kickoff-in-short": {
+      "conceptId": "02-kickoff-in-short",
+      "family": "kickoff",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/kickoff/02-kickoff-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "kickoff",
+        "in-short"
+      ],
+      "lessonId": "nb-kickoff",
+      "source": "ChatGPT Images"
     }
   }
 }
