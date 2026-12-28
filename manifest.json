@@ -44782,6 +44782,23 @@
       ],
       "lessonId": "nb-in-charge-of",
       "source": "ChatGPT Images"
+    },
+    "02-on-behalf-of-in-short": {
+      "conceptId": "02-on-behalf-of-in-short",
+      "family": "on-behalf-of",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/on-behalf-of/02-on-behalf-of-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "on-behalf-of",
+        "in-short"
+      ],
+      "lessonId": "nb-on-behalf-of",
+      "source": "ChatGPT Images"
     }
   }
 }
