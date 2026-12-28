@@ -46074,6 +46074,23 @@
       ],
       "lessonId": "nb-summary",
       "source": "ChatGPT Images"
+    },
+    "01-details-in-short": {
+      "conceptId": "01-details-in-short",
+      "family": "details",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/details/01-details-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "details",
+        "in-short"
+      ],
+      "lessonId": "nb-details",
+      "source": "ChatGPT Images"
     }
   }
 }
