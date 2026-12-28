@@ -48267,6 +48267,23 @@
       ],
       "lessonId": "nb-confident",
       "source": "ChatGPT Images"
+    },
+    "01-confused-in-short": {
+      "conceptId": "01-confused-in-short",
+      "family": "confused",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/confused/01-confused-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "confused",
+        "in-short"
+      ],
+      "lessonId": "nb-confused",
+      "source": "ChatGPT Images"
     }
   }
 }
