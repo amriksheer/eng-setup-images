@@ -45411,6 +45411,23 @@
       ],
       "lessonId": "nb-accountability",
       "source": "ChatGPT Images"
+    },
+    "01-timeline-in-short": {
+      "conceptId": "01-timeline-in-short",
+      "family": "timeline",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/timeline/01-timeline-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "timeline",
+        "in-short"
+      ],
+      "lessonId": "nb-timeline",
+      "source": "ChatGPT Images"
     }
   }
 }
