@@ -47536,6 +47536,23 @@
       ],
       "lessonId": "nb-focus",
       "source": "ChatGPT Images"
+    },
+    "02-overlook-in-short": {
+      "conceptId": "02-overlook-in-short",
+      "family": "overlook",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/overlook/02-overlook-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "overlook",
+        "in-short"
+      ],
+      "lessonId": "nb-overlook",
+      "source": "ChatGPT Images"
     }
   }
 }
