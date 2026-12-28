@@ -45173,6 +45173,23 @@
       ],
       "lessonId": "nb-priority",
       "source": "ChatGPT Images"
+    },
+    "01-reschedule-in-short": {
+      "conceptId": "01-reschedule-in-short",
+      "family": "reschedule",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/reschedule/01-reschedule-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "reschedule",
+        "in-short"
+      ],
+      "lessonId": "nb-reschedule",
+      "source": "ChatGPT Images"
     }
   }
 }
