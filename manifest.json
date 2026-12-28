@@ -44986,6 +44986,23 @@
       ],
       "lessonId": "nb-ticket",
       "source": "ChatGPT Images"
+    },
+    "01-deploy-in-short": {
+      "conceptId": "01-deploy-in-short",
+      "family": "deploy",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/deploy/01-deploy-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "deploy",
+        "in-short"
+      ],
+      "lessonId": "nb-deploy",
+      "source": "ChatGPT Images"
     }
   }
 }
