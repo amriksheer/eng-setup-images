@@ -47519,6 +47519,23 @@
       ],
       "lessonId": "nb-aware",
       "source": "ChatGPT Images"
+    },
+    "01-focus-in-short": {
+      "conceptId": "01-focus-in-short",
+      "family": "focus",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/focus/01-focus-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "focus",
+        "in-short"
+      ],
+      "lessonId": "nb-focus",
+      "source": "ChatGPT Images"
     }
   }
 }
