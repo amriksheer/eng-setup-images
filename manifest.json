@@ -45445,6 +45445,23 @@
       ],
       "lessonId": "nb-onboarding",
       "source": "ChatGPT Images"
+    },
+    "02-hybrid-in-short": {
+      "conceptId": "02-hybrid-in-short",
+      "family": "hybrid",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/hybrid/02-hybrid-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "hybrid",
+        "in-short"
+      ],
+      "lessonId": "nb-hybrid",
+      "source": "ChatGPT Images"
     }
   }
 }
