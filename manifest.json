@@ -45598,6 +45598,23 @@
       ],
       "lessonId": "nb-headcount",
       "source": "ChatGPT Images"
+    },
+    "02-initiative-in-short": {
+      "conceptId": "02-initiative-in-short",
+      "family": "initiative",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/initiative/02-initiative-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "initiative",
+        "in-short"
+      ],
+      "lessonId": "nb-initiative",
+      "source": "ChatGPT Images"
     }
   }
 }
