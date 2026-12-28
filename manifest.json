@@ -48335,6 +48335,23 @@
       ],
       "lessonId": "nb-excited",
       "source": "ChatGPT Images"
+    },
+    "01-disappointed-in-short": {
+      "conceptId": "01-disappointed-in-short",
+      "family": "disappointed",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/disappointed/01-disappointed-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "disappointed",
+        "in-short"
+      ],
+      "lessonId": "nb-disappointed",
+      "source": "ChatGPT Images"
     }
   }
 }
