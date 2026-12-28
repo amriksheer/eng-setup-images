@@ -46176,6 +46176,23 @@
       ],
       "lessonId": "nb-takeaway",
       "source": "ChatGPT Images"
+    },
+    "01-visibility-in-short": {
+      "conceptId": "01-visibility-in-short",
+      "family": "visibility",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/visibility/01-visibility-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "visibility",
+        "in-short"
+      ],
+      "lessonId": "nb-visibility",
+      "source": "ChatGPT Images"
     }
   }
 }
