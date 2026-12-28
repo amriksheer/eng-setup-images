@@ -48131,6 +48131,23 @@
       ],
       "lessonId": "nb-stressed",
       "source": "ChatGPT Images"
+    },
+    "02-burnt-out-in-short": {
+      "conceptId": "02-burnt-out-in-short",
+      "family": "burnt-out",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/burnt-out/02-burnt-out-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "burnt-out",
+        "in-short"
+      ],
+      "lessonId": "nb-burnt-out",
+      "source": "ChatGPT Images"
     }
   }
 }
