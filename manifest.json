@@ -46720,6 +46720,23 @@
       ],
       "lessonId": "nb-eventually",
       "source": "ChatGPT Images"
+    },
+    "01-actually-in-short": {
+      "conceptId": "01-actually-in-short",
+      "family": "actually",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/actually/01-actually-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "actually",
+        "in-short"
+      ],
+      "lessonId": "nb-actually",
+      "source": "ChatGPT Images"
     }
   }
 }
