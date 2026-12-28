@@ -44799,6 +44799,23 @@
       ],
       "lessonId": "nb-on-behalf-of",
       "source": "ChatGPT Images"
+    },
+    "02-in-terms-of-in-short": {
+      "conceptId": "02-in-terms-of-in-short",
+      "family": "in-terms-of",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/in-terms-of/02-in-terms-of-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "in-terms-of",
+        "in-short"
+      ],
+      "lessonId": "nb-in-terms-of",
+      "source": "ChatGPT Images"
     }
   }
 }
