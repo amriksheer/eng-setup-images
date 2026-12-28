@@ -47026,6 +47026,23 @@
       ],
       "lessonId": "nb-literally",
       "source": "ChatGPT Images"
+    },
+    "02-regardless-in-short": {
+      "conceptId": "02-regardless-in-short",
+      "family": "regardless",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/regardless/02-regardless-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "regardless",
+        "in-short"
+      ],
+      "lessonId": "nb-regardless",
+      "source": "ChatGPT Images"
     }
   }
 }
