@@ -45479,6 +45479,23 @@
       ],
       "lessonId": "nb-constraint",
       "source": "ChatGPT Images"
+    },
+    "01-user-story-in-short": {
+      "conceptId": "01-user-story-in-short",
+      "family": "user-story",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/user-story/01-user-story-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "user-story",
+        "in-short"
+      ],
+      "lessonId": "nb-user-story",
+      "source": "ChatGPT Images"
     }
   }
 }
