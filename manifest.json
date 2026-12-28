@@ -48471,6 +48471,23 @@
       ],
       "lessonId": "nb-indifferent",
       "source": "ChatGPT Images"
+    },
+    "02-procrastinate-in-short": {
+      "conceptId": "02-procrastinate-in-short",
+      "family": "procrastinate",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/procrastinate/02-procrastinate-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "procrastinate",
+        "in-short"
+      ],
+      "lessonId": "nb-procrastinate",
+      "source": "ChatGPT Images"
     }
   }
 }
