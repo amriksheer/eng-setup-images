@@ -47808,6 +47808,23 @@
       ],
       "lessonId": "nb-describe",
       "source": "ChatGPT Images"
+    },
+    "01-explain-in-short": {
+      "conceptId": "01-explain-in-short",
+      "family": "explain",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/explain/01-explain-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "explain",
+        "in-short"
+      ],
+      "lessonId": "nb-explain",
+      "source": "ChatGPT Images"
     }
   }
 }
