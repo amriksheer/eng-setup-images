@@ -44578,6 +44578,23 @@
       ],
       "lessonId": "nb-no-matter",
       "source": "ChatGPT Images"
+    },
+    "02-as-well-as-in-short": {
+      "conceptId": "02-as-well-as-in-short",
+      "family": "as-well-as",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/as-well-as/02-as-well-as-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "as-well-as",
+        "in-short"
+      ],
+      "lessonId": "nb-as-well-as",
+      "source": "ChatGPT Images"
     }
   }
 }
