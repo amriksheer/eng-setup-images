@@ -45343,6 +45343,23 @@
       ],
       "lessonId": "nb-anticipate",
       "source": "ChatGPT Images"
+    },
+    "02-milestone-in-short": {
+      "conceptId": "02-milestone-in-short",
+      "family": "milestone",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/milestone/02-milestone-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "milestone",
+        "in-short"
+      ],
+      "lessonId": "nb-milestone",
+      "source": "ChatGPT Images"
     }
   }
 }
