@@ -47655,6 +47655,23 @@
       ],
       "lessonId": "nb-persuade",
       "source": "ChatGPT Images"
+    },
+    "01-suggest-in-short": {
+      "conceptId": "01-suggest-in-short",
+      "family": "suggest",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/suggest/01-suggest-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "suggest",
+        "in-short"
+      ],
+      "lessonId": "nb-suggest",
+      "source": "ChatGPT Images"
     }
   }
 }
