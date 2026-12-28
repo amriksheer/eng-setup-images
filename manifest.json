@@ -46499,6 +46499,23 @@
       ],
       "lessonId": "nb-client",
       "source": "ChatGPT Images"
+    },
+    "01-contract-in-short": {
+      "conceptId": "01-contract-in-short",
+      "family": "contract",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/contract/01-contract-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "contract",
+        "in-short"
+      ],
+      "lessonId": "nb-contract",
+      "source": "ChatGPT Images"
     }
   }
 }
