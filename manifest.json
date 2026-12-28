@@ -45241,6 +45241,23 @@
       ],
       "lessonId": "nb-urgent",
       "source": "ChatGPT Images"
+    },
+    "01-delay-in-short": {
+      "conceptId": "01-delay-in-short",
+      "family": "delay",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/delay/01-delay-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "delay",
+        "in-short"
+      ],
+      "lessonId": "nb-delay",
+      "source": "ChatGPT Images"
     }
   }
 }
