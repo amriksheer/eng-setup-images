@@ -46108,6 +46108,23 @@
       ],
       "lessonId": "nb-handle",
       "source": "ChatGPT Images"
+    },
+    "02-delegate-in-short": {
+      "conceptId": "02-delegate-in-short",
+      "family": "delegate",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/delegate/02-delegate-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "delegate",
+        "in-short"
+      ],
+      "lessonId": "nb-delegate",
+      "source": "ChatGPT Images"
     }
   }
 }
