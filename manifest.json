@@ -45139,6 +45139,23 @@
       ],
       "lessonId": "nb-requirements",
       "source": "ChatGPT Images"
+    },
+    "01-agenda-in-short": {
+      "conceptId": "01-agenda-in-short",
+      "family": "agenda",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/agenda/01-agenda-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "agenda",
+        "in-short"
+      ],
+      "lessonId": "nb-agenda",
+      "source": "ChatGPT Images"
     }
   }
 }
