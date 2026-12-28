@@ -47247,6 +47247,23 @@
       ],
       "lessonId": "nb-outpace",
       "source": "ChatGPT Images"
+    },
+    "01-snapshot-in-short": {
+      "conceptId": "01-snapshot-in-short",
+      "family": "snapshot",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/snapshot/01-snapshot-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "snapshot",
+        "in-short"
+      ],
+      "lessonId": "nb-snapshot",
+      "source": "ChatGPT Images"
     }
   }
 }
