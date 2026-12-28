@@ -45581,6 +45581,23 @@
       ],
       "lessonId": "nb-notice-period",
       "source": "ChatGPT Images"
+    },
+    "01-headcount-in-short": {
+      "conceptId": "01-headcount-in-short",
+      "family": "headcount",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/headcount/01-headcount-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "headcount",
+        "in-short"
+      ],
+      "lessonId": "nb-headcount",
+      "source": "ChatGPT Images"
     }
   }
 }
