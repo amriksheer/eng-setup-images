@@ -45938,6 +45938,23 @@
       ],
       "lessonId": "nb-pushback",
       "source": "ChatGPT Images"
+    },
+    "01-proposal-in-short": {
+      "conceptId": "01-proposal-in-short",
+      "family": "proposal",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/proposal/01-proposal-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "proposal",
+        "in-short"
+      ],
+      "lessonId": "nb-proposal",
+      "source": "ChatGPT Images"
     }
   }
 }
