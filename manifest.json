@@ -46244,6 +46244,23 @@
       ],
       "lessonId": "nb-kickoff",
       "source": "ChatGPT Images"
+    },
+    "02-brainstorm-in-short": {
+      "conceptId": "02-brainstorm-in-short",
+      "family": "brainstorm",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/brainstorm/02-brainstorm-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "brainstorm",
+        "in-short"
+      ],
+      "lessonId": "nb-brainstorm",
+      "source": "ChatGPT Images"
     }
   }
 }
