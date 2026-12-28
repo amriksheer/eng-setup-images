@@ -48505,6 +48505,23 @@
       ],
       "lessonId": "nb-overthink",
       "source": "ChatGPT Images"
+    },
+    "01-boundary-in-short": {
+      "conceptId": "01-boundary-in-short",
+      "family": "boundary",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/boundary/01-boundary-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "boundary",
+        "in-short"
+      ],
+      "lessonId": "nb-boundary",
+      "source": "ChatGPT Images"
     }
   }
 }
