@@ -47043,6 +47043,23 @@
       ],
       "lessonId": "nb-regardless",
       "source": "ChatGPT Images"
+    },
+    "02-barely-in-short": {
+      "conceptId": "02-barely-in-short",
+      "family": "barely",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/barely/02-barely-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "barely",
+        "in-short"
+      ],
+      "lessonId": "nb-barely",
+      "source": "ChatGPT Images"
     }
   }
 }
