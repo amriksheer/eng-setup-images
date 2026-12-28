@@ -46822,6 +46822,23 @@
       ],
       "lessonId": "nb-hopefully",
       "source": "ChatGPT Images"
+    },
+    "02-ideally-in-short": {
+      "conceptId": "02-ideally-in-short",
+      "family": "ideally",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/ideally/02-ideally-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "ideally",
+        "in-short"
+      ],
+      "lessonId": "nb-ideally",
+      "source": "ChatGPT Images"
     }
   }
 }
