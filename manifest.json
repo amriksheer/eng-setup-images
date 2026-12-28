@@ -46771,6 +46771,23 @@
       ],
       "lessonId": "nb-technically",
       "source": "ChatGPT Images"
+    },
+    "01-anyway-in-short": {
+      "conceptId": "01-anyway-in-short",
+      "family": "anyway",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/anyway/01-anyway-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "anyway",
+        "in-short"
+      ],
+      "lessonId": "nb-anyway",
+      "source": "ChatGPT Images"
     }
   }
 }
