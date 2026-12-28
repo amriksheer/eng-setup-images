@@ -46788,6 +46788,23 @@
       ],
       "lessonId": "nb-anyway",
       "source": "ChatGPT Images"
+    },
+    "02-besides-in-short": {
+      "conceptId": "02-besides-in-short",
+      "family": "besides",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/besides/02-besides-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "besides",
+        "in-short"
+      ],
+      "lessonId": "nb-besides",
+      "source": "ChatGPT Images"
     }
   }
 }
