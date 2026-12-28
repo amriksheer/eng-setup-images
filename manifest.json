@@ -47060,6 +47060,23 @@
       ],
       "lessonId": "nb-barely",
       "source": "ChatGPT Images"
+    },
+    "02-hardly-in-short": {
+      "conceptId": "02-hardly-in-short",
+      "family": "hardly",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/hardly/02-hardly-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "hardly",
+        "in-short"
+      ],
+      "lessonId": "nb-hardly",
+      "source": "ChatGPT Images"
     }
   }
 }
