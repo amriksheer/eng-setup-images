@@ -44714,6 +44714,23 @@
       ],
       "lessonId": "nb-heads-up",
       "source": "ChatGPT Images"
+    },
+    "02-keep-in-mind-in-short": {
+      "conceptId": "02-keep-in-mind-in-short",
+      "family": "keep-in-mind",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/keep-in-mind/02-keep-in-mind-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "keep-in-mind",
+        "in-short"
+      ],
+      "lessonId": "nb-keep-in-mind",
+      "source": "ChatGPT Images"
     }
   }
 }
