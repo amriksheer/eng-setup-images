@@ -46618,6 +46618,23 @@
       ],
       "lessonId": "nb-pretend",
       "source": "ChatGPT Images"
+    },
+    "01-honestly-in-short": {
+      "conceptId": "01-honestly-in-short",
+      "family": "honestly",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/honestly/01-honestly-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "honestly",
+        "in-short"
+      ],
+      "lessonId": "nb-honestly",
+      "source": "ChatGPT Images"
     }
   }
 }
