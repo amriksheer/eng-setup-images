@@ -44901,6 +44901,23 @@
       ],
       "lessonId": "nb-workaround",
       "source": "ChatGPT Images"
+    },
+    "02-bottleneck-in-short": {
+      "conceptId": "02-bottleneck-in-short",
+      "family": "bottleneck",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/bottleneck/02-bottleneck-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "bottleneck",
+        "in-short"
+      ],
+      "lessonId": "nb-bottleneck",
+      "source": "ChatGPT Images"
     }
   }
 }
