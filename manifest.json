@@ -46346,6 +46346,23 @@
       ],
       "lessonId": "nb-out-of-office",
       "source": "ChatGPT Images"
+    },
+    "01-time-zone-in-short": {
+      "conceptId": "01-time-zone-in-short",
+      "family": "time-zone",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/time-zone/01-time-zone-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "time-zone",
+        "in-short"
+      ],
+      "lessonId": "nb-time-zone",
+      "source": "ChatGPT Images"
     }
   }
 }
