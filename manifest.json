@@ -47791,6 +47791,23 @@
       ],
       "lessonId": "nb-prevent",
       "source": "ChatGPT Images"
+    },
+    "01-describe-in-short": {
+      "conceptId": "01-describe-in-short",
+      "family": "describe",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/describe/01-describe-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "describe",
+        "in-short"
+      ],
+      "lessonId": "nb-describe",
+      "source": "ChatGPT Images"
     }
   }
 }
