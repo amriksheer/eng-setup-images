@@ -44748,6 +44748,23 @@
       ],
       "lessonId": "nb-on-track",
       "source": "ChatGPT Images"
+    },
+    "02-up-to-date-in-short": {
+      "conceptId": "02-up-to-date-in-short",
+      "family": "up-to-date",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/up-to-date/02-up-to-date-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "up-to-date",
+        "in-short"
+      ],
+      "lessonId": "nb-up-to-date",
+      "source": "ChatGPT Images"
     }
   }
 }
