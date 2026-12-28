@@ -47434,6 +47434,23 @@
       ],
       "lessonId": "nb-realize",
       "source": "ChatGPT Images"
+    },
+    "01-mistake-in-short": {
+      "conceptId": "01-mistake-in-short",
+      "family": "mistake",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/mistake/01-mistake-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "mistake",
+        "in-short"
+      ],
+      "lessonId": "nb-mistake",
+      "source": "ChatGPT Images"
     }
   }
 }
