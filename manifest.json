@@ -48165,6 +48165,23 @@
       ],
       "lessonId": "nb-hectic",
       "source": "ChatGPT Images"
+    },
+    "02-drained-in-short": {
+      "conceptId": "02-drained-in-short",
+      "family": "drained",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/drained/02-drained-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "drained",
+        "in-short"
+      ],
+      "lessonId": "nb-drained",
+      "source": "ChatGPT Images"
     }
   }
 }
