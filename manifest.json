@@ -46329,6 +46329,23 @@
       ],
       "lessonId": "nb-timebox",
       "source": "ChatGPT Images"
+    },
+    "01-out-of-office-in-short": {
+      "conceptId": "01-out-of-office-in-short",
+      "family": "out-of-office",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/out-of-office/01-out-of-office-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "out-of-office",
+        "in-short"
+      ],
+      "lessonId": "nb-out-of-office",
+      "source": "ChatGPT Images"
     }
   }
 }
