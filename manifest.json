@@ -48488,6 +48488,23 @@
       ],
       "lessonId": "nb-procrastinate",
       "source": "ChatGPT Images"
+    },
+    "01-overthink-in-short": {
+      "conceptId": "01-overthink-in-short",
+      "family": "overthink",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/overthink/01-overthink-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "overthink",
+        "in-short"
+      ],
+      "lessonId": "nb-overthink",
+      "source": "ChatGPT Images"
     }
   }
 }
