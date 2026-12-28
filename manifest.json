@@ -45530,6 +45530,23 @@
       ],
       "lessonId": "nb-sanity-check",
       "source": "ChatGPT Images"
+    },
+    "01-appraisal-in-short": {
+      "conceptId": "01-appraisal-in-short",
+      "family": "appraisal",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/appraisal/01-appraisal-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "appraisal",
+        "in-short"
+      ],
+      "lessonId": "nb-appraisal",
+      "source": "ChatGPT Images"
     }
   }
 }
