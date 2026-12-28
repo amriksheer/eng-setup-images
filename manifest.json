@@ -45054,6 +45054,23 @@
       ],
       "lessonId": "nb-backup",
       "source": "ChatGPT Images"
+    },
+    "02-viable-in-short": {
+      "conceptId": "02-viable-in-short",
+      "family": "viable",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/viable/02-viable-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "viable",
+        "in-short"
+      ],
+      "lessonId": "nb-viable",
+      "source": "ChatGPT Images"
     }
   }
 }
