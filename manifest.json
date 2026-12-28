@@ -44595,6 +44595,23 @@
       ],
       "lessonId": "nb-as-well-as",
       "source": "ChatGPT Images"
+    },
+    "02-head-directions-in-short": {
+      "conceptId": "02-head-directions-in-short",
+      "family": "head-directions",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/head-directions/02-head-directions-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "head-directions",
+        "in-short"
+      ],
+      "lessonId": "nb-head-directions",
+      "source": "ChatGPT Images"
     }
   }
 }
