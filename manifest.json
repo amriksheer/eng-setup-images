@@ -48403,6 +48403,23 @@
       ],
       "lessonId": "nb-embarrassed",
       "source": "ChatGPT Images"
+    },
+    "01-jealous-in-short": {
+      "conceptId": "01-jealous-in-short",
+      "family": "jealous",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/jealous/01-jealous-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "jealous",
+        "in-short"
+      ],
+      "lessonId": "nb-jealous",
+      "source": "ChatGPT Images"
     }
   }
 }
