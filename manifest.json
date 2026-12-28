@@ -45258,6 +45258,23 @@
       ],
       "lessonId": "nb-delay",
       "source": "ChatGPT Images"
+    },
+    "01-postpone-in-short": {
+      "conceptId": "01-postpone-in-short",
+      "family": "postpone",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/postpone/01-postpone-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "postpone",
+        "in-short"
+      ],
+      "lessonId": "nb-postpone",
+      "source": "ChatGPT Images"
     }
   }
 }
