@@ -47774,6 +47774,23 @@
       ],
       "lessonId": "nb-ignore",
       "source": "ChatGPT Images"
+    },
+    "01-prevent-in-short": {
+      "conceptId": "01-prevent-in-short",
+      "family": "prevent",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/prevent/01-prevent-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "prevent",
+        "in-short"
+      ],
+      "lessonId": "nb-prevent",
+      "source": "ChatGPT Images"
     }
   }
 }
