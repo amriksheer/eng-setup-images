@@ -45377,6 +45377,23 @@
       ],
       "lessonId": "nb-workload",
       "source": "ChatGPT Images"
+    },
+    "02-handover-in-short": {
+      "conceptId": "02-handover-in-short",
+      "family": "handover",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/handover/02-handover-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "handover",
+        "in-short"
+      ],
+      "lessonId": "nb-handover",
+      "source": "ChatGPT Images"
     }
   }
 }
