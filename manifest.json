@@ -47587,6 +47587,23 @@
       ],
       "lessonId": "nb-convince",
       "source": "ChatGPT Images"
+    },
+    "01-favour-in-short": {
+      "conceptId": "01-favour-in-short",
+      "family": "favour",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/favour/01-favour-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "favour",
+        "in-short"
+      ],
+      "lessonId": "nb-favour",
+      "source": "ChatGPT Images"
     }
   }
 }
