@@ -46516,6 +46516,23 @@
       ],
       "lessonId": "nb-contract",
       "source": "ChatGPT Images"
+    },
+    "01-negotiate-in-short": {
+      "conceptId": "01-negotiate-in-short",
+      "family": "negotiate",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/negotiate/01-negotiate-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "negotiate",
+        "in-short"
+      ],
+      "lessonId": "nb-negotiate",
+      "source": "ChatGPT Images"
     }
   }
 }
