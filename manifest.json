@@ -47162,6 +47162,23 @@
       ],
       "lessonId": "nb-fluctuate",
       "source": "ChatGPT Images"
+    },
+    "01-taper-off-in-short": {
+      "conceptId": "01-taper-off-in-short",
+      "family": "taper-off",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/taper-off/01-taper-off-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "taper-off",
+        "in-short"
+      ],
+      "lessonId": "nb-taper-off",
+      "source": "ChatGPT Images"
     }
   }
 }
