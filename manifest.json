@@ -47451,6 +47451,23 @@
       ],
       "lessonId": "nb-mistake",
       "source": "ChatGPT Images"
+    },
+    "01-notice-in-short": {
+      "conceptId": "01-notice-in-short",
+      "family": "notice",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/notice/01-notice-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "notice",
+        "in-short"
+      ],
+      "lessonId": "nb-notice",
+      "source": "ChatGPT Images"
     }
   }
 }
