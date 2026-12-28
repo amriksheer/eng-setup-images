@@ -44731,6 +44731,23 @@
       ],
       "lessonId": "nb-keep-in-mind",
       "source": "ChatGPT Images"
+    },
+    "02-on-track-in-short": {
+      "conceptId": "02-on-track-in-short",
+      "family": "on-track",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/on-track/02-on-track-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "on-track",
+        "in-short"
+      ],
+      "lessonId": "nb-on-track",
+      "source": "ChatGPT Images"
     }
   }
 }
