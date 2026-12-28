@@ -48063,6 +48063,23 @@
       ],
       "lessonId": "nb-anxious",
       "source": "ChatGPT Images"
+    },
+    "02-frustrated-in-short": {
+      "conceptId": "02-frustrated-in-short",
+      "family": "frustrated",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/frustrated/02-frustrated-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "frustrated",
+        "in-short"
+      ],
+      "lessonId": "nb-frustrated",
+      "source": "ChatGPT Images"
     }
   }
 }
