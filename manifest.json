@@ -45700,6 +45700,23 @@
       ],
       "lessonId": "nb-undermine",
       "source": "ChatGPT Images"
+    },
+    "02-micromanage-in-short": {
+      "conceptId": "02-micromanage-in-short",
+      "family": "micromanage",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/micromanage/02-micromanage-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "micromanage",
+        "in-short"
+      ],
+      "lessonId": "nb-micromanage",
+      "source": "ChatGPT Images"
     }
   }
 }
