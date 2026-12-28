@@ -44425,6 +44425,23 @@
       ],
       "lessonId": "nb-sweet-spot",
       "source": "ChatGPT Images"
+    },
+    "02-backfire-in-short": {
+      "conceptId": "02-backfire-in-short",
+      "family": "backfire",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/backfire/02-backfire-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "backfire",
+        "in-short"
+      ],
+      "lessonId": "nb-backfire",
+      "source": "ChatGPT Images"
     }
   }
 }
