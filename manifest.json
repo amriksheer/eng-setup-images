@@ -48148,6 +48148,23 @@
       ],
       "lessonId": "nb-burnt-out",
       "source": "ChatGPT Images"
+    },
+    "02-hectic-in-short": {
+      "conceptId": "02-hectic-in-short",
+      "family": "hectic",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/hectic/02-hectic-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "hectic",
+        "in-short"
+      ],
+      "lessonId": "nb-hectic",
+      "source": "ChatGPT Images"
     }
   }
 }
