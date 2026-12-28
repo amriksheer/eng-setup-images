@@ -47910,6 +47910,23 @@
       ],
       "lessonId": "nb-mention",
       "source": "ChatGPT Images"
+    },
+    "02-bump-in-short": {
+      "conceptId": "02-bump-in-short",
+      "family": "bump",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/bump/02-bump-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "bump",
+        "in-short"
+      ],
+      "lessonId": "nb-bump",
+      "source": "ChatGPT Images"
     }
   }
 }
