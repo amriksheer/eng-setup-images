@@ -47859,6 +47859,23 @@
       ],
       "lessonId": "nb-remind",
       "source": "ChatGPT Images"
+    },
+    "01-interrupt-in-short": {
+      "conceptId": "01-interrupt-in-short",
+      "family": "interrupt",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/interrupt/01-interrupt-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "interrupt",
+        "in-short"
+      ],
+      "lessonId": "nb-interrupt",
+      "source": "ChatGPT Images"
     }
   }
 }
