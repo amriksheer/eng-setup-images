@@ -47689,6 +47689,23 @@
       ],
       "lessonId": "nb-promise",
       "source": "ChatGPT Images"
+    },
+    "01-recommend-in-short": {
+      "conceptId": "01-recommend-in-short",
+      "family": "recommend",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/recommend/01-recommend-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "recommend",
+        "in-short"
+      ],
+      "lessonId": "nb-recommend",
+      "source": "ChatGPT Images"
     }
   }
 }
