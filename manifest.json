@@ -44833,6 +44833,23 @@
       ],
       "lessonId": "nb-it-depends",
       "source": "ChatGPT Images"
+    },
+    "02-at-the-end-of-the-day-in-short": {
+      "conceptId": "02-at-the-end-of-the-day-in-short",
+      "family": "at-the-end-of-the-day",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/at-the-end-of-the-day/02-at-the-end-of-the-day-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "at-the-end-of-the-day",
+        "in-short"
+      ],
+      "lessonId": "nb-at-the-end-of-the-day",
+      "source": "ChatGPT Images"
     }
   }
 }
