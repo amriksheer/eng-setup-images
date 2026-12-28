@@ -46482,6 +46482,23 @@
       ],
       "lessonId": "nb-whole",
       "source": "ChatGPT Images"
+    },
+    "01-client-in-short": {
+      "conceptId": "01-client-in-short",
+      "family": "client",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/client/01-client-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "client",
+        "in-short"
+      ],
+      "lessonId": "nb-client",
+      "source": "ChatGPT Images"
     }
   }
 }
