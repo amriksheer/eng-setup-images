@@ -46091,6 +46091,23 @@
       ],
       "lessonId": "nb-details",
       "source": "ChatGPT Images"
+    },
+    "02-handle-in-short": {
+      "conceptId": "02-handle-in-short",
+      "family": "handle",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/handle/02-handle-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "handle",
+        "in-short"
+      ],
+      "lessonId": "nb-handle",
+      "source": "ChatGPT Images"
     }
   }
 }
