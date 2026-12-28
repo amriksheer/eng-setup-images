@@ -48114,6 +48114,23 @@
       ],
       "lessonId": "nb-bored",
       "source": "ChatGPT Images"
+    },
+    "01-stressed-in-short": {
+      "conceptId": "01-stressed-in-short",
+      "family": "stressed",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/stressed/01-stressed-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "stressed",
+        "in-short"
+      ],
+      "lessonId": "nb-stressed",
+      "source": "ChatGPT Images"
     }
   }
 }
