@@ -47927,6 +47927,23 @@
       ],
       "lessonId": "nb-bump",
       "source": "ChatGPT Images"
+    },
+    "02-coherent-in-short": {
+      "conceptId": "02-coherent-in-short",
+      "family": "coherent",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/coherent/02-coherent-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "coherent",
+        "in-short"
+      ],
+      "lessonId": "nb-coherent",
+      "source": "ChatGPT Images"
     }
   }
 }
