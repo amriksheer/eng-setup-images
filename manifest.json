@@ -45088,6 +45088,23 @@
       ],
       "lessonId": "nb-outage",
       "source": "ChatGPT Images"
+    },
+    "02-escalate-in-short": {
+      "conceptId": "02-escalate-in-short",
+      "family": "escalate",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/escalate/02-escalate-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "escalate",
+        "in-short"
+      ],
+      "lessonId": "nb-escalate",
+      "source": "ChatGPT Images"
     }
   }
 }
