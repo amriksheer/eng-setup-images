@@ -47298,6 +47298,23 @@
       ],
       "lessonId": "nb-substantial",
       "source": "ChatGPT Images"
+    },
+    "01-marginal-in-short": {
+      "conceptId": "01-marginal-in-short",
+      "family": "marginal",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/marginal/01-marginal-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "marginal",
+        "in-short"
+      ],
+      "lessonId": "nb-marginal",
+      "source": "ChatGPT Images"
     }
   }
 }
