@@ -47876,6 +47876,23 @@
       ],
       "lessonId": "nb-interrupt",
       "source": "ChatGPT Images"
+    },
+    "01-complain-in-short": {
+      "conceptId": "01-complain-in-short",
+      "family": "complain",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/complain/01-complain-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "complain",
+        "in-short"
+      ],
+      "lessonId": "nb-complain",
+      "source": "ChatGPT Images"
     }
   }
 }
