@@ -46261,6 +46261,23 @@
       ],
       "lessonId": "nb-brainstorm",
       "source": "ChatGPT Images"
+    },
+    "02-walkthrough-in-short": {
+      "conceptId": "02-walkthrough-in-short",
+      "family": "walkthrough",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/walkthrough/02-walkthrough-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "walkthrough",
+        "in-short"
+      ],
+      "lessonId": "nb-walkthrough",
+      "source": "ChatGPT Images"
     }
   }
 }
