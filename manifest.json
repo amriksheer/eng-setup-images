@@ -48233,6 +48233,23 @@
       ],
       "lessonId": "nb-relieved",
       "source": "ChatGPT Images"
+    },
+    "01-peaceful-in-short": {
+      "conceptId": "01-peaceful-in-short",
+      "family": "peaceful",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/peaceful/01-peaceful-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "peaceful",
+        "in-short"
+      ],
+      "lessonId": "nb-peaceful",
+      "source": "ChatGPT Images"
     }
   }
 }
