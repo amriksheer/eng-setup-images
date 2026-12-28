@@ -47332,6 +47332,23 @@
       ],
       "lessonId": "nb-dramatic",
       "source": "ChatGPT Images"
+    },
+    "01-percentage-point-in-short": {
+      "conceptId": "01-percentage-point-in-short",
+      "family": "percentage-point",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/percentage-point/01-percentage-point-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "percentage-point",
+        "in-short"
+      ],
+      "lessonId": "nb-percentage-point",
+      "source": "ChatGPT Images"
     }
   }
 }
