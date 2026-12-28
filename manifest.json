@@ -45870,6 +45870,23 @@
       ],
       "lessonId": "nb-feedback",
       "source": "ChatGPT Images"
+    },
+    "02-align-in-short": {
+      "conceptId": "02-align-in-short",
+      "family": "align",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/align/02-align-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "align",
+        "in-short"
+      ],
+      "lessonId": "nb-align",
+      "source": "ChatGPT Images"
     }
   }
 }
