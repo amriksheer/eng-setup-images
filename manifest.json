@@ -44969,6 +44969,23 @@
       ],
       "lessonId": "nb-review",
       "source": "ChatGPT Images"
+    },
+    "01-ticket-in-short": {
+      "conceptId": "01-ticket-in-short",
+      "family": "ticket",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/ticket/01-ticket-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "ticket",
+        "in-short"
+      ],
+      "lessonId": "nb-ticket",
+      "source": "ChatGPT Images"
     }
   }
 }
