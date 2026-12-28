@@ -45020,6 +45020,23 @@
       ],
       "lessonId": "nb-feature",
       "source": "ChatGPT Images"
+    },
+    "01-issue-in-short": {
+      "conceptId": "01-issue-in-short",
+      "family": "issue",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/issue/01-issue-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "issue",
+        "in-short"
+      ],
+      "lessonId": "nb-issue",
+      "source": "ChatGPT Images"
     }
   }
 }
