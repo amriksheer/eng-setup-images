@@ -45887,6 +45887,23 @@
       ],
       "lessonId": "nb-align",
       "source": "ChatGPT Images"
+    },
+    "01-sign-off-in-short": {
+      "conceptId": "01-sign-off-in-short",
+      "family": "sign-off",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/sign-off/01-sign-off-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sign-off",
+        "in-short"
+      ],
+      "lessonId": "nb-sign-off",
+      "source": "ChatGPT Images"
     }
   }
 }
