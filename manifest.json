@@ -44612,6 +44612,23 @@
       ],
       "lessonId": "nb-head-directions",
       "source": "ChatGPT Images"
+    },
+    "02-reach-out-in-short": {
+      "conceptId": "02-reach-out-in-short",
+      "family": "reach-out",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/reach-out/02-reach-out-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "reach-out",
+        "in-short"
+      ],
+      "lessonId": "nb-reach-out",
+      "source": "ChatGPT Images"
     }
   }
 }
