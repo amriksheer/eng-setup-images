@@ -47281,6 +47281,23 @@
       ],
       "lessonId": "nb-forecast",
       "source": "ChatGPT Images"
+    },
+    "01-substantial-in-short": {
+      "conceptId": "01-substantial-in-short",
+      "family": "substantial",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/substantial/01-substantial-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "substantial",
+        "in-short"
+      ],
+      "lessonId": "nb-substantial",
+      "source": "ChatGPT Images"
     }
   }
 }
