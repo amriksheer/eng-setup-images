@@ -44493,6 +44493,346 @@
       ],
       "lessonId": "nb-hassle",
       "source": "ChatGPT Images"
+    },
+    "02-had-better-in-short": {
+      "conceptId": "02-had-better-in-short",
+      "family": "had-better",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/had-better/02-had-better-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "had-better",
+        "in-short"
+      ],
+      "lessonId": "nb-had-better",
+      "source": "ChatGPT Images"
+    },
+    "02-have-got-to-in-short": {
+      "conceptId": "02-have-got-to-in-short",
+      "family": "have-got-to",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/have-got-to/02-have-got-to-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "have-got-to",
+        "in-short"
+      ],
+      "lessonId": "nb-have-got-to",
+      "source": "ChatGPT Images"
+    },
+    "02-be-supposed-to-in-short": {
+      "conceptId": "02-be-supposed-to-in-short",
+      "family": "be-supposed-to",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/be-supposed-to/02-be-supposed-to-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "be-supposed-to",
+        "in-short"
+      ],
+      "lessonId": "nb-be-supposed-to",
+      "source": "ChatGPT Images"
+    },
+    "02-might-as-well-in-short": {
+      "conceptId": "02-might-as-well-in-short",
+      "family": "might-as-well",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/might-as-well/02-might-as-well-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "might-as-well",
+        "in-short"
+      ],
+      "lessonId": "nb-might-as-well",
+      "source": "ChatGPT Images"
+    },
+    "02-no-matter-in-short": {
+      "conceptId": "02-no-matter-in-short",
+      "family": "no-matter",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/no-matter/02-no-matter-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "no-matter",
+        "in-short"
+      ],
+      "lessonId": "nb-no-matter",
+      "source": "ChatGPT Images"
+    },
+    "02-as-well-as-in-short": {
+      "conceptId": "02-as-well-as-in-short",
+      "family": "as-well-as",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/as-well-as/02-as-well-as-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "as-well-as",
+        "in-short"
+      ],
+      "lessonId": "nb-as-well-as",
+      "source": "ChatGPT Images"
+    },
+    "02-head-directions-in-short": {
+      "conceptId": "02-head-directions-in-short",
+      "family": "head-directions",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/head-directions/02-head-directions-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "head-directions",
+        "in-short"
+      ],
+      "lessonId": "nb-head-directions",
+      "source": "ChatGPT Images"
+    },
+    "02-reach-out-in-short": {
+      "conceptId": "02-reach-out-in-short",
+      "family": "reach-out",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/reach-out/02-reach-out-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "reach-out",
+        "in-short"
+      ],
+      "lessonId": "nb-reach-out",
+      "source": "ChatGPT Images"
+    },
+    "02-make-sure-in-short": {
+      "conceptId": "02-make-sure-in-short",
+      "family": "make-sure",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/make-sure/02-make-sure-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "make-sure",
+        "in-short"
+      ],
+      "lessonId": "nb-make-sure",
+      "source": "ChatGPT Images"
+    },
+    "02-touch-base-in-short": {
+      "conceptId": "02-touch-base-in-short",
+      "family": "touch-base",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/touch-base/02-touch-base-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "touch-base",
+        "in-short"
+      ],
+      "lessonId": "nb-touch-base",
+      "source": "ChatGPT Images"
+    },
+    "02-circle-back-in-short": {
+      "conceptId": "02-circle-back-in-short",
+      "family": "circle-back",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/circle-back/02-circle-back-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "circle-back",
+        "in-short"
+      ],
+      "lessonId": "nb-circle-back",
+      "source": "ChatGPT Images"
+    },
+    "02-loop-in-in-short": {
+      "conceptId": "02-loop-in-in-short",
+      "family": "loop-in",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/loop-in/02-loop-in-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "loop-in",
+        "in-short"
+      ],
+      "lessonId": "nb-loop-in",
+      "source": "ChatGPT Images"
+    },
+    "02-heads-up-in-short": {
+      "conceptId": "02-heads-up-in-short",
+      "family": "heads-up",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/heads-up/02-heads-up-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "heads-up",
+        "in-short"
+      ],
+      "lessonId": "nb-heads-up",
+      "source": "ChatGPT Images"
+    },
+    "02-keep-in-mind-in-short": {
+      "conceptId": "02-keep-in-mind-in-short",
+      "family": "keep-in-mind",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/keep-in-mind/02-keep-in-mind-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "keep-in-mind",
+        "in-short"
+      ],
+      "lessonId": "nb-keep-in-mind",
+      "source": "ChatGPT Images"
+    },
+    "02-on-track-in-short": {
+      "conceptId": "02-on-track-in-short",
+      "family": "on-track",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/on-track/02-on-track-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "on-track",
+        "in-short"
+      ],
+      "lessonId": "nb-on-track",
+      "source": "ChatGPT Images"
+    },
+    "02-up-to-date-in-short": {
+      "conceptId": "02-up-to-date-in-short",
+      "family": "up-to-date",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/up-to-date/02-up-to-date-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "up-to-date",
+        "in-short"
+      ],
+      "lessonId": "nb-up-to-date",
+      "source": "ChatGPT Images"
+    },
+    "02-in-charge-of-in-short": {
+      "conceptId": "02-in-charge-of-in-short",
+      "family": "in-charge-of",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/in-charge-of/02-in-charge-of-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "in-charge-of",
+        "in-short"
+      ],
+      "lessonId": "nb-in-charge-of",
+      "source": "ChatGPT Images"
+    },
+    "02-on-behalf-of-in-short": {
+      "conceptId": "02-on-behalf-of-in-short",
+      "family": "on-behalf-of",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/on-behalf-of/02-on-behalf-of-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "on-behalf-of",
+        "in-short"
+      ],
+      "lessonId": "nb-on-behalf-of",
+      "source": "ChatGPT Images"
+    },
+    "02-in-terms-of-in-short": {
+      "conceptId": "02-in-terms-of-in-short",
+      "family": "in-terms-of",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/in-terms-of/02-in-terms-of-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "in-terms-of",
+        "in-short"
+      ],
+      "lessonId": "nb-in-terms-of",
+      "source": "ChatGPT Images"
+    },
+    "02-it-depends-in-short": {
+      "conceptId": "02-it-depends-in-short",
+      "family": "it-depends",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/it-depends/02-it-depends-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "it-depends",
+        "in-short"
+      ],
+      "lessonId": "nb-it-depends",
+      "source": "ChatGPT Images"
     }
   }
 }
