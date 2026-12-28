@@ -44765,6 +44765,23 @@
       ],
       "lessonId": "nb-up-to-date",
       "source": "ChatGPT Images"
+    },
+    "02-in-charge-of-in-short": {
+      "conceptId": "02-in-charge-of-in-short",
+      "family": "in-charge-of",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/in-charge-of/02-in-charge-of-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "in-charge-of",
+        "in-short"
+      ],
+      "lessonId": "nb-in-charge-of",
+      "source": "ChatGPT Images"
     }
   }
 }
