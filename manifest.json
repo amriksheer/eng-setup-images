@@ -45190,6 +45190,23 @@
       ],
       "lessonId": "nb-reschedule",
       "source": "ChatGPT Images"
+    },
+    "01-deadline-in-short": {
+      "conceptId": "01-deadline-in-short",
+      "family": "deadline",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/deadline/01-deadline-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "deadline",
+        "in-short"
+      ],
+      "lessonId": "nb-deadline",
+      "source": "ChatGPT Images"
     }
   }
 }
