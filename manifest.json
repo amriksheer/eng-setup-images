@@ -46941,6 +46941,23 @@
       ],
       "lessonId": "nb-unfortunately",
       "source": "ChatGPT Images"
+    },
+    "02-surprisingly-in-short": {
+      "conceptId": "02-surprisingly-in-short",
+      "family": "surprisingly",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/surprisingly/02-surprisingly-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "surprisingly",
+        "in-short"
+      ],
+      "lessonId": "nb-surprisingly",
+      "source": "ChatGPT Images"
     }
   }
 }
