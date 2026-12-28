@@ -44646,6 +44646,23 @@
       ],
       "lessonId": "nb-make-sure",
       "source": "ChatGPT Images"
+    },
+    "02-touch-base-in-short": {
+      "conceptId": "02-touch-base-in-short",
+      "family": "touch-base",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/touch-base/02-touch-base-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "touch-base",
+        "in-short"
+      ],
+      "lessonId": "nb-touch-base",
+      "source": "ChatGPT Images"
     }
   }
 }
