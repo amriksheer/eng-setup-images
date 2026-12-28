@@ -46805,6 +46805,23 @@
       ],
       "lessonId": "nb-besides",
       "source": "ChatGPT Images"
+    },
+    "01-hopefully-in-short": {
+      "conceptId": "01-hopefully-in-short",
+      "family": "hopefully",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/hopefully/01-hopefully-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "hopefully",
+        "in-short"
+      ],
+      "lessonId": "nb-hopefully",
+      "source": "ChatGPT Images"
     }
   }
 }
