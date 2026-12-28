@@ -45734,6 +45734,23 @@
       ],
       "lessonId": "nb-sabotage",
       "source": "ChatGPT Images"
+    },
+    "02-retaliate-in-short": {
+      "conceptId": "02-retaliate-in-short",
+      "family": "retaliate",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/retaliate/02-retaliate-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "retaliate",
+        "in-short"
+      ],
+      "lessonId": "nb-retaliate",
+      "source": "ChatGPT Images"
     }
   }
 }
