@@ -45275,6 +45275,23 @@
       ],
       "lessonId": "nb-postpone",
       "source": "ChatGPT Images"
+    },
+    "01-progress-in-short": {
+      "conceptId": "01-progress-in-short",
+      "family": "progress",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/progress/01-progress-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "progress",
+        "in-short"
+      ],
+      "lessonId": "nb-progress",
+      "source": "ChatGPT Images"
     }
   }
 }
