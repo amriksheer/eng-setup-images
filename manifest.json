@@ -47672,6 +47672,23 @@
       ],
       "lessonId": "nb-suggest",
       "source": "ChatGPT Images"
+    },
+    "01-promise-in-short": {
+      "conceptId": "01-promise-in-short",
+      "family": "promise",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/promise/01-promise-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "promise",
+        "in-short"
+      ],
+      "lessonId": "nb-promise",
+      "source": "ChatGPT Images"
     }
   }
 }
