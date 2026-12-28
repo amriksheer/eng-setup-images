@@ -45037,6 +45037,23 @@
       ],
       "lessonId": "nb-issue",
       "source": "ChatGPT Images"
+    },
+    "01-backup-in-short": {
+      "conceptId": "01-backup-in-short",
+      "family": "backup",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/backup/01-backup-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "backup",
+        "in-short"
+      ],
+      "lessonId": "nb-backup",
+      "source": "ChatGPT Images"
     }
   }
 }
