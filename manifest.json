@@ -48420,6 +48420,23 @@
       ],
       "lessonId": "nb-jealous",
       "source": "ChatGPT Images"
+    },
+    "01-homesick-in-short": {
+      "conceptId": "01-homesick-in-short",
+      "family": "homesick",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/homesick/01-homesick-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "homesick",
+        "in-short"
+      ],
+      "lessonId": "nb-homesick",
+      "source": "ChatGPT Images"
     }
   }
 }
