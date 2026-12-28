@@ -45428,6 +45428,23 @@
       ],
       "lessonId": "nb-timeline",
       "source": "ChatGPT Images"
+    },
+    "01-onboarding-in-short": {
+      "conceptId": "01-onboarding-in-short",
+      "family": "onboarding",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/onboarding/01-onboarding-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "onboarding",
+        "in-short"
+      ],
+      "lessonId": "nb-onboarding",
+      "source": "ChatGPT Images"
     }
   }
 }
