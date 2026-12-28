@@ -48318,6 +48318,23 @@
       ],
       "lessonId": "nb-grateful",
       "source": "ChatGPT Images"
+    },
+    "01-excited-in-short": {
+      "conceptId": "01-excited-in-short",
+      "family": "excited",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/excited/01-excited-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "excited",
+        "in-short"
+      ],
+      "lessonId": "nb-excited",
+      "source": "ChatGPT Images"
     }
   }
 }
