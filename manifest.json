@@ -47315,6 +47315,23 @@
       ],
       "lessonId": "nb-marginal",
       "source": "ChatGPT Images"
+    },
+    "01-dramatic-in-short": {
+      "conceptId": "01-dramatic-in-short",
+      "family": "dramatic",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/dramatic/01-dramatic-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "dramatic",
+        "in-short"
+      ],
+      "lessonId": "nb-dramatic",
+      "source": "ChatGPT Images"
     }
   }
 }
