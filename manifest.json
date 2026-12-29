@@ -51582,6 +51582,23 @@
       ],
       "lessonId": "nb-metrics",
       "source": "ChatGPT Images"
+    },
+    "02-redundancy-in-short": {
+      "conceptId": "02-redundancy-in-short",
+      "family": "redundancy",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/redundancy/02-redundancy-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "redundancy",
+        "in-short"
+      ],
+      "lessonId": "nb-redundancy",
+      "source": "ChatGPT Images"
     }
   }
 }
