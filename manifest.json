@@ -49168,6 +49168,23 @@
       ],
       "lessonId": "nb-massive",
       "source": "ChatGPT Images"
+    },
+    "02-quiet-in-short": {
+      "conceptId": "02-quiet-in-short",
+      "family": "quiet",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/quiet/02-quiet-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "quiet",
+        "in-short"
+      ],
+      "lessonId": "nb-quiet",
+      "source": "ChatGPT Images"
     }
   }
 }
