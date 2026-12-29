@@ -51395,6 +51395,23 @@
       ],
       "lessonId": "nb-hotfix",
       "source": "ChatGPT Images"
+    },
+    "02-regression-in-short": {
+      "conceptId": "02-regression-in-short",
+      "family": "regression",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/regression/02-regression-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "regression",
+        "in-short"
+      ],
+      "lessonId": "nb-regression",
+      "source": "ChatGPT Images"
     }
   }
 }
