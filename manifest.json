@@ -49151,6 +49151,23 @@
       ],
       "lessonId": "nb-necessary",
       "source": "ChatGPT Images"
+    },
+    "02-massive-in-short": {
+      "conceptId": "02-massive-in-short",
+      "family": "massive",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/massive/02-massive-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "massive",
+        "in-short"
+      ],
+      "lessonId": "nb-massive",
+      "source": "ChatGPT Images"
     }
   }
 }
