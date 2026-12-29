@@ -52960,6 +52960,23 @@
       ],
       "lessonId": "nb-sprint",
       "source": "ChatGPT Images"
+    },
+    "02-roadmap-in-short": {
+      "conceptId": "02-roadmap-in-short",
+      "family": "roadmap",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/roadmap/02-roadmap-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "roadmap",
+        "in-short"
+      ],
+      "lessonId": "nb-roadmap",
+      "source": "ChatGPT Images"
     }
   }
 }
