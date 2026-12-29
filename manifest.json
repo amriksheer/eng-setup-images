@@ -53028,6 +53028,23 @@
       ],
       "lessonId": "nb-mitigate",
       "source": "ChatGPT Images"
+    },
+    "02-reconcile-in-short": {
+      "conceptId": "02-reconcile-in-short",
+      "family": "reconcile",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/reconcile/02-reconcile-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "reconcile",
+        "in-short"
+      ],
+      "lessonId": "nb-reconcile",
+      "source": "ChatGPT Images"
     }
   }
 }
