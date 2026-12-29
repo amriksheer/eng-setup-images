@@ -53827,6 +53827,23 @@
       ],
       "lessonId": "nb-dealbreaker",
       "source": "ChatGPT Images"
+    },
+    "02-sweet-spot-in-short": {
+      "conceptId": "02-sweet-spot-in-short",
+      "family": "sweet-spot",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/sweet-spot/02-sweet-spot-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sweet-spot",
+        "in-short"
+      ],
+      "lessonId": "nb-sweet-spot",
+      "source": "ChatGPT Images"
     }
   }
 }
