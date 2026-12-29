@@ -48692,6 +48692,23 @@
       ],
       "lessonId": "nb-stubborn",
       "source": "ChatGPT Images"
+    },
+    "01-rude-in-short": {
+      "conceptId": "01-rude-in-short",
+      "family": "rude",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/rude/01-rude-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "rude",
+        "in-short"
+      ],
+      "lessonId": "nb-rude",
+      "source": "ChatGPT Images"
     }
   }
 }
