@@ -50171,6 +50171,23 @@
       ],
       "lessonId": "nb-landlord",
       "source": "ChatGPT Images"
+    },
+    "01-tenant-in-short": {
+      "conceptId": "01-tenant-in-short",
+      "family": "tenant",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/tenant/01-tenant-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tenant",
+        "in-short"
+      ],
+      "lessonId": "nb-tenant",
+      "source": "ChatGPT Images"
     }
   }
 }
