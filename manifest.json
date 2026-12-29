@@ -50001,6 +50001,23 @@
       ],
       "lessonId": "nb-afford",
       "source": "ChatGPT Images"
+    },
+    "01-charge-in-short": {
+      "conceptId": "01-charge-in-short",
+      "family": "charge",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/charge/01-charge-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "charge",
+        "in-short"
+      ],
+      "lessonId": "nb-charge",
+      "source": "ChatGPT Images"
     }
   }
 }
