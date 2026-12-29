@@ -52229,6 +52229,23 @@
       ],
       "lessonId": "nb-idempotency",
       "source": "ChatGPT Images"
+    },
+    "02-observability-in-short": {
+      "conceptId": "02-observability-in-short",
+      "family": "observability",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/observability/02-observability-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "observability",
+        "in-short"
+      ],
+      "lessonId": "nb-observability",
+      "source": "ChatGPT Images"
     }
   }
 }
