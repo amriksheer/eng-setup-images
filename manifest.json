@@ -52892,6 +52892,23 @@
       ],
       "lessonId": "nb-buy-in",
       "source": "ChatGPT Images"
+    },
+    "02-bikeshedding-in-short": {
+      "conceptId": "02-bikeshedding-in-short",
+      "family": "bikeshedding",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/bikeshedding/02-bikeshedding-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "bikeshedding",
+        "in-short"
+      ],
+      "lessonId": "nb-bikeshedding",
+      "source": "ChatGPT Images"
     }
   }
 }
