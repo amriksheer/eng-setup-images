@@ -48641,6 +48641,23 @@
       ],
       "lessonId": "nb-comfort-zone",
       "source": "ChatGPT Images"
+    },
+    "03-consistent-in-short": {
+      "conceptId": "03-consistent-in-short",
+      "family": "consistent",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/consistent/03-consistent-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "consistent",
+        "in-short"
+      ],
+      "lessonId": "nb-consistent",
+      "source": "ChatGPT Images"
     }
   }
 }
