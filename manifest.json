@@ -52977,6 +52977,23 @@
       ],
       "lessonId": "nb-roadmap",
       "source": "ChatGPT Images"
+    },
+    "02-dependency-in-short": {
+      "conceptId": "02-dependency-in-short",
+      "family": "dependency",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/dependency/02-dependency-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "dependency",
+        "in-short"
+      ],
+      "lessonId": "nb-dependency",
+      "source": "ChatGPT Images"
     }
   }
 }
