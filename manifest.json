@@ -51327,6 +51327,23 @@
       ],
       "lessonId": "nb-sharding",
       "source": "ChatGPT Images"
+    },
+    "02-throttling-in-short": {
+      "conceptId": "02-throttling-in-short",
+      "family": "throttling",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/throttling/02-throttling-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "throttling",
+        "in-short"
+      ],
+      "lessonId": "nb-throttling",
+      "source": "ChatGPT Images"
     }
   }
 }
