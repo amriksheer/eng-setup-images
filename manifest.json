@@ -48981,6 +48981,23 @@
       ],
       "lessonId": "nb-punctual",
       "source": "ChatGPT Images"
+    },
+    "01-organised-in-short": {
+      "conceptId": "01-organised-in-short",
+      "family": "organised",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/organised/01-organised-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "organised",
+        "in-short"
+      ],
+      "lessonId": "nb-organised",
+      "source": "ChatGPT Images"
     }
   }
 }
