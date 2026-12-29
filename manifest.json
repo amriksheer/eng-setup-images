@@ -48573,6 +48573,23 @@
       ],
       "lessonId": "nb-motivation",
       "source": "ChatGPT Images"
+    },
+    "01-mindset-in-short": {
+      "conceptId": "01-mindset-in-short",
+      "family": "mindset",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/mindset/01-mindset-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "mindset",
+        "in-short"
+      ],
+      "lessonId": "nb-mindset",
+      "source": "ChatGPT Images"
     }
   }
 }
