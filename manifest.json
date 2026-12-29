@@ -52552,6 +52552,23 @@
       ],
       "lessonId": "nb-inference",
       "source": "ChatGPT Images"
+    },
+    "02-guardrails-in-short": {
+      "conceptId": "02-guardrails-in-short",
+      "family": "guardrails",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/guardrails/02-guardrails-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "guardrails",
+        "in-short"
+      ],
+      "lessonId": "nb-guardrails",
+      "source": "ChatGPT Images"
     }
   }
 }
