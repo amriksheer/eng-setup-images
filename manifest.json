@@ -49661,6 +49661,23 @@
       ],
       "lessonId": "nb-enjoy",
       "source": "ChatGPT Images"
+    },
+    "01-habit-in-short": {
+      "conceptId": "01-habit-in-short",
+      "family": "habit",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/habit/01-habit-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "habit",
+        "in-short"
+      ],
+      "lessonId": "nb-habit",
+      "source": "ChatGPT Images"
     }
   }
 }
