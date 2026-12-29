@@ -51837,6 +51837,23 @@
       ],
       "lessonId": "nb-legacy-code",
       "source": "ChatGPT Images"
+    },
+    "02-deprecation-in-short": {
+      "conceptId": "02-deprecation-in-short",
+      "family": "deprecation",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/deprecation/02-deprecation-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "deprecation",
+        "in-short"
+      ],
+      "lessonId": "nb-deprecation",
+      "source": "ChatGPT Images"
     }
   }
 }
