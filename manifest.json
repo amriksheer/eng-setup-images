@@ -49559,6 +49559,23 @@
       ],
       "lessonId": "nb-safe-bet",
       "source": "ChatGPT Images"
+    },
+    "02-outing-in-short": {
+      "conceptId": "02-outing-in-short",
+      "family": "outing",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/outing/02-outing-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "outing",
+        "in-short"
+      ],
+      "lessonId": "nb-outing",
+      "source": "ChatGPT Images"
     }
   }
 }
