@@ -49576,6 +49576,23 @@
       ],
       "lessonId": "nb-outing",
       "source": "ChatGPT Images"
+    },
+    "01-routine-in-short": {
+      "conceptId": "01-routine-in-short",
+      "family": "routine",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/routine/01-routine-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "routine",
+        "in-short"
+      ],
+      "lessonId": "nb-routine",
+      "source": "ChatGPT Images"
     }
   }
 }
