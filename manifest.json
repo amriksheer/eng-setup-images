@@ -52450,6 +52450,23 @@
       ],
       "lessonId": "nb-patch",
       "source": "ChatGPT Images"
+    },
+    "02-audit-trail-in-short": {
+      "conceptId": "02-audit-trail-in-short",
+      "family": "audit-trail",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/audit-trail/02-audit-trail-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "audit-trail",
+        "in-short"
+      ],
+      "lessonId": "nb-audit-trail",
+      "source": "ChatGPT Images"
     }
   }
 }
