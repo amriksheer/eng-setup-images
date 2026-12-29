@@ -52875,6 +52875,23 @@
       ],
       "lessonId": "nb-critical-path",
       "source": "ChatGPT Images"
+    },
+    "02-buy-in-in-short": {
+      "conceptId": "02-buy-in-in-short",
+      "family": "buy-in",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/buy-in/02-buy-in-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "buy-in",
+        "in-short"
+      ],
+      "lessonId": "nb-buy-in",
+      "source": "ChatGPT Images"
     }
   }
 }
