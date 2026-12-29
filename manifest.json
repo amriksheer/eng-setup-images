@@ -50477,6 +50477,23 @@
       ],
       "lessonId": "nb-layover",
       "source": "ChatGPT Images"
+    },
+    "01-check-in-in-short": {
+      "conceptId": "01-check-in-in-short",
+      "family": "check-in",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/check-in/01-check-in-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "check-in",
+        "in-short"
+      ],
+      "lessonId": "nb-check-in",
+      "source": "ChatGPT Images"
     }
   }
 }
