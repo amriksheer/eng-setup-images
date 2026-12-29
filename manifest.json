@@ -53062,6 +53062,23 @@
       ],
       "lessonId": "nb-feasible",
       "source": "ChatGPT Images"
+    },
+    "03-comprehensive-in-short": {
+      "conceptId": "03-comprehensive-in-short",
+      "family": "comprehensive",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/comprehensive/03-comprehensive-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "comprehensive",
+        "in-short"
+      ],
+      "lessonId": "nb-comprehensive",
+      "source": "ChatGPT Images"
     }
   }
 }
