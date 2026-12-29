@@ -52858,6 +52858,23 @@
       ],
       "lessonId": "nb-trade-off",
       "source": "ChatGPT Images"
+    },
+    "02-critical-path-in-short": {
+      "conceptId": "02-critical-path-in-short",
+      "family": "critical-path",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/critical-path/02-critical-path-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "critical-path",
+        "in-short"
+      ],
+      "lessonId": "nb-critical-path",
+      "source": "ChatGPT Images"
     }
   }
 }
