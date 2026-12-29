@@ -49185,6 +49185,23 @@
       ],
       "lessonId": "nb-quiet",
       "source": "ChatGPT Images"
+    },
+    "01-clean-in-short": {
+      "conceptId": "01-clean-in-short",
+      "family": "clean",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/clean/01-clean-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "clean",
+        "in-short"
+      ],
+      "lessonId": "nb-clean",
+      "source": "ChatGPT Images"
     }
   }
 }
