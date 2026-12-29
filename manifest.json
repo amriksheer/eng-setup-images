@@ -53691,6 +53691,23 @@
       ],
       "lessonId": "nb-error-prone",
       "source": "ChatGPT Images"
+    },
+    "01-convoluted-in-short": {
+      "conceptId": "01-convoluted-in-short",
+      "family": "convoluted",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/convoluted/01-convoluted-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "convoluted",
+        "in-short"
+      ],
+      "lessonId": "nb-convoluted",
+      "source": "ChatGPT Images"
     }
   }
 }
