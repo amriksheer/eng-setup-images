@@ -52722,6 +52722,23 @@
       ],
       "lessonId": "nb-evaluation",
       "source": "ChatGPT Images"
+    },
+    "02-agent-in-short": {
+      "conceptId": "02-agent-in-short",
+      "family": "agent",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/agent/02-agent-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "agent",
+        "in-short"
+      ],
+      "lessonId": "nb-agent",
+      "source": "ChatGPT Images"
     }
   }
 }
