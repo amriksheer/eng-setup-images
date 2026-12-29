@@ -49831,6 +49831,23 @@
       ],
       "lessonId": "nb-discount",
       "source": "ChatGPT Images"
+    },
+    "02-expense-in-short": {
+      "conceptId": "02-expense-in-short",
+      "family": "expense",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/expense/02-expense-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "expense",
+        "in-short"
+      ],
+      "lessonId": "nb-expense",
+      "source": "ChatGPT Images"
     }
   }
 }
