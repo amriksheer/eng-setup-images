@@ -52637,6 +52637,23 @@
       ],
       "lessonId": "nb-proof-of-concept",
       "source": "ChatGPT Images"
+    },
+    "02-prompt-in-short": {
+      "conceptId": "02-prompt-in-short",
+      "family": "prompt",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/prompt/02-prompt-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "prompt",
+        "in-short"
+      ],
+      "lessonId": "nb-prompt",
+      "source": "ChatGPT Images"
     }
   }
 }
