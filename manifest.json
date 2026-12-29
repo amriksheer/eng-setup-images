@@ -49814,6 +49814,23 @@
       ],
       "lessonId": "nb-groceries",
       "source": "ChatGPT Images"
+    },
+    "01-discount-in-short": {
+      "conceptId": "01-discount-in-short",
+      "family": "discount",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/discount/01-discount-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "discount",
+        "in-short"
+      ],
+      "lessonId": "nb-discount",
+      "source": "ChatGPT Images"
     }
   }
 }
