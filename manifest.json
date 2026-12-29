@@ -52382,6 +52382,23 @@
       ],
       "lessonId": "nb-encryption",
       "source": "ChatGPT Images"
+    },
+    "02-authentication-in-short": {
+      "conceptId": "02-authentication-in-short",
+      "family": "authentication",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/authentication/02-authentication-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "authentication",
+        "in-short"
+      ],
+      "lessonId": "nb-authentication",
+      "source": "ChatGPT Images"
     }
   }
 }
