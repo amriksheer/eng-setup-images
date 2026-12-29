@@ -50562,6 +50562,23 @@
       ],
       "lessonId": "nb-medicine",
       "source": "ChatGPT Images"
+    },
+    "01-fever-in-short": {
+      "conceptId": "01-fever-in-short",
+      "family": "fever",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/fever/01-fever-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "fever",
+        "in-short"
+      ],
+      "lessonId": "nb-fever",
+      "source": "ChatGPT Images"
     }
   }
 }
