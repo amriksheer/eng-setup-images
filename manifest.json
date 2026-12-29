@@ -53385,6 +53385,23 @@
       ],
       "lessonId": "nb-process-of-elimination",
       "source": "ChatGPT Images"
+    },
+    "01-misleading-in-short": {
+      "conceptId": "01-misleading-in-short",
+      "family": "misleading",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/misleading/01-misleading-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "misleading",
+        "in-short"
+      ],
+      "lessonId": "nb-misleading",
+      "source": "ChatGPT Images"
     }
   }
 }
