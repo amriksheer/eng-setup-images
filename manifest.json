@@ -53793,6 +53793,23 @@
       ],
       "lessonId": "nb-outweigh",
       "source": "ChatGPT Images"
+    },
+    "01-comparable-in-short": {
+      "conceptId": "01-comparable-in-short",
+      "family": "comparable",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/comparable/01-comparable-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "comparable",
+        "in-short"
+      ],
+      "lessonId": "nb-comparable",
+      "source": "ChatGPT Images"
     }
   }
 }
