@@ -50137,6 +50137,23 @@
       ],
       "lessonId": "nb-splurge",
       "source": "ChatGPT Images"
+    },
+    "01-overcharge-in-short": {
+      "conceptId": "01-overcharge-in-short",
+      "family": "overcharge",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/overcharge/01-overcharge-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "overcharge",
+        "in-short"
+      ],
+      "lessonId": "nb-overcharge",
+      "source": "ChatGPT Images"
     }
   }
 }
