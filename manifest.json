@@ -51599,6 +51599,23 @@
       ],
       "lessonId": "nb-redundancy",
       "source": "ChatGPT Images"
+    },
+    "02-failover-in-short": {
+      "conceptId": "02-failover-in-short",
+      "family": "failover",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/failover/02-failover-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "failover",
+        "in-short"
+      ],
+      "lessonId": "nb-failover",
+      "source": "ChatGPT Images"
     }
   }
 }
