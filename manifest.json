@@ -50460,6 +50460,23 @@
       ],
       "lessonId": "nb-boarding-pass",
       "source": "ChatGPT Images"
+    },
+    "02-layover-in-short": {
+      "conceptId": "02-layover-in-short",
+      "family": "layover",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/layover/02-layover-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "layover",
+        "in-short"
+      ],
+      "lessonId": "nb-layover",
+      "source": "ChatGPT Images"
     }
   }
 }
