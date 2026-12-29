@@ -51157,6 +51157,23 @@
       ],
       "lessonId": "nb-before-uses",
       "source": "ChatGPT Images"
+    },
+    "02-after-uses-in-short": {
+      "conceptId": "02-after-uses-in-short",
+      "family": "after-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/after-uses/02-after-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "after-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-after-uses",
+      "source": "ChatGPT Images"
     }
   }
 }
