@@ -51378,6 +51378,23 @@
       ],
       "lessonId": "nb-downtime",
       "source": "ChatGPT Images"
+    },
+    "02-hotfix-in-short": {
+      "conceptId": "02-hotfix-in-short",
+      "family": "hotfix",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/hotfix/02-hotfix-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "hotfix",
+        "in-short"
+      ],
+      "lessonId": "nb-hotfix",
+      "source": "ChatGPT Images"
     }
   }
 }
