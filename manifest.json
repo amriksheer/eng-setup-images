@@ -51140,6 +51140,23 @@
       ],
       "lessonId": "nb-back-uses",
       "source": "ChatGPT Images"
+    },
+    "02-before-uses-in-short": {
+      "conceptId": "02-before-uses-in-short",
+      "family": "before-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/before-uses/02-before-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "before-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-before-uses",
+      "source": "ChatGPT Images"
     }
   }
 }
