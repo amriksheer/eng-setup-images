@@ -53181,6 +53181,23 @@
       ],
       "lessonId": "nb-mismatch",
       "source": "ChatGPT Images"
+    },
+    "02-garbled-in-short": {
+      "conceptId": "02-garbled-in-short",
+      "family": "garbled",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/garbled/02-garbled-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "garbled",
+        "in-short"
+      ],
+      "lessonId": "nb-garbled",
+      "source": "ChatGPT Images"
     }
   }
 }
