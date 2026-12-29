@@ -53453,6 +53453,23 @@
       ],
       "lessonId": "nb-culprit",
       "source": "ChatGPT Images"
+    },
+    "01-unrelated-in-short": {
+      "conceptId": "01-unrelated-in-short",
+      "family": "unrelated",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/unrelated/01-unrelated-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "unrelated",
+        "in-short"
+      ],
+      "lessonId": "nb-unrelated",
+      "source": "ChatGPT Images"
     }
   }
 }
