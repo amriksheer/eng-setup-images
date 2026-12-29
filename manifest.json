@@ -50987,6 +50987,23 @@
       ],
       "lessonId": "nb-through-uses",
       "source": "ChatGPT Images"
+    },
+    "02-around-uses-in-short": {
+      "conceptId": "02-around-uses-in-short",
+      "family": "around-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/around-uses/02-around-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "around-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-around-uses",
+      "source": "ChatGPT Images"
     }
   }
 }
