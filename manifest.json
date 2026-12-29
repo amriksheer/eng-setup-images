@@ -52195,6 +52195,23 @@
       ],
       "lessonId": "nb-webhook",
       "source": "ChatGPT Images"
+    },
+    "02-sandbox-in-short": {
+      "conceptId": "02-sandbox-in-short",
+      "family": "sandbox",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/sandbox/02-sandbox-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sandbox",
+        "in-short"
+      ],
+      "lessonId": "nb-sandbox",
+      "source": "ChatGPT Images"
     }
   }
 }
