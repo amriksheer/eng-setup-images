@@ -52994,6 +52994,23 @@
       ],
       "lessonId": "nb-dependency",
       "source": "ChatGPT Images"
+    },
+    "02-capacity-in-short": {
+      "conceptId": "02-capacity-in-short",
+      "family": "capacity",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/capacity/02-capacity-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "capacity",
+        "in-short"
+      ],
+      "lessonId": "nb-capacity",
+      "source": "ChatGPT Images"
     }
   }
 }
