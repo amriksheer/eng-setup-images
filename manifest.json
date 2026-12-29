@@ -50613,6 +50613,23 @@
       ],
       "lessonId": "nb-jet-lag",
       "source": "ChatGPT Images"
+    },
+    "01-prescription-in-short": {
+      "conceptId": "01-prescription-in-short",
+      "family": "prescription",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/prescription/01-prescription-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "prescription",
+        "in-short"
+      ],
+      "lessonId": "nb-prescription",
+      "source": "ChatGPT Images"
     }
   }
 }
