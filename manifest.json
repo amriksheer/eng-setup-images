@@ -49848,6 +49848,23 @@
       ],
       "lessonId": "nb-expense",
       "source": "ChatGPT Images"
+    },
+    "01-owe-in-short": {
+      "conceptId": "01-owe-in-short",
+      "family": "owe",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/owe/01-owe-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "owe",
+        "in-short"
+      ],
+      "lessonId": "nb-owe",
+      "source": "ChatGPT Images"
     }
   }
 }
