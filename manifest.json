@@ -48760,6 +48760,23 @@
       ],
       "lessonId": "nb-patient",
       "source": "ChatGPT Images"
+    },
+    "01-polite-in-short": {
+      "conceptId": "01-polite-in-short",
+      "family": "polite",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/polite/01-polite-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "polite",
+        "in-short"
+      ],
+      "lessonId": "nb-polite",
+      "source": "ChatGPT Images"
     }
   }
 }
