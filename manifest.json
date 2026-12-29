@@ -53708,6 +53708,23 @@
       ],
       "lessonId": "nb-convoluted",
       "source": "ChatGPT Images"
+    },
+    "02-impractical-in-short": {
+      "conceptId": "02-impractical-in-short",
+      "family": "impractical",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/impractical/02-impractical-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "impractical",
+        "in-short"
+      ],
+      "lessonId": "nb-impractical",
+      "source": "ChatGPT Images"
     }
   }
 }
