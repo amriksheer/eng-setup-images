@@ -50375,6 +50375,23 @@
       ],
       "lessonId": "nb-errand",
       "source": "ChatGPT Images"
+    },
+    "02-chore-in-short": {
+      "conceptId": "02-chore-in-short",
+      "family": "chore",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/chore/02-chore-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "chore",
+        "in-short"
+      ],
+      "lessonId": "nb-chore",
+      "source": "ChatGPT Images"
     }
   }
 }
