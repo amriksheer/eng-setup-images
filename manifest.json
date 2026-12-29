@@ -53776,6 +53776,23 @@
       ],
       "lessonId": "nb-overkill",
       "source": "ChatGPT Images"
+    },
+    "01-outweigh-in-short": {
+      "conceptId": "01-outweigh-in-short",
+      "family": "outweigh",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/outweigh/01-outweigh-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "outweigh",
+        "in-short"
+      ],
+      "lessonId": "nb-outweigh",
+      "source": "ChatGPT Images"
     }
   }
 }
