@@ -51871,6 +51871,24 @@
       ],
       "lessonId": "nb-edge-case",
       "source": "ChatGPT Images"
+    },
+    "01-delivery-in-short": {
+      "conceptId": "01-delivery-in-short",
+      "family": "delivery",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/delivery/01-delivery-in-short.jpg",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "delivery",
+        "in-short"
+      ],
+      "lessonId": "nb-delivery",
+      "source": "Gemini",
+      "sourceUrl": "https://share.gemini.google/4H5RnHDAK8Jx"
     }
   }
 }
