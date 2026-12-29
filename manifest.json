@@ -51889,6 +51889,23 @@
       "lessonId": "nb-delivery",
       "source": "Gemini",
       "sourceUrl": "https://share.gemini.google/4H5RnHDAK8Jx"
+    },
+    "02-hardcoded-in-short": {
+      "conceptId": "02-hardcoded-in-short",
+      "family": "hardcoded",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/hardcoded/02-hardcoded-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "hardcoded",
+        "in-short"
+      ],
+      "lessonId": "nb-hardcoded",
+      "source": "ChatGPT Images"
     }
   }
 }
