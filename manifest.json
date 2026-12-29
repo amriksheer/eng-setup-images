@@ -52161,6 +52161,23 @@
       ],
       "lessonId": "nb-provisioning",
       "source": "ChatGPT Images"
+    },
+    "02-orchestration-in-short": {
+      "conceptId": "02-orchestration-in-short",
+      "family": "orchestration",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/orchestration/02-orchestration-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "orchestration",
+        "in-short"
+      ],
+      "lessonId": "nb-orchestration",
+      "source": "ChatGPT Images"
     }
   }
 }
