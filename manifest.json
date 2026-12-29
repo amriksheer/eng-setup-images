@@ -49304,6 +49304,23 @@
       ],
       "lessonId": "nb-huge",
       "source": "ChatGPT Images"
+    },
+    "01-temporary-in-short": {
+      "conceptId": "01-temporary-in-short",
+      "family": "temporary",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/temporary/01-temporary-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "temporary",
+        "in-short"
+      ],
+      "lessonId": "nb-temporary",
+      "source": "ChatGPT Images"
     }
   }
 }
