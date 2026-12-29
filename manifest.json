@@ -49508,6 +49508,23 @@
       ],
       "lessonId": "nb-overcomplicate",
       "source": "ChatGPT Images"
+    },
+    "01-reinvent-the-wheel-in-short": {
+      "conceptId": "01-reinvent-the-wheel-in-short",
+      "family": "reinvent-the-wheel",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/reinvent-the-wheel/01-reinvent-the-wheel-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "reinvent-the-wheel",
+        "in-short"
+      ],
+      "lessonId": "nb-reinvent-the-wheel",
+      "source": "ChatGPT Images"
     }
   }
 }
