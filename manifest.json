@@ -49593,6 +49593,23 @@
       ],
       "lessonId": "nb-routine",
       "source": "ChatGPT Images"
+    },
+    "02-commute-in-short": {
+      "conceptId": "02-commute-in-short",
+      "family": "commute",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/commute/02-commute-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "commute",
+        "in-short"
+      ],
+      "lessonId": "nb-commute",
+      "source": "ChatGPT Images"
     }
   }
 }
