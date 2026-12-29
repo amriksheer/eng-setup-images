@@ -52025,6 +52025,23 @@
       ],
       "lessonId": "nb-code-smell",
       "source": "ChatGPT Images"
+    },
+    "02-tech-stack-in-short": {
+      "conceptId": "02-tech-stack-in-short",
+      "family": "tech-stack",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/tech-stack/02-tech-stack-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tech-stack",
+        "in-short"
+      ],
+      "lessonId": "nb-tech-stack",
+      "source": "ChatGPT Images"
     }
   }
 }
