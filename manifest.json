@@ -50392,6 +50392,23 @@
       ],
       "lessonId": "nb-chore",
       "source": "ChatGPT Images"
+    },
+    "02-maintenance-in-short": {
+      "conceptId": "02-maintenance-in-short",
+      "family": "maintenance",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/maintenance/02-maintenance-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "maintenance",
+        "in-short"
+      ],
+      "lessonId": "nb-maintenance",
+      "source": "ChatGPT Images"
     }
   }
 }
