@@ -50749,6 +50749,23 @@
       ],
       "lessonId": "nb-admission",
       "source": "ChatGPT Images"
+    },
+    "01-tuition-in-short": {
+      "conceptId": "01-tuition-in-short",
+      "family": "tuition",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/tuition/01-tuition-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tuition",
+        "in-short"
+      ],
+      "lessonId": "nb-tuition",
+      "source": "ChatGPT Images"
     }
   }
 }
