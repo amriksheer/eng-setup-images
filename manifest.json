@@ -53861,6 +53861,23 @@
       ],
       "lessonId": "nb-on-the-fence",
       "source": "ChatGPT Images"
+    },
+    "01-rationale-in-short": {
+      "conceptId": "01-rationale-in-short",
+      "family": "rationale",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/rationale/01-rationale-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "rationale",
+        "in-short"
+      ],
+      "lessonId": "nb-rationale",
+      "source": "ChatGPT Images"
     }
   }
 }
