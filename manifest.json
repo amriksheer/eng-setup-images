@@ -49899,6 +49899,23 @@
       ],
       "lessonId": "nb-lend",
       "source": "ChatGPT Images"
+    },
+    "01-bill-in-short": {
+      "conceptId": "01-bill-in-short",
+      "family": "bill",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/bill/01-bill-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "bill",
+        "in-short"
+      ],
+      "lessonId": "nb-bill",
+      "source": "ChatGPT Images"
     }
   }
 }
