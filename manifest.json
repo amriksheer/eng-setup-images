@@ -50086,6 +50086,23 @@
       ],
       "lessonId": "nb-deposit",
       "source": "ChatGPT Images"
+    },
+    "01-insurance-in-short": {
+      "conceptId": "01-insurance-in-short",
+      "family": "insurance",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/insurance/01-insurance-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "insurance",
+        "in-short"
+      ],
+      "lessonId": "nb-insurance",
+      "source": "ChatGPT Images"
     }
   }
 }
