@@ -50630,6 +50630,23 @@
       ],
       "lessonId": "nb-prescription",
       "source": "ChatGPT Images"
+    },
+    "02-allergy-in-short": {
+      "conceptId": "02-allergy-in-short",
+      "family": "allergy",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/allergy/02-allergy-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "allergy",
+        "in-short"
+      ],
+      "lessonId": "nb-allergy",
+      "source": "ChatGPT Images"
     }
   }
 }
