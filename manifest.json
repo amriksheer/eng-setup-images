@@ -53130,6 +53130,23 @@
       ],
       "lessonId": "nb-unresponsive",
       "source": "ChatGPT Images"
+    },
+    "01-time-out-in-short": {
+      "conceptId": "01-time-out-in-short",
+      "family": "time-out",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/time-out/01-time-out-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "time-out",
+        "in-short"
+      ],
+      "lessonId": "nb-time-out",
+      "source": "ChatGPT Images"
     }
   }
 }
