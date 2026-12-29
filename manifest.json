@@ -48726,6 +48726,23 @@
       ],
       "lessonId": "nb-helpful",
       "source": "ChatGPT Images"
+    },
+    "02-flexible-in-short": {
+      "conceptId": "02-flexible-in-short",
+      "family": "flexible",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/flexible/02-flexible-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "flexible",
+        "in-short"
+      ],
+      "lessonId": "nb-flexible",
+      "source": "ChatGPT Images"
     }
   }
 }
