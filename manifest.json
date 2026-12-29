@@ -49066,6 +49066,23 @@
       ],
       "lessonId": "nb-sincere",
       "source": "ChatGPT Images"
+    },
+    "02-petty-in-short": {
+      "conceptId": "02-petty-in-short",
+      "family": "petty",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/petty/02-petty-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "petty",
+        "in-short"
+      ],
+      "lessonId": "nb-petty",
+      "source": "ChatGPT Images"
     }
   }
 }
