@@ -51974,6 +51974,23 @@
       ],
       "lessonId": "nb-race-condition",
       "source": "ChatGPT Images"
+    },
+    "02-unit-test-in-short": {
+      "conceptId": "02-unit-test-in-short",
+      "family": "unit-test",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/unit-test/02-unit-test-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "unit-test",
+        "in-short"
+      ],
+      "lessonId": "nb-unit-test",
+      "source": "ChatGPT Images"
     }
   }
 }
