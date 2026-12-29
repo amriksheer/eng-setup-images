@@ -53096,6 +53096,23 @@
       ],
       "lessonId": "nb-thorough",
       "source": "ChatGPT Images"
+    },
+    "02-root-cause-in-short": {
+      "conceptId": "02-root-cause-in-short",
+      "family": "root-cause",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/root-cause/02-root-cause-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "root-cause",
+        "in-short"
+      ],
+      "lessonId": "nb-root-cause",
+      "source": "ChatGPT Images"
     }
   }
 }
