@@ -50426,6 +50426,23 @@
       ],
       "lessonId": "nb-booking",
       "source": "ChatGPT Images"
+    },
+    "02-itinerary-in-short": {
+      "conceptId": "02-itinerary-in-short",
+      "family": "itinerary",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/itinerary/02-itinerary-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "itinerary",
+        "in-short"
+      ],
+      "lessonId": "nb-itinerary",
+      "source": "ChatGPT Images"
     }
   }
 }
