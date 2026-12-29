@@ -48862,6 +48862,23 @@
       ],
       "lessonId": "nb-impatient",
       "source": "ChatGPT Images"
+    },
+    "02-humble-in-short": {
+      "conceptId": "02-humble-in-short",
+      "family": "humble",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/humble/02-humble-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "humble",
+        "in-short"
+      ],
+      "lessonId": "nb-humble",
+      "source": "ChatGPT Images"
     }
   }
 }
