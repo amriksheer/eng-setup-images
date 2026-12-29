@@ -51463,6 +51463,23 @@
       ],
       "lessonId": "nb-mitigation",
       "source": "ChatGPT Images"
+    },
+    "02-rollback-in-short": {
+      "conceptId": "02-rollback-in-short",
+      "family": "rollback",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/rollback/02-rollback-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "rollback",
+        "in-short"
+      ],
+      "lessonId": "nb-rollback",
+      "source": "ChatGPT Images"
     }
   }
 }
