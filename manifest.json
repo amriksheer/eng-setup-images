@@ -49882,6 +49882,23 @@
       ],
       "lessonId": "nb-borrow",
       "source": "ChatGPT Images"
+    },
+    "01-lend-in-short": {
+      "conceptId": "01-lend-in-short",
+      "family": "lend",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/lend/01-lend-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "lend",
+        "in-short"
+      ],
+      "lessonId": "nb-lend",
+      "source": "ChatGPT Images"
     }
   }
 }
