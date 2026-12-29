@@ -52297,6 +52297,23 @@
       ],
       "lessonId": "nb-ingestion",
       "source": "ChatGPT Images"
+    },
+    "02-migration-in-short": {
+      "conceptId": "02-migration-in-short",
+      "family": "migration",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/migration/02-migration-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "migration",
+        "in-short"
+      ],
+      "lessonId": "nb-migration",
+      "source": "ChatGPT Images"
     }
   }
 }
