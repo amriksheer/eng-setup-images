@@ -52603,6 +52603,23 @@
       ],
       "lessonId": "nb-north-star",
       "source": "ChatGPT Images"
+    },
+    "02-dogfooding-in-short": {
+      "conceptId": "02-dogfooding-in-short",
+      "family": "dogfooding",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/dogfooding/02-dogfooding-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "dogfooding",
+        "in-short"
+      ],
+      "lessonId": "nb-dogfooding",
+      "source": "ChatGPT Images"
     }
   }
 }
