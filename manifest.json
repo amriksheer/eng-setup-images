@@ -49219,6 +49219,23 @@
       ],
       "lessonId": "nb-fresh",
       "source": "ChatGPT Images"
+    },
+    "01-worth-in-short": {
+      "conceptId": "01-worth-in-short",
+      "family": "worth",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/worth/01-worth-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "worth",
+        "in-short"
+      ],
+      "lessonId": "nb-worth",
+      "source": "ChatGPT Images"
     }
   }
 }
