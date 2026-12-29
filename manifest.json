@@ -53436,6 +53436,23 @@
       ],
       "lessonId": "nb-coincidence",
       "source": "ChatGPT Images"
+    },
+    "02-culprit-in-short": {
+      "conceptId": "02-culprit-in-short",
+      "family": "culprit",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/culprit/02-culprit-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "culprit",
+        "in-short"
+      ],
+      "lessonId": "nb-culprit",
+      "source": "ChatGPT Images"
     }
   }
 }
