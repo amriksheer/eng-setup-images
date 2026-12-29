@@ -52909,6 +52909,23 @@
       ],
       "lessonId": "nb-bikeshedding",
       "source": "ChatGPT Images"
+    },
+    "02-ownership-in-short": {
+      "conceptId": "02-ownership-in-short",
+      "family": "ownership",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/ownership/02-ownership-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "ownership",
+        "in-short"
+      ],
+      "lessonId": "nb-ownership",
+      "source": "ChatGPT Images"
     }
   }
 }
