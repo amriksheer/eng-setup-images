@@ -51854,6 +51854,23 @@
       ],
       "lessonId": "nb-deprecation",
       "source": "ChatGPT Images"
+    },
+    "02-edge-case-in-short": {
+      "conceptId": "02-edge-case-in-short",
+      "family": "edge-case",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/edge-case/02-edge-case-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "edge-case",
+        "in-short"
+      ],
+      "lessonId": "nb-edge-case",
+      "source": "ChatGPT Images"
     }
   }
 }
