@@ -49797,6 +49797,23 @@
       ],
       "lessonId": "nb-replace",
       "source": "ChatGPT Images"
+    },
+    "01-groceries-in-short": {
+      "conceptId": "01-groceries-in-short",
+      "family": "groceries",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/groceries/01-groceries-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "groceries",
+        "in-short"
+      ],
+      "lessonId": "nb-groceries",
+      "source": "ChatGPT Images"
     }
   }
 }
