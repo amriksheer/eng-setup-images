@@ -52586,6 +52586,23 @@
       ],
       "lessonId": "nb-drift",
       "source": "ChatGPT Images"
+    },
+    "02-north-star-in-short": {
+      "conceptId": "02-north-star-in-short",
+      "family": "north-star",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/north-star/02-north-star-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "north-star",
+        "in-short"
+      ],
+      "lessonId": "nb-north-star",
+      "source": "ChatGPT Images"
     }
   }
 }
