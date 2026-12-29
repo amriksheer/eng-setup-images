@@ -51684,6 +51684,23 @@
       ],
       "lessonId": "nb-single-point-of-failure",
       "source": "ChatGPT Images"
+    },
+    "02-rollout-in-short": {
+      "conceptId": "02-rollout-in-short",
+      "family": "rollout",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/rollout/02-rollout-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "rollout",
+        "in-short"
+      ],
+      "lessonId": "nb-rollout",
+      "source": "ChatGPT Images"
     }
   }
 }
