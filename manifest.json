@@ -53844,6 +53844,23 @@
       ],
       "lessonId": "nb-sweet-spot",
       "source": "ChatGPT Images"
+    },
+    "01-on-the-fence-in-short": {
+      "conceptId": "01-on-the-fence-in-short",
+      "family": "on-the-fence",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/on-the-fence/01-on-the-fence-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "on-the-fence",
+        "in-short"
+      ],
+      "lessonId": "nb-on-the-fence",
+      "source": "ChatGPT Images"
     }
   }
 }
