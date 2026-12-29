@@ -49321,6 +49321,23 @@
       ],
       "lessonId": "nb-temporary",
       "source": "ChatGPT Images"
+    },
+    "01-crowded-in-short": {
+      "conceptId": "01-crowded-in-short",
+      "family": "crowded",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/crowded/01-crowded-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "crowded",
+        "in-short"
+      ],
+      "lessonId": "nb-crowded",
+      "source": "ChatGPT Images"
     }
   }
 }
