@@ -51361,6 +51361,23 @@
       ],
       "lessonId": "nb-benchmark",
       "source": "ChatGPT Images"
+    },
+    "02-downtime-in-short": {
+      "conceptId": "02-downtime-in-short",
+      "family": "downtime",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/downtime/02-downtime-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "downtime",
+        "in-short"
+      ],
+      "lessonId": "nb-downtime",
+      "source": "ChatGPT Images"
     }
   }
 }
