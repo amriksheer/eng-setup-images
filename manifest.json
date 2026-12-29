@@ -53674,6 +53674,23 @@
       ],
       "lessonId": "nb-time-consuming",
       "source": "ChatGPT Images"
+    },
+    "01-error-prone-in-short": {
+      "conceptId": "01-error-prone-in-short",
+      "family": "error-prone",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/error-prone/01-error-prone-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "error-prone",
+        "in-short"
+      ],
+      "lessonId": "nb-error-prone",
+      "source": "ChatGPT Images"
     }
   }
 }
