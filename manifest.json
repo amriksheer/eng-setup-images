@@ -53215,6 +53215,23 @@
       ],
       "lessonId": "nb-overwrite",
       "source": "ChatGPT Images"
+    },
+    "02-sporadic-in-short": {
+      "conceptId": "02-sporadic-in-short",
+      "family": "sporadic",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/sporadic/02-sporadic-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sporadic",
+        "in-short"
+      ],
+      "lessonId": "nb-sporadic",
+      "source": "ChatGPT Images"
     }
   }
 }
