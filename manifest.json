@@ -49134,6 +49134,23 @@
       ],
       "lessonId": "nb-convenient",
       "source": "ChatGPT Images"
+    },
+    "02-necessary-in-short": {
+      "conceptId": "02-necessary-in-short",
+      "family": "necessary",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/necessary/02-necessary-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "necessary",
+        "in-short"
+      ],
+      "lessonId": "nb-necessary",
+      "source": "ChatGPT Images"
     }
   }
 }
