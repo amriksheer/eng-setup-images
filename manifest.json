@@ -48998,6 +48998,23 @@
       ],
       "lessonId": "nb-organised",
       "source": "ChatGPT Images"
+    },
+    "01-careless-in-short": {
+      "conceptId": "01-careless-in-short",
+      "family": "careless",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/careless/01-careless-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "careless",
+        "in-short"
+      ],
+      "lessonId": "nb-careless",
+      "source": "ChatGPT Images"
     }
   }
 }
