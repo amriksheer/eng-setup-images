@@ -52348,6 +52348,23 @@
       ],
       "lessonId": "nb-backward-compatible",
       "source": "ChatGPT Images"
+    },
+    "02-schema-in-short": {
+      "conceptId": "02-schema-in-short",
+      "family": "schema",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/schema/02-schema-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "schema",
+        "in-short"
+      ],
+      "lessonId": "nb-schema",
+      "source": "ChatGPT Images"
     }
   }
 }
