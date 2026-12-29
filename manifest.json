@@ -50035,6 +50035,23 @@
       ],
       "lessonId": "nb-queue",
       "source": "ChatGPT Images"
+    },
+    "02-warranty-in-short": {
+      "conceptId": "02-warranty-in-short",
+      "family": "warranty",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/warranty/02-warranty-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "warranty",
+        "in-short"
+      ],
+      "lessonId": "nb-warranty",
+      "source": "ChatGPT Images"
     }
   }
 }
