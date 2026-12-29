@@ -51412,6 +51412,23 @@
       ],
       "lessonId": "nb-regression",
       "source": "ChatGPT Images"
+    },
+    "02-post-mortem-in-short": {
+      "conceptId": "02-post-mortem-in-short",
+      "family": "post-mortem",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/post-mortem/02-post-mortem-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "post-mortem",
+        "in-short"
+      ],
+      "lessonId": "nb-post-mortem",
+      "source": "ChatGPT Images"
     }
   }
 }
