@@ -51548,6 +51548,23 @@
       ],
       "lessonId": "nb-monitoring",
       "source": "ChatGPT Images"
+    },
+    "02-logging-in-short": {
+      "conceptId": "02-logging-in-short",
+      "family": "logging",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/logging/02-logging-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "logging",
+        "in-short"
+      ],
+      "lessonId": "nb-logging",
+      "source": "ChatGPT Images"
     }
   }
 }
