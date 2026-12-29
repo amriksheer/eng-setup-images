@@ -49525,6 +49525,23 @@
       ],
       "lessonId": "nb-reinvent-the-wheel",
       "source": "ChatGPT Images"
+    },
+    "01-off-the-shelf-in-short": {
+      "conceptId": "01-off-the-shelf-in-short",
+      "family": "off-the-shelf",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/off-the-shelf/01-off-the-shelf-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "off-the-shelf",
+        "in-short"
+      ],
+      "lessonId": "nb-off-the-shelf",
+      "source": "ChatGPT Images"
     }
   }
 }
