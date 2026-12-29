@@ -51021,6 +51021,23 @@
       ],
       "lessonId": "nb-under-uses",
       "source": "ChatGPT Images"
+    },
+    "02-between-uses-in-short": {
+      "conceptId": "02-between-uses-in-short",
+      "family": "between-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/between-uses/02-between-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "between-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-between-uses",
+      "source": "ChatGPT Images"
     }
   }
 }
