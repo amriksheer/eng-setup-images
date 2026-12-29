@@ -53402,6 +53402,23 @@
       ],
       "lessonId": "nb-misleading",
       "source": "ChatGPT Images"
+    },
+    "01-red-herring-in-short": {
+      "conceptId": "01-red-herring-in-short",
+      "family": "red-herring",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/red-herring/01-red-herring-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "red-herring",
+        "in-short"
+      ],
+      "lessonId": "nb-red-herring",
+      "source": "ChatGPT Images"
     }
   }
 }
