@@ -49287,6 +49287,23 @@
       ],
       "lessonId": "nb-available",
       "source": "ChatGPT Images"
+    },
+    "01-huge-in-short": {
+      "conceptId": "01-huge-in-short",
+      "family": "huge",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/huge/01-huge-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "huge",
+        "in-short"
+      ],
+      "lessonId": "nb-huge",
+      "source": "ChatGPT Images"
     }
   }
 }
