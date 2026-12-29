@@ -51072,6 +51072,23 @@
       ],
       "lessonId": "nb-out-uses",
       "source": "ChatGPT Images"
+    },
+    "02-off-uses-in-short": {
+      "conceptId": "02-off-uses-in-short",
+      "family": "off-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/off-uses/02-off-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "off-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-off-uses",
+      "source": "ChatGPT Images"
     }
   }
 }
