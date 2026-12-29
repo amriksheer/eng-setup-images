@@ -51923,6 +51923,23 @@
       ],
       "lessonId": "nb-boilerplate",
       "source": "ChatGPT Images"
+    },
+    "02-deterministic-in-short": {
+      "conceptId": "02-deterministic-in-short",
+      "family": "deterministic",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/deterministic/02-deterministic-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "deterministic",
+        "in-short"
+      ],
+      "lessonId": "nb-deterministic",
+      "source": "ChatGPT Images"
     }
   }
 }
