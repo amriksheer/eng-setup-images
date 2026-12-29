@@ -51106,6 +51106,23 @@
       ],
       "lessonId": "nb-down-uses",
       "source": "ChatGPT Images"
+    },
+    "02-away-uses-in-short": {
+      "conceptId": "02-away-uses-in-short",
+      "family": "away-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/away-uses/02-away-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "away-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-away-uses",
+      "source": "ChatGPT Images"
     }
   }
 }
