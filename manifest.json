@@ -48828,6 +48828,23 @@
       ],
       "lessonId": "nb-genuine",
       "source": "ChatGPT Images"
+    },
+    "02-curious-in-short": {
+      "conceptId": "02-curious-in-short",
+      "family": "curious",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/curious/02-curious-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "curious",
+        "in-short"
+      ],
+      "lessonId": "nb-curious",
+      "source": "ChatGPT Images"
     }
   }
 }
