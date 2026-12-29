@@ -51038,6 +51038,23 @@
       ],
       "lessonId": "nb-between-uses",
       "source": "ChatGPT Images"
+    },
+    "02-against-uses-in-short": {
+      "conceptId": "02-against-uses-in-short",
+      "family": "against-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/against-uses/02-against-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "against-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-against-uses",
+      "source": "ChatGPT Images"
     }
   }
 }
