@@ -53555,6 +53555,23 @@
       ],
       "lessonId": "nb-user-friendly",
       "source": "ChatGPT Images"
+    },
+    "01-versatile-in-short": {
+      "conceptId": "01-versatile-in-short",
+      "family": "versatile",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/versatile/01-versatile-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "versatile",
+        "in-short"
+      ],
+      "lessonId": "nb-versatile",
+      "source": "ChatGPT Images"
     }
   }
 }
