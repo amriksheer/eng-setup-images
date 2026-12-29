@@ -51259,6 +51259,23 @@
       ],
       "lessonId": "nb-caching",
       "source": "ChatGPT Images"
+    },
+    "02-payload-in-short": {
+      "conceptId": "02-payload-in-short",
+      "family": "payload",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/payload/02-payload-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "payload",
+        "in-short"
+      ],
+      "lessonId": "nb-payload",
+      "source": "ChatGPT Images"
     }
   }
 }
