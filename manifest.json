@@ -49950,6 +49950,23 @@
       ],
       "lessonId": "nb-compare",
       "source": "ChatGPT Images"
+    },
+    "01-receipt-in-short": {
+      "conceptId": "01-receipt-in-short",
+      "family": "receipt",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/receipt/01-receipt-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "receipt",
+        "in-short"
+      ],
+      "lessonId": "nb-receipt",
+      "source": "ChatGPT Images"
     }
   }
 }
