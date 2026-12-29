@@ -48913,6 +48913,23 @@
       ],
       "lessonId": "nb-ambitious",
       "source": "ChatGPT Images"
+    },
+    "02-mature-in-short": {
+      "conceptId": "02-mature-in-short",
+      "family": "mature",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/mature/02-mature-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "mature",
+        "in-short"
+      ],
+      "lessonId": "nb-mature",
+      "source": "ChatGPT Images"
     }
   }
 }
