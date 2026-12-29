@@ -53538,6 +53538,23 @@
       ],
       "lessonId": "nb-intuitive",
       "source": "ChatGPT Images"
+    },
+    "02-user-friendly-in-short": {
+      "conceptId": "02-user-friendly-in-short",
+      "family": "user-friendly",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/user-friendly/02-user-friendly-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "user-friendly",
+        "in-short"
+      ],
+      "lessonId": "nb-user-friendly",
+      "source": "ChatGPT Images"
     }
   }
 }
