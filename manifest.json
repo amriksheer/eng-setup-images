@@ -49933,6 +49933,23 @@
       ],
       "lessonId": "nb-refund",
       "source": "ChatGPT Images"
+    },
+    "01-compare-in-short": {
+      "conceptId": "01-compare-in-short",
+      "family": "compare",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/compare/01-compare-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "compare",
+        "in-short"
+      ],
+      "lessonId": "nb-compare",
+      "source": "ChatGPT Images"
     }
   }
 }
