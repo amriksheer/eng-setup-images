@@ -52790,6 +52790,23 @@
       ],
       "lessonId": "nb-deliverable",
       "source": "ChatGPT Images"
+    },
+    "02-scope-creep-in-short": {
+      "conceptId": "02-scope-creep-in-short",
+      "family": "scope-creep",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/scope-creep/02-scope-creep-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "scope-creep",
+        "in-short"
+      ],
+      "lessonId": "nb-scope-creep",
+      "source": "ChatGPT Images"
     }
   }
 }
