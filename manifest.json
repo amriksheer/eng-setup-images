@@ -52705,6 +52705,23 @@
       ],
       "lessonId": "nb-retrieval",
       "source": "ChatGPT Images"
+    },
+    "02-evaluation-in-short": {
+      "conceptId": "02-evaluation-in-short",
+      "family": "evaluation",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/evaluation/02-evaluation-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "evaluation",
+        "in-short"
+      ],
+      "lessonId": "nb-evaluation",
+      "source": "ChatGPT Images"
     }
   }
 }
