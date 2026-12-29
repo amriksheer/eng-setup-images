@@ -53198,6 +53198,23 @@
       ],
       "lessonId": "nb-garbled",
       "source": "ChatGPT Images"
+    },
+    "01-overwrite-in-short": {
+      "conceptId": "01-overwrite-in-short",
+      "family": "overwrite",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/overwrite/01-overwrite-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "overwrite",
+        "in-short"
+      ],
+      "lessonId": "nb-overwrite",
+      "source": "ChatGPT Images"
     }
   }
 }
