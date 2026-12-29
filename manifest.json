@@ -52535,6 +52535,23 @@
       ],
       "lessonId": "nb-grounding",
       "source": "ChatGPT Images"
+    },
+    "02-inference-in-short": {
+      "conceptId": "02-inference-in-short",
+      "family": "inference",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/inference/02-inference-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "inference",
+        "in-short"
+      ],
+      "lessonId": "nb-inference",
+      "source": "ChatGPT Images"
     }
   }
 }
