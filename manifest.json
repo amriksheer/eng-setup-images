@@ -53725,6 +53725,23 @@
       ],
       "lessonId": "nb-impractical",
       "source": "ChatGPT Images"
+    },
+    "02-short-sighted-in-short": {
+      "conceptId": "02-short-sighted-in-short",
+      "family": "short-sighted",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/short-sighted/02-short-sighted-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "short-sighted",
+        "in-short"
+      ],
+      "lessonId": "nb-short-sighted",
+      "source": "ChatGPT Images"
     }
   }
 }
