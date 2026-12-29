@@ -53351,6 +53351,23 @@
       ],
       "lessonId": "nb-rule-out",
       "source": "ChatGPT Images"
+    },
+    "02-pinpoint-in-short": {
+      "conceptId": "02-pinpoint-in-short",
+      "family": "pinpoint",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/pinpoint/02-pinpoint-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "pinpoint",
+        "in-short"
+      ],
+      "lessonId": "nb-pinpoint",
+      "source": "ChatGPT Images"
     }
   }
 }
