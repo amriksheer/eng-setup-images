@@ -48743,6 +48743,23 @@
       ],
       "lessonId": "nb-flexible",
       "source": "ChatGPT Images"
+    },
+    "01-patient-in-short": {
+      "conceptId": "01-patient-in-short",
+      "family": "patient",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/patient/01-patient-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "patient",
+        "in-short"
+      ],
+      "lessonId": "nb-patient",
+      "source": "ChatGPT Images"
     }
   }
 }
