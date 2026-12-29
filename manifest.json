@@ -50409,6 +50409,23 @@
       ],
       "lessonId": "nb-maintenance",
       "source": "ChatGPT Images"
+    },
+    "01-booking-in-short": {
+      "conceptId": "01-booking-in-short",
+      "family": "booking",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/booking/01-booking-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "booking",
+        "in-short"
+      ],
+      "lessonId": "nb-booking",
+      "source": "ChatGPT Images"
     }
   }
 }
