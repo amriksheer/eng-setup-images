@@ -51667,6 +51667,23 @@
       ],
       "lessonId": "nb-canary-release",
       "source": "ChatGPT Images"
+    },
+    "02-single-point-of-failure-in-short": {
+      "conceptId": "02-single-point-of-failure-in-short",
+      "family": "single-point-of-failure",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/single-point-of-failure/02-single-point-of-failure-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "single-point-of-failure",
+        "in-short"
+      ],
+      "lessonId": "nb-single-point-of-failure",
+      "source": "ChatGPT Images"
     }
   }
 }
