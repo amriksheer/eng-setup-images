@@ -51735,6 +51735,23 @@
       ],
       "lessonId": "nb-fallback",
       "source": "ChatGPT Images"
+    },
+    "02-contingency-plan-in-short": {
+      "conceptId": "02-contingency-plan-in-short",
+      "family": "contingency-plan",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/contingency-plan/02-contingency-plan-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "contingency-plan",
+        "in-short"
+      ],
+      "lessonId": "nb-contingency-plan",
+      "source": "ChatGPT Images"
     }
   }
 }
