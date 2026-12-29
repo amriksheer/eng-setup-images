@@ -50715,6 +50715,23 @@
       ],
       "lessonId": "nb-contagious",
       "source": "ChatGPT Images"
+    },
+    "01-recover-in-short": {
+      "conceptId": "01-recover-in-short",
+      "family": "recover",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/recover/01-recover-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "recover",
+        "in-short"
+      ],
+      "lessonId": "nb-recover",
+      "source": "ChatGPT Images"
     }
   }
 }
