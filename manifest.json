@@ -53623,6 +53623,23 @@
       ],
       "lessonId": "nb-future-proof",
       "source": "ChatGPT Images"
+    },
+    "02-cumbersome-in-short": {
+      "conceptId": "02-cumbersome-in-short",
+      "family": "cumbersome",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/cumbersome/02-cumbersome-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "cumbersome",
+        "in-short"
+      ],
+      "lessonId": "nb-cumbersome",
+      "source": "ChatGPT Images"
     }
   }
 }
