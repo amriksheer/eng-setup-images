@@ -48811,6 +48811,23 @@
       ],
       "lessonId": "nb-cautious",
       "source": "ChatGPT Images"
+    },
+    "02-genuine-in-short": {
+      "conceptId": "02-genuine-in-short",
+      "family": "genuine",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/genuine/02-genuine-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "genuine",
+        "in-short"
+      ],
+      "lessonId": "nb-genuine",
+      "source": "ChatGPT Images"
     }
   }
 }
