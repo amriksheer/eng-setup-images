@@ -52178,6 +52178,23 @@
       ],
       "lessonId": "nb-orchestration",
       "source": "ChatGPT Images"
+    },
+    "02-webhook-in-short": {
+      "conceptId": "02-webhook-in-short",
+      "family": "webhook",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/webhook/02-webhook-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "webhook",
+        "in-short"
+      ],
+      "lessonId": "nb-webhook",
+      "source": "ChatGPT Images"
     }
   }
 }
