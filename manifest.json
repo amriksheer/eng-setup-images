@@ -52246,6 +52246,23 @@
       ],
       "lessonId": "nb-observability",
       "source": "ChatGPT Images"
+    },
+    "02-telemetry-in-short": {
+      "conceptId": "02-telemetry-in-short",
+      "family": "telemetry",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/telemetry/02-telemetry-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "telemetry",
+        "in-short"
+      ],
+      "lessonId": "nb-telemetry",
+      "source": "ChatGPT Images"
     }
   }
 }
