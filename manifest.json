@@ -50120,6 +50120,23 @@
       ],
       "lessonId": "nb-reimburse",
       "source": "ChatGPT Images"
+    },
+    "02-splurge-in-short": {
+      "conceptId": "02-splurge-in-short",
+      "family": "splurge",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/splurge/02-splurge-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "splurge",
+        "in-short"
+      ],
+      "lessonId": "nb-splurge",
+      "source": "ChatGPT Images"
     }
   }
 }
