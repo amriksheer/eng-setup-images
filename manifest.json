@@ -53657,6 +53657,23 @@
       ],
       "lessonId": "nb-clunky",
       "source": "ChatGPT Images"
+    },
+    "01-time-consuming-in-short": {
+      "conceptId": "01-time-consuming-in-short",
+      "family": "time-consuming",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/time-consuming/01-time-consuming-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "time-consuming",
+        "in-short"
+      ],
+      "lessonId": "nb-time-consuming",
+      "source": "ChatGPT Images"
     }
   }
 }
