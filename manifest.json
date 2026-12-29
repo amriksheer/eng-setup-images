@@ -50443,6 +50443,23 @@
       ],
       "lessonId": "nb-itinerary",
       "source": "ChatGPT Images"
+    },
+    "02-boarding-pass-in-short": {
+      "conceptId": "02-boarding-pass-in-short",
+      "family": "boarding-pass",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/boarding-pass/02-boarding-pass-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "boarding-pass",
+        "in-short"
+      ],
+      "lessonId": "nb-boarding-pass",
+      "source": "ChatGPT Images"
     }
   }
 }
