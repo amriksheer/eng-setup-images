@@ -51820,6 +51820,23 @@
       ],
       "lessonId": "nb-refactoring",
       "source": "ChatGPT Images"
+    },
+    "02-legacy-code-in-short": {
+      "conceptId": "02-legacy-code-in-short",
+      "family": "legacy-code",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/legacy-code/02-legacy-code-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "legacy-code",
+        "in-short"
+      ],
+      "lessonId": "nb-legacy-code",
+      "source": "ChatGPT Images"
     }
   }
 }
