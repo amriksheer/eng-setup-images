@@ -50256,6 +50256,23 @@
       ],
       "lessonId": "nb-invoice",
       "source": "ChatGPT Images"
+    },
+    "01-quotation-in-short": {
+      "conceptId": "01-quotation-in-short",
+      "family": "quotation",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/quotation/01-quotation-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "quotation",
+        "in-short"
+      ],
+      "lessonId": "nb-quotation",
+      "source": "ChatGPT Images"
     }
   }
 }
