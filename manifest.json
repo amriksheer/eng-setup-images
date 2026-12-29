@@ -52518,6 +52518,23 @@
       ],
       "lessonId": "nb-hallucination",
       "source": "ChatGPT Images"
+    },
+    "02-grounding-in-short": {
+      "conceptId": "02-grounding-in-short",
+      "family": "grounding",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/grounding/02-grounding-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "grounding",
+        "in-short"
+      ],
+      "lessonId": "nb-grounding",
+      "source": "ChatGPT Images"
     }
   }
 }
