@@ -51446,6 +51446,23 @@
       ],
       "lessonId": "nb-blast-radius",
       "source": "ChatGPT Images"
+    },
+    "02-mitigation-in-short": {
+      "conceptId": "02-mitigation-in-short",
+      "family": "mitigation",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/mitigation/02-mitigation-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "mitigation",
+        "in-short"
+      ],
+      "lessonId": "nb-mitigation",
+      "source": "ChatGPT Images"
     }
   }
 }
