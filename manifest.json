@@ -48879,6 +48879,23 @@
       ],
       "lessonId": "nb-humble",
       "source": "ChatGPT Images"
+    },
+    "01-arrogant-in-short": {
+      "conceptId": "01-arrogant-in-short",
+      "family": "arrogant",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/arrogant/01-arrogant-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "arrogant",
+        "in-short"
+      ],
+      "lessonId": "nb-arrogant",
+      "source": "ChatGPT Images"
     }
   }
 }
