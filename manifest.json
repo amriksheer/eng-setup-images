@@ -51718,6 +51718,23 @@
       ],
       "lessonId": "nb-uptime",
       "source": "ChatGPT Images"
+    },
+    "02-fallback-in-short": {
+      "conceptId": "02-fallback-in-short",
+      "family": "fallback",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/fallback/02-fallback-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "fallback",
+        "in-short"
+      ],
+      "lessonId": "nb-fallback",
+      "source": "ChatGPT Images"
     }
   }
 }
