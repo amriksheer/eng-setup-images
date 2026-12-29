@@ -51786,6 +51786,23 @@
       ],
       "lessonId": "nb-resilient",
       "source": "ChatGPT Images"
+    },
+    "02-technical-debt-in-short": {
+      "conceptId": "02-technical-debt-in-short",
+      "family": "technical-debt",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/technical-debt/02-technical-debt-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "technical-debt",
+        "in-short"
+      ],
+      "lessonId": "nb-technical-debt",
+      "source": "ChatGPT Images"
     }
   }
 }
