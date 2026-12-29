@@ -49712,6 +49712,23 @@
       ],
       "lessonId": "nb-prefer",
       "source": "ChatGPT Images"
+    },
+    "01-appointment-in-short": {
+      "conceptId": "01-appointment-in-short",
+      "family": "appointment",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/appointment/01-appointment-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "appointment",
+        "in-short"
+      ],
+      "lessonId": "nb-appointment",
+      "source": "ChatGPT Images"
     }
   }
 }
