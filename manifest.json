@@ -49457,6 +49457,23 @@
       ],
       "lessonId": "nb-awkward",
       "source": "ChatGPT Images"
+    },
+    "02-chaotic-in-short": {
+      "conceptId": "02-chaotic-in-short",
+      "family": "chaotic",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/chaotic/02-chaotic-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "chaotic",
+        "in-short"
+      ],
+      "lessonId": "nb-chaotic",
+      "source": "ChatGPT Images"
     }
   }
 }
