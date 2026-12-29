@@ -51752,6 +51752,23 @@
       ],
       "lessonId": "nb-contingency-plan",
       "source": "ChatGPT Images"
+    },
+    "02-threshold-in-short": {
+      "conceptId": "02-threshold-in-short",
+      "family": "threshold",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/threshold/02-threshold-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "threshold",
+        "in-short"
+      ],
+      "lessonId": "nb-threshold",
+      "source": "ChatGPT Images"
     }
   }
 }
