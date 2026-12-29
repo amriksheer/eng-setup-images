@@ -48794,6 +48794,23 @@
       ],
       "lessonId": "nb-proactive",
       "source": "ChatGPT Images"
+    },
+    "02-cautious-in-short": {
+      "conceptId": "02-cautious-in-short",
+      "family": "cautious",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/cautious/02-cautious-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "cautious",
+        "in-short"
+      ],
+      "lessonId": "nb-cautious",
+      "source": "ChatGPT Images"
     }
   }
 }
