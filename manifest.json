@@ -52620,6 +52620,23 @@
       ],
       "lessonId": "nb-dogfooding",
       "source": "ChatGPT Images"
+    },
+    "02-proof-of-concept-in-short": {
+      "conceptId": "02-proof-of-concept-in-short",
+      "family": "proof-of-concept",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/proof-of-concept/02-proof-of-concept-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "proof-of-concept",
+        "in-short"
+      ],
+      "lessonId": "nb-proof-of-concept",
+      "source": "ChatGPT Images"
     }
   }
 }
