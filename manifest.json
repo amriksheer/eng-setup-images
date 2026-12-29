@@ -52501,6 +52501,23 @@
       ],
       "lessonId": "nb-credentials",
       "source": "ChatGPT Images"
+    },
+    "02-hallucination-in-short": {
+      "conceptId": "02-hallucination-in-short",
+      "family": "hallucination",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/hallucination/02-hallucination-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "hallucination",
+        "in-short"
+      ],
+      "lessonId": "nb-hallucination",
+      "source": "ChatGPT Images"
     }
   }
 }
