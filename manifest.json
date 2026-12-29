@@ -50052,6 +50052,23 @@
       ],
       "lessonId": "nb-warranty",
       "source": "ChatGPT Images"
+    },
+    "01-subscription-in-short": {
+      "conceptId": "01-subscription-in-short",
+      "family": "subscription",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/subscription/01-subscription-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "subscription",
+        "in-short"
+      ],
+      "lessonId": "nb-subscription",
+      "source": "ChatGPT Images"
     }
   }
 }
