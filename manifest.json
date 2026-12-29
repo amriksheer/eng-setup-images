@@ -48590,6 +48590,23 @@
       ],
       "lessonId": "nb-mindset",
       "source": "ChatGPT Images"
+    },
+    "02-self-doubt-in-short": {
+      "conceptId": "02-self-doubt-in-short",
+      "family": "self-doubt",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/self-doubt/02-self-doubt-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "self-doubt",
+        "in-short"
+      ],
+      "lessonId": "nb-self-doubt",
+      "source": "ChatGPT Images"
     }
   }
 }
