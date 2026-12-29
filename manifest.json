@@ -50018,6 +50018,23 @@
       ],
       "lessonId": "nb-charge",
       "source": "ChatGPT Images"
+    },
+    "01-queue-in-short": {
+      "conceptId": "01-queue-in-short",
+      "family": "queue",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/queue/01-queue-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "queue",
+        "in-short"
+      ],
+      "lessonId": "nb-queue",
+      "source": "ChatGPT Images"
     }
   }
 }
