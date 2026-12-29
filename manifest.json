@@ -49236,6 +49236,23 @@
       ],
       "lessonId": "nb-worth",
       "source": "ChatGPT Images"
+    },
+    "02-worthwhile-in-short": {
+      "conceptId": "02-worthwhile-in-short",
+      "family": "worthwhile",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/worthwhile/02-worthwhile-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "worthwhile",
+        "in-short"
+      ],
+      "lessonId": "nb-worthwhile",
+      "source": "ChatGPT Images"
     }
   }
 }
