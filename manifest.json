@@ -51174,6 +51174,23 @@
       ],
       "lessonId": "nb-after-uses",
       "source": "ChatGPT Images"
+    },
+    "02-until-uses-in-short": {
+      "conceptId": "02-until-uses-in-short",
+      "family": "until-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/until-uses/02-until-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "until-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-until-uses",
+      "source": "ChatGPT Images"
     }
   }
 }
