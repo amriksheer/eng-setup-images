@@ -50681,6 +50681,23 @@
       ],
       "lessonId": "nb-vaccination",
       "source": "ChatGPT Images"
+    },
+    "02-fatigue-in-short": {
+      "conceptId": "02-fatigue-in-short",
+      "family": "fatigue",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/fatigue/02-fatigue-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "fatigue",
+        "in-short"
+      ],
+      "lessonId": "nb-fatigue",
+      "source": "ChatGPT Images"
     }
   }
 }
