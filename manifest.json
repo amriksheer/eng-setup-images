@@ -49338,6 +49338,23 @@
       ],
       "lessonId": "nb-crowded",
       "source": "ChatGPT Images"
+    },
+    "02-tedious-in-short": {
+      "conceptId": "02-tedious-in-short",
+      "family": "tedious",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/tedious/02-tedious-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tedious",
+        "in-short"
+      ],
+      "lessonId": "nb-tedious",
+      "source": "ChatGPT Images"
     }
   }
 }
