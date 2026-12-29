@@ -51497,6 +51497,23 @@
       ],
       "lessonId": "nb-on-call",
       "source": "ChatGPT Images"
+    },
+    "02-incident-in-short": {
+      "conceptId": "02-incident-in-short",
+      "family": "incident",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/incident/02-incident-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "incident",
+        "in-short"
+      ],
+      "lessonId": "nb-incident",
+      "source": "ChatGPT Images"
     }
   }
 }
