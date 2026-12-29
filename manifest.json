@@ -49644,6 +49644,23 @@
       ],
       "lessonId": "nb-traffic",
       "source": "ChatGPT Images"
+    },
+    "01-enjoy-in-short": {
+      "conceptId": "01-enjoy-in-short",
+      "family": "enjoy",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/enjoy/01-enjoy-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "enjoy",
+        "in-short"
+      ],
+      "lessonId": "nb-enjoy",
+      "source": "ChatGPT Images"
     }
   }
 }
