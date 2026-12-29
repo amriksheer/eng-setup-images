@@ -50307,6 +50307,23 @@
       ],
       "lessonId": "nb-parcel",
       "source": "ChatGPT Images"
+    },
+    "01-plumber-in-short": {
+      "conceptId": "01-plumber-in-short",
+      "family": "plumber",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/plumber/01-plumber-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "plumber",
+        "in-short"
+      ],
+      "lessonId": "nb-plumber",
+      "source": "ChatGPT Images"
     }
   }
 }
