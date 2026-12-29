@@ -49270,6 +49270,23 @@
       ],
       "lessonId": "nb-noisy",
       "source": "ChatGPT Images"
+    },
+    "01-available-in-short": {
+      "conceptId": "01-available-in-short",
+      "family": "available",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/available/01-available-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "available",
+        "in-short"
+      ],
+      "lessonId": "nb-available",
+      "source": "ChatGPT Images"
     }
   }
 }
