@@ -50817,6 +50817,23 @@
       ],
       "lessonId": "nb-on-uses",
       "source": "ChatGPT Images"
+    },
+    "02-to-uses-in-short": {
+      "conceptId": "02-to-uses-in-short",
+      "family": "to-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/to-uses/02-to-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "to-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-to-uses",
+      "source": "ChatGPT Images"
     }
   }
 }
