@@ -50698,6 +50698,23 @@
       ],
       "lessonId": "nb-fatigue",
       "source": "ChatGPT Images"
+    },
+    "02-contagious-in-short": {
+      "conceptId": "02-contagious-in-short",
+      "family": "contagious",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/contagious/02-contagious-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "contagious",
+        "in-short"
+      ],
+      "lessonId": "nb-contagious",
+      "source": "ChatGPT Images"
     }
   }
 }
