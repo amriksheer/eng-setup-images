@@ -49083,6 +49083,23 @@
       ],
       "lessonId": "nb-petty",
       "source": "ChatGPT Images"
+    },
+    "01-tiny-in-short": {
+      "conceptId": "01-tiny-in-short",
+      "family": "tiny",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/tiny/01-tiny-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tiny",
+        "in-short"
+      ],
+      "lessonId": "nb-tiny",
+      "source": "ChatGPT Images"
     }
   }
 }
