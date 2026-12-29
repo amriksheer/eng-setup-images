@@ -51429,6 +51429,23 @@
       ],
       "lessonId": "nb-post-mortem",
       "source": "ChatGPT Images"
+    },
+    "02-blast-radius-in-short": {
+      "conceptId": "02-blast-radius-in-short",
+      "family": "blast-radius",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/blast-radius/02-blast-radius-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "blast-radius",
+        "in-short"
+      ],
+      "lessonId": "nb-blast-radius",
+      "source": "ChatGPT Images"
     }
   }
 }
