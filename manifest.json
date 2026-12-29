@@ -52433,6 +52433,23 @@
       ],
       "lessonId": "nb-vulnerability",
       "source": "ChatGPT Images"
+    },
+    "02-patch-in-short": {
+      "conceptId": "02-patch-in-short",
+      "family": "patch",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/patch/02-patch-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "patch",
+        "in-short"
+      ],
+      "lessonId": "nb-patch",
+      "source": "ChatGPT Images"
     }
   }
 }
