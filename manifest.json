@@ -53606,6 +53606,23 @@
       ],
       "lessonId": "nb-cost-effective",
       "source": "ChatGPT Images"
+    },
+    "01-future-proof-in-short": {
+      "conceptId": "01-future-proof-in-short",
+      "family": "future-proof",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/future-proof/01-future-proof-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "future-proof",
+        "in-short"
+      ],
+      "lessonId": "nb-future-proof",
+      "source": "ChatGPT Images"
     }
   }
 }
