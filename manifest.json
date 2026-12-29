@@ -53079,6 +53079,23 @@
       ],
       "lessonId": "nb-comprehensive",
       "source": "ChatGPT Images"
+    },
+    "03-thorough-in-short": {
+      "conceptId": "03-thorough-in-short",
+      "family": "thorough",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/thorough/03-thorough-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "thorough",
+        "in-short"
+      ],
+      "lessonId": "nb-thorough",
+      "source": "ChatGPT Images"
     }
   }
 }
