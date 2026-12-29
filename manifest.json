@@ -50341,6 +50341,23 @@
       ],
       "lessonId": "nb-renovation",
       "source": "ChatGPT Images"
+    },
+    "01-neighbour-in-short": {
+      "conceptId": "01-neighbour-in-short",
+      "family": "neighbour",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/neighbour/01-neighbour-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "neighbour",
+        "in-short"
+      ],
+      "lessonId": "nb-neighbour",
+      "source": "ChatGPT Images"
     }
   }
 }
