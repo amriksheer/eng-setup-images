@@ -49423,6 +49423,23 @@
       ],
       "lessonId": "nb-inevitable",
       "source": "ChatGPT Images"
+    },
+    "02-ironic-in-short": {
+      "conceptId": "02-ironic-in-short",
+      "family": "ironic",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/ironic/02-ironic-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "ironic",
+        "in-short"
+      ],
+      "lessonId": "nb-ironic",
+      "source": "ChatGPT Images"
     }
   }
 }
