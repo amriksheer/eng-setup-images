@@ -52773,6 +52773,23 @@
       ],
       "lessonId": "nb-stakeholder",
       "source": "ChatGPT Images"
+    },
+    "02-deliverable-in-short": {
+      "conceptId": "02-deliverable-in-short",
+      "family": "deliverable",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/deliverable/02-deliverable-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "deliverable",
+        "in-short"
+      ],
+      "lessonId": "nb-deliverable",
+      "source": "ChatGPT Images"
     }
   }
 }
