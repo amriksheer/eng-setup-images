@@ -51276,6 +51276,23 @@
       ],
       "lessonId": "nb-payload",
       "source": "ChatGPT Images"
+    },
+    "02-bandwidth-in-short": {
+      "conceptId": "02-bandwidth-in-short",
+      "family": "bandwidth",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/bandwidth/02-bandwidth-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "bandwidth",
+        "in-short"
+      ],
+      "lessonId": "nb-bandwidth",
+      "source": "ChatGPT Images"
     }
   }
 }
