@@ -50528,6 +50528,23 @@
       ],
       "lessonId": "nb-rest",
       "source": "ChatGPT Images"
+    },
+    "01-headache-in-short": {
+      "conceptId": "01-headache-in-short",
+      "family": "headache",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/headache/01-headache-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "headache",
+        "in-short"
+      ],
+      "lessonId": "nb-headache",
+      "source": "ChatGPT Images"
     }
   }
 }
