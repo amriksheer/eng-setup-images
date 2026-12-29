@@ -49627,6 +49627,23 @@
       ],
       "lessonId": "nb-arrange",
       "source": "ChatGPT Images"
+    },
+    "01-traffic-in-short": {
+      "conceptId": "01-traffic-in-short",
+      "family": "traffic",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/traffic/01-traffic-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "traffic",
+        "in-short"
+      ],
+      "lessonId": "nb-traffic",
+      "source": "ChatGPT Images"
     }
   }
 }
