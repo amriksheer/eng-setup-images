@@ -51208,6 +51208,23 @@
       ],
       "lessonId": "nb-latency",
       "source": "ChatGPT Images"
+    },
+    "02-throughput-in-short": {
+      "conceptId": "02-throughput-in-short",
+      "family": "throughput",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/throughput/02-throughput-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "throughput",
+        "in-short"
+      ],
+      "lessonId": "nb-throughput",
+      "source": "ChatGPT Images"
     }
   }
 }
