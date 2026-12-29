@@ -51991,6 +51991,23 @@
       ],
       "lessonId": "nb-unit-test",
       "source": "ChatGPT Images"
+    },
+    "02-best-practice-in-short": {
+      "conceptId": "02-best-practice-in-short",
+      "family": "best-practice",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/best-practice/02-best-practice-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "best-practice",
+        "in-short"
+      ],
+      "lessonId": "nb-best-practice",
+      "source": "ChatGPT Images"
     }
   }
 }
