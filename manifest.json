@@ -49372,6 +49372,23 @@
       ],
       "lessonId": "nb-subtle",
       "source": "ChatGPT Images"
+    },
+    "02-vague-in-short": {
+      "conceptId": "02-vague-in-short",
+      "family": "vague",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/vague/02-vague-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "vague",
+        "in-short"
+      ],
+      "lessonId": "nb-vague",
+      "source": "ChatGPT Images"
     }
   }
 }
