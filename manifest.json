@@ -51633,6 +51633,23 @@
       ],
       "lessonId": "nb-circuit-breaker",
       "source": "ChatGPT Images"
+    },
+    "02-graceful-degradation-in-short": {
+      "conceptId": "02-graceful-degradation-in-short",
+      "family": "graceful-degradation",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/graceful-degradation/02-graceful-degradation-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "graceful-degradation",
+        "in-short"
+      ],
+      "lessonId": "nb-graceful-degradation",
+      "source": "ChatGPT Images"
     }
   }
 }
