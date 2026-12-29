@@ -49355,6 +49355,23 @@
       ],
       "lessonId": "nb-tedious",
       "source": "ChatGPT Images"
+    },
+    "02-subtle-in-short": {
+      "conceptId": "02-subtle-in-short",
+      "family": "subtle",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/subtle/02-subtle-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "subtle",
+        "in-short"
+      ],
+      "lessonId": "nb-subtle",
+      "source": "ChatGPT Images"
     }
   }
 }
