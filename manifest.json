@@ -50647,6 +50647,23 @@
       ],
       "lessonId": "nb-allergy",
       "source": "ChatGPT Images"
+    },
+    "01-dentist-in-short": {
+      "conceptId": "01-dentist-in-short",
+      "family": "dentist",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/dentist/01-dentist-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "dentist",
+        "in-short"
+      ],
+      "lessonId": "nb-dentist",
+      "source": "ChatGPT Images"
     }
   }
 }
