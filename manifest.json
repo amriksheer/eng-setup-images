@@ -49695,6 +49695,23 @@
       ],
       "lessonId": "nb-prepare",
       "source": "ChatGPT Images"
+    },
+    "01-prefer-in-short": {
+      "conceptId": "01-prefer-in-short",
+      "family": "prefer",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/prefer/01-prefer-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "prefer",
+        "in-short"
+      ],
+      "lessonId": "nb-prefer",
+      "source": "ChatGPT Images"
     }
   }
 }
