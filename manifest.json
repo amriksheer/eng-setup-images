@@ -52739,6 +52739,23 @@
       ],
       "lessonId": "nb-agent",
       "source": "ChatGPT Images"
+    },
+    "02-token-in-short": {
+      "conceptId": "02-token-in-short",
+      "family": "token",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/token/02-token-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "token",
+        "in-short"
+      ],
+      "lessonId": "nb-token",
+      "source": "ChatGPT Images"
     }
   }
 }
