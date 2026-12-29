@@ -52484,6 +52484,23 @@
       ],
       "lessonId": "nb-compliance",
       "source": "ChatGPT Images"
+    },
+    "02-credentials-in-short": {
+      "conceptId": "02-credentials-in-short",
+      "family": "credentials",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/credentials/02-credentials-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "credentials",
+        "in-short"
+      ],
+      "lessonId": "nb-credentials",
+      "source": "ChatGPT Images"
     }
   }
 }
