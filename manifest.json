@@ -51191,6 +51191,23 @@
       ],
       "lessonId": "nb-until-uses",
       "source": "ChatGPT Images"
+    },
+    "02-latency-in-short": {
+      "conceptId": "02-latency-in-short",
+      "family": "latency",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/latency/02-latency-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "latency",
+        "in-short"
+      ],
+      "lessonId": "nb-latency",
+      "source": "ChatGPT Images"
     }
   }
 }
