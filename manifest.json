@@ -50732,6 +50732,23 @@
       ],
       "lessonId": "nb-recover",
       "source": "ChatGPT Images"
+    },
+    "01-admission-in-short": {
+      "conceptId": "01-admission-in-short",
+      "family": "admission",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/admission/01-admission-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "admission",
+        "in-short"
+      ],
+      "lessonId": "nb-admission",
+      "source": "ChatGPT Images"
     }
   }
 }
