@@ -50919,6 +50919,23 @@
       ],
       "lessonId": "nb-by-uses",
       "source": "ChatGPT Images"
+    },
+    "02-without-uses-in-short": {
+      "conceptId": "02-without-uses-in-short",
+      "family": "without-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/without-uses/02-without-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "without-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-without-uses",
+      "source": "ChatGPT Images"
     }
   }
 }
