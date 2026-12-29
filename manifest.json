@@ -49916,6 +49916,23 @@
       ],
       "lessonId": "nb-bill",
       "source": "ChatGPT Images"
+    },
+    "01-refund-in-short": {
+      "conceptId": "01-refund-in-short",
+      "family": "refund",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/refund/01-refund-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "refund",
+        "in-short"
+      ],
+      "lessonId": "nb-refund",
+      "source": "ChatGPT Images"
     }
   }
 }
