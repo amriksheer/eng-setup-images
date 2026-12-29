@@ -53232,6 +53232,23 @@
       ],
       "lessonId": "nb-sporadic",
       "source": "ChatGPT Images"
+    },
+    "01-every-so-often-in-short": {
+      "conceptId": "01-every-so-often-in-short",
+      "family": "every-so-often",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/every-so-often/01-every-so-often-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "every-so-often",
+        "in-short"
+      ],
+      "lessonId": "nb-every-so-often",
+      "source": "ChatGPT Images"
     }
   }
 }
