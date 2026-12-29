@@ -49389,6 +49389,23 @@
       ],
       "lessonId": "nb-vague",
       "source": "ChatGPT Images"
+    },
+    "02-relevant-in-short": {
+      "conceptId": "02-relevant-in-short",
+      "family": "relevant",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/relevant/02-relevant-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "relevant",
+        "in-short"
+      ],
+      "lessonId": "nb-relevant",
+      "source": "ChatGPT Images"
     }
   }
 }
