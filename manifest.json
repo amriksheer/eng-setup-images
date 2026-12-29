@@ -53810,6 +53810,23 @@
       ],
       "lessonId": "nb-comparable",
       "source": "ChatGPT Images"
+    },
+    "01-dealbreaker-in-short": {
+      "conceptId": "01-dealbreaker-in-short",
+      "family": "dealbreaker",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/dealbreaker/01-dealbreaker-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "dealbreaker",
+        "in-short"
+      ],
+      "lessonId": "nb-dealbreaker",
+      "source": "ChatGPT Images"
     }
   }
 }
