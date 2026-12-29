@@ -52314,6 +52314,23 @@
       ],
       "lessonId": "nb-migration",
       "source": "ChatGPT Images"
+    },
+    "02-breaking-change-in-short": {
+      "conceptId": "02-breaking-change-in-short",
+      "family": "breaking-change",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/breaking-change/02-breaking-change-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "breaking-change",
+        "in-short"
+      ],
+      "lessonId": "nb-breaking-change",
+      "source": "ChatGPT Images"
     }
   }
 }
