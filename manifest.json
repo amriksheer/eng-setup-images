@@ -48964,6 +48964,23 @@
       ],
       "lessonId": "nb-considerate",
       "source": "ChatGPT Images"
+    },
+    "01-punctual-in-short": {
+      "conceptId": "01-punctual-in-short",
+      "family": "punctual",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/punctual/01-punctual-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "punctual",
+        "in-short"
+      ],
+      "lessonId": "nb-punctual",
+      "source": "ChatGPT Images"
     }
   }
 }
