@@ -50545,6 +50545,23 @@
       ],
       "lessonId": "nb-headache",
       "source": "ChatGPT Images"
+    },
+    "01-medicine-in-short": {
+      "conceptId": "01-medicine-in-short",
+      "family": "medicine",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/medicine/01-medicine-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "medicine",
+        "in-short"
+      ],
+      "lessonId": "nb-medicine",
+      "source": "ChatGPT Images"
     }
   }
 }
