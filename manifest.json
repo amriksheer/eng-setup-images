@@ -52008,6 +52008,23 @@
       ],
       "lessonId": "nb-best-practice",
       "source": "ChatGPT Images"
+    },
+    "02-code-smell-in-short": {
+      "conceptId": "02-code-smell-in-short",
+      "family": "code-smell",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/code-smell/02-code-smell-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "code-smell",
+        "in-short"
+      ],
+      "lessonId": "nb-code-smell",
+      "source": "ChatGPT Images"
     }
   }
 }
