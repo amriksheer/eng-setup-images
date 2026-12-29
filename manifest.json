@@ -49015,6 +49015,23 @@
       ],
       "lessonId": "nb-careless",
       "source": "ChatGPT Images"
+    },
+    "02-thoughtful-in-short": {
+      "conceptId": "02-thoughtful-in-short",
+      "family": "thoughtful",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/thoughtful/02-thoughtful-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "thoughtful",
+        "in-short"
+      ],
+      "lessonId": "nb-thoughtful",
+      "source": "ChatGPT Images"
     }
   }
 }
