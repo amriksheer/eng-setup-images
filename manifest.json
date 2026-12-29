@@ -50324,6 +50324,23 @@
       ],
       "lessonId": "nb-plumber",
       "source": "ChatGPT Images"
+    },
+    "02-renovation-in-short": {
+      "conceptId": "02-renovation-in-short",
+      "family": "renovation",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/renovation/02-renovation-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "renovation",
+        "in-short"
+      ],
+      "lessonId": "nb-renovation",
+      "source": "ChatGPT Images"
     }
   }
 }
