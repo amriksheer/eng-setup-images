@@ -49406,6 +49406,23 @@
       ],
       "lessonId": "nb-relevant",
       "source": "ChatGPT Images"
+    },
+    "02-inevitable-in-short": {
+      "conceptId": "02-inevitable-in-short",
+      "family": "inevitable",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/inevitable/02-inevitable-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "inevitable",
+        "in-short"
+      ],
+      "lessonId": "nb-inevitable",
+      "source": "ChatGPT Images"
     }
   }
 }
