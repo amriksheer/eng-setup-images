@@ -52365,6 +52365,23 @@
       ],
       "lessonId": "nb-schema",
       "source": "ChatGPT Images"
+    },
+    "02-encryption-in-short": {
+      "conceptId": "02-encryption-in-short",
+      "family": "encryption",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/encryption/02-encryption-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "encryption",
+        "in-short"
+      ],
+      "lessonId": "nb-encryption",
+      "source": "ChatGPT Images"
     }
   }
 }
