@@ -51293,6 +51293,23 @@
       ],
       "lessonId": "nb-bandwidth",
       "source": "ChatGPT Images"
+    },
+    "02-rate-limiting-in-short": {
+      "conceptId": "02-rate-limiting-in-short",
+      "family": "rate-limiting",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/rate-limiting/02-rate-limiting-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "rate-limiting",
+        "in-short"
+      ],
+      "lessonId": "nb-rate-limiting",
+      "source": "ChatGPT Images"
     }
   }
 }
