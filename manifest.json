@@ -53334,6 +53334,23 @@
       ],
       "lessonId": "nb-comb-through",
       "source": "ChatGPT Images"
+    },
+    "02-rule-out-in-short": {
+      "conceptId": "02-rule-out-in-short",
+      "family": "rule-out",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/rule-out/02-rule-out-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "rule-out",
+        "in-short"
+      ],
+      "lessonId": "nb-rule-out",
+      "source": "ChatGPT Images"
     }
   }
 }
