@@ -51344,6 +51344,23 @@
       ],
       "lessonId": "nb-throttling",
       "source": "ChatGPT Images"
+    },
+    "02-benchmark-in-short": {
+      "conceptId": "02-benchmark-in-short",
+      "family": "benchmark",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/benchmark/02-benchmark-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "benchmark",
+        "in-short"
+      ],
+      "lessonId": "nb-benchmark",
+      "source": "ChatGPT Images"
     }
   }
 }
