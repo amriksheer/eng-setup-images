@@ -48658,6 +48658,23 @@
       ],
       "lessonId": "nb-consistent",
       "source": "ChatGPT Images"
+    },
+    "02-generous-in-short": {
+      "conceptId": "02-generous-in-short",
+      "family": "generous",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/generous/02-generous-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "generous",
+        "in-short"
+      ],
+      "lessonId": "nb-generous",
+      "source": "ChatGPT Images"
     }
   }
 }
