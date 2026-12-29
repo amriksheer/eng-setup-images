@@ -53317,6 +53317,23 @@
       ],
       "lessonId": "nb-suspect",
       "source": "ChatGPT Images"
+    },
+    "02-comb-through-in-short": {
+      "conceptId": "02-comb-through-in-short",
+      "family": "comb-through",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/comb-through/02-comb-through-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "comb-through",
+        "in-short"
+      ],
+      "lessonId": "nb-comb-through",
+      "source": "ChatGPT Images"
     }
   }
 }
