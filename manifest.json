@@ -49032,6 +49032,23 @@
       ],
       "lessonId": "nb-thoughtful",
       "source": "ChatGPT Images"
+    },
+    "02-decisive-in-short": {
+      "conceptId": "02-decisive-in-short",
+      "family": "decisive",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/decisive/02-decisive-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "decisive",
+        "in-short"
+      ],
+      "lessonId": "nb-decisive",
+      "source": "ChatGPT Images"
     }
   }
 }
