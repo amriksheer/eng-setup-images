@@ -53470,6 +53470,23 @@
       ],
       "lessonId": "nb-unrelated",
       "source": "ChatGPT Images"
+    },
+    "01-by-design-in-short": {
+      "conceptId": "01-by-design-in-short",
+      "family": "by-design",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/by-design/01-by-design-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "by-design",
+        "in-short"
+      ],
+      "lessonId": "nb-by-design",
+      "source": "ChatGPT Images"
     }
   }
 }
