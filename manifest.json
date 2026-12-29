@@ -49202,6 +49202,23 @@
       ],
       "lessonId": "nb-clean",
       "source": "ChatGPT Images"
+    },
+    "01-fresh-in-short": {
+      "conceptId": "01-fresh-in-short",
+      "family": "fresh",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/fresh/01-fresh-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "fresh",
+        "in-short"
+      ],
+      "lessonId": "nb-fresh",
+      "source": "ChatGPT Images"
     }
   }
 }
