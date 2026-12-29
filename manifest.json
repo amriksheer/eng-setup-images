@@ -50290,6 +50290,23 @@
       ],
       "lessonId": "nb-tax-return",
       "source": "ChatGPT Images"
+    },
+    "01-parcel-in-short": {
+      "conceptId": "01-parcel-in-short",
+      "family": "parcel",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/parcel/01-parcel-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "parcel",
+        "in-short"
+      ],
+      "lessonId": "nb-parcel",
+      "source": "ChatGPT Images"
     }
   }
 }
