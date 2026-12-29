@@ -53368,6 +53368,23 @@
       ],
       "lessonId": "nb-pinpoint",
       "source": "ChatGPT Images"
+    },
+    "01-process-of-elimination-in-short": {
+      "conceptId": "01-process-of-elimination-in-short",
+      "family": "process-of-elimination",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/process-of-elimination/01-process-of-elimination-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "process-of-elimination",
+        "in-short"
+      ],
+      "lessonId": "nb-process-of-elimination",
+      "source": "ChatGPT Images"
     }
   }
 }
