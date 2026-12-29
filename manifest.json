@@ -50205,6 +50205,23 @@
       ],
       "lessonId": "nb-mortgage",
       "source": "ChatGPT Images"
+    },
+    "02-instalment-in-short": {
+      "conceptId": "02-instalment-in-short",
+      "family": "instalment",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/instalment/02-instalment-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "instalment",
+        "in-short"
+      ],
+      "lessonId": "nb-instalment",
+      "source": "ChatGPT Images"
     }
   }
 }
