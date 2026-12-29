@@ -51940,6 +51940,23 @@
       ],
       "lessonId": "nb-deterministic",
       "source": "ChatGPT Images"
+    },
+    "02-heuristic-in-short": {
+      "conceptId": "02-heuristic-in-short",
+      "family": "heuristic",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/heuristic/02-heuristic-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "heuristic",
+        "in-short"
+      ],
+      "lessonId": "nb-heuristic",
+      "source": "ChatGPT Images"
     }
   }
 }
