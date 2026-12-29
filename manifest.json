@@ -48896,6 +48896,23 @@
       ],
       "lessonId": "nb-arrogant",
       "source": "ChatGPT Images"
+    },
+    "02-ambitious-in-short": {
+      "conceptId": "02-ambitious-in-short",
+      "family": "ambitious",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/ambitious/02-ambitious-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "ambitious",
+        "in-short"
+      ],
+      "lessonId": "nb-ambitious",
+      "source": "ChatGPT Images"
     }
   }
 }
