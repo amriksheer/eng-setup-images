@@ -52807,6 +52807,23 @@
       ],
       "lessonId": "nb-scope-creep",
       "source": "ChatGPT Images"
+    },
+    "02-eta-in-short": {
+      "conceptId": "02-eta-in-short",
+      "family": "eta",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/eta/02-eta-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "eta",
+        "in-short"
+      ],
+      "lessonId": "nb-eta",
+      "source": "ChatGPT Images"
     }
   }
 }
