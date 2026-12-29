@@ -52688,6 +52688,23 @@
       ],
       "lessonId": "nb-embedding",
       "source": "ChatGPT Images"
+    },
+    "02-retrieval-in-short": {
+      "conceptId": "02-retrieval-in-short",
+      "family": "retrieval",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/retrieval/02-retrieval-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "retrieval",
+        "in-short"
+      ],
+      "lessonId": "nb-retrieval",
+      "source": "ChatGPT Images"
     }
   }
 }
