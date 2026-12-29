@@ -49440,6 +49440,23 @@
       ],
       "lessonId": "nb-ironic",
       "source": "ChatGPT Images"
+    },
+    "02-awkward-in-short": {
+      "conceptId": "02-awkward-in-short",
+      "family": "awkward",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/awkward/02-awkward-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "awkward",
+        "in-short"
+      ],
+      "lessonId": "nb-awkward",
+      "source": "ChatGPT Images"
     }
   }
 }
