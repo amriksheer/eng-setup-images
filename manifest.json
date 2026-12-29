@@ -49967,6 +49967,23 @@
       ],
       "lessonId": "nb-receipt",
       "source": "ChatGPT Images"
+    },
+    "01-rent-in-short": {
+      "conceptId": "01-rent-in-short",
+      "family": "rent",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/rent/01-rent-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "rent",
+        "in-short"
+      ],
+      "lessonId": "nb-rent",
+      "source": "ChatGPT Images"
     }
   }
 }
