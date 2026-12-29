@@ -48709,6 +48709,23 @@
       ],
       "lessonId": "nb-rude",
       "source": "ChatGPT Images"
+    },
+    "01-helpful-in-short": {
+      "conceptId": "01-helpful-in-short",
+      "family": "helpful",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/helpful/01-helpful-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "helpful",
+        "in-short"
+      ],
+      "lessonId": "nb-helpful",
+      "source": "ChatGPT Images"
     }
   }
 }
