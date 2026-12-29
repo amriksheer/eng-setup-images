@@ -53045,6 +53045,23 @@
       ],
       "lessonId": "nb-reconcile",
       "source": "ChatGPT Images"
+    },
+    "02-feasible-in-short": {
+      "conceptId": "02-feasible-in-short",
+      "family": "feasible",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/feasible/02-feasible-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "feasible",
+        "in-short"
+      ],
+      "lessonId": "nb-feasible",
+      "source": "ChatGPT Images"
     }
   }
 }
