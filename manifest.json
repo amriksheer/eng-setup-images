@@ -51242,6 +51242,23 @@
       ],
       "lessonId": "nb-scalability",
       "source": "ChatGPT Images"
+    },
+    "02-caching-in-short": {
+      "conceptId": "02-caching-in-short",
+      "family": "caching",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/caching/02-caching-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "caching",
+        "in-short"
+      ],
+      "lessonId": "nb-caching",
+      "source": "ChatGPT Images"
     }
   }
 }
