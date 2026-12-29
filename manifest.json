@@ -53504,6 +53504,23 @@
       ],
       "lessonId": "nb-straightforward",
       "source": "ChatGPT Images"
+    },
+    "02-robust-in-short": {
+      "conceptId": "02-robust-in-short",
+      "family": "robust",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/robust/02-robust-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "robust",
+        "in-short"
+      ],
+      "lessonId": "nb-robust",
+      "source": "ChatGPT Images"
     }
   }
 }
