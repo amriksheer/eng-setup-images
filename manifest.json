@@ -51957,6 +51957,23 @@
       ],
       "lessonId": "nb-heuristic",
       "source": "ChatGPT Images"
+    },
+    "02-race-condition-in-short": {
+      "conceptId": "02-race-condition-in-short",
+      "family": "race-condition",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/race-condition/02-race-condition-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "race-condition",
+        "in-short"
+      ],
+      "lessonId": "nb-race-condition",
+      "source": "ChatGPT Images"
     }
   }
 }
