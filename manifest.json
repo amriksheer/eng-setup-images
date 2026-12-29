@@ -52416,6 +52416,23 @@
       ],
       "lessonId": "nb-authorization",
       "source": "ChatGPT Images"
+    },
+    "02-vulnerability-in-short": {
+      "conceptId": "02-vulnerability-in-short",
+      "family": "vulnerability",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/vulnerability/02-vulnerability-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "vulnerability",
+        "in-short"
+      ],
+      "lessonId": "nb-vulnerability",
+      "source": "ChatGPT Images"
     }
   }
 }
