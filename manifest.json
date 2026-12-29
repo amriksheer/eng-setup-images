@@ -49474,6 +49474,23 @@
       ],
       "lessonId": "nb-chaotic",
       "source": "ChatGPT Images"
+    },
+    "02-fragile-in-short": {
+      "conceptId": "02-fragile-in-short",
+      "family": "fragile",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/fragile/02-fragile-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "fragile",
+        "in-short"
+      ],
+      "lessonId": "nb-fragile",
+      "source": "ChatGPT Images"
     }
   }
 }
