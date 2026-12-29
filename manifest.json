@@ -50273,6 +50273,839 @@
       ],
       "lessonId": "nb-quotation",
       "source": "ChatGPT Images"
+    },
+    "01-tax-return-in-short": {
+      "conceptId": "01-tax-return-in-short",
+      "family": "tax-return",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/tax-return/01-tax-return-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tax-return",
+        "in-short"
+      ],
+      "lessonId": "nb-tax-return",
+      "source": "ChatGPT Images"
+    },
+    "01-parcel-in-short": {
+      "conceptId": "01-parcel-in-short",
+      "family": "parcel",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/parcel/01-parcel-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "parcel",
+        "in-short"
+      ],
+      "lessonId": "nb-parcel",
+      "source": "ChatGPT Images"
+    },
+    "01-plumber-in-short": {
+      "conceptId": "01-plumber-in-short",
+      "family": "plumber",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/plumber/01-plumber-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "plumber",
+        "in-short"
+      ],
+      "lessonId": "nb-plumber",
+      "source": "ChatGPT Images"
+    },
+    "02-renovation-in-short": {
+      "conceptId": "02-renovation-in-short",
+      "family": "renovation",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/renovation/02-renovation-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "renovation",
+        "in-short"
+      ],
+      "lessonId": "nb-renovation",
+      "source": "ChatGPT Images"
+    },
+    "01-neighbour-in-short": {
+      "conceptId": "01-neighbour-in-short",
+      "family": "neighbour",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/neighbour/01-neighbour-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "neighbour",
+        "in-short"
+      ],
+      "lessonId": "nb-neighbour",
+      "source": "ChatGPT Images"
+    },
+    "02-errand-in-short": {
+      "conceptId": "02-errand-in-short",
+      "family": "errand",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/errand/02-errand-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "errand",
+        "in-short"
+      ],
+      "lessonId": "nb-errand",
+      "source": "ChatGPT Images"
+    },
+    "02-chore-in-short": {
+      "conceptId": "02-chore-in-short",
+      "family": "chore",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/chore/02-chore-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "chore",
+        "in-short"
+      ],
+      "lessonId": "nb-chore",
+      "source": "ChatGPT Images"
+    },
+    "02-maintenance-in-short": {
+      "conceptId": "02-maintenance-in-short",
+      "family": "maintenance",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/maintenance/02-maintenance-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "maintenance",
+        "in-short"
+      ],
+      "lessonId": "nb-maintenance",
+      "source": "ChatGPT Images"
+    },
+    "01-booking-in-short": {
+      "conceptId": "01-booking-in-short",
+      "family": "booking",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/booking/01-booking-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "booking",
+        "in-short"
+      ],
+      "lessonId": "nb-booking",
+      "source": "ChatGPT Images"
+    },
+    "02-itinerary-in-short": {
+      "conceptId": "02-itinerary-in-short",
+      "family": "itinerary",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/itinerary/02-itinerary-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "itinerary",
+        "in-short"
+      ],
+      "lessonId": "nb-itinerary",
+      "source": "ChatGPT Images"
+    },
+    "02-boarding-pass-in-short": {
+      "conceptId": "02-boarding-pass-in-short",
+      "family": "boarding-pass",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/boarding-pass/02-boarding-pass-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "boarding-pass",
+        "in-short"
+      ],
+      "lessonId": "nb-boarding-pass",
+      "source": "ChatGPT Images"
+    },
+    "02-layover-in-short": {
+      "conceptId": "02-layover-in-short",
+      "family": "layover",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/layover/02-layover-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "layover",
+        "in-short"
+      ],
+      "lessonId": "nb-layover",
+      "source": "ChatGPT Images"
+    },
+    "01-check-in-in-short": {
+      "conceptId": "01-check-in-in-short",
+      "family": "check-in",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/check-in/01-check-in-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "check-in",
+        "in-short"
+      ],
+      "lessonId": "nb-check-in",
+      "source": "ChatGPT Images"
+    },
+    "02-symptom-in-short": {
+      "conceptId": "02-symptom-in-short",
+      "family": "symptom",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/symptom/02-symptom-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "symptom",
+        "in-short"
+      ],
+      "lessonId": "nb-symptom",
+      "source": "ChatGPT Images"
+    },
+    "01-rest-in-short": {
+      "conceptId": "01-rest-in-short",
+      "family": "rest",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/rest/01-rest-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "rest",
+        "in-short"
+      ],
+      "lessonId": "nb-rest",
+      "source": "ChatGPT Images"
+    },
+    "01-headache-in-short": {
+      "conceptId": "01-headache-in-short",
+      "family": "headache",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/headache/01-headache-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "headache",
+        "in-short"
+      ],
+      "lessonId": "nb-headache",
+      "source": "ChatGPT Images"
+    },
+    "01-medicine-in-short": {
+      "conceptId": "01-medicine-in-short",
+      "family": "medicine",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/medicine/01-medicine-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "medicine",
+        "in-short"
+      ],
+      "lessonId": "nb-medicine",
+      "source": "ChatGPT Images"
+    },
+    "01-fever-in-short": {
+      "conceptId": "01-fever-in-short",
+      "family": "fever",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/fever/01-fever-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "fever",
+        "in-short"
+      ],
+      "lessonId": "nb-fever",
+      "source": "ChatGPT Images"
+    },
+    "01-sore-in-short": {
+      "conceptId": "01-sore-in-short",
+      "family": "sore",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/sore/01-sore-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sore",
+        "in-short"
+      ],
+      "lessonId": "nb-sore",
+      "source": "ChatGPT Images"
+    },
+    "02-jet-lag-in-short": {
+      "conceptId": "02-jet-lag-in-short",
+      "family": "jet-lag",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/jet-lag/02-jet-lag-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "jet-lag",
+        "in-short"
+      ],
+      "lessonId": "nb-jet-lag",
+      "source": "ChatGPT Images"
+    },
+    "01-prescription-in-short": {
+      "conceptId": "01-prescription-in-short",
+      "family": "prescription",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/prescription/01-prescription-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "prescription",
+        "in-short"
+      ],
+      "lessonId": "nb-prescription",
+      "source": "ChatGPT Images"
+    },
+    "02-allergy-in-short": {
+      "conceptId": "02-allergy-in-short",
+      "family": "allergy",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/allergy/02-allergy-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "allergy",
+        "in-short"
+      ],
+      "lessonId": "nb-allergy",
+      "source": "ChatGPT Images"
+    },
+    "01-dentist-in-short": {
+      "conceptId": "01-dentist-in-short",
+      "family": "dentist",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/dentist/01-dentist-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "dentist",
+        "in-short"
+      ],
+      "lessonId": "nb-dentist",
+      "source": "ChatGPT Images"
+    },
+    "01-vaccination-in-short": {
+      "conceptId": "01-vaccination-in-short",
+      "family": "vaccination",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/vaccination/01-vaccination-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "vaccination",
+        "in-short"
+      ],
+      "lessonId": "nb-vaccination",
+      "source": "ChatGPT Images"
+    },
+    "02-fatigue-in-short": {
+      "conceptId": "02-fatigue-in-short",
+      "family": "fatigue",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/fatigue/02-fatigue-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "fatigue",
+        "in-short"
+      ],
+      "lessonId": "nb-fatigue",
+      "source": "ChatGPT Images"
+    },
+    "02-contagious-in-short": {
+      "conceptId": "02-contagious-in-short",
+      "family": "contagious",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/contagious/02-contagious-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "contagious",
+        "in-short"
+      ],
+      "lessonId": "nb-contagious",
+      "source": "ChatGPT Images"
+    },
+    "01-recover-in-short": {
+      "conceptId": "01-recover-in-short",
+      "family": "recover",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/recover/01-recover-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "recover",
+        "in-short"
+      ],
+      "lessonId": "nb-recover",
+      "source": "ChatGPT Images"
+    },
+    "01-admission-in-short": {
+      "conceptId": "01-admission-in-short",
+      "family": "admission",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/admission/01-admission-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "admission",
+        "in-short"
+      ],
+      "lessonId": "nb-admission",
+      "source": "ChatGPT Images"
+    },
+    "01-tuition-in-short": {
+      "conceptId": "01-tuition-in-short",
+      "family": "tuition",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/tuition/01-tuition-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tuition",
+        "in-short"
+      ],
+      "lessonId": "nb-tuition",
+      "source": "ChatGPT Images"
+    },
+    "02-at-uses-in-short": {
+      "conceptId": "02-at-uses-in-short",
+      "family": "at-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/at-uses/02-at-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "at-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-at-uses",
+      "source": "ChatGPT Images"
+    },
+    "02-in-uses-in-short": {
+      "conceptId": "02-in-uses-in-short",
+      "family": "in-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/in-uses/02-in-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "in-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-in-uses",
+      "source": "ChatGPT Images"
+    },
+    "02-on-uses-in-short": {
+      "conceptId": "02-on-uses-in-short",
+      "family": "on-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/on-uses/02-on-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "on-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-on-uses",
+      "source": "ChatGPT Images"
+    },
+    "02-to-uses-in-short": {
+      "conceptId": "02-to-uses-in-short",
+      "family": "to-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/to-uses/02-to-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "to-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-to-uses",
+      "source": "ChatGPT Images"
+    },
+    "02-for-uses-in-short": {
+      "conceptId": "02-for-uses-in-short",
+      "family": "for-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/for-uses/02-for-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "for-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-for-uses",
+      "source": "ChatGPT Images"
+    },
+    "02-with-uses-in-short": {
+      "conceptId": "02-with-uses-in-short",
+      "family": "with-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/with-uses/02-with-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "with-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-with-uses",
+      "source": "ChatGPT Images"
+    },
+    "02-from-uses-in-short": {
+      "conceptId": "02-from-uses-in-short",
+      "family": "from-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/from-uses/02-from-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "from-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-from-uses",
+      "source": "ChatGPT Images"
+    },
+    "02-about-uses-in-short": {
+      "conceptId": "02-about-uses-in-short",
+      "family": "about-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/about-uses/02-about-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "about-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-about-uses",
+      "source": "ChatGPT Images"
+    },
+    "02-by-uses-in-short": {
+      "conceptId": "02-by-uses-in-short",
+      "family": "by-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/by-uses/02-by-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "by-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-by-uses",
+      "source": "ChatGPT Images"
+    },
+    "02-without-uses-in-short": {
+      "conceptId": "02-without-uses-in-short",
+      "family": "without-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/without-uses/02-without-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "without-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-without-uses",
+      "source": "ChatGPT Images"
+    },
+    "03-up-pattern-in-short": {
+      "conceptId": "03-up-pattern-in-short",
+      "family": "up-pattern",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/up-pattern/03-up-pattern-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "up-pattern",
+        "in-short"
+      ],
+      "lessonId": "nb-up-pattern",
+      "source": "ChatGPT Images"
+    },
+    "02-over-uses-in-short": {
+      "conceptId": "02-over-uses-in-short",
+      "family": "over-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/over-uses/02-over-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "over-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-over-uses",
+      "source": "ChatGPT Images"
+    },
+    "02-through-uses-in-short": {
+      "conceptId": "02-through-uses-in-short",
+      "family": "through-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/through-uses/02-through-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "through-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-through-uses",
+      "source": "ChatGPT Images"
+    },
+    "02-around-uses-in-short": {
+      "conceptId": "02-around-uses-in-short",
+      "family": "around-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/around-uses/02-around-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "around-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-around-uses",
+      "source": "ChatGPT Images"
+    },
+    "03-under-uses-in-short": {
+      "conceptId": "03-under-uses-in-short",
+      "family": "under-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/under-uses/03-under-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "under-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-under-uses",
+      "source": "ChatGPT Images"
+    },
+    "02-between-uses-in-short": {
+      "conceptId": "02-between-uses-in-short",
+      "family": "between-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/between-uses/02-between-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "between-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-between-uses",
+      "source": "ChatGPT Images"
+    },
+    "02-against-uses-in-short": {
+      "conceptId": "02-against-uses-in-short",
+      "family": "against-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/against-uses/02-against-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "against-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-against-uses",
+      "source": "ChatGPT Images"
+    },
+    "02-out-uses-in-short": {
+      "conceptId": "02-out-uses-in-short",
+      "family": "out-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/out-uses/02-out-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "out-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-out-uses",
+      "source": "ChatGPT Images"
+    },
+    "02-off-uses-in-short": {
+      "conceptId": "02-off-uses-in-short",
+      "family": "off-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/off-uses/02-off-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "off-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-off-uses",
+      "source": "ChatGPT Images"
+    },
+    "02-down-uses-in-short": {
+      "conceptId": "02-down-uses-in-short",
+      "family": "down-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/down-uses/02-down-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "down-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-down-uses",
+      "source": "ChatGPT Images"
     }
   }
 }
