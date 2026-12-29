@@ -52399,6 +52399,23 @@
       ],
       "lessonId": "nb-authentication",
       "source": "ChatGPT Images"
+    },
+    "02-authorization-in-short": {
+      "conceptId": "02-authorization-in-short",
+      "family": "authorization",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/authorization/02-authorization-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "authorization",
+        "in-short"
+      ],
+      "lessonId": "nb-authorization",
+      "source": "ChatGPT Images"
     }
   }
 }
