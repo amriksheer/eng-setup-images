@@ -52943,6 +52943,23 @@
       ],
       "lessonId": "nb-backlog",
       "source": "ChatGPT Images"
+    },
+    "02-sprint-in-short": {
+      "conceptId": "02-sprint-in-short",
+      "family": "sprint",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/sprint/02-sprint-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sprint",
+        "in-short"
+      ],
+      "lessonId": "nb-sprint",
+      "source": "ChatGPT Images"
     }
   }
 }
