@@ -51480,6 +51480,23 @@
       ],
       "lessonId": "nb-rollback",
       "source": "ChatGPT Images"
+    },
+    "02-on-call-in-short": {
+      "conceptId": "02-on-call-in-short",
+      "family": "on-call",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/on-call/02-on-call-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "on-call",
+        "in-short"
+      ],
+      "lessonId": "nb-on-call",
+      "source": "ChatGPT Images"
     }
   }
 }
