@@ -52467,6 +52467,23 @@
       ],
       "lessonId": "nb-audit-trail",
       "source": "ChatGPT Images"
+    },
+    "02-compliance-in-short": {
+      "conceptId": "02-compliance-in-short",
+      "family": "compliance",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/compliance/02-compliance-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "compliance",
+        "in-short"
+      ],
+      "lessonId": "nb-compliance",
+      "source": "ChatGPT Images"
     }
   }
 }
