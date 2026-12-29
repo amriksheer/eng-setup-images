@@ -52756,6 +52756,23 @@
       ],
       "lessonId": "nb-token",
       "source": "ChatGPT Images"
+    },
+    "02-stakeholder-in-short": {
+      "conceptId": "02-stakeholder-in-short",
+      "family": "stakeholder",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/stakeholder/02-stakeholder-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "stakeholder",
+        "in-short"
+      ],
+      "lessonId": "nb-stakeholder",
+      "source": "ChatGPT Images"
     }
   }
 }
