@@ -49678,6 +49678,23 @@
       ],
       "lessonId": "nb-habit",
       "source": "ChatGPT Images"
+    },
+    "01-prepare-in-short": {
+      "conceptId": "01-prepare-in-short",
+      "family": "prepare",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/prepare/01-prepare-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "prepare",
+        "in-short"
+      ],
+      "lessonId": "nb-prepare",
+      "source": "ChatGPT Images"
     }
   }
 }
