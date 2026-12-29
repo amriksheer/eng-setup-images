@@ -53640,6 +53640,23 @@
       ],
       "lessonId": "nb-cumbersome",
       "source": "ChatGPT Images"
+    },
+    "02-clunky-in-short": {
+      "conceptId": "02-clunky-in-short",
+      "family": "clunky",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/clunky/02-clunky-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "clunky",
+        "in-short"
+      ],
+      "lessonId": "nb-clunky",
+      "source": "ChatGPT Images"
     }
   }
 }
