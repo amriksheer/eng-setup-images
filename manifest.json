@@ -49763,6 +49763,23 @@
       ],
       "lessonId": "nb-luggage",
       "source": "ChatGPT Images"
+    },
+    "01-reduce-in-short": {
+      "conceptId": "01-reduce-in-short",
+      "family": "reduce",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/reduce/01-reduce-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "reduce",
+        "in-short"
+      ],
+      "lessonId": "nb-reduce",
+      "source": "ChatGPT Images"
     }
   }
 }
