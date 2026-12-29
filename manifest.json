@@ -49049,6 +49049,23 @@
       ],
       "lessonId": "nb-decisive",
       "source": "ChatGPT Images"
+    },
+    "02-sincere-in-short": {
+      "conceptId": "02-sincere-in-short",
+      "family": "sincere",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/sincere/02-sincere-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sincere",
+        "in-short"
+      ],
+      "lessonId": "nb-sincere",
+      "source": "ChatGPT Images"
     }
   }
 }
