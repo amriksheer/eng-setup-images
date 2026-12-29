@@ -48777,6 +48777,23 @@
       ],
       "lessonId": "nb-polite",
       "source": "ChatGPT Images"
+    },
+    "02-proactive-in-short": {
+      "conceptId": "02-proactive-in-short",
+      "family": "proactive",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/proactive/02-proactive-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "proactive",
+        "in-short"
+      ],
+      "lessonId": "nb-proactive",
+      "source": "ChatGPT Images"
     }
   }
 }
