@@ -51803,6 +51803,23 @@
       ],
       "lessonId": "nb-technical-debt",
       "source": "ChatGPT Images"
+    },
+    "02-refactoring-in-short": {
+      "conceptId": "02-refactoring-in-short",
+      "family": "refactoring",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/refactoring/02-refactoring-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "refactoring",
+        "in-short"
+      ],
+      "lessonId": "nb-refactoring",
+      "source": "ChatGPT Images"
     }
   }
 }
