@@ -49542,6 +49542,23 @@
       ],
       "lessonId": "nb-off-the-shelf",
       "source": "ChatGPT Images"
+    },
+    "01-safe-bet-in-short": {
+      "conceptId": "01-safe-bet-in-short",
+      "family": "safe-bet",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/safe-bet/01-safe-bet-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "safe-bet",
+        "in-short"
+      ],
+      "lessonId": "nb-safe-bet",
+      "source": "ChatGPT Images"
     }
   }
 }
