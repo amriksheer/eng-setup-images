@@ -52059,6 +52059,23 @@
       ],
       "lessonId": "nb-open-source",
       "source": "ChatGPT Images"
+    },
+    "02-repository-in-short": {
+      "conceptId": "02-repository-in-short",
+      "family": "repository",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/repository/02-repository-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "repository",
+        "in-short"
+      ],
+      "lessonId": "nb-repository",
+      "source": "ChatGPT Images"
     }
   }
 }
