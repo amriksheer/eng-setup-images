@@ -52144,6 +52144,23 @@
       ],
       "lessonId": "nb-endpoint",
       "source": "ChatGPT Images"
+    },
+    "02-provisioning-in-short": {
+      "conceptId": "02-provisioning-in-short",
+      "family": "provisioning",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/provisioning/02-provisioning-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "provisioning",
+        "in-short"
+      ],
+      "lessonId": "nb-provisioning",
+      "source": "ChatGPT Images"
     }
   }
 }
