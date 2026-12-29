@@ -49491,6 +49491,23 @@
       ],
       "lessonId": "nb-fragile",
       "source": "ChatGPT Images"
+    },
+    "01-overcomplicate-in-short": {
+      "conceptId": "01-overcomplicate-in-short",
+      "family": "overcomplicate",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/overcomplicate/01-overcomplicate-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "overcomplicate",
+        "in-short"
+      ],
+      "lessonId": "nb-overcomplicate",
+      "source": "ChatGPT Images"
     }
   }
 }
