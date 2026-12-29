@@ -49253,6 +49253,23 @@
       ],
       "lessonId": "nb-worthwhile",
       "source": "ChatGPT Images"
+    },
+    "01-noisy-in-short": {
+      "conceptId": "01-noisy-in-short",
+      "family": "noisy",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/noisy/01-noisy-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "noisy",
+        "in-short"
+      ],
+      "lessonId": "nb-noisy",
+      "source": "ChatGPT Images"
     }
   }
 }
