@@ -49117,6 +49117,23 @@
       ],
       "lessonId": "nb-messy",
       "source": "ChatGPT Images"
+    },
+    "02-convenient-in-short": {
+      "conceptId": "02-convenient-in-short",
+      "family": "convenient",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/convenient/02-convenient-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "convenient",
+        "in-short"
+      ],
+      "lessonId": "nb-convenient",
+      "source": "ChatGPT Images"
     }
   }
 }
