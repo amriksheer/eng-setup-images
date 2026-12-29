@@ -53572,6 +53572,23 @@
       ],
       "lessonId": "nb-versatile",
       "source": "ChatGPT Images"
+    },
+    "01-maintainable-in-short": {
+      "conceptId": "01-maintainable-in-short",
+      "family": "maintainable",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/maintainable/01-maintainable-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "maintainable",
+        "in-short"
+      ],
+      "lessonId": "nb-maintainable",
+      "source": "ChatGPT Images"
     }
   }
 }
