@@ -49984,6 +49984,23 @@
       ],
       "lessonId": "nb-rent",
       "source": "ChatGPT Images"
+    },
+    "01-afford-in-short": {
+      "conceptId": "01-afford-in-short",
+      "family": "afford",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/afford/01-afford-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "afford",
+        "in-short"
+      ],
+      "lessonId": "nb-afford",
+      "source": "ChatGPT Images"
     }
   }
 }
