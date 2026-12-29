@@ -51004,6 +51004,23 @@
       ],
       "lessonId": "nb-around-uses",
       "source": "ChatGPT Images"
+    },
+    "03-under-uses-in-short": {
+      "conceptId": "03-under-uses-in-short",
+      "family": "under-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/under-uses/03-under-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "under-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-under-uses",
+      "source": "ChatGPT Images"
     }
   }
 }
