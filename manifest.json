@@ -52212,6 +52212,23 @@
       ],
       "lessonId": "nb-sandbox",
       "source": "ChatGPT Images"
+    },
+    "02-idempotency-in-short": {
+      "conceptId": "02-idempotency-in-short",
+      "family": "idempotency",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/idempotency/02-idempotency-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "idempotency",
+        "in-short"
+      ],
+      "lessonId": "nb-idempotency",
+      "source": "ChatGPT Images"
     }
   }
 }
