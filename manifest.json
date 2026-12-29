@@ -49780,6 +49780,23 @@
       ],
       "lessonId": "nb-reduce",
       "source": "ChatGPT Images"
+    },
+    "02-replace-in-short": {
+      "conceptId": "02-replace-in-short",
+      "family": "replace",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/replace/02-replace-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "replace",
+        "in-short"
+      ],
+      "lessonId": "nb-replace",
+      "source": "ChatGPT Images"
     }
   }
 }
