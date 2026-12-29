@@ -52076,6 +52076,23 @@
       ],
       "lessonId": "nb-repository",
       "source": "ChatGPT Images"
+    },
+    "02-pull-request-in-short": {
+      "conceptId": "02-pull-request-in-short",
+      "family": "pull-request",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/pull-request/02-pull-request-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "pull-request",
+        "in-short"
+      ],
+      "lessonId": "nb-pull-request",
+      "source": "ChatGPT Images"
     }
   }
 }
