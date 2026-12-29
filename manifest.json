@@ -52280,6 +52280,23 @@
       ],
       "lessonId": "nb-eventual-consistency",
       "source": "ChatGPT Images"
+    },
+    "02-ingestion-in-short": {
+      "conceptId": "02-ingestion-in-short",
+      "family": "ingestion",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/ingestion/02-ingestion-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "ingestion",
+        "in-short"
+      ],
+      "lessonId": "nb-ingestion",
+      "source": "ChatGPT Images"
     }
   }
 }
