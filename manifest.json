@@ -50511,6 +50511,23 @@
       ],
       "lessonId": "nb-symptom",
       "source": "ChatGPT Images"
+    },
+    "01-rest-in-short": {
+      "conceptId": "01-rest-in-short",
+      "family": "rest",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/rest/01-rest-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "rest",
+        "in-short"
+      ],
+      "lessonId": "nb-rest",
+      "source": "ChatGPT Images"
     }
   }
 }
