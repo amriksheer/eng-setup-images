@@ -51225,6 +51225,23 @@
       ],
       "lessonId": "nb-throughput",
       "source": "ChatGPT Images"
+    },
+    "02-scalability-in-short": {
+      "conceptId": "02-scalability-in-short",
+      "family": "scalability",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/scalability/02-scalability-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "scalability",
+        "in-short"
+      ],
+      "lessonId": "nb-scalability",
+      "source": "ChatGPT Images"
     }
   }
 }
