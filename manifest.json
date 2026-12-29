@@ -50103,6 +50103,23 @@
       ],
       "lessonId": "nb-insurance",
       "source": "ChatGPT Images"
+    },
+    "02-reimburse-in-short": {
+      "conceptId": "02-reimburse-in-short",
+      "family": "reimburse",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/reimburse/02-reimburse-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "reimburse",
+        "in-short"
+      ],
+      "lessonId": "nb-reimburse",
+      "source": "ChatGPT Images"
     }
   }
 }
