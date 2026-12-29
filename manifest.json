@@ -52926,6 +52926,23 @@
       ],
       "lessonId": "nb-ownership",
       "source": "ChatGPT Images"
+    },
+    "02-backlog-in-short": {
+      "conceptId": "02-backlog-in-short",
+      "family": "backlog",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/backlog/02-backlog-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "backlog",
+        "in-short"
+      ],
+      "lessonId": "nb-backlog",
+      "source": "ChatGPT Images"
     }
   }
 }
