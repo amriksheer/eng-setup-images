@@ -51565,6 +51565,23 @@
       ],
       "lessonId": "nb-logging",
       "source": "ChatGPT Images"
+    },
+    "02-metrics-in-short": {
+      "conceptId": "02-metrics-in-short",
+      "family": "metrics",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/metrics/02-metrics-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "metrics",
+        "in-short"
+      ],
+      "lessonId": "nb-metrics",
+      "source": "ChatGPT Images"
     }
   }
 }
