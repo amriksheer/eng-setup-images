@@ -50579,6 +50579,23 @@
       ],
       "lessonId": "nb-fever",
       "source": "ChatGPT Images"
+    },
+    "01-sore-in-short": {
+      "conceptId": "01-sore-in-short",
+      "family": "sore",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/sore/01-sore-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sore",
+        "in-short"
+      ],
+      "lessonId": "nb-sore",
+      "source": "ChatGPT Images"
     }
   }
 }
