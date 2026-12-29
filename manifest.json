@@ -50953,6 +50953,23 @@
       ],
       "lessonId": "nb-up-pattern",
       "source": "ChatGPT Images"
+    },
+    "02-over-uses-in-short": {
+      "conceptId": "02-over-uses-in-short",
+      "family": "over-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/over-uses/02-over-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "over-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-over-uses",
+      "source": "ChatGPT Images"
     }
   }
 }
