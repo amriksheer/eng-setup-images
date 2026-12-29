@@ -53759,6 +53759,23 @@
       ],
       "lessonId": "nb-drawback",
       "source": "ChatGPT Images"
+    },
+    "01-overkill-in-short": {
+      "conceptId": "01-overkill-in-short",
+      "family": "overkill",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/overkill/01-overkill-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "overkill",
+        "in-short"
+      ],
+      "lessonId": "nb-overkill",
+      "source": "ChatGPT Images"
     }
   }
 }
