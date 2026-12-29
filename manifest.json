@@ -52042,6 +52042,23 @@
       ],
       "lessonId": "nb-tech-stack",
       "source": "ChatGPT Images"
+    },
+    "02-open-source-in-short": {
+      "conceptId": "02-open-source-in-short",
+      "family": "open-source",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/open-source/02-open-source-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "open-source",
+        "in-short"
+      ],
+      "lessonId": "nb-open-source",
+      "source": "ChatGPT Images"
     }
   }
 }
