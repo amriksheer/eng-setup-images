@@ -50664,6 +50664,23 @@
       ],
       "lessonId": "nb-dentist",
       "source": "ChatGPT Images"
+    },
+    "01-vaccination-in-short": {
+      "conceptId": "01-vaccination-in-short",
+      "family": "vaccination",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/vaccination/01-vaccination-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "vaccination",
+        "in-short"
+      ],
+      "lessonId": "nb-vaccination",
+      "source": "ChatGPT Images"
     }
   }
 }
