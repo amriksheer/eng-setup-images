@@ -51514,6 +51514,23 @@
       ],
       "lessonId": "nb-incident",
       "source": "ChatGPT Images"
+    },
+    "02-alerting-in-short": {
+      "conceptId": "02-alerting-in-short",
+      "family": "alerting",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/alerting/02-alerting-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "alerting",
+        "in-short"
+      ],
+      "lessonId": "nb-alerting",
+      "source": "ChatGPT Images"
     }
   }
 }
