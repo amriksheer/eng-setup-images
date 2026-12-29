@@ -49100,6 +49100,23 @@
       ],
       "lessonId": "nb-tiny",
       "source": "ChatGPT Images"
+    },
+    "02-messy-in-short": {
+      "conceptId": "02-messy-in-short",
+      "family": "messy",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/messy/02-messy-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "messy",
+        "in-short"
+      ],
+      "lessonId": "nb-messy",
+      "source": "ChatGPT Images"
     }
   }
 }
