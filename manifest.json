@@ -49610,6 +49610,23 @@
       ],
       "lessonId": "nb-commute",
       "source": "ChatGPT Images"
+    },
+    "01-arrange-in-short": {
+      "conceptId": "01-arrange-in-short",
+      "family": "arrange",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/arrange/01-arrange-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "arrange",
+        "in-short"
+      ],
+      "lessonId": "nb-arrange",
+      "source": "ChatGPT Images"
     }
   }
 }
