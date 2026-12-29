@@ -53266,6 +53266,23 @@
       ],
       "lessonId": "nb-resurface",
       "source": "ChatGPT Images"
+    },
+    "01-widespread-in-short": {
+      "conceptId": "01-widespread-in-short",
+      "family": "widespread",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/widespread/01-widespread-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "widespread",
+        "in-short"
+      ],
+      "lessonId": "nb-widespread",
+      "source": "ChatGPT Images"
     }
   }
 }
