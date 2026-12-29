@@ -53283,6 +53283,23 @@
       ],
       "lessonId": "nb-widespread",
       "source": "ChatGPT Images"
+    },
+    "01-recreate-in-short": {
+      "conceptId": "01-recreate-in-short",
+      "family": "recreate",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/recreate/01-recreate-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "recreate",
+        "in-short"
+      ],
+      "lessonId": "nb-recreate",
+      "source": "ChatGPT Images"
     }
   }
 }
