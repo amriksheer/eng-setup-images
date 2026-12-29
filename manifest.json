@@ -53011,6 +53011,23 @@
       ],
       "lessonId": "nb-capacity",
       "source": "ChatGPT Images"
+    },
+    "02-mitigate-in-short": {
+      "conceptId": "02-mitigate-in-short",
+      "family": "mitigate",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/mitigate/02-mitigate-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "mitigate",
+        "in-short"
+      ],
+      "lessonId": "nb-mitigate",
+      "source": "ChatGPT Images"
     }
   }
 }
