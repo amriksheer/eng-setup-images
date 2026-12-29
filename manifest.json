@@ -53147,6 +53147,23 @@
       ],
       "lessonId": "nb-time-out",
       "source": "ChatGPT Images"
+    },
+    "01-corrupted-in-short": {
+      "conceptId": "01-corrupted-in-short",
+      "family": "corrupted",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/corrupted/01-corrupted-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "corrupted",
+        "in-short"
+      ],
+      "lessonId": "nb-corrupted",
+      "source": "ChatGPT Images"
     }
   }
 }
