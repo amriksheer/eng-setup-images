@@ -53419,6 +53419,23 @@
       ],
       "lessonId": "nb-red-herring",
       "source": "ChatGPT Images"
+    },
+    "02-coincidence-in-short": {
+      "conceptId": "02-coincidence-in-short",
+      "family": "coincidence",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/coincidence/02-coincidence-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "coincidence",
+        "in-short"
+      ],
+      "lessonId": "nb-coincidence",
+      "source": "ChatGPT Images"
     }
   }
 }
