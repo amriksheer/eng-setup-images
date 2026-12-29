@@ -48607,6 +48607,23 @@
       ],
       "lessonId": "nb-self-doubt",
       "source": "ChatGPT Images"
+    },
+    "02-work-life-balance-in-short": {
+      "conceptId": "02-work-life-balance-in-short",
+      "family": "work-life-balance",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/work-life-balance/02-work-life-balance-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "work-life-balance",
+        "in-short"
+      ],
+      "lessonId": "nb-work-life-balance",
+      "source": "ChatGPT Images"
     }
   }
 }
