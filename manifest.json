@@ -53589,6 +53589,23 @@
       ],
       "lessonId": "nb-maintainable",
       "source": "ChatGPT Images"
+    },
+    "01-cost-effective-in-short": {
+      "conceptId": "01-cost-effective-in-short",
+      "family": "cost-effective",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/cost-effective/01-cost-effective-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "cost-effective",
+        "in-short"
+      ],
+      "lessonId": "nb-cost-effective",
+      "source": "ChatGPT Images"
     }
   }
 }
