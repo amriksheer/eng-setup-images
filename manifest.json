@@ -50936,6 +50936,23 @@
       ],
       "lessonId": "nb-without-uses",
       "source": "ChatGPT Images"
+    },
+    "03-up-pattern-in-short": {
+      "conceptId": "03-up-pattern-in-short",
+      "family": "up-pattern",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/up-pattern/03-up-pattern-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "up-pattern",
+        "in-short"
+      ],
+      "lessonId": "nb-up-pattern",
+      "source": "ChatGPT Images"
     }
   }
 }
