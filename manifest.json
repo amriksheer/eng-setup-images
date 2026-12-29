@@ -50273,6 +50273,23 @@
       ],
       "lessonId": "nb-quotation",
       "source": "ChatGPT Images"
+    },
+    "01-tax-return-in-short": {
+      "conceptId": "01-tax-return-in-short",
+      "family": "tax-return",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/tax-return/01-tax-return-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tax-return",
+        "in-short"
+      ],
+      "lessonId": "nb-tax-return",
+      "source": "ChatGPT Images"
     }
   }
 }
