@@ -50069,6 +50069,23 @@
       ],
       "lessonId": "nb-subscription",
       "source": "ChatGPT Images"
+    },
+    "01-deposit-in-short": {
+      "conceptId": "01-deposit-in-short",
+      "family": "deposit",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/deposit/01-deposit-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "deposit",
+        "in-short"
+      ],
+      "lessonId": "nb-deposit",
+      "source": "ChatGPT Images"
     }
   }
 }
