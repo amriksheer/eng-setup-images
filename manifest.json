@@ -52093,6 +52093,23 @@
       ],
       "lessonId": "nb-pull-request",
       "source": "ChatGPT Images"
+    },
+    "02-staging-in-short": {
+      "conceptId": "02-staging-in-short",
+      "family": "staging",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/staging/02-staging-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "staging",
+        "in-short"
+      ],
+      "lessonId": "nb-staging",
+      "source": "ChatGPT Images"
     }
   }
 }
