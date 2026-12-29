@@ -51769,6 +51769,23 @@
       ],
       "lessonId": "nb-threshold",
       "source": "ChatGPT Images"
+    },
+    "02-resilient-in-short": {
+      "conceptId": "02-resilient-in-short",
+      "family": "resilient",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/resilient/02-resilient-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "resilient",
+        "in-short"
+      ],
+      "lessonId": "nb-resilient",
+      "source": "ChatGPT Images"
     }
   }
 }
