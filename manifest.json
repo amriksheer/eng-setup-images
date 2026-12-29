@@ -53742,6 +53742,23 @@
       ],
       "lessonId": "nb-short-sighted",
       "source": "ChatGPT Images"
+    },
+    "01-drawback-in-short": {
+      "conceptId": "01-drawback-in-short",
+      "family": "drawback",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/drawback/01-drawback-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "drawback",
+        "in-short"
+      ],
+      "lessonId": "nb-drawback",
+      "source": "ChatGPT Images"
     }
   }
 }
