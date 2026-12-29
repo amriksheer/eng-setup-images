@@ -48930,6 +48930,23 @@
       ],
       "lessonId": "nb-mature",
       "source": "ChatGPT Images"
+    },
+    "02-sensible-in-short": {
+      "conceptId": "02-sensible-in-short",
+      "family": "sensible",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/sensible/02-sensible-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sensible",
+        "in-short"
+      ],
+      "lessonId": "nb-sensible",
+      "source": "ChatGPT Images"
     }
   }
 }
