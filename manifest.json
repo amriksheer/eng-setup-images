@@ -52110,6 +52110,23 @@
       ],
       "lessonId": "nb-staging",
       "source": "ChatGPT Images"
+    },
+    "02-configuration-in-short": {
+      "conceptId": "02-configuration-in-short",
+      "family": "configuration",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/configuration/02-configuration-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "configuration",
+        "in-short"
+      ],
+      "lessonId": "nb-configuration",
+      "source": "ChatGPT Images"
     }
   }
 }
