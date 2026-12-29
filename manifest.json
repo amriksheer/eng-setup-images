@@ -53113,6 +53113,23 @@
       ],
       "lessonId": "nb-root-cause",
       "source": "ChatGPT Images"
+    },
+    "01-unresponsive-in-short": {
+      "conceptId": "01-unresponsive-in-short",
+      "family": "unresponsive",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/unresponsive/01-unresponsive-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "unresponsive",
+        "in-short"
+      ],
+      "lessonId": "nb-unresponsive",
+      "source": "ChatGPT Images"
     }
   }
 }
