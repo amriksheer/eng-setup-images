@@ -49746,6 +49746,23 @@
       ],
       "lessonId": "nb-improve",
       "source": "ChatGPT Images"
+    },
+    "01-luggage-in-short": {
+      "conceptId": "01-luggage-in-short",
+      "family": "luggage",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/luggage/01-luggage-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "luggage",
+        "in-short"
+      ],
+      "lessonId": "nb-luggage",
+      "source": "ChatGPT Images"
     }
   }
 }
