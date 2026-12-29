@@ -50154,6 +50154,23 @@
       ],
       "lessonId": "nb-overcharge",
       "source": "ChatGPT Images"
+    },
+    "01-landlord-in-short": {
+      "conceptId": "01-landlord-in-short",
+      "family": "landlord",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/landlord/01-landlord-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "landlord",
+        "in-short"
+      ],
+      "lessonId": "nb-landlord",
+      "source": "ChatGPT Images"
     }
   }
 }
