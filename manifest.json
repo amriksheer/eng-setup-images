@@ -51123,6 +51123,23 @@
       ],
       "lessonId": "nb-away-uses",
       "source": "ChatGPT Images"
+    },
+    "02-back-uses-in-short": {
+      "conceptId": "02-back-uses-in-short",
+      "family": "back-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/back-uses/02-back-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "back-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-back-uses",
+      "source": "ChatGPT Images"
     }
   }
 }
