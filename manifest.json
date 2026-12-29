@@ -50222,6 +50222,23 @@
       ],
       "lessonId": "nb-instalment",
       "source": "ChatGPT Images"
+    },
+    "01-savings-in-short": {
+      "conceptId": "01-savings-in-short",
+      "family": "savings",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/savings/01-savings-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "savings",
+        "in-short"
+      ],
+      "lessonId": "nb-savings",
+      "source": "ChatGPT Images"
     }
   }
 }
