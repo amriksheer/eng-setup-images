@@ -51531,6 +51531,23 @@
       ],
       "lessonId": "nb-alerting",
       "source": "ChatGPT Images"
+    },
+    "02-monitoring-in-short": {
+      "conceptId": "02-monitoring-in-short",
+      "family": "monitoring",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/monitoring/02-monitoring-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "monitoring",
+        "in-short"
+      ],
+      "lessonId": "nb-monitoring",
+      "source": "ChatGPT Images"
     }
   }
 }
