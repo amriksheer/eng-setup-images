@@ -50239,6 +50239,23 @@
       ],
       "lessonId": "nb-savings",
       "source": "ChatGPT Images"
+    },
+    "01-invoice-in-short": {
+      "conceptId": "01-invoice-in-short",
+      "family": "invoice",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/invoice/01-invoice-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "invoice",
+        "in-short"
+      ],
+      "lessonId": "nb-invoice",
+      "source": "ChatGPT Images"
     }
   }
 }
