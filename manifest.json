@@ -48845,6 +48845,23 @@
       ],
       "lessonId": "nb-curious",
       "source": "ChatGPT Images"
+    },
+    "02-impatient-in-short": {
+      "conceptId": "02-impatient-in-short",
+      "family": "impatient",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/impatient/02-impatient-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "impatient",
+        "in-short"
+      ],
+      "lessonId": "nb-impatient",
+      "source": "ChatGPT Images"
     }
   }
 }
