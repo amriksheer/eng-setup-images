@@ -51310,6 +51310,23 @@
       ],
       "lessonId": "nb-rate-limiting",
       "source": "ChatGPT Images"
+    },
+    "02-sharding-in-short": {
+      "conceptId": "02-sharding-in-short",
+      "family": "sharding",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/sharding/02-sharding-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sharding",
+        "in-short"
+      ],
+      "lessonId": "nb-sharding",
+      "source": "ChatGPT Images"
     }
   }
 }
