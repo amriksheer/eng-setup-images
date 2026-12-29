@@ -52841,6 +52841,23 @@
       ],
       "lessonId": "nb-sync-up",
       "source": "ChatGPT Images"
+    },
+    "02-trade-off-in-short": {
+      "conceptId": "02-trade-off-in-short",
+      "family": "trade-off",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/trade-off/02-trade-off-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "trade-off",
+        "in-short"
+      ],
+      "lessonId": "nb-trade-off",
+      "source": "ChatGPT Images"
     }
   }
 }
