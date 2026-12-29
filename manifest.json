@@ -51701,6 +51701,23 @@
       ],
       "lessonId": "nb-rollout",
       "source": "ChatGPT Images"
+    },
+    "02-uptime-in-short": {
+      "conceptId": "02-uptime-in-short",
+      "family": "uptime",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/uptime/02-uptime-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "uptime",
+        "in-short"
+      ],
+      "lessonId": "nb-uptime",
+      "source": "ChatGPT Images"
     }
   }
 }
