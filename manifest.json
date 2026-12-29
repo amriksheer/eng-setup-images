@@ -53249,6 +53249,23 @@
       ],
       "lessonId": "nb-every-so-often",
       "source": "ChatGPT Images"
+    },
+    "01-resurface-in-short": {
+      "conceptId": "01-resurface-in-short",
+      "family": "resurface",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/resurface/01-resurface-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "resurface",
+        "in-short"
+      ],
+      "lessonId": "nb-resurface",
+      "source": "ChatGPT Images"
     }
   }
 }
