@@ -53521,6 +53521,23 @@
       ],
       "lessonId": "nb-robust",
       "source": "ChatGPT Images"
+    },
+    "02-intuitive-in-short": {
+      "conceptId": "02-intuitive-in-short",
+      "family": "intuitive",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/intuitive/02-intuitive-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "intuitive",
+        "in-short"
+      ],
+      "lessonId": "nb-intuitive",
+      "source": "ChatGPT Images"
     }
   }
 }
