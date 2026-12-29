@@ -50494,6 +50494,23 @@
       ],
       "lessonId": "nb-check-in",
       "source": "ChatGPT Images"
+    },
+    "02-symptom-in-short": {
+      "conceptId": "02-symptom-in-short",
+      "family": "symptom",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/symptom/02-symptom-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "symptom",
+        "in-short"
+      ],
+      "lessonId": "nb-symptom",
+      "source": "ChatGPT Images"
     }
   }
 }
