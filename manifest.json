@@ -52263,6 +52263,23 @@
       ],
       "lessonId": "nb-telemetry",
       "source": "ChatGPT Images"
+    },
+    "02-eventual-consistency-in-short": {
+      "conceptId": "02-eventual-consistency-in-short",
+      "family": "eventual-consistency",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/eventual-consistency/02-eventual-consistency-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "eventual-consistency",
+        "in-short"
+      ],
+      "lessonId": "nb-eventual-consistency",
+      "source": "ChatGPT Images"
     }
   }
 }
