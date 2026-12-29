@@ -52127,6 +52127,23 @@
       ],
       "lessonId": "nb-configuration",
       "source": "ChatGPT Images"
+    },
+    "02-endpoint-in-short": {
+      "conceptId": "02-endpoint-in-short",
+      "family": "endpoint",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/endpoint/02-endpoint-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "endpoint",
+        "in-short"
+      ],
+      "lessonId": "nb-endpoint",
+      "source": "ChatGPT Images"
     }
   }
 }
