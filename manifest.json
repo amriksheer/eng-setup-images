@@ -53487,6 +53487,23 @@
       ],
       "lessonId": "nb-by-design",
       "source": "ChatGPT Images"
+    },
+    "02-straightforward-in-short": {
+      "conceptId": "02-straightforward-in-short",
+      "family": "straightforward",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/straightforward/02-straightforward-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "straightforward",
+        "in-short"
+      ],
+      "lessonId": "nb-straightforward",
+      "source": "ChatGPT Images"
     }
   }
 }
