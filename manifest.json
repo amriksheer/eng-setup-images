@@ -52824,6 +52824,23 @@
       ],
       "lessonId": "nb-eta",
       "source": "ChatGPT Images"
+    },
+    "02-sync-up-in-short": {
+      "conceptId": "02-sync-up-in-short",
+      "family": "sync-up",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/sync-up/02-sync-up-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sync-up",
+        "in-short"
+      ],
+      "lessonId": "nb-sync-up",
+      "source": "ChatGPT Images"
     }
   }
 }
