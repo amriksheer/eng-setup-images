@@ -53300,6 +53300,23 @@
       ],
       "lessonId": "nb-recreate",
       "source": "ChatGPT Images"
+    },
+    "02-suspect-in-short": {
+      "conceptId": "02-suspect-in-short",
+      "family": "suspect",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/suspect/02-suspect-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "suspect",
+        "in-short"
+      ],
+      "lessonId": "nb-suspect",
+      "source": "ChatGPT Images"
     }
   }
 }
