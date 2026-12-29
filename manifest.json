@@ -52671,6 +52671,23 @@
       ],
       "lessonId": "nb-fine-tuning",
       "source": "ChatGPT Images"
+    },
+    "02-embedding-in-short": {
+      "conceptId": "02-embedding-in-short",
+      "family": "embedding",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/embedding/02-embedding-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "embedding",
+        "in-short"
+      ],
+      "lessonId": "nb-embedding",
+      "source": "ChatGPT Images"
     }
   }
 }
