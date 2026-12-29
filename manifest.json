@@ -52331,6 +52331,23 @@
       ],
       "lessonId": "nb-breaking-change",
       "source": "ChatGPT Images"
+    },
+    "02-backward-compatible-in-short": {
+      "conceptId": "02-backward-compatible-in-short",
+      "family": "backward-compatible",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/backward-compatible/02-backward-compatible-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "backward-compatible",
+        "in-short"
+      ],
+      "lessonId": "nb-backward-compatible",
+      "source": "ChatGPT Images"
     }
   }
 }
