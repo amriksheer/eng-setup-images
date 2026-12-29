@@ -48675,6 +48675,23 @@
       ],
       "lessonId": "nb-generous",
       "source": "ChatGPT Images"
+    },
+    "01-stubborn-in-short": {
+      "conceptId": "01-stubborn-in-short",
+      "family": "stubborn",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/stubborn/01-stubborn-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "stubborn",
+        "in-short"
+      ],
+      "lessonId": "nb-stubborn",
+      "source": "ChatGPT Images"
     }
   }
 }
