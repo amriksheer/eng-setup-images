@@ -50596,6 +50596,23 @@
       ],
       "lessonId": "nb-sore",
       "source": "ChatGPT Images"
+    },
+    "02-jet-lag-in-short": {
+      "conceptId": "02-jet-lag-in-short",
+      "family": "jet-lag",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/jet-lag/02-jet-lag-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "jet-lag",
+        "in-short"
+      ],
+      "lessonId": "nb-jet-lag",
+      "source": "ChatGPT Images"
     }
   }
 }
