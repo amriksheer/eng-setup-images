@@ -51616,6 +51616,23 @@
       ],
       "lessonId": "nb-failover",
       "source": "ChatGPT Images"
+    },
+    "02-circuit-breaker-in-short": {
+      "conceptId": "02-circuit-breaker-in-short",
+      "family": "circuit-breaker",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/circuit-breaker/02-circuit-breaker-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "circuit-breaker",
+        "in-short"
+      ],
+      "lessonId": "nb-circuit-breaker",
+      "source": "ChatGPT Images"
     }
   }
 }
