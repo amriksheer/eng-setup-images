@@ -48624,6 +48624,23 @@
       ],
       "lessonId": "nb-work-life-balance",
       "source": "ChatGPT Images"
+    },
+    "01-comfort-zone-in-short": {
+      "conceptId": "01-comfort-zone-in-short",
+      "family": "comfort-zone",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/comfort-zone/01-comfort-zone-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "comfort-zone",
+        "in-short"
+      ],
+      "lessonId": "nb-comfort-zone",
+      "source": "ChatGPT Images"
     }
   }
 }
