@@ -52569,6 +52569,23 @@
       ],
       "lessonId": "nb-guardrails",
       "source": "ChatGPT Images"
+    },
+    "02-drift-in-short": {
+      "conceptId": "02-drift-in-short",
+      "family": "drift",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/drift/02-drift-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "drift",
+        "in-short"
+      ],
+      "lessonId": "nb-drift",
+      "source": "ChatGPT Images"
     }
   }
 }
