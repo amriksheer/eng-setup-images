@@ -52654,6 +52654,23 @@
       ],
       "lessonId": "nb-prompt",
       "source": "ChatGPT Images"
+    },
+    "02-fine-tuning-in-short": {
+      "conceptId": "02-fine-tuning-in-short",
+      "family": "fine-tuning",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/fine-tuning/02-fine-tuning-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "fine-tuning",
+        "in-short"
+      ],
+      "lessonId": "nb-fine-tuning",
+      "source": "ChatGPT Images"
     }
   }
 }
