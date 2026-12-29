@@ -51906,6 +51906,23 @@
       ],
       "lessonId": "nb-hardcoded",
       "source": "ChatGPT Images"
+    },
+    "02-boilerplate-in-short": {
+      "conceptId": "02-boilerplate-in-short",
+      "family": "boilerplate",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/boilerplate/02-boilerplate-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "boilerplate",
+        "in-short"
+      ],
+      "lessonId": "nb-boilerplate",
+      "source": "ChatGPT Images"
     }
   }
 }
