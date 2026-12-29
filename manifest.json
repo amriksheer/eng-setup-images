@@ -51650,6 +51650,23 @@
       ],
       "lessonId": "nb-graceful-degradation",
       "source": "ChatGPT Images"
+    },
+    "02-canary-release-in-short": {
+      "conceptId": "02-canary-release-in-short",
+      "family": "canary-release",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/canary-release/02-canary-release-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "canary-release",
+        "in-short"
+      ],
+      "lessonId": "nb-canary-release",
+      "source": "ChatGPT Images"
     }
   }
 }
