@@ -53164,6 +53164,23 @@
       ],
       "lessonId": "nb-corrupted",
       "source": "ChatGPT Images"
+    },
+    "01-mismatch-in-short": {
+      "conceptId": "01-mismatch-in-short",
+      "family": "mismatch",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/mismatch/01-mismatch-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "mismatch",
+        "in-short"
+      ],
+      "lessonId": "nb-mismatch",
+      "source": "ChatGPT Images"
     }
   }
 }
