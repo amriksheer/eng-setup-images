@@ -49729,6 +49729,23 @@
       ],
       "lessonId": "nb-appointment",
       "source": "ChatGPT Images"
+    },
+    "01-improve-in-short": {
+      "conceptId": "01-improve-in-short",
+      "family": "improve",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/improve/01-improve-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "improve",
+        "in-short"
+      ],
+      "lessonId": "nb-improve",
+      "source": "ChatGPT Images"
     }
   }
 }
