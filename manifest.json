@@ -49865,6 +49865,23 @@
       ],
       "lessonId": "nb-owe",
       "source": "ChatGPT Images"
+    },
+    "01-borrow-in-short": {
+      "conceptId": "01-borrow-in-short",
+      "family": "borrow",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/borrow/01-borrow-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "borrow",
+        "in-short"
+      ],
+      "lessonId": "nb-borrow",
+      "source": "ChatGPT Images"
     }
   }
 }
