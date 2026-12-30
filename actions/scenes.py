@@ -150,15 +150,16 @@ def big_front(skin, hair, style="short", eyes=(1, 1), look=(0, 0), shut="down", 
         b = BLACK[0] if "black" in extra else SILVER[0]
         s += fill("M-65 -8 C-64 60 -46 100 0 104 C46 100 64 60 65 -8 C58 20 46 30 26 28 C10 22 -10 22 -26 28 C-46 30 -58 20 -65 -8 Z", b)
     whole, s = s, ""
+    beard = INK if style == "turban" else h                                   # under a turban, h is the cloth
     if cheeks:
         s += oval(-42, 28, 12, 8, cheeks) + oval(42, 28, 12, 8, cheeks)
     for i, k in enumerate((-1, 1)):
         s += eye(k * 28, 0, eyes[i], look, shut)
-        s += line(f"M{k * 43} {-24 - brow - angry * 3:.1f} Q{k * 29} {-31 - brow:.1f} {k * 15} {-24 - brow + angry * 9:.1f}", 7, h2 if hair != BLACK else h)
+        s += line(f"M{k * 43} {-24 - brow - angry * 3:.1f} Q{k * 29} {-31 - brow:.1f} {k * 15} {-24 - brow + angry * 9:.1f}", 7, beard if hair == BLACK or style == "turban" else h2)
     if nose:
         s += line("M0 8 Q7 24 -2 28", 5, d)
     if "moustache" in extra:
-        s += line("M-26 38 Q-10 28 0 34 Q10 28 26 38", 10, h)
+        s += line("M-26 38 Q-10 28 0 34 Q10 28 26 38", 10, beard)
     if "glasses" in extra:
         s += ring(-28, 0, 21, 4, INK) + ring(28, 0, 21, 4, INK) + line("M-7 -2 L7 -2", 4, INK)
     if "bindi" in extra:
