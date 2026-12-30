@@ -2,7 +2,7 @@
 """Builds a grid GIF: twelve actions, each one moving, with its English word.
 
 Run: python3 build-grid-gif.py            kitchen: watch-and-say-grid.gif
-     python3 build-grid-gif.py body       one set in its own folder: body/watch-and-say-grid-body.gif (also hand, office, where, which-way, how-much, when, up, out)
+     python3 build-grid-gif.py body       one set in its own folder: body/watch-and-say-grid-body.gif (also hand, office, where, which-way, how-much, when, up, out, on)
 
 The kitchen set uses the five pictures of draw-pictures.py and seven more drawn here. Every other set is drawn by
 <set>/draw-<set>.py, which gives TITLE, TILES and, if it needs another number of colours, COLOURS.
