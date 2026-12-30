@@ -230,3 +230,39 @@ def bust(skin, cloth, collar=None, wide=1.0):
     s = line("M0 60 L0 118", 44, skin[1])
     s += fill(f"M{-128 * wide:.0f} 230 C{-128 * wide:.0f} 140 {-84 * wide:.0f} 112 -26 104 Q0 128 26 104 C{84 * wide:.0f} 112 {128 * wide:.0f} 140 {128 * wide:.0f} 230 Z", cloth[0])
     return s + line("M-28 105 Q0 130 28 105", 8, collar or cloth[1])
+
+
+def limb(a, b, one, two, forward=True):
+    """The two angles of a bent limb that reaches from a to b; forward bends the middle joint to the right."""
+    dx, dy = b[0] - a[0], b[1] - a[1]
+    far = min(one + two - 1, max(abs(one - two) + 1, math.hypot(dx, dy)))
+    way = math.degrees(math.atan2(dx, dy))
+    k = 1 if forward else -1
+    first = math.degrees(math.acos((one * one + far * far - two * two) / (2 * one * far)))
+    second = math.degrees(math.acos((two * two + far * far - one * one) / (2 * two * far)))
+    return way + k * first, way - k * second
+
+
+def leg_to(person, q, foot, n="", forward=True):
+    """Bends one leg of the pose so that its foot stands on a point."""
+    j = person.joints(q)
+    q["th" + n], q["sh" + n] = limb(j["thigh" + n], foot, 150 * person.size, 150 * person.size, forward)
+    return q
+
+
+def arm_to(person, q, hand, n="", forward=False):
+    j = person.joints(q)
+    long = 112 * person.size * person.arms
+    q["ua" + n], q["la" + n] = limb(j["shoulder" + n], hand, long, long, forward)
+    return q
+
+
+def cloud(x, y, z=1.0, c=PALE):
+    return at(oval(-60, 10, 60, 40, c) + oval(0, -14, 66, 56, c) + oval(64, 10, 56, 40, c) + box(-110, 10, 224, 40, 20, c), x, y, z)
+
+
+def waves(y, c, p=0, size=14, long=160, bottom=960):
+    """Water from y down, with a wavy top that slides one wave to the left in a movement."""
+    x0 = -long * (1 + p % 1)
+    d = f"M{x0:.0f} {y} " + " ".join(f"q{long / 4:.0f} {-size} {long / 2:.0f} 0 t{long / 2:.0f} 0" for _ in range(int(960 / long) + 4))
+    return fill(d + f" V{bottom} H{x0:.0f} Z", c)
