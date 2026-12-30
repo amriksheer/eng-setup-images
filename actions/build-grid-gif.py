@@ -280,7 +280,7 @@ def main():
     else:
         folder = os.path.join(HERE, set_name)
         one = load(os.path.join(folder, f"draw-{set_name}.py"))
-        still = getattr(one, "STILL", False)
+        still = getattr(one, "STILL", False) is True
         build(one.TITLE, one.TILES, getattr(one, "COLOURS", COLOURS), os.path.join(folder, f"watch-and-say-grid-{set_name}.{'webp' if still else 'gif'}"),
               getattr(one, "COLS", COLS), still)
 
@@ -292,7 +292,14 @@ def build(heading, tiles, colours, out, cols=COLS, still=False):
     at = [(SIDE + (i % cols) * (tile_w + GAP), TOP + (i // cols) * (tile_h + GAP)) for i in range(len(tiles))]
     path = next(p for p in FONTS if os.path.exists(p))
     title, word = ImageFont.truetype(path, 28), ImageFont.truetype(path, 21)
-    small, tiny = ImageFont.truetype(path, 18), ImageFont.truetype(path, 16)          # for a word too long for its tile
+    sizes = [word, ImageFont.truetype(path, 18), ImageFont.truetype(path, 16)]          # the smaller two are for a word too long for its tile
+    room = tile_w - 6
+    long = [name for name, *_ in tiles if word.getlength(name) > room]
+    if len(long) > len(tiles) / 4:                                                      # many long words: one smaller size for the whole set
+        sizes = [f for f in sizes if all(f.getlength(name) <= room for name in long)] or sizes[-1:]
+
+    def fits(name):
+        return next((f for f in sizes if f.getlength(name) <= room), sizes[-1])
 
     count = 1 if still else round(SECONDS * FPS)
     svgs = []
@@ -314,8 +321,7 @@ def build(heading, tiles, colours, out, cols=COLS, still=False):
         d = ImageDraw.Draw(im)
         d.text((w / 2, TOP / 2 + 1), heading, font=title, fill=INK, anchor="mm")
         for (x, y), (name, *_) in zip(at, tiles):
-            fits = next(f for f in (word, small, tiny) if f is tiny or f.getlength(name) <= tile_w - 6)
-            d.text((x + tile_w / 2, y + tile_h - 13), name, font=fits, fill=INK, anchor="ms")
+            d.text((x + tile_w / 2, y + tile_h - 13), name, font=fits(name), fill=INK, anchor="ms")
         frames.append(im)
 
     if still:
