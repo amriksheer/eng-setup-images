@@ -56428,6 +56428,856 @@
       ],
       "lessonId": "nb-put-word",
       "source": "ChatGPT Images"
+    },
+    "02-go-word-in-short": {
+      "conceptId": "02-go-word-in-short",
+      "family": "go-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/go-word/02-go-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "go-word",
+        "in-short"
+      ],
+      "lessonId": "nb-go-word",
+      "source": "ChatGPT Images"
+    },
+    "02-come-word-in-short": {
+      "conceptId": "02-come-word-in-short",
+      "family": "come-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/come-word/02-come-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "come-word",
+        "in-short"
+      ],
+      "lessonId": "nb-come-word",
+      "source": "ChatGPT Images"
+    },
+    "02-give-word-in-short": {
+      "conceptId": "02-give-word-in-short",
+      "family": "give-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/give-word/02-give-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "give-word",
+        "in-short"
+      ],
+      "lessonId": "nb-give-word",
+      "source": "ChatGPT Images"
+    },
+    "02-keep-word-in-short": {
+      "conceptId": "02-keep-word-in-short",
+      "family": "keep-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/keep-word/02-keep-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "keep-word",
+        "in-short"
+      ],
+      "lessonId": "nb-keep-word",
+      "source": "ChatGPT Images"
+    },
+    "02-know-word-in-short": {
+      "conceptId": "02-know-word-in-short",
+      "family": "know-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/know-word/02-know-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "know-word",
+        "in-short"
+      ],
+      "lessonId": "nb-know-word",
+      "source": "ChatGPT Images"
+    },
+    "02-look-word-in-short": {
+      "conceptId": "02-look-word-in-short",
+      "family": "look-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/look-word/02-look-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "look-word",
+        "in-short"
+      ],
+      "lessonId": "nb-look-word",
+      "source": "ChatGPT Images"
+    },
+    "02-tell-word-in-short": {
+      "conceptId": "02-tell-word-in-short",
+      "family": "tell-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/tell-word/02-tell-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tell-word",
+        "in-short"
+      ],
+      "lessonId": "nb-tell-word",
+      "source": "ChatGPT Images"
+    },
+    "02-ask-word-in-short": {
+      "conceptId": "02-ask-word-in-short",
+      "family": "ask-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/ask-word/02-ask-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "ask-word",
+        "in-short"
+      ],
+      "lessonId": "nb-ask-word",
+      "source": "ChatGPT Images"
+    },
+    "02-feel-word-in-short": {
+      "conceptId": "02-feel-word-in-short",
+      "family": "feel-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/feel-word/02-feel-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "feel-word",
+        "in-short"
+      ],
+      "lessonId": "nb-feel-word",
+      "source": "ChatGPT Images"
+    },
+    "02-need-word-in-short": {
+      "conceptId": "02-need-word-in-short",
+      "family": "need-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/need-word/02-need-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "need-word",
+        "in-short"
+      ],
+      "lessonId": "nb-need-word",
+      "source": "ChatGPT Images"
+    },
+    "02-want-word-in-short": {
+      "conceptId": "02-want-word-in-short",
+      "family": "want-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/want-word/02-want-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "want-word",
+        "in-short"
+      ],
+      "lessonId": "nb-want-word",
+      "source": "ChatGPT Images"
+    },
+    "02-follow-word-in-short": {
+      "conceptId": "02-follow-word-in-short",
+      "family": "follow-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/follow-word/02-follow-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "follow-word",
+        "in-short"
+      ],
+      "lessonId": "nb-follow-word",
+      "source": "ChatGPT Images"
+    },
+    "02-catch-word-in-short": {
+      "conceptId": "02-catch-word-in-short",
+      "family": "catch-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/catch-word/02-catch-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "catch-word",
+        "in-short"
+      ],
+      "lessonId": "nb-catch-word",
+      "source": "ChatGPT Images"
+    },
+    "02-think-word-in-short": {
+      "conceptId": "02-think-word-in-short",
+      "family": "think-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/think-word/02-think-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "think-word",
+        "in-short"
+      ],
+      "lessonId": "nb-think-word",
+      "source": "ChatGPT Images"
+    },
+    "02-let-word-in-short": {
+      "conceptId": "02-let-word-in-short",
+      "family": "let-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/let-word/02-let-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "let-word",
+        "in-short"
+      ],
+      "lessonId": "nb-let-word",
+      "source": "ChatGPT Images"
+    },
+    "02-work-word-in-short": {
+      "conceptId": "02-work-word-in-short",
+      "family": "work-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/work-word/02-work-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "work-word",
+        "in-short"
+      ],
+      "lessonId": "nb-work-word",
+      "source": "ChatGPT Images"
+    },
+    "02-call-word-in-short": {
+      "conceptId": "02-call-word-in-short",
+      "family": "call-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/call-word/02-call-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "call-word",
+        "in-short"
+      ],
+      "lessonId": "nb-call-word",
+      "source": "ChatGPT Images"
+    },
+    "02-turn-word-in-short": {
+      "conceptId": "02-turn-word-in-short",
+      "family": "turn-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/turn-word/02-turn-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "turn-word",
+        "in-short"
+      ],
+      "lessonId": "nb-turn-word",
+      "source": "ChatGPT Images"
+    },
+    "02-set-word-in-short": {
+      "conceptId": "02-set-word-in-short",
+      "family": "set-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/set-word/02-set-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "set-word",
+        "in-short"
+      ],
+      "lessonId": "nb-set-word",
+      "source": "ChatGPT Images"
+    },
+    "02-run-word-in-short": {
+      "conceptId": "02-run-word-in-short",
+      "family": "run-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/run-word/02-run-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "run-word",
+        "in-short"
+      ],
+      "lessonId": "nb-run-word",
+      "source": "ChatGPT Images"
+    },
+    "02-pick-word-in-short": {
+      "conceptId": "02-pick-word-in-short",
+      "family": "pick-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/pick-word/02-pick-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "pick-word",
+        "in-short"
+      ],
+      "lessonId": "nb-pick-word",
+      "source": "ChatGPT Images"
+    },
+    "02-figure-sort-check-word-in-short": {
+      "conceptId": "02-figure-sort-check-word-in-short",
+      "family": "figure-sort-check-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/figure-sort-check-word/02-figure-sort-check-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "figure-sort-check-word",
+        "in-short"
+      ],
+      "lessonId": "nb-figure-sort-check-word",
+      "source": "ChatGPT Images"
+    },
+    "02-back-roll-wrap-word-in-short": {
+      "conceptId": "02-back-roll-wrap-word-in-short",
+      "family": "back-roll-wrap-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/back-roll-wrap-word/02-back-roll-wrap-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "back-roll-wrap-word",
+        "in-short"
+      ],
+      "lessonId": "nb-back-roll-wrap-word",
+      "source": "ChatGPT Images"
+    },
+    "02-push-point-break-word-in-short": {
+      "conceptId": "02-push-point-break-word-in-short",
+      "family": "push-point-break-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/push-point-break-word/02-push-point-break-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "push-point-break-word",
+        "in-short"
+      ],
+      "lessonId": "nb-push-point-break-word",
+      "source": "ChatGPT Images"
+    },
+    "02-fill-hand-hold-show-word-in-short": {
+      "conceptId": "02-fill-hand-hold-show-word-in-short",
+      "family": "fill-hand-hold-show-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/fill-hand-hold-show-word/02-fill-hand-hold-show-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "fill-hand-hold-show-word",
+        "in-short"
+      ],
+      "lessonId": "nb-fill-hand-hold-show-word",
+      "source": "ChatGPT Images"
+    },
+    "02-stick-settle-word-in-short": {
+      "conceptId": "02-stick-settle-word-in-short",
+      "family": "stick-settle-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/stick-settle-word/02-stick-settle-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "stick-settle-word",
+        "in-short"
+      ],
+      "lessonId": "nb-stick-settle-word",
+      "source": "ChatGPT Images"
+    },
+    "02-stand-word-in-short": {
+      "conceptId": "02-stand-word-in-short",
+      "family": "stand-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/stand-word/02-stand-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "stand-word",
+        "in-short"
+      ],
+      "lessonId": "nb-stand-word",
+      "source": "ChatGPT Images"
+    },
+    "02-sign-log-word-in-short": {
+      "conceptId": "02-sign-log-word-in-short",
+      "family": "sign-log-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/sign-log-word/02-sign-log-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sign-log-word",
+        "in-short"
+      ],
+      "lessonId": "nb-sign-log-word",
+      "source": "ChatGPT Images"
+    },
+    "02-move-word-in-short": {
+      "conceptId": "02-move-word-in-short",
+      "family": "move-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/move-word/02-move-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "move-word",
+        "in-short"
+      ],
+      "lessonId": "nb-move-word",
+      "source": "ChatGPT Images"
+    },
+    "02-drop-word-in-short": {
+      "conceptId": "02-drop-word-in-short",
+      "family": "drop-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/drop-word/02-drop-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "drop-word",
+        "in-short"
+      ],
+      "lessonId": "nb-drop-word",
+      "source": "ChatGPT Images"
+    },
+    "02-cut-word-in-short": {
+      "conceptId": "02-cut-word-in-short",
+      "family": "cut-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/cut-word/02-cut-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "cut-word",
+        "in-short"
+      ],
+      "lessonId": "nb-cut-word",
+      "source": "ChatGPT Images"
+    },
+    "02-pull-word-in-short": {
+      "conceptId": "02-pull-word-in-short",
+      "family": "pull-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/pull-word/02-pull-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "pull-word",
+        "in-short"
+      ],
+      "lessonId": "nb-pull-word",
+      "source": "ChatGPT Images"
+    },
+    "02-speed-slow-scale-word-in-short": {
+      "conceptId": "02-speed-slow-scale-word-in-short",
+      "family": "speed-slow-scale-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/speed-slow-scale-word/02-speed-slow-scale-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "speed-slow-scale-word",
+        "in-short"
+      ],
+      "lessonId": "nb-speed-slow-scale-word",
+      "source": "ChatGPT Images"
+    },
+    "02-shut-boot-start-word-in-short": {
+      "conceptId": "02-shut-boot-start-word-in-short",
+      "family": "shut-boot-start-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/shut-boot-start-word/02-shut-boot-start-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "shut-boot-start-word",
+        "in-short"
+      ],
+      "lessonId": "nb-shut-boot-start-word",
+      "source": "ChatGPT Images"
+    },
+    "02-write-note-word-in-short": {
+      "conceptId": "02-write-note-word-in-short",
+      "family": "write-note-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/write-note-word/02-write-note-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "write-note-word",
+        "in-short"
+      ],
+      "lessonId": "nb-write-note-word",
+      "source": "ChatGPT Images"
+    },
+    "02-clean-clear-word-in-short": {
+      "conceptId": "02-clean-clear-word-in-short",
+      "family": "clean-clear-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/clean-clear-word/02-clean-clear-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "clean-clear-word",
+        "in-short"
+      ],
+      "lessonId": "nb-clean-clear-word",
+      "source": "ChatGPT Images"
+    },
+    "02-deal-cope-account-word-in-short": {
+      "conceptId": "02-deal-cope-account-word-in-short",
+      "family": "deal-cope-account-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/deal-cope-account-word/02-deal-cope-account-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "deal-cope-account-word",
+        "in-short"
+      ],
+      "lessonId": "nb-deal-cope-account-word",
+      "source": "ChatGPT Images"
+    },
+    "02-pass-word-in-short": {
+      "conceptId": "02-pass-word-in-short",
+      "family": "pass-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/pass-word/02-pass-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "pass-word",
+        "in-short"
+      ],
+      "lessonId": "nb-pass-word",
+      "source": "ChatGPT Images"
+    },
+    "02-play-word-in-short": {
+      "conceptId": "02-play-word-in-short",
+      "family": "play-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/play-word/02-play-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "play-word",
+        "in-short"
+      ],
+      "lessonId": "nb-play-word",
+      "source": "ChatGPT Images"
+    },
+    "02-sit-sleep-wake-word-in-short": {
+      "conceptId": "02-sit-sleep-wake-word-in-short",
+      "family": "sit-sleep-wake-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/sit-sleep-wake-word/02-sit-sleep-wake-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sit-sleep-wake-word",
+        "in-short"
+      ],
+      "lessonId": "nb-sit-sleep-wake-word",
+      "source": "ChatGPT Images"
+    },
+    "02-wind-end-word-in-short": {
+      "conceptId": "02-wind-end-word-in-short",
+      "family": "wind-end-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/wind-end-word/02-wind-end-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "wind-end-word",
+        "in-short"
+      ],
+      "lessonId": "nb-wind-end-word",
+      "source": "ChatGPT Images"
+    },
+    "02-leave-word-in-short": {
+      "conceptId": "02-leave-word-in-short",
+      "family": "leave-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/leave-word/02-leave-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "leave-word",
+        "in-short"
+      ],
+      "lessonId": "nb-leave-word",
+      "source": "ChatGPT Images"
+    },
+    "02-find-word-in-short": {
+      "conceptId": "02-find-word-in-short",
+      "family": "find-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/find-word/02-find-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "find-word",
+        "in-short"
+      ],
+      "lessonId": "nb-find-word",
+      "source": "ChatGPT Images"
+    },
+    "02-bring-word-in-short": {
+      "conceptId": "02-bring-word-in-short",
+      "family": "bring-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/bring-word/02-bring-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "bring-word",
+        "in-short"
+      ],
+      "lessonId": "nb-bring-word",
+      "source": "ChatGPT Images"
+    },
+    "02-hang-fall-carry-word-in-short": {
+      "conceptId": "02-hang-fall-carry-word-in-short",
+      "family": "hang-fall-carry-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/hang-fall-carry-word/02-hang-fall-carry-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "hang-fall-carry-word",
+        "in-short"
+      ],
+      "lessonId": "nb-hang-fall-carry-word",
+      "source": "ChatGPT Images"
+    },
+    "02-miss-spend-borrow-in-short": {
+      "conceptId": "02-miss-spend-borrow-in-short",
+      "family": "miss-spend-borrow",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/miss-spend-borrow/02-miss-spend-borrow-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "miss-spend-borrow",
+        "in-short"
+      ],
+      "lessonId": "nb-miss-spend-borrow",
+      "source": "ChatGPT Images"
+    },
+    "02-fasten-word-in-short": {
+      "conceptId": "02-fasten-word-in-short",
+      "family": "fasten-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/fasten-word/02-fasten-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "fasten-word",
+        "in-short"
+      ],
+      "lessonId": "nb-fasten-word",
+      "source": "ChatGPT Images"
+    },
+    "02-suggest-recommend-mind-in-short": {
+      "conceptId": "02-suggest-recommend-mind-in-short",
+      "family": "suggest-recommend-mind",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/suggest-recommend-mind/02-suggest-recommend-mind-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "suggest-recommend-mind",
+        "in-short"
+      ],
+      "lessonId": "nb-suggest-recommend-mind",
+      "source": "ChatGPT Images"
+    },
+    "02-mean-happen-seem-in-short": {
+      "conceptId": "02-mean-happen-seem-in-short",
+      "family": "mean-happen-seem",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/mean-happen-seem/02-mean-happen-seem-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "mean-happen-seem",
+        "in-short"
+      ],
+      "lessonId": "nb-mean-happen-seem",
+      "source": "ChatGPT Images"
+    },
+    "01-self-intro-in-short": {
+      "conceptId": "01-self-intro-in-short",
+      "family": "self-intro",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/self-intro/01-self-intro-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "self-intro",
+        "in-short"
+      ],
+      "lessonId": "c-self-intro",
+      "source": "ChatGPT Images"
     }
   }
 }
