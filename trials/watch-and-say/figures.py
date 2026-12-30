@@ -207,8 +207,8 @@ class Person:
             s += line(path(sh, mid), 56 * z, cloth)
         return s
 
-    def draw(self, q, behind="", between="", asleep=False, mouth="smile", face="front"):
-        """`behind` is drawn first, `between` after the body and before the near arm."""
+    def draw(self, q, behind="", between="", asleep=False, mouth="smile", face="front", arms=True):
+        """`arms=False` leaves the arms for the tile to draw. `behind` is drawn first, `between` after the body and before the near arm."""
         j, z = self.joints(q), self.size
         hip, neck, head = j["hip"], j["neck"], j["head"]
         top, top2 = self.top
@@ -256,8 +256,10 @@ class Person:
             s += hd + self.arm("")
         elif q.get("ua", 0) > 120 and face != "back":
             s += self.arm("2") + self.arm("") + hd
-        else:
+        elif arms:
             s += hd + self.arm("2") + self.arm("")
+        else:
+            s += hd
         return s
 
 
