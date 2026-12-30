@@ -3,8 +3,9 @@
 
 Run: python3 draw-where.py        the grid GIF: python3 ../build-grid-gif.py where
 
-Positions, not actions, so everything else stays the same: the first eight tiles are one room, one box and one ball, drawn by the
-same functions, and only the ball's place changes ("between" needs a second copy of the box). The last four share one figure.
+Positions, not actions, so everything else stays the same: seven tiles are one room, one box and one ball, drawn by the same
+functions, and only the ball's place changes ("between" needs a second copy of the box). "at" and the last four share one figure:
+"at" is a point somebody has come to, which a ball and a box cannot show.
 What moves is always blue. Each tile arrives, settles and holds; the starts are staggered, and frame 0 shows all twelve settled.
 """
 import importlib.util
@@ -31,7 +32,7 @@ LID = GROUND - LEGS - BODY                      # the front edge of its top
 IN, OUT = .42, .94                              # the ball or figure has arrived by IN and holds until OUT
 
 
-# ---------- the room, the box and the ball: the same in all eight ----------
+# ---------- the room, the box and the ball: the same in all seven ----------
 def room():
     return box(0, 0, 960, 960, 0, WALL) + box(0, HORIZON, 960, 960 - HORIZON, 0, FLOOR)
 
@@ -81,7 +82,7 @@ def fall(t, h, times=((0, .5, 1), (.5, .8, .22), (.8, 1, .05))):
 REST = GROUND - R - 6                           # the ball's middle when it is on the floor beside or under the box
 
 
-# ---------- eight places for the ball ----------
+# ---------- seven places for the ball ----------
 def inside(p, m):
     t, _, z = when(p, .5)
     back, body, front = crate()
@@ -96,14 +97,6 @@ def on(p, m):
     back, body, front = crate()
     h = fall(t, 480)
     return room() + back + body + front + oval(480, LID - 20, 58 - .12 * h, 10 - .02 * h, SIDE) + ball(480, LID - 18 - R - h, 0, z)
-
-
-def at(p, m):
-    t, _, z = when(p, .7)
-    back, body, front = crate()
-    x = 480 - BOX_W / 2 - R - 44
-    x += -330 * (1 - slow(t))
-    return room() + back + body + front + oval(x, GROUND, 66 * z, 14, SHADE) + ball(x, REST, rolled(x), z)
 
 
 def under(p, m):
@@ -148,7 +141,7 @@ def against(p, m):
     return room() + back + body + front + oval(x, GROUND, 66 * z, 14, SHADE) + ball(x, REST - R * push * .5, rolled(x - stop) + 25, z, 1 - push, 1 + push * .5)
 
 
-# ---------- the figure: the same boy in all four ----------
+# ---------- the figure: the same boy in all five ----------
 Z = .7
 BOY = dict(skin=WHEAT, hair=BLACK, style="short", top=(BLUE, DEEP), bottom=("#33475B", "#26364A"), size=Z, big_head=1.25, shoe=INK)
 GREY = dict(skin=("#C9AEB2", "#B9999E"), hair=("#A5868B", "#A5868B"), style="short", top=("#D9C3C6", "#C9AEB2"), bottom=("#A5868B", "#957479"),
@@ -222,11 +215,30 @@ def aside(p, m):
     return s + person("front").draw(facing(480 - 335 * off, FEET - hop, ua=10 + 26 * off, la=6 + 62 * off, ua2=10, la2=8))
 
 
+def at(p, m):
+    """He walks up to a shop counter and stops at it. A point he has come to, so it is in the figure's half, not the ball and box."""
+    t, h = arrives(p, .7)
+    clerk = person("front", **dict(GREY, size=.66))
+    s = room() + box(548, 236, 24, 600, 0, SIDE) + box(916, 236, 24, 600, 0, SIDE)
+    s += clerk.draw(dict(x=748, y=655, ua=16, la=-10, th=70, sh=-40))
+    s += fill("M540 150 L948 150 L990 262 L498 262 Z", RED) + "".join(fill(f"M{a} 150 L{a + 51} 150 L{b + 61.5} 262 L{b} 262 Z", CREAM) for a, b in ((591, 559.5), (693, 682.5), (795, 805.5)))
+    s += oval(750, 838, 214, 16, SHADE) + box(556, 604, 384, 232, 4, FRONT) + box(590, 640, 316, 160, 4, SIDE) + box(532, 574, 428, 38, 8, TOP)
+    if t is None:
+        return s
+    x = -120 + 556 * t
+    s += oval(x + 8, 846, 84, 14, SHADE)
+    if t < 1:
+        return s + person().draw(walk(t * 2, x))
+    rest = ease(h / .16)                                                    # he stops, and one hand comes to rest on the counter
+    return s + person().draw(dict(x=436, y=FEET - 318 * Z, lean=3 * rest, ua=8 + 22 * rest, la=14 + 68 * rest, ua2=-6, la2=4, th=4, sh=0, th2=-5, sh2=-5))
+
+
 # word, picture, the part of the drawing the grid shows (x, y, width), movements per second, the moment for the still
 ALL, NEAR = (0, 84, 960), (60, 138, 840)
-TILES = [(w, d, NEAR if k < 8 else ALL, 1 / 3, 0) for k, (w, d) in enumerate((
+BALL = (inside, on, under, over, between, behind, against)
+TILES = [(w, d, NEAR if d in BALL else ALL, 1 / 3, 0) for w, d in (
     ("in", inside), ("on", on), ("at", at), ("under", under), ("over", over), ("between", between), ("behind", behind), ("against", against),
-    ("here", here), ("home", home), ("ahead", ahead), ("aside", aside)))]
+    ("here", here), ("home", home), ("ahead", ahead), ("aside", aside))]
 
 if __name__ == "__main__":
     spec = importlib.util.spec_from_file_location("grid", os.path.join(os.path.dirname(HERE), "build-grid-gif.py"))
