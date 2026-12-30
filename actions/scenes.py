@@ -42,7 +42,7 @@ def shadow(x, y, w, c, h=20):
     return oval(x, y, w, h, c)
 
 
-def marks(c, p, y=878, gap=240, length=110, way=-1, w=14):
+def marks(c, p, y=858, gap=240, length=110, way=-1, w=14):
     """Marks on the floor that slide past, one gap a movement."""
     return "".join(line(f"M{k * gap + way * gap * (p % 1):.0f} {y} l{length} 0", w, c) for k in range(-1, int(960 / gap) + 3))
 
