@@ -248,7 +248,7 @@ def save_stills(set_name, tiles, folder):
     pictures = render_all(f'<svg xmlns="http://www.w3.org/2000/svg" width="960" height="960" viewBox="0 0 960 960">{draw(p, wave(p))}</svg>'
                           for _, draw, _, _, p in tiles)
     for (name, *_), picture in zip(tiles, pictures):
-        out = os.path.join(folder, f"01-{set_name}-{name.replace(' ', '-')}.webp")
+        out = os.path.join(folder, f"01-{set_name}-{name.lower().replace(' ', '-')}.webp")
         picture.save(out, "WEBP", quality=90, method=6)
         print(f"{os.path.basename(out)}: {os.path.getsize(out) / 1024:.1f} KB, {Image.open(out).size}")
 
