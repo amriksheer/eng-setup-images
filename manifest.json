@@ -54728,6 +54728,856 @@
       ],
       "lessonId": "c-polite-questions",
       "source": "ChatGPT Images"
+    },
+    "01-so-do-i-in-short": {
+      "conceptId": "01-so-do-i-in-short",
+      "family": "so-do-i",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/so-do-i/01-so-do-i-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "so-do-i",
+        "in-short"
+      ],
+      "lessonId": "c-so-do-i",
+      "source": "ChatGPT Images"
+    },
+    "01-wh-questions-ing-in-short": {
+      "conceptId": "01-wh-questions-ing-in-short",
+      "family": "wh-questions-ing",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/wh-questions-ing/01-wh-questions-ing-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "wh-questions-ing",
+        "in-short"
+      ],
+      "lessonId": "c-wh-questions-ing",
+      "source": "ChatGPT Images"
+    },
+    "01-agree-react-in-short": {
+      "conceptId": "01-agree-react-in-short",
+      "family": "agree-react",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/agree-react/01-agree-react-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "agree-react",
+        "in-short"
+      ],
+      "lessonId": "c-agree-react",
+      "source": "ChatGPT Images"
+    },
+    "02-like-as-uses-in-short": {
+      "conceptId": "02-like-as-uses-in-short",
+      "family": "like-as-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/like-as-uses/02-like-as-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "like-as-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-like-as-uses",
+      "source": "ChatGPT Images"
+    },
+    "02-per-via-within-uses-in-short": {
+      "conceptId": "02-per-via-within-uses-in-short",
+      "family": "per-via-within-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/per-via-within-uses/02-per-via-within-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "per-via-within-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-per-via-within-uses",
+      "source": "ChatGPT Images"
+    },
+    "02-into-onto-uses-in-short": {
+      "conceptId": "02-into-onto-uses-in-short",
+      "family": "into-onto-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/into-onto-uses/02-into-onto-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "into-onto-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-into-onto-uses",
+      "source": "ChatGPT Images"
+    },
+    "02-across-along-uses-in-short": {
+      "conceptId": "02-across-along-uses-in-short",
+      "family": "across-along-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/across-along-uses/02-across-along-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "across-along-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-across-along-uses",
+      "source": "ChatGPT Images"
+    },
+    "01-t-present-simple-in-short": {
+      "conceptId": "01-t-present-simple-in-short",
+      "family": "t-present-simple",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/t-present-simple/01-t-present-simple-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "t-present-simple",
+        "in-short"
+      ],
+      "lessonId": "t-present-simple",
+      "source": "ChatGPT Images"
+    },
+    "01-verb-forms-in-short": {
+      "conceptId": "01-verb-forms-in-short",
+      "family": "verb-forms",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/verb-forms/01-verb-forms-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "verb-forms",
+        "in-short"
+      ],
+      "lessonId": "c-verb-forms",
+      "source": "ChatGPT Images"
+    },
+    "01-t-past-simple-in-short": {
+      "conceptId": "01-t-past-simple-in-short",
+      "family": "t-past-simple",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/t-past-simple/01-t-past-simple-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "t-past-simple",
+        "in-short"
+      ],
+      "lessonId": "t-past-simple",
+      "source": "ChatGPT Images"
+    },
+    "01-subject-it-past-in-short": {
+      "conceptId": "01-subject-it-past-in-short",
+      "family": "subject-it-past",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/subject-it-past/01-subject-it-past-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "subject-it-past",
+        "in-short"
+      ],
+      "lessonId": "c-subject-it-past",
+      "source": "ChatGPT Images"
+    },
+    "01-reach-arrive-in-short": {
+      "conceptId": "01-reach-arrive-in-short",
+      "family": "reach-arrive",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/reach-arrive/01-reach-arrive-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "reach-arrive",
+        "in-short"
+      ],
+      "lessonId": "c-reach-arrive",
+      "source": "ChatGPT Images"
+    },
+    "01-events-in-order-in-short": {
+      "conceptId": "01-events-in-order-in-short",
+      "family": "events-in-order",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/events-in-order/01-events-in-order-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "events-in-order",
+        "in-short"
+      ],
+      "lessonId": "c-events-in-order",
+      "source": "ChatGPT Images"
+    },
+    "01-t-future-simple-in-short": {
+      "conceptId": "01-t-future-simple-in-short",
+      "family": "t-future-simple",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/t-future-simple/01-t-future-simple-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "t-future-simple",
+        "in-short"
+      ],
+      "lessonId": "t-future-simple",
+      "source": "ChatGPT Images"
+    },
+    "01-going-to-in-short": {
+      "conceptId": "01-going-to-in-short",
+      "family": "going-to",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/going-to/01-going-to-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "going-to",
+        "in-short"
+      ],
+      "lessonId": "c-going-to",
+      "source": "ChatGPT Images"
+    },
+    "01-future-time-clauses-in-short": {
+      "conceptId": "01-future-time-clauses-in-short",
+      "family": "future-time-clauses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/future-time-clauses/01-future-time-clauses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "future-time-clauses",
+        "in-short"
+      ],
+      "lessonId": "c-future-time-clauses",
+      "source": "ChatGPT Images"
+    },
+    "01-t-present-continuous-in-short": {
+      "conceptId": "01-t-present-continuous-in-short",
+      "family": "t-present-continuous",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/t-present-continuous/01-t-present-continuous-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "t-present-continuous",
+        "in-short"
+      ],
+      "lessonId": "t-present-continuous",
+      "source": "ChatGPT Images"
+    },
+    "01-be-vs-being-now-in-short": {
+      "conceptId": "01-be-vs-being-now-in-short",
+      "family": "be-vs-being-now",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/be-vs-being-now/01-be-vs-being-now-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "be-vs-being-now",
+        "in-short"
+      ],
+      "lessonId": "c-be-vs-being-now",
+      "source": "ChatGPT Images"
+    },
+    "01-t-past-continuous-in-short": {
+      "conceptId": "01-t-past-continuous-in-short",
+      "family": "t-past-continuous",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/t-past-continuous/01-t-past-continuous-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "t-past-continuous",
+        "in-short"
+      ],
+      "lessonId": "t-past-continuous",
+      "source": "ChatGPT Images"
+    },
+    "01-t-future-continuous-in-short": {
+      "conceptId": "01-t-future-continuous-in-short",
+      "family": "t-future-continuous",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/t-future-continuous/01-t-future-continuous-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "t-future-continuous",
+        "in-short"
+      ],
+      "lessonId": "t-future-continuous",
+      "source": "ChatGPT Images"
+    },
+    "01-t-present-perfect-in-short": {
+      "conceptId": "01-t-present-perfect-in-short",
+      "family": "t-present-perfect",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/t-present-perfect/01-t-present-perfect-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "t-present-perfect",
+        "in-short"
+      ],
+      "lessonId": "t-present-perfect",
+      "source": "ChatGPT Images"
+    },
+    "01-trap-yesterday-in-short": {
+      "conceptId": "01-trap-yesterday-in-short",
+      "family": "trap-yesterday",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/trap-yesterday/01-trap-yesterday-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "trap-yesterday",
+        "in-short"
+      ],
+      "lessonId": "c-trap-yesterday",
+      "source": "ChatGPT Images"
+    },
+    "01-still-yet-already-in-short": {
+      "conceptId": "01-still-yet-already-in-short",
+      "family": "still-yet-already",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/still-yet-already/01-still-yet-already-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "still-yet-already",
+        "in-short"
+      ],
+      "lessonId": "c-still-yet-already",
+      "source": "ChatGPT Images"
+    },
+    "01-ever-once-twice-ago-in-short": {
+      "conceptId": "01-ever-once-twice-ago-in-short",
+      "family": "ever-once-twice-ago",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/ever-once-twice-ago/01-ever-once-twice-ago-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "ever-once-twice-ago",
+        "in-short"
+      ],
+      "lessonId": "c-ever-once-twice-ago",
+      "source": "ChatGPT Images"
+    },
+    "01-t-past-perfect-in-short": {
+      "conceptId": "01-t-past-perfect-in-short",
+      "family": "t-past-perfect",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/t-past-perfect/01-t-past-perfect-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "t-past-perfect",
+        "in-short"
+      ],
+      "lessonId": "t-past-perfect",
+      "source": "ChatGPT Images"
+    },
+    "01-t-future-perfect-in-short": {
+      "conceptId": "01-t-future-perfect-in-short",
+      "family": "t-future-perfect",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/t-future-perfect/01-t-future-perfect-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "t-future-perfect",
+        "in-short"
+      ],
+      "lessonId": "t-future-perfect",
+      "source": "ChatGPT Images"
+    },
+    "01-t-present-perfect-continuous-in-short": {
+      "conceptId": "01-t-present-perfect-continuous-in-short",
+      "family": "t-present-perfect-continuous",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/t-present-perfect-continuous/01-t-present-perfect-continuous-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "t-present-perfect-continuous",
+        "in-short"
+      ],
+      "lessonId": "t-present-perfect-continuous",
+      "source": "ChatGPT Images"
+    },
+    "01-trap-since-in-short": {
+      "conceptId": "01-trap-since-in-short",
+      "family": "trap-since",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/trap-since/01-trap-since-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "trap-since",
+        "in-short"
+      ],
+      "lessonId": "c-trap-since",
+      "source": "ChatGPT Images"
+    },
+    "01-how-long-in-short": {
+      "conceptId": "01-how-long-in-short",
+      "family": "how-long",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/how-long/01-how-long-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "how-long",
+        "in-short"
+      ],
+      "lessonId": "c-how-long",
+      "source": "ChatGPT Images"
+    },
+    "01-for-during-while-in-short": {
+      "conceptId": "01-for-during-while-in-short",
+      "family": "for-during-while",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/for-during-while/01-for-during-while-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "for-during-while",
+        "in-short"
+      ],
+      "lessonId": "c-for-during-while",
+      "source": "ChatGPT Images"
+    },
+    "01-t-past-perfect-continuous-in-short": {
+      "conceptId": "01-t-past-perfect-continuous-in-short",
+      "family": "t-past-perfect-continuous",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/t-past-perfect-continuous/01-t-past-perfect-continuous-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "t-past-perfect-continuous",
+        "in-short"
+      ],
+      "lessonId": "t-past-perfect-continuous",
+      "source": "ChatGPT Images"
+    },
+    "01-had-been-in-short": {
+      "conceptId": "01-had-been-in-short",
+      "family": "had-been",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/had-been/01-had-been-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "had-been",
+        "in-short"
+      ],
+      "lessonId": "c-had-been",
+      "source": "ChatGPT Images"
+    },
+    "01-t-future-perfect-continuous-in-short": {
+      "conceptId": "01-t-future-perfect-continuous-in-short",
+      "family": "t-future-perfect-continuous",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/t-future-perfect-continuous/01-t-future-perfect-continuous-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "t-future-perfect-continuous",
+        "in-short"
+      ],
+      "lessonId": "t-future-perfect-continuous",
+      "source": "ChatGPT Images"
+    },
+    "01-t-mixed-in-short": {
+      "conceptId": "01-t-mixed-in-short",
+      "family": "t-mixed",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/t-mixed/01-t-mixed-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "t-mixed",
+        "in-short"
+      ],
+      "lessonId": "t-mixed",
+      "source": "ChatGPT Images"
+    },
+    "01-clues-time-in-short": {
+      "conceptId": "01-clues-time-in-short",
+      "family": "clues-time",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/clues-time/01-clues-time-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "clues-time",
+        "in-short"
+      ],
+      "lessonId": "c-clues-time",
+      "source": "ChatGPT Images"
+    },
+    "01-tenses-aspects-in-short": {
+      "conceptId": "01-tenses-aspects-in-short",
+      "family": "tenses-aspects",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/tenses-aspects/01-tenses-aspects-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tenses-aspects",
+        "in-short"
+      ],
+      "lessonId": "tenses-aspects",
+      "source": "ChatGPT Images"
+    },
+    "01-perfect-continuous-in-short": {
+      "conceptId": "01-perfect-continuous-in-short",
+      "family": "perfect-continuous",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/perfect-continuous/01-perfect-continuous-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "perfect-continuous",
+        "in-short"
+      ],
+      "lessonId": "perfect-continuous",
+      "source": "ChatGPT Images"
+    },
+    "01-be-been-being-in-short": {
+      "conceptId": "01-be-been-being-in-short",
+      "family": "be-been-being",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/be-been-being/01-be-been-being-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "be-been-being",
+        "in-short"
+      ],
+      "lessonId": "be-been-being",
+      "source": "ChatGPT Images"
+    },
+    "01-have-has-had-in-short": {
+      "conceptId": "01-have-has-had-in-short",
+      "family": "have-has-had",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/have-has-had/01-have-has-had-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "have-has-had",
+        "in-short"
+      ],
+      "lessonId": "have-has-had",
+      "source": "ChatGPT Images"
+    },
+    "01-have-got-in-short": {
+      "conceptId": "01-have-got-in-short",
+      "family": "have-got",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/have-got/01-have-got-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "have-got",
+        "in-short"
+      ],
+      "lessonId": "c-have-got",
+      "source": "ChatGPT Images"
+    },
+    "01-get-uses-in-short": {
+      "conceptId": "01-get-uses-in-short",
+      "family": "get-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/get-uses/01-get-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "get-uses",
+        "in-short"
+      ],
+      "lessonId": "c-get-uses",
+      "source": "ChatGPT Images"
+    },
+    "02-housework-do-make-in-short": {
+      "conceptId": "02-housework-do-make-in-short",
+      "family": "housework-do-make",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/housework-do-make/02-housework-do-make-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "housework-do-make",
+        "in-short"
+      ],
+      "lessonId": "nb-housework-do-make",
+      "source": "ChatGPT Images"
+    },
+    "02-since-during-uses-in-short": {
+      "conceptId": "02-since-during-uses-in-short",
+      "family": "since-during-uses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/since-during-uses/02-since-during-uses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "since-during-uses",
+        "in-short"
+      ],
+      "lessonId": "nb-since-during-uses",
+      "source": "ChatGPT Images"
+    },
+    "01-modals-map-in-short": {
+      "conceptId": "01-modals-map-in-short",
+      "family": "modals-map",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/modals-map/01-modals-map-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "modals-map",
+        "in-short"
+      ],
+      "lessonId": "c-modals-map",
+      "source": "ChatGPT Images"
+    },
+    "01-m-can-in-short": {
+      "conceptId": "01-m-can-in-short",
+      "family": "m-can",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/m-can/01-m-can-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "m-can",
+        "in-short"
+      ],
+      "lessonId": "m-can",
+      "source": "ChatGPT Images"
+    },
+    "01-m-could-in-short": {
+      "conceptId": "01-m-could-in-short",
+      "family": "m-could",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/m-could/01-m-could-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "m-could",
+        "in-short"
+      ],
+      "lessonId": "m-could",
+      "source": "ChatGPT Images"
+    },
+    "01-m-will-in-short": {
+      "conceptId": "01-m-will-in-short",
+      "family": "m-will",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/m-will/01-m-will-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "m-will",
+        "in-short"
+      ],
+      "lessonId": "m-will",
+      "source": "ChatGPT Images"
+    },
+    "01-m-would-in-short": {
+      "conceptId": "01-m-would-in-short",
+      "family": "m-would",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/m-would/01-m-would-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "m-would",
+        "in-short"
+      ],
+      "lessonId": "m-would",
+      "source": "ChatGPT Images"
+    },
+    "01-m-should-in-short": {
+      "conceptId": "01-m-should-in-short",
+      "family": "m-should",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/m-should/01-m-should-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "m-should",
+        "in-short"
+      ],
+      "lessonId": "m-should",
+      "source": "ChatGPT Images"
+    },
+    "01-m-must-in-short": {
+      "conceptId": "01-m-must-in-short",
+      "family": "m-must",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/m-must/01-m-must-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "m-must",
+        "in-short"
+      ],
+      "lessonId": "m-must",
+      "source": "ChatGPT Images"
     }
   }
 }
