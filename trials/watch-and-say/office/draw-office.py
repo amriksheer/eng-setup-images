@@ -204,8 +204,8 @@ def phone(p, m):
     s += woman.draw(dict(x=430, y=800, ua=36, la=176, ua2=22, la2=-50, head=tilt), mouth="open" if talk else "smile")
     hx, hy = woman.at["hand"]
     ex, ey = woman.at["head"]
-    s += line(f"M{ex + 98:.0f} {ey - 10:.0f} Q{ex + 150:.0f} {ey + 60:.0f} {ex + 92:.0f} {ey + 112:.0f}", 32, INK)
-    s += line(f"M{ex + 92:.0f} {ey - 18:.0f} L{ex + 100:.0f} {ey + 8:.0f}", 50, INK) + line(f"M{ex + 80:.0f} {ey + 104:.0f} L{ex + 94:.0f} {ey + 112:.0f}", 46, INK)
+    s += line(f"M{ex + 98:.0f} {ey - 10:.0f} Q{ex + 150:.0f} {ey + 60:.0f} {ex + 92:.0f} {ey + 112:.0f}", 32, RED[0])
+    s += line(f"M{ex + 92:.0f} {ey - 18:.0f} L{ex + 100:.0f} {ey + 8:.0f}", 50, RED[0]) + line(f"M{ex + 80:.0f} {ey + 104:.0f} L{ex + 94:.0f} {ey + 112:.0f}", 46, RED[0])
     for k in range(3):
         yy = ey + 26 + 24 * k
         s += line(f"M{ex + 150:.0f} {yy:.0f} L{ex + 112:.0f} {yy - 2:.0f}", 27, c)
