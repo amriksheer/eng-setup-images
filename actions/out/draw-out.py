@@ -3,8 +3,9 @@
 
 Run: python3 draw-out.py        the grid GIF: python3 ../build-grid-gif.py out
 
-As in ../up, every phrase has a scene of its own and is drawn by what it means: "leave out" is the child who gets no balloon, "find out"
-is a trail that is followed to its end, "work out" is exercise, "look out" is a warning just in time.
+As in ../up, every phrase has a scene of its own and is drawn by what it means, and only phrases whose meaning still goes out are here:
+"leave out" is the child who gets no balloon, "find out" is a trail that is followed to its end, "look out" is a warning just in time,
+"push out" is a shove over the edge of a ring. Left out: "work out" (exercise goes nowhere) and "bring out" (only a woman who serves a cake).
 The room, the clock of a tile and the small helpers come from ../up/draw-up.py, the hand with the pen from ../office/draw-office.py.
 """
 import importlib.util
@@ -16,7 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(HERE))
 from figures import (BLACK, BROWN, DARK, FAIR, GREEN, INK, NAVY, ORANGE, PURPLE, RED, STONE, WHEAT, WHITE, WOOD, YELLOW,  # noqa: E402
-                     Person, box, fill, group, line, oval, pose_at)
+                     Person, box, fill, flip, group, line, oval, pose_at)
 
 spec = importlib.util.spec_from_file_location("draw_up", os.path.join(os.path.dirname(HERE), "up", "draw-up.py"))
 up = importlib.util.module_from_spec(spec)
@@ -112,29 +113,48 @@ def put_out(q):
     return s + pail + arm + oval(812, 268, 62, 58, c) + line("M800 250 L744 262", 44, c) + line("M806 292 L752 306", 44, c)
 
 
-def cake():
-    s = oval(0, 60, 190, 30, STONE[1]) + oval(0, 52, 190, 30, PAPER) + box(-130, -60, 260, 110, 20, "#F3A6B4") + box(-130, -60, 260, 44, 20, PAPER)
-    s += "".join(oval(-104 + 52 * k, -18, 25, 20, PAPER) for k in range(5))
-    for k in range(3):
-        s += box(-70 + 62 * k, -100, 16, 42, 4, (NAVY[0], GREEN[0], NAVY[0])[k]) + oval(-62 + 62 * k, -114, 11, 17, YELLOW[0])
-    return s
+def pick_out(q):
+    """A crate of green apples and one red one: the hand takes that one, moves it out, and leaves a hole."""
+    c, d = DARK
+    near = go(q, .04, .24) - go(q, .97, 1)
+    shut = go(q, .22, .32)
+    t = go(q, .34, .62)
+    if q > .97:
+        t = shut = 0
+    s = box(0, 0, 960, 960, 0, AQUA[0]) + box(38, 200, 560, 590, 26, "#6BB0A6") + box(30, 186, 560, 590, 26, WOOD[1]) + box(58, 214, 504, 534, 14, "#7A4526")
+    for k in range(9):
+        x, y = 146 + 164 * (k % 3), 314 + 167 * (k // 3)
+        if k != 5:
+            s += oval(x, y, 74, 74, GREEN[0]) + oval(x - 24, y - 28, 17, 13, "#8FCFA8") + line(f"M{x + 4} {y - 10} L{x + 14} {y - 34}", 9, "#5C3420")
+    x, y = 474 + 206 * t, 481 - 30 * t
+    apple = oval(0, 0, 74, 74, RED[0]) + oval(-24, -28, 17, 13, "#F2A092") + line("M4 -10 L14 -34", 9, "#5C3420")
+    o = 98 - 36 * shut                                                      # thumb and finger, open round the apple, then closed on it
+    h = forearm(1240, 760, 760, 520, c, YELLOW)
+    for v, u in ((640, 640), (600, 620), (556, 606)):
+        h += line(f"M750 {v - 40} L{u} {v}", 62, c)
+    h += line("M700 612 L640 628 M700 570 L626 584", 5, d) + fill("M640 330 C740 320 850 420 840 540 C820 640 700 660 640 580 C600 520 590 400 640 330 Z", c)
+    h += finger(((690, 580), (540, 650 + o / 3), (346, 496 + o)), 62, c, NAIL[DARK]) + line(f"M660 380 Q540 {260 - o / 2:.0f} 440 {290 - o:.0f} L345 {404 - o:.0f}", 60, c) + oval(338, 410 - o, 15, 19, NAIL[DARK])
+    return s + group(apple, f"translate({x:.0f} {y:.0f})") + group(h, f"translate({x + 460 * (1 - near):.0f} {y + 60 * (1 - near):.0f}) scale(.86) translate(-344 -450)")
 
 
-def bring_out(q):
-    """She comes out of the kitchen with a cake, towards us."""
-    t = go(q, .06, .66) - go(q, .97, 1)
-    z = .52 + .5 * t
-    woman = Person(BROWN, BLACK, "bun", GREEN, GREEN, view="front", extra="earring bindi", legs="saree", scarf=PURPLE[0], size=z, shoe="#5C3420")
-    s = room(MIST, 740)
-    s += box(256, 96, 448, 660, 10, WOOD[1]) + box(292, 132, 376, 624, 0, "#F6D9A8") + box(292, 690, 376, 66, 0, WOOD[0])
-    s += box(560, 420, 108, 272, 0, STONE[1]) + box(560, 400, 108, 24, 0, STONE[0]) + box(580, 330, 74, 70, 14, RED[0]) + box(292, 260, 96, 18, 0, WOOD[1]) + box(304, 206, 40, 54, 8, ORANGE[0]) + box(350, 216, 32, 44, 8, NAVY[0])
-    feet = 752 + 210 * t
-    k = math.sin(8 * math.pi * part(q, .06, .66)) if t < 1 else 0
-    s += shade(480, feet + 4, 190 * z, "#8DA3CC")
-    s += woman.draw(dict(x=480, y=feet - 316 * z + 8 * abs(k), ua=30, la=-30, th=4 + 5 * k, th2=4 - 5 * k, sh=0, lean=1.5 * k), mouth="open")
-    (ax, ay), (bx, by) = woman.at["hand"], woman.at["hand2"]
-    s += group(cake(), f"translate({(ax + bx) / 2:.0f} {(ay + by) / 2 - 56 * z:.0f}) scale({z * 1.12:.3f})")
-    return s + oval(ax + 40 * z, ay - 2, 28 * z, 24 * z, BROWN[0]) + oval(bx - 40 * z, by - 2, 28 * z, 24 * z, BROWN[0])
+def push_out(q):
+    """Two wrestlers in a ring: one shoves, the other slides over the edge and lands outside it."""
+    strong = Person(BROWN, BLACK, "short", RED, NAVY, extra="moustache", legs="shorts", size=.94, width=1.14, shoe=None)
+    other = Person(FAIR, BLACK, "short", YELLOW, NAVY, legs="shorts", size=.9, shoe=None)
+    s = box(0, 0, 960, 960, 0, DUSK[0]) + box(0, 690, 960, 270, 0, DUSK[1])
+    back, s = s, oval(262, 838, 372, 98, PAPER) + oval(262, 838, 344, 82, "#F3C592")
+    t = go(q, .2, .5) if q < .97 else 0
+    fall = go(q, .44, .6) if q < .97 else 0
+    shake = 6 * math.sin(20 * math.pi * q) if q < .2 else 0
+    x1, x2 = 130 + 230 * t + shake, 440 + 300 * t + shake                   # the second one looks at the first, so he is drawn turned round
+    hold = dict(x=960 - x2, y=FEET - 258, lean=20 - 44 * t, head=-10, ua=70 + 34 * t, la=84 + 40 * t, ua2=80 + 50 * t, la2=80 + 62 * t, th=20 + 40 * t, sh=-24 + 40 * t, th2=-20 + 30 * t, sh2=-34 + 20 * t)
+    down = dict(x=960 - 846, y=FEET - 14, lean=-22, head=10, ua=-40, la=-16, ua2=110, la2=140, th=122, sh=22, th2=108, sh2=44)
+    s += shade(x2 + 10, 862, 110 + 20 * fall, "#5F9BB4" if x2 > 610 else "#D29A5B", 16)
+    push = dict(x=x1, y=FEET - 268, lean=26, head=-12, ua=74, la=86, ua2=82, la2=86, th=34, sh=-12, th2=-22, sh2=-40)
+    rest = dict(push, lean=8, ua=70, la=84, ua2=78, la2=84, th=12, sh=-4, th2=-10, sh2=-14, y=FEET - 278, head=0)
+    s += shade(x1, 862, 120, "#D29A5B", 16) + flip(other.draw(pose_at(fall, (0, hold), (1, down)))) + strong.draw(pose_at(go(q, .54, .68) if q < .97 else 0, (0, push), (1, rest)))
+    s += burst(860, FEET - 10, 110, 156, (40, 64, 88), PAPER, 16) if .57 < q < .72 else ""
+    return back + group(s, "translate(-54 0)")
 
 
 def bird(flap):
@@ -240,29 +260,6 @@ def fill_out(q):
     return s + group(office.pen_hand(BROWN, YELLOW, RED), f"translate({tip[0]:.0f} {tip[1]:.0f}) scale(.9)")
 
 
-def work_out(q):
-    """He exercises: the bar goes up, and up again."""
-    k = (1 - math.cos(4 * math.pi * q)) / 2
-    man = Person(WHEAT, BLACK, "short", RED, NAVY, view="front", extra="moustache", legs="shorts", size=.94, width=1.16, shoe="#F4EFE4", arms=1.0)
-    low = dict(x=480, y=FEET - 262, ua=70, la=176, th=20, sh=-4)
-    high = dict(x=480, y=FEET - 278, ua=146, la=174, th=12, sh=4)
-    pose = pose_at(k, (0, low), (1, high))
-    s = room(SKY, 780) + shade(480, 852, 220, "#6FA5C4")
-    man.joints(pose)
-    (ax, ay), (bx, by) = man.at["hand"], man.at["hand2"]
-    y = (ay + by) / 2
-    bar = line(f"M150 {y:.0f} L810 {y:.0f}", 20, "#7D8B95")
-    for x in (150, 810):
-        d = 1 if x > 480 else -1
-        bar += box(x - 22 - 28 * d, y - 74, 44, 148, 12, NAVY[1]) + box(x - 22 + 20 * d, y - 104, 44, 208, 14, INK)
-    s += bar + man.draw(pose, mouth="smile")
-    s += line(f"M{ax - 28:.0f} {y:.0f} L{ax + 28:.0f} {y:.0f} M{bx - 28:.0f} {y:.0f} L{bx + 28:.0f} {y:.0f}", 40, WHEAT[0])
-    hx, hy = man.at["head"]
-    s += line(f"M{hx - 60:.0f} {hy - 40:.0f} Q{hx:.0f} {hy - 56:.0f} {hx + 60:.0f} {hy - 40:.0f}", 20, YELLOW[0])
-    u = (2 * q) % 1
-    return s + "".join(oval(hx + a * (96 + 40 * u), hy - 10 + 60 * u, 10, 15, WATER) for a in (-1, 1))
-
-
 def pot(broken=False):
     if broken:
         s = fill("M-150 40 L-120 -30 L-70 10 L-40 40 Z M40 40 L60 -34 L120 -10 L150 40 Z", "#C8643A") + fill("M-90 40 C-60 -20 50 -24 90 40 Z", "#6B4326")
@@ -323,9 +320,9 @@ def call_out(q):
 
 TILES = tiles((
     ("go out", go_out, .72), ("come out", come_out, .80), ("take out", take_out, .76),
-    ("put out", put_out, .56), ("bring out", bring_out, .84), ("let out", let_out, .62),
-    ("leave out", leave_out, .74), ("find out", find_out, .80), ("fill out", fill_out, .66),
-    ("work out", work_out, .25), ("look out", look_out, .58), ("call out", call_out, .88)))
+    ("put out", put_out, .56), ("pick out", pick_out, .78), ("push out", push_out, .72),
+    ("let out", let_out, .62), ("leave out", leave_out, .74), ("find out", find_out, .80),
+    ("fill out", fill_out, .66), ("look out", look_out, .58), ("call out", call_out, .88)))
 
 if __name__ == "__main__":
     up.grid.save_stills("out", TILES, HERE)
