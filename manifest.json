@@ -55578,6 +55578,856 @@
       ],
       "lessonId": "m-must",
       "source": "ChatGPT Images"
+    },
+    "01-m-have-to-in-short": {
+      "conceptId": "01-m-have-to-in-short",
+      "family": "m-have-to",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/m-have-to/01-m-have-to-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "m-have-to",
+        "in-short"
+      ],
+      "lessonId": "m-have-to",
+      "source": "ChatGPT Images"
+    },
+    "01-m-may-in-short": {
+      "conceptId": "01-m-may-in-short",
+      "family": "m-may",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/m-may/01-m-may-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "m-may",
+        "in-short"
+      ],
+      "lessonId": "m-may",
+      "source": "ChatGPT Images"
+    },
+    "01-m-might-in-short": {
+      "conceptId": "01-m-might-in-short",
+      "family": "m-might",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/m-might/01-m-might-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "m-might",
+        "in-short"
+      ],
+      "lessonId": "m-might",
+      "source": "ChatGPT Images"
+    },
+    "01-clues-modals-in-short": {
+      "conceptId": "01-clues-modals-in-short",
+      "family": "clues-modals",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/clues-modals/01-clues-modals-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "clues-modals",
+        "in-short"
+      ],
+      "lessonId": "c-clues-modals",
+      "source": "ChatGPT Images"
+    },
+    "01-modal-verbs-in-short": {
+      "conceptId": "01-modal-verbs-in-short",
+      "family": "modal-verbs",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/modal-verbs/01-modal-verbs-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "modal-verbs",
+        "in-short"
+      ],
+      "lessonId": "modal-verbs",
+      "source": "ChatGPT Images"
+    },
+    "01-used-to-in-short": {
+      "conceptId": "01-used-to-in-short",
+      "family": "used-to",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/used-to/01-used-to-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "used-to",
+        "in-short"
+      ],
+      "lessonId": "c-used-to",
+      "source": "ChatGPT Images"
+    },
+    "01-been-vs-being-in-short": {
+      "conceptId": "01-been-vs-being-in-short",
+      "family": "been-vs-being",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/been-vs-being/01-been-vs-being-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "been-vs-being",
+        "in-short"
+      ],
+      "lessonId": "c-been-vs-being",
+      "source": "ChatGPT Images"
+    },
+    "01-passive-voice-in-short": {
+      "conceptId": "01-passive-voice-in-short",
+      "family": "passive-voice",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/passive-voice/01-passive-voice-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "passive-voice",
+        "in-short"
+      ],
+      "lessonId": "passive-voice",
+      "source": "ChatGPT Images"
+    },
+    "01-have-it-done-in-short": {
+      "conceptId": "01-have-it-done-in-short",
+      "family": "have-it-done",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/have-it-done/01-have-it-done-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "have-it-done",
+        "in-short"
+      ],
+      "lessonId": "c-have-it-done",
+      "source": "ChatGPT Images"
+    },
+    "01-big-picture-in-short": {
+      "conceptId": "01-big-picture-in-short",
+      "family": "big-picture",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/big-picture/01-big-picture-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "big-picture",
+        "in-short"
+      ],
+      "lessonId": "c-big-picture",
+      "source": "ChatGPT Images"
+    },
+    "01-verb-to-vs-ing-in-short": {
+      "conceptId": "01-verb-to-vs-ing-in-short",
+      "family": "verb-to-vs-ing",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/verb-to-vs-ing/01-verb-to-vs-ing-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "verb-to-vs-ing",
+        "in-short"
+      ],
+      "lessonId": "c-verb-to-vs-ing",
+      "source": "ChatGPT Images"
+    },
+    "01-gerunds-infinitives-in-short": {
+      "conceptId": "01-gerunds-infinitives-in-short",
+      "family": "gerunds-infinitives",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/gerunds-infinitives/01-gerunds-infinitives-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "gerunds-infinitives",
+        "in-short"
+      ],
+      "lessonId": "gerunds-infinitives",
+      "source": "ChatGPT Images"
+    },
+    "01-make-vs-do-in-short": {
+      "conceptId": "01-make-vs-do-in-short",
+      "family": "make-vs-do",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/make-vs-do/01-make-vs-do-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "make-vs-do",
+        "in-short"
+      ],
+      "lessonId": "c-make-vs-do",
+      "source": "ChatGPT Images"
+    },
+    "01-say-tell-speak-talk-in-short": {
+      "conceptId": "01-say-tell-speak-talk-in-short",
+      "family": "say-tell-speak-talk",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/say-tell-speak-talk/01-say-tell-speak-talk-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "say-tell-speak-talk",
+        "in-short"
+      ],
+      "lessonId": "c-say-tell-speak-talk",
+      "source": "ChatGPT Images"
+    },
+    "01-look-see-watch-in-short": {
+      "conceptId": "01-look-see-watch-in-short",
+      "family": "look-see-watch",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/look-see-watch/01-look-see-watch-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "look-see-watch",
+        "in-short"
+      ],
+      "lessonId": "c-look-see-watch",
+      "source": "ChatGPT Images"
+    },
+    "01-bring-take-come-go-in-short": {
+      "conceptId": "01-bring-take-come-go-in-short",
+      "family": "bring-take-come-go",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/bring-take-come-go/01-bring-take-come-go-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "bring-take-come-go",
+        "in-short"
+      ],
+      "lessonId": "c-bring-take-come-go",
+      "source": "ChatGPT Images"
+    },
+    "01-remember-remind-forget-in-short": {
+      "conceptId": "01-remember-remind-forget-in-short",
+      "family": "remember-remind-forget",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/remember-remind-forget/01-remember-remind-forget-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "remember-remind-forget",
+        "in-short"
+      ],
+      "lessonId": "c-remember-remind-forget",
+      "source": "ChatGPT Images"
+    },
+    "01-comparing-things-in-short": {
+      "conceptId": "01-comparing-things-in-short",
+      "family": "comparing-things",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/comparing-things/01-comparing-things-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "comparing-things",
+        "in-short"
+      ],
+      "lessonId": "c-comparing-things",
+      "source": "ChatGPT Images"
+    },
+    "01-quantity-comparison-in-short": {
+      "conceptId": "01-quantity-comparison-in-short",
+      "family": "quantity-comparison",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/quantity-comparison/01-quantity-comparison-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "quantity-comparison",
+        "in-short"
+      ],
+      "lessonId": "quantity-comparison",
+      "source": "ChatGPT Images"
+    },
+    "01-much-many-more-most-in-short": {
+      "conceptId": "01-much-many-more-most-in-short",
+      "family": "much-many-more-most",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/much-many-more-most/01-much-many-more-most-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "much-many-more-most",
+        "in-short"
+      ],
+      "lessonId": "c-much-many-more-most",
+      "source": "ChatGPT Images"
+    },
+    "01-few-little-in-short": {
+      "conceptId": "01-few-little-in-short",
+      "family": "few-little",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/few-little/01-few-little-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "few-little",
+        "in-short"
+      ],
+      "lessonId": "c-few-little",
+      "source": "ChatGPT Images"
+    },
+    "01-too-enough-so-such-in-short": {
+      "conceptId": "01-too-enough-so-such-in-short",
+      "family": "too-enough-so-such",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/too-enough-so-such/01-too-enough-so-such-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "too-enough-so-such",
+        "in-short"
+      ],
+      "lessonId": "c-too-enough-so-such",
+      "source": "ChatGPT Images"
+    },
+    "01-other-another-else-in-short": {
+      "conceptId": "01-other-another-else-in-short",
+      "family": "other-another-else",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/other-another-else/01-other-another-else-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "other-another-else",
+        "in-short"
+      ],
+      "lessonId": "c-other-another-else",
+      "source": "ChatGPT Images"
+    },
+    "01-trap-advice-in-short": {
+      "conceptId": "01-trap-advice-in-short",
+      "family": "trap-advice",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/trap-advice/01-trap-advice-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "trap-advice",
+        "in-short"
+      ],
+      "lessonId": "c-trap-advice",
+      "source": "ChatGPT Images"
+    },
+    "01-limits-and-amounts-in-short": {
+      "conceptId": "01-limits-and-amounts-in-short",
+      "family": "limits-and-amounts",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/limits-and-amounts/01-limits-and-amounts-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "limits-and-amounts",
+        "in-short"
+      ],
+      "lessonId": "c-limits-and-amounts",
+      "source": "ChatGPT Images"
+    },
+    "01-amounts-and-averages-in-short": {
+      "conceptId": "01-amounts-and-averages-in-short",
+      "family": "amounts-and-averages",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/amounts-and-averages/01-amounts-and-averages-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "amounts-and-averages",
+        "in-short"
+      ],
+      "lessonId": "c-amounts-and-averages",
+      "source": "ChatGPT Images"
+    },
+    "01-degree-and-how-much-more-in-short": {
+      "conceptId": "01-degree-and-how-much-more-in-short",
+      "family": "degree-and-how-much-more",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/degree-and-how-much-more/01-degree-and-how-much-more-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "degree-and-how-much-more",
+        "in-short"
+      ],
+      "lessonId": "c-degree-and-how-much-more",
+      "source": "ChatGPT Images"
+    },
+    "01-how-often-and-time-points-in-short": {
+      "conceptId": "01-how-often-and-time-points-in-short",
+      "family": "how-often-and-time-points",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/how-often-and-time-points/01-how-often-and-time-points-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "how-often-and-time-points",
+        "in-short"
+      ],
+      "lessonId": "c-how-often-and-time-points",
+      "source": "ChatGPT Images"
+    },
+    "01-words-ending-in-back-in-short": {
+      "conceptId": "01-words-ending-in-back-in-short",
+      "family": "words-ending-in-back",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/words-ending-in-back/01-words-ending-in-back-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "words-ending-in-back",
+        "in-short"
+      ],
+      "lessonId": "c-words-ending-in-back",
+      "source": "ChatGPT Images"
+    },
+    "01-word-building-in-short": {
+      "conceptId": "01-word-building-in-short",
+      "family": "word-building",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/word-building/01-word-building-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "word-building",
+        "in-short"
+      ],
+      "lessonId": "c-word-building",
+      "source": "ChatGPT Images"
+    },
+    "01-conditionals-in-short": {
+      "conceptId": "01-conditionals-in-short",
+      "family": "conditionals",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/conditionals/01-conditionals-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "conditionals",
+        "in-short"
+      ],
+      "lessonId": "conditionals",
+      "source": "ChatGPT Images"
+    },
+    "01-if-unless-incase-in-short": {
+      "conceptId": "01-if-unless-incase-in-short",
+      "family": "if-unless-incase",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/if-unless-incase/01-if-unless-incase-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "if-unless-incase",
+        "in-short"
+      ],
+      "lessonId": "c-if-unless-incase",
+      "source": "ChatGPT Images"
+    },
+    "01-than-then-whether-in-short": {
+      "conceptId": "01-than-then-whether-in-short",
+      "family": "than-then-whether",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/than-then-whether/01-than-then-whether-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "than-then-whether",
+        "in-short"
+      ],
+      "lessonId": "c-than-then-whether",
+      "source": "ChatGPT Images"
+    },
+    "01-who-which-that-in-short": {
+      "conceptId": "01-who-which-that-in-short",
+      "family": "who-which-that",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/who-which-that/01-who-which-that-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "who-which-that",
+        "in-short"
+      ],
+      "lessonId": "c-who-which-that",
+      "source": "ChatGPT Images"
+    },
+    "01-relative-clauses-in-short": {
+      "conceptId": "01-relative-clauses-in-short",
+      "family": "relative-clauses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/relative-clauses/01-relative-clauses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "relative-clauses",
+        "in-short"
+      ],
+      "lessonId": "relative-clauses",
+      "source": "ChatGPT Images"
+    },
+    "01-although-despite-in-short": {
+      "conceptId": "01-although-despite-in-short",
+      "family": "although-despite",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/although-despite/01-although-despite-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "although-despite",
+        "in-short"
+      ],
+      "lessonId": "c-although-despite",
+      "source": "ChatGPT Images"
+    },
+    "01-because-so-therefore-in-short": {
+      "conceptId": "01-because-so-therefore-in-short",
+      "family": "because-so-therefore",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/because-so-therefore/01-because-so-therefore-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "because-so-therefore",
+        "in-short"
+      ],
+      "lessonId": "c-because-so-therefore",
+      "source": "ChatGPT Images"
+    },
+    "01-c-reported-speech-in-short": {
+      "conceptId": "01-c-reported-speech-in-short",
+      "family": "c-reported-speech",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/c-reported-speech/01-c-reported-speech-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "c-reported-speech",
+        "in-short"
+      ],
+      "lessonId": "c-reported-speech",
+      "source": "ChatGPT Images"
+    },
+    "01-reported-speech-in-short": {
+      "conceptId": "01-reported-speech-in-short",
+      "family": "reported-speech",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/reported-speech/01-reported-speech-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "reported-speech",
+        "in-short"
+      ],
+      "lessonId": "reported-speech",
+      "source": "ChatGPT Images"
+    },
+    "01-cause-and-result-links-in-short": {
+      "conceptId": "01-cause-and-result-links-in-short",
+      "family": "cause-and-result-links",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/cause-and-result-links/01-cause-and-result-links-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "cause-and-result-links",
+        "in-short"
+      ],
+      "lessonId": "c-cause-and-result-links",
+      "source": "ChatGPT Images"
+    },
+    "01-contrast-links-in-short": {
+      "conceptId": "01-contrast-links-in-short",
+      "family": "contrast-links",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/contrast-links/01-contrast-links-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "contrast-links",
+        "in-short"
+      ],
+      "lessonId": "c-contrast-links",
+      "source": "ChatGPT Images"
+    },
+    "01-clues-build-in-short": {
+      "conceptId": "01-clues-build-in-short",
+      "family": "clues-build",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/clues-build/01-clues-build-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "clues-build",
+        "in-short"
+      ],
+      "lessonId": "c-clues-build",
+      "source": "ChatGPT Images"
+    },
+    "02-even-though-even-if-in-short": {
+      "conceptId": "02-even-though-even-if-in-short",
+      "family": "even-though-even-if",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/even-though-even-if/02-even-though-even-if-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "even-though-even-if",
+        "in-short"
+      ],
+      "lessonId": "nb-even-though-even-if",
+      "source": "ChatGPT Images"
+    },
+    "02-rather-than-instead-of-in-short": {
+      "conceptId": "02-rather-than-instead-of-in-short",
+      "family": "rather-than-instead-of",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/rather-than-instead-of/02-rather-than-instead-of-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "rather-than-instead-of",
+        "in-short"
+      ],
+      "lessonId": "nb-rather-than-instead-of",
+      "source": "ChatGPT Images"
+    },
+    "02-have-word-in-short": {
+      "conceptId": "02-have-word-in-short",
+      "family": "have-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/have-word/02-have-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "have-word",
+        "in-short"
+      ],
+      "lessonId": "nb-have-word",
+      "source": "ChatGPT Images"
+    },
+    "02-do-in-short": {
+      "conceptId": "02-do-in-short",
+      "family": "do",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/do/02-do-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "do",
+        "in-short"
+      ],
+      "lessonId": "nb-do-word",
+      "source": "ChatGPT Images"
+    },
+    "02-make-word-in-short": {
+      "conceptId": "02-make-word-in-short",
+      "family": "make-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/make-word/02-make-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "make-word",
+        "in-short"
+      ],
+      "lessonId": "nb-make-word",
+      "source": "ChatGPT Images"
+    },
+    "02-get-in-short": {
+      "conceptId": "02-get-in-short",
+      "family": "get",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/get/02-get-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "get",
+        "in-short"
+      ],
+      "lessonId": "nb-get-word",
+      "source": "ChatGPT Images"
+    },
+    "02-take-word-in-short": {
+      "conceptId": "02-take-word-in-short",
+      "family": "take-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/take-word/02-take-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "take-word",
+        "in-short"
+      ],
+      "lessonId": "nb-take-word",
+      "source": "ChatGPT Images"
+    },
+    "02-put-word-in-short": {
+      "conceptId": "02-put-word-in-short",
+      "family": "put-word",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/put-word/02-put-word-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "put-word",
+        "in-short"
+      ],
+      "lessonId": "nb-put-word",
+      "source": "ChatGPT Images"
     }
   }
 }
