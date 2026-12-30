@@ -3,8 +3,8 @@
 
 Run: python3 draw-how-much.py        the grid GIF: python3 ../build-grid-gif.py how-much
 
-One clear jar in every tile; only what is in it changes. Things you count are marbles (every, all, some, any, no, more, many, few, both);
-a mass is water (less, enough, little). every, all, some and any use the same seven marbles: a blue one is meant, a pale one is not.
+One clear jar in every tile; only what is in it changes. Things you count are marbles (every, all, some, no, more, many, few, both);
+a mass is water (much, less, enough, little). every, all and some use the same seven marbles: a blue one is meant, a pale one is not.
 Each tile fills, settles and holds; the starts are staggered, and frame 0 shows every jar with its amount.
 """
 import importlib.util
@@ -136,18 +136,6 @@ def some(p, m):
     return jar(s)
 
 
-def any_one(p, m):
-    """It does not matter which: the choice jumps from one to another, and each is as good as the last."""
-    turns = [5, 0, 3, 4, 2, 6]
-    q = (p + .083) % 1
-    n = int(q * len(turns))
-    t = q * len(turns) - n
-    up = 300 * ease(part(t, 0, .3)) * (1 - ease(part(t, .75, 1)))
-    s = "".join(marble(x, y, 0) for k, (x, y) in enumerate(SEVEN) if k != turns[n])
-    x, y = SEVEN[turns[n]]
-    return jar(s + marble(x, y - up, 1) + ring(x, y - up))
-
-
 # ---------- how many marbles ----------
 def no(p, m):
     """The jar is turned over and shaken, and nothing falls out."""
@@ -241,6 +229,16 @@ def enough(p, m):
     return jar(s, level(410, GOOD if full else RING) + tick)
 
 
+def much(p, m):
+    """A lot of the same water: a thick stream, and the jar is nearly full. The opposite of little."""
+    q, z = when(p, .80)
+    if z < 1:
+        return jar("")
+    y = 790 - 500 * part(q, .08, .6)
+    s = stream(40, y + 24, 92) if .04 < q < .6 else ""
+    return jar(s + (water(y, 1.4 * sway(q, .6, .84)) if q > .08 else ""))
+
+
 def little(p, m):
     """A small amount of the same water."""
     q, z = when(p, .74)
@@ -255,7 +253,7 @@ NEAR = (60, 138, 840)
 
 # word, picture, the part of the drawing the grid shows (x, y, width), movements per second, the moment for the still
 TILES = [(word, draw, NEAR, 1 / 3, 0) for word, draw in (
-    ("every", every), ("all", everything), ("some", some), ("any", any_one), ("no", no), ("more", more), ("many", many), ("less", less),
+    ("every", every), ("all", everything), ("some", some), ("much", much), ("no", no), ("more", more), ("many", many), ("less", less),
     ("enough", enough), ("few", few), ("little", little), ("both", both))]
 
 if __name__ == "__main__":
