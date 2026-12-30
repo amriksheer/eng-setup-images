@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Draws the twelve "ON" phrases and saves each as a 960 x 960 WebP with no words.
+"""Draws the nine "ON" phrases and saves each as a 960 x 960 WebP with no words.
 
 Run: python3 draw-on.py        the grid GIF: python3 ../build-grid-gif.py on
 
-As in ../up and ../out, every phrase has a scene of its own and is drawn by what it means. Five of the twelve are close to each other, so each
-has its own proof: "go on" passes somebody who has stopped, "keep on" does the same thing by day and by night, "push on" has the hill and the
-rain against it, "hang on" holds tight, "work on" has a thing to mend.
+As in ../up and ../out, every phrase has a scene of its own, and only phrases whose meaning still is "on" are here: on the body or a place
+(put, try, get, hang, hold), running and not off (turn, switch), or aimed at one person (call, pick). Nine pass, so the grid is 3 x 3.
+Left out: "push on", "move on", "carry on", "go on" and "keep on" (on = forward, so only somebody who walks is to be seen), and "take on",
+"work on" and "catch on" (the picture is only carry, repair and wear).
 The room, the pointing hand, the clock of a tile and the small helpers come from ../up/draw-up.py.
 """
 import importlib.util
@@ -26,7 +27,7 @@ part, go, pop, room, shade, stand, walk, waves, burst, sad, tiles = up.part, up.
 FEET, PAPER, WATER = up.FEET, up.PAPER, up.WATER
 
 TITLE = "ON"
-COLOURS = 72
+COLOURS = 96
 
 # one family of pinks and mauves: the wall and the floor
 ROSE, MAUVE, SHELL, HEATHER = ("#F8D3DF", "#DE9DB4"), ("#EBD3EE", "#C49ACB"), ("#FAD5CB", "#E3A392"), ("#DCC8E6", "#AE8DC2")
@@ -65,6 +66,40 @@ def put_on(q):
     cx, cy = (rest if t else (held[0] + (rest[0] - held[0]) * near, held[1] + (rest[1] - held[1]) * near))
     turn = 0 if t else 26 * (1 - near)
     return s + body + boy.arm("2") + group(cap(), f"translate({cx:.0f} {cy:.0f}) rotate({turn:.0f}) scale({z * .98:.2f})") + boy.arm("")
+
+
+def try_on(q):
+    """In front of the mirror: a red jacket on, no; a yellow one on, yes. The price is still on it."""
+    red, yellow = .06 < q < .4, .5 < q < .96
+    c = RED if red else YELLOW
+    s = room(SHELL, 790) + shade(290, 852, 170, "#CC8877") + shade(700, 856, 170, "#CC8877")
+    s += line("M560 850 L596 780 M840 850 L804 780", 24, WOOD[1]) + box(520, 116, 360, 690, 60, WOOD[1]) + box(550, 146, 300, 630, 40, "#CFE6F2")
+
+    def her(x, y, z):
+        look = Person(BROWN, BLACK, "long", c if red or yellow else WHITE, NAVY, view="front", sleeve="long" if red or yellow else "short", size=z, big_head=1.12, shoe="#5C3420")
+        no = 13 * math.sin(6 * math.pi * part(q, .14, .4)) if red else 0
+        out = go(q, .54, .66) if yellow else go(q, .08, .16) if red else 0
+        pose = dict(x=x, y=y, ua=14 + 22 * out, la=8 + 34 * out, th=5, head=no)
+        body = look.draw(pose, arms=False, mouth="open" if yellow else "smile")
+        if red or yellow:                                                   # the jacket is open: the shirt shows, and the price hangs down
+            body += fill(f"M{x - 26 * z:.0f} {y - 204 * z:.0f} L{x + 26 * z:.0f} {y - 204 * z:.0f} L{x + 20 * z:.0f} {y + 30 * z:.0f} L{x - 20 * z:.0f} {y + 30 * z:.0f} Z", WHITE[0])
+        body += look.arm("2") + look.arm("")
+        if red:
+            body += group(sad(look), f"rotate({no:.1f} {look.at['head'][0]:.0f} {look.at['head'][1]:.0f})")
+        if red or yellow:
+            hx, hy = look.at["hand2"]
+            body += line(f"M{hx + 4 * z:.0f} {hy - 34 * z:.0f} l{-22 * z:.0f} {60 * z:.0f}", 5 * z, INK) + box(round(hx - 48 * z), round(hy + 22 * z), round(56 * z), round(80 * z), round(8 * z), PAPER) + line(f"M{hx - 34 * z:.0f} {hy + 62 * z:.0f} l{28 * z:.0f} 0", 8 * z, INK)
+        return body
+    s += '<clipPath id="glass"><rect x="550" y="146" width="300" height="630" rx="40"/></clipPath><g clip-path="url(#glass)">' + group(her(0, 552, .68), "translate(700 0) scale(-1 1)") + "</g>" + line("M590 260 L640 200 M590 320 L690 200", 11, "#FFFFFF")
+    x, y = 280, FEET - 300 * .98
+    s += her(x, y, .98)
+    show = part(q, .4, .5) if .4 <= q <= .5 else 0
+    if .4 <= q <= .5 or q <= .06 or q >= .96:                              # the next one, held up on its hanger
+        k = YELLOW if show else RED
+        coat = line("M0 0 L0 30 M-70 66 L0 30 L70 66", 12, WOOD[1]) + line("M-74 92 L-112 270", 58, k[1]) + line("M74 92 L112 270", 58, k[1])
+        coat += fill("M-34 48 L34 48 C70 54 104 70 104 100 L108 320 L-108 320 L-104 100 C-104 70 -70 54 -34 48 Z", k[0]) + fill("M-24 48 L0 120 L24 48 Z", PAPER) + line("M0 120 L0 316", 7, k[1])
+        s += group(coat, f"translate({x} {y - 230:.0f})") + "".join(oval(x + 116 * d, y - 20, 28, 28, BROWN[0]) for d in (-1, 1))
+    return s
 
 
 def get_on(q):
@@ -109,56 +144,24 @@ def turn_on(q):
     return s + group(up.pointer(BROWN, GREEN), f"translate({656 + 120 * (1 - press):.0f} {(716 if on else 636) + 90 * (1 - press) - (80 if on else 0):.0f}) scale(-.86 .86) rotate(-40)")
 
 
-def go_on(q):
-    """Two walk along the road. One stops and sits down; the other goes on."""
-    stay = Person(("#C9AEB2", "#B9999E"), ("#A5868B", "#A5868B"), "short", ("#E6CDD6", "#D9BAC5"), ("#B695A2", "#A38390"), size=.86, big_head=1.12, shoe="#957479")
-    goes = Person(DARK, BLACK, "bun", NAVY, WHITE, size=.86, big_head=1.12, shoe=RED[0], extra="earring")
-    s = room(ROSE, 740) + "".join(line(f"M{x} 884 L{x + 90} 884", 14, ROSE[0]) for x in range(20, 960, 180))
-    s += box(170, 640, 250, 32, 8, WOOD[0]) + line("M200 672 L200 834 M390 672 L390 834", 20, WOOD[1])
-    t = part(q, .02, .3)
-    y = FEET - 258
-    sit = dict(x=290, y=626, lean=-3, ua=22, la=62, th=86, sh=2)
-    if q > .97:
-        return s
-    a = stay.draw(walk(1.2 * t, 40 + 250 * t, y)) if t < 1 else stay.draw(pose_at(part(q, .3, .42), (0, walk(1.2, 290, y)), (1, sit)))
-    x = 262 + 600 * part(q, .02, .92)
-    s += "".join(oval(k, 858, 17, 12, NAVY[0]) for k in range(440, int(x) - 60, 60))
-    return s + a + shade(x, 852, 96, DOWN) + goes.draw(walk(3 * part(q, .02, .92) + .2, x, y))
-
-
-def keep_on(q):
-    """She knits; day turns to night and to day again, and she is still knitting. The scarf gets longer."""
-    old = Person(WHEAT, GREY, "bun", PURPLE, PURPLE, extra="glasses", legs="saree", size=.98, big_head=1.1, sleeve="long", shoe="#5C3420")
-    t = part(q, .02, .94) if q < .97 else 0
-    night = .34 < t < .68
-    s = room(SHELL, 780) + shade(380, 852, 260, "#CC8877")
-    s += box(590, 116, 310, 330, 12, WOOD[1]) + box(616, 142, 258, 278, 4, "#34406B" if night else "#BFE3F2")
-    u = (t * 3) % 1 if t < 1 else .99
-    x, y = 640 + 210 * u, 300 - 100 * math.sin(math.pi * u)
-    s += f'<clipPath id="pane"><rect x="616" y="142" width="258" height="278"/></clipPath><g clip-path="url(#pane)">'
-    if night:
-        s += oval(round(x), round(y), 42, 42, PAPER) + oval(round(x) + 18, round(y) - 12, 36, 36, "#34406B") + "".join(oval(a, b, 6, 6, PAPER) for a, b in ((650, 180), (720, 350), (840, 330), (800, 176)))
-    else:
-        s += oval(round(x), round(y), 46, 46, YELLOW[0])
-    s += "</g>" + line("M745 142 L745 420 M616 281 L874 281", 14, WOOD[1])
-    s += line("M220 640 L200 846 M430 640 L440 846", 28, WOOD[1]) + line("M206 330 L226 640", 44, WOOD[1]) + box(196, 610, 270, 44, 16, WOOD[0])
-    k = math.sin(14 * math.pi * q)
-    body = old.draw(dict(x=330, y=584, lean=2, head=16, ua=30, la=86 + 6 * k, ua2=36, la2=80 - 6 * k, th=86, sh=0))
-    hx, hy = old.at["hand"]
-    long = 60 + 330 * t
-    drop = min(long, 846 - hy - 20)
-    scarf = ""
-    n = int(long // 44) + 1
-    for j in range(n):
-        d = 44 * j
-        h = min(44, long - d)
-        c = RED[0] if j % 2 else YELLOW[0]
-        if d + h <= drop + 4:
-            scarf += box(hx + 14, hy + 8 + d, 104, h + 1, 0, c)
-        else:
-            scarf += box(hx + 14 + (d - drop) + 40, 846 - 40, h + 1, 42, 0, c)
-    s += body + scarf + line(f"M{hx - 20:.0f} {hy - 50 - 10 * k:.0f} L{hx + 112:.0f} {hy + 26:.0f} M{hx + 140:.0f} {hy - 50 + 10 * k:.0f} L{hx + 6:.0f} {hy + 26:.0f}", 11, INK)
-    return s
+def switch_on(q):
+    """A finger presses the button of the fan; it goes round and its ribbons fly."""
+    on = .3 < q < .95
+    x, y, r = 570, 340, 232
+    s = room(HEATHER, 740) + shade(570, 836, 250, "#967AAA")
+    s += box(x - 30, 520, 60, 180, 10, STONE[1]) + box(360, 664, 420, 164, 44, NAVY[0]) + oval(456, 746, 50, 50, NAVY[1]) + oval(456, 746, 38, 38, GREEN[0] if on else STONE[1]) + "".join(oval(v, 746, 20, 20, NAVY[1]) for v in (570, 640, 710))
+    s += oval(x, y, r, r, NAVY[1]) + oval(x, y, r - 24, r - 24, "#F1E6F5")
+    if on:
+        s += oval(x, y, 184, 184, "#BFD3E8")
+    blade = fill("M0 -20 C-80 -54 -98 -168 -27 -180 C44 -186 62 -98 0 -20 Z", NAVY[0])
+    s += group("".join(group(blade, f"rotate({120 * k})") for k in range(3)), f"translate({x} {y}) rotate({40 + (360 * 7 * part(q, .3, .95) if on else 0):.0f})")
+    s += "".join(line(f"M{x} {y} L{x + (r - 24) * math.sin(math.pi * k / 4):.0f} {y + (r - 24) * math.cos(math.pi * k / 4):.0f}", 5, STONE[1]) for k in range(8)) + oval(x, y, 42, 42, RED[0])
+    for k, c in enumerate((RED[0], YELLOW[0], GREEN[0])):
+        y0 = y - 66 + 66 * k
+        f = 26 * math.sin(16 * math.pi * q + 2 * k)
+        s += line(f"M{x + 40} {y0} C{x + 140} {y0 - 40 + f:.0f} {x + 220} {y0 + 40 - f:.0f} {x + 360} {y0 - 10 + f:.0f}" if on else f"M{x + 26 + 28 * k} {y0} L{x + 32 + 28 * k} {y0 + 190}", 22, c)
+    press = go(q, .1, .28) - go(q, .4, .54)
+    return s + group(up.pointer(FAIR, YELLOW), f"translate({450 - 90 * (1 - press):.0f} {750 + 20 * (1 - press):.0f}) scale(.84) rotate(-4)")
 
 
 def hang_on(q):
@@ -184,96 +187,26 @@ def hang_on(q):
     return s + group(body + fingers + drops, f"rotate({(5 + 5 * slip) * math.sin(4 * math.pi * q):.1f} {hx:.0f} {hy:.0f})")
 
 
-def folder(k):
-    c = (YELLOW, GREEN, RED, NAVY, ORANGE, PURPLE)[k % 6]
-    return box(-168, -58, 336, 58, 8, c[1]) + box(-160, -48, 332, 36, 4, PAPER) + box(-168, -58, 336, 16, 6, c[0]) + box(-168, -16, 336, 16, 6, c[0]) + box(-168, -58, 28, 58, 6, c[0])
-
-
-def take_on(q):
-    """He has some work already; more is put on the pile, and more; his knees bend and he takes it."""
-    man = Person(BROWN, BLACK, "short", WHITE, NAVY, view="front", extra="glasses", sleeve="long", size=.98, big_head=1.05, shoe="#5C3420")
-    n, first = 6, 1
-    done = 0 if q > .97 else sum(q > .16 + .13 * k for k in range(n - first))
-    dip = sum(max(0, 1 - abs(q - (.18 + .13 * k)) / .05) for k in range(n - first))
-    low = 9 * done + 16 * dip
-    s = room(HEATHER, 780) + shade(480, 852, 200, "#967AAA")
-    pose = dict(x=480, y=FEET - 290 + low * 1.1, ua=30, la=-22, th=6 + low * .42, sh=2 - low * .5)
-    s += man.draw(pose, arms=False, mouth="smile")
-    (ax, ay), (bx, by) = man.at["hand"], man.at["hand2"]
-    y0 = (ay + by) / 2 + 16
-    for k in range(first + done):
-        s += group(folder(k), f"translate({480 + (-10, 12, -6, 14, -12, 4)[k]} {y0 - 58 * k:.0f})")
-    if done < n - first and q < .97:
-        u = part(q, .16 + .13 * done - .13, .16 + .13 * done)
-        s += group(folder(first + done), f"translate({480 + (-10, 12, -6, 14, -12, 4)[first + done]} {40 + (y0 - 58 * (first + done) - 40) * u * u:.0f})")
-    s += man.arm("2") + man.arm("")
-    s += line(f"M{ax - 34:.0f} {ay + 8:.0f} L{ax + 10:.0f} {ay + 8:.0f} M{bx - 10:.0f} {by + 8:.0f} L{bx + 34:.0f} {by + 8:.0f}", 38, BROWN[0])
-    x, y = man.at["head"]
-    return s + ("".join(oval(x + d * 108, y - 30 + e, 11, 17, WATER) for d, e in ((-1, 0), (1, 24))) if done > 3 else "")
-
-
-def work_on(q):
-    """A car with its bonnet up; the mechanic turns and turns the spanner."""
-    man = Person(DARK, BLACK, "short", NAVY, NAVY, extra="moustache", sleeve="short", size=1.0, shoe="#5C3420")
-    a = math.sin(6 * math.pi * q)
-    s = room(ROSE, 790) + shade(690, 850, 330, DOWN)
-    s += fill("M470 520 L960 520 L960 780 L470 780 C440 780 430 760 430 730 L430 570 C430 540 440 520 470 520 Z", ORANGE[0]) + fill("M760 520 L850 330 L960 330 L960 520 Z", "#CFE6F2") + line("M756 522 L846 326 L960 326", 24, ORANGE[1])
-    s += box(500, 500, 230, 44, 10, "#5C4A55") + box(530, 474, 90, 40, 10, STONE[1]) + box(640, 466, 60, 48, 10, STONE[0])
-    s += line("M752 510 L520 250", 34, ORANGE[1]) + line("M640 510 L600 344", 9, INK) + oval(462, 600, 28, 36, YELLOW[0]) + box(424, 690, 260, 36, 14, STONE[0])
-    s += oval(640, 782, 90, 90, INK) + oval(640, 782, 42, 42, STONE[0])
-    pose = dict(x=236, y=FEET - 296, lean=38, head=-6, ua=58, la=92 + 9 * a, ua2=40, la2=80, th=4, sh=-2, th2=-8, sh2=-8)
-    man.joints(pose)
-    hx, hy = man.at["hand"]
-    tool = line(f"M0 0 L118 26", 24, "#7D8B95") + oval(128, 28, 32, 32, "#7D8B95") + oval(136, 30, 15, 15, "#5C4A55")
-    s += shade(250, 852, 150, DOWN)
-    body = man.draw(pose, between=group(tool, f"translate({hx:.0f} {hy:.0f}) rotate({24 * a:.0f})"))
-    s += body
-    s += box(40, 780, 130, 66, 8, RED[0]) + line("M70 780 L70 752 L140 752 L140 780", 12, RED[1])
-    return s + (burst(hx + 130, hy + 20, 60, 96, (-30, 0, 30), YELLOW[0], 14) if abs(a) > .8 else "")
-
-
-def push_on(q):
-    """Uphill, against the wind and the rain, step after step towards the flag."""
-    girl = Person(WHEAT, BLACK, "short", GREEN, NAVY, sleeve="long", size=.84, big_head=1.12, shoe="#5C3420")
-    s = box(0, 0, 960, 960, 0, HEATHER[0])
-    s += oval(230, 150, 150, 62, "#A79AB8") + oval(380, 130, 170, 78, "#A79AB8") + oval(520, 158, 120, 50, "#A79AB8")
-    slope = lambda x: 872 - .34 * x
-    s += fill(f"M0 {slope(0)} L880 {slope(880):.0f} L960 {slope(860):.0f} L960 960 L0 960 Z", HEATHER[1]) + line(f"M0 {slope(0)} L880 {slope(880):.0f}", 18, "#8D6CA3")
-    s += line(f"M880 {slope(880):.0f} L880 300", 14, WOOD[1]) + fill("M880 300 L772 336 L880 376 Z", RED[0])
-    t = part(q, .02, .94) if q < .97 else 0
-    x = 170 + 380 * t
-    y = slope(x) - 250
-    for k in range(7):
-        u = (2 * q + k * .37) % 1
-        a, b = 1000 - (k * 131) % 900 - 160 * u, 200 + 520 * u + (k * 53) % 120
-        s += line(f"M{a:.0f} {b:.0f} L{a - 50:.0f} {b + 66:.0f}", 13, WATER)
-    n = 3.5 * t
-    pose = walk(n, x, y, 30, 20)
-    pose.update(lean=30, head=-14)
-    girl.joints(pose)
-    (nx, ny), (hx, hy) = girl.at["neck"], girl.at["hip"]
-    pack = group(box(-96, -128, 96, 190, 34, RED[0]) + box(-96, -20, 70, 72, 18, RED[1]) + line("M-100 -140 L0 -140", 34, YELLOW[0]), f"translate({hx + (nx - hx) * .55:.0f} {hy + (ny - hy) * .55:.0f}) rotate(30)")
-    return s + girl.draw(pose, behind=pack)
-
-
-def shades():
-    """Big sunglasses, for a front face whose middle is at 0 0."""
-    return line("M-64 -6 L64 -6", 13, YELLOW[0]) + "".join(oval(k * 31, 4, 31, 27, YELLOW[0]) + oval(k * 31, 4, 21, 18, INK) for k in (-1, 1))
-
-
-def catch_on(q):
-    """One person wears them; then the neighbours do; then everybody."""
-    crowd = ((190, 380, FAIR, "bun", BLACK, GREEN, 2), (480, 350, DARK, "short", BLACK, RED, 1), (770, 380, WHEAT, "bald", GREY, NAVY, 4),
-             (110, 690, BROWN, "short", BLACK, ORANGE, 3), (356, 680, WHEAT, "plaits", BLACK, PURPLE, 0), (604, 690, FAIR, "short", GREY, GREEN, 1), (852, 690, BROWN, "bun", BLACK, RED, 5))
-    s = box(0, 0, 960, 960, 0, MAUVE[0])
-    for x, y, skin, style, hair, top, n in crowd:
-        who = Person(skin, hair, style, top, NAVY, view="front", size=1.0, big_head=1.22)
-        t = 1 if n == 0 else pop(part(q, .1 + .12 * (n - 1), .2 + .12 * (n - 1))) if q < .97 else 0
-        hop = 26 * math.sin(math.pi * part(q, .1 + .12 * (n - 1), .24 + .12 * (n - 1))) if n else 0
-        body = who.draw(dict(x=x, y=y + 336 - hop, ua=10, la=6), mouth="open" if t else "smile")
-        hx, hy = who.at["head"]
-        s += body + (group(shades(), f"translate({hx:.0f} {hy:.0f}) scale({1.3 * t:.2f})") if t else "")
-    return s
+def hold_on(q):
+    """The bus sways. She has both hands on the pole and stays; he holds nothing and is thrown about."""
+    her = Person(DARK, BLACK, "bun", ORANGE, NAVY, size=.92, big_head=1.12, shoe="#5C3420", extra="earring")
+    him = Person(WHEAT, BLACK, "short", GREEN, WHITE, size=.92, big_head=1.12, shoe="#5C3420")
+    a = math.sin(4 * math.pi * q)
+    s = box(0, 0, 960, 960, 0, ROSE[0]) + box(0, 780, 960, 180, 0, "#957479") + box(0, 596, 960, 26, 0, ROSE[1])
+    s += box(40, 170, 880, 340, 40, "#CFE6F2")
+    trees = "".join(oval((960 * (k / 3 - q)) % 960 - 0, 440, 70, 84, GREEN[0]) for k in range(3))
+    s += '<clipPath id="pane"><rect x="40" y="170" width="880" height="340" rx="40"/></clipPath><g clip-path="url(#pane)">' + trees + box(0, 460, 960, 60, 0, "#A9C793") + "</g>"
+    s += box(462, 150, 34, 380, 0, ROSE[0])
+    s += shade(230, 852, 110, "#7B5D62") + shade(694 + 26 * a, 852, 130, "#7B5D62")
+    body = her.draw(dict(x=214, y=FEET - 274, lean=9 * a, head=-4 * a, ua=96 - 4 * a, la=124, ua2=78 - 4 * a, la2=100, th=14, sh=6, th2=-12, sh2=-10), arms=True)
+    (hx, hy), (kx, ky) = her.at["hand"], her.at["hand2"]
+    pole = 408
+    s += line(f"M{pole} 60 L{pole} 846", 28, YELLOW[0])
+    s += body + "".join(line(f"M{pole - 14} {y:.0f} L{pole + 14} {y:.0f}", 44, c) for y, c in ((ky, DARK[1]), (hy, DARK[0])))
+    b = abs(a)
+    s += him.draw(dict(x=694 + 26 * a, y=FEET - 270 + 10 * b, lean=28 * a, head=-8 * a, ua=102 - 28 * a, la=112 - 42 * a, ua2=-64 + 14 * a, la2=-104 + 20 * a, th=16 + 34 * a, sh=4 + 6 * a, th2=-16 + 30 * a, sh2=-22 + 8 * a))
+    x, y = him.at["head"]
+    return s + oval(x + 48, y + 50, 14, 17, "#8E2F2F")
 
 
 def call_on(q):
@@ -325,10 +258,9 @@ def pick_on(q):
 
 
 TILES = tiles((
-    ("put on", put_on, .60), ("get on", get_on, .66), ("turn on", turn_on, .50),
-    ("go on", go_on, .785), ("keep on", keep_on, .56), ("hang on", hang_on, .08),
-    ("take on", take_on, .86), ("work on", work_on, .25), ("push on", push_on, .74),
-    ("catch on", catch_on, .78), ("call on", call_on, .64), ("pick on", pick_on, .25)))
+    ("put on", put_on, .60), ("try on", try_on, .78), ("get on", get_on, .66),
+    ("turn on", turn_on, .50), ("switch on", switch_on, .74), ("hang on", hang_on, .08),
+    ("hold on", hold_on, .125), ("call on", call_on, .64), ("pick on", pick_on, .25)))
 
 if __name__ == "__main__":
     up.grid.save_stills("on", TILES, HERE)
