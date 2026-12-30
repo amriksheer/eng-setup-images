@@ -15,7 +15,7 @@ finger, NAIL = hands.finger, hands.NAIL
 
 TITLE = "Face actions"
 COLS = 4
-COLOURS = 72
+COLOURS = 128
 
 LILAC, BLUSH, LEMON, AQUA = "#E3D9F3", "#FADADD", "#FCEBB8", "#CFE8EE"
 Z = 3.0
