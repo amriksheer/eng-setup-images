@@ -66,7 +66,7 @@ def head_side(skin, hair, style, extra="", asleep=False):
     else:
         s += fill("M-56 -30 C-56 -84 58 -90 62 -24 L80 14 C82 22 74 24 66 24 C68 56 50 76 18 76 C-26 76 -56 40 -56 -30 Z", c)
     if "beard" in extra:
-        s += fill("M-14 14 C10 40 34 36 68 34 C70 70 44 100 14 94 C-14 88 -22 50 -14 14 Z", SILVER[0] if hair != BLACK else h)
+        s += fill("M-14 14 C10 40 34 36 68 34 C70 70 44 100 14 94 C-14 88 -22 50 -14 14 Z", BLACK[0] if "black beard" in extra else SILVER[0])
     s += line("M34 -4 Q42 4 50 -3", 7, INK) if asleep else oval(42, -8, 8, 10, INK) if style == "baby" else oval(42, -8, 6, 8, INK)
     if style != "baby":
         s += line("M28 -28 Q42 -36 54 -28", 7, h2 if hair != BLACK else h)
