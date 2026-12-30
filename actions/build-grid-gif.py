@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Builds a grid GIF: twelve actions, each one moving, with its English word.
+"""Builds a grid: twelve to twenty tiles, each with its English word. Actions move (a GIF); things hold still (one WebP).
 
 Run: python3 build-grid-gif.py            kitchen: watch-and-say-grid.gif
      python3 build-grid-gif.py body       one set in its own folder: body/watch-and-say-grid-body.gif (also hand, office, where, which-way, how-much, when, up, out, on)
+     python3 build-grid-gif.py fruits-1   a set of things: fruits-1/watch-and-say-grid-fruits-1.webp
 
 The kitchen set uses the five pictures of draw-pictures.py and seven more drawn here. Every other set is drawn by
-<set>/draw-<set>.py, which gives TITLE, TILES and, if it needs another number of colours, COLOURS.
+<set>/draw-<set>.py, which gives TITLE, TILES and, if it needs them, COLOURS (another number of colours), COLS (4 for sixteen or
+twenty tiles; the tile keeps its size and the picture grows) and STILL = True (one WebP that does not move).
 Needs ffmpeg (librsvg) and Pillow.
 """
 import importlib.util
@@ -17,6 +19,7 @@ import subprocess
 import sys
 import tempfile
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 
 from PIL import Image, ImageDraw, ImageFont
 
@@ -234,12 +237,19 @@ def render(svg):
     return Image.open(io.BytesIO(png)).convert("RGB")
 
 
+def render_all(svgs):
+    """Several pictures at once, in their order."""
+    with ThreadPoolExecutor(os.cpu_count()) as pool:
+        return list(pool.map(render, svgs))
+
+
 def save_stills(set_name, tiles, folder):
     """Writes each tile of a set as a 960 x 960 picture with no words. The last value of a tile says which moment to show."""
-    for name, draw, _, _, p in tiles:
-        svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="960" height="960" viewBox="0 0 960 960">{draw(p, wave(p))}</svg>'
-        out = os.path.join(folder, f"01-{set_name}-{name.replace(' ', '-')}.webp")
-        render(svg).save(out, "WEBP", quality=90, method=6)
+    pictures = render_all(f'<svg xmlns="http://www.w3.org/2000/svg" width="960" height="960" viewBox="0 0 960 960">{draw(p, wave(p))}</svg>'
+                          for _, draw, _, _, p in tiles)
+    for (name, *_), picture in zip(tiles, pictures):
+        out = os.path.join(folder, f"01-{set_name}-{name.lower().replace(' ', '-')}.webp")
+        picture.save(out, "WEBP", quality=90, method=6)
         print(f"{os.path.basename(out)}: {os.path.getsize(out) / 1024:.1f} KB, {Image.open(out).size}")
 
 
@@ -270,23 +280,33 @@ def main():
     else:
         folder = os.path.join(HERE, set_name)
         one = load(os.path.join(folder, f"draw-{set_name}.py"))
-        build(one.TITLE, one.TILES, getattr(one, "COLOURS", COLOURS), os.path.join(folder, f"watch-and-say-grid-{set_name}.gif"))
+        still = getattr(one, "STILL", False) is True
+        build(one.TITLE, one.TILES, getattr(one, "COLOURS", COLOURS), os.path.join(folder, f"watch-and-say-grid-{set_name}.{'webp' if still else 'gif'}"),
+              getattr(one, "COLS", COLS), still)
 
 
-def build(heading, tiles, colours, out):
+def build(heading, tiles, colours, out, cols=COLS, still=False):
     tile_w, tile_h = ART_W + 2 * INSET, ART_H + INSET + LABEL
-    rows = math.ceil(len(tiles) / COLS)
-    w, h = 2 * SIDE + COLS * tile_w + (COLS - 1) * GAP, TOP + rows * tile_h + (rows - 1) * GAP + SIDE + 4
-    at = [(SIDE + (i % COLS) * (tile_w + GAP), TOP + (i // COLS) * (tile_h + GAP)) for i in range(len(tiles))]
+    rows = math.ceil(len(tiles) / cols)
+    w, h = 2 * SIDE + cols * tile_w + (cols - 1) * GAP, TOP + rows * tile_h + (rows - 1) * GAP + SIDE + 4
+    at = [(SIDE + (i % cols) * (tile_w + GAP), TOP + (i // cols) * (tile_h + GAP)) for i in range(len(tiles))]
     path = next(p for p in FONTS if os.path.exists(p))
     title, word = ImageFont.truetype(path, 28), ImageFont.truetype(path, 21)
+    sizes = [word, ImageFont.truetype(path, 18), ImageFont.truetype(path, 16)]          # the smaller two are for a word too long for its tile
+    room = tile_w - 6
+    long = [name for name, *_ in tiles if word.getlength(name) > room]
+    if len(long) > len(tiles) / 4:                                                      # many long words: one smaller size for the whole set
+        sizes = [f for f in sizes if all(f.getlength(name) <= room for name in long)] or sizes[-1:]
 
-    count = round(SECONDS * FPS)
-    frames = []
+    def fits(name):
+        return next((f for f in sizes if f.getlength(name) <= room), sizes[-1])
+
+    count = 1 if still else round(SECONDS * FPS)
+    svgs = []
     for n in range(count):
         s = box(0, 0, w, h, 0, PAGE)
         for (x, y), (name, draw, (vx, vy, vw), rate, *_) in zip(at, tiles):
-            p = (n / count * max(1, round(rate * SECONDS))) % 1
+            p = _[0] if still else (n / count * max(1, round(rate * SECONDS))) % 1
             m = wave(p)
             s += box(x, y + 3, tile_w, tile_h, 18, EDGE) + box(x, y, tile_w, tile_h, 18, CARD)
             ax, ay = x + INSET, y + INSET
@@ -294,12 +314,20 @@ def build(heading, tiles, colours, out):
             r, x1, y1 = 14, ax + ART_W, ay + ART_H                              # white corners, so the picture looks rounded
             s += fill(f"M{ax - 1} {ay - 1} H{x1 + 1} V{y1 + 1} H{ax - 1} Z M{ax + r} {ay} A{r} {r} 0 0 0 {ax} {ay + r} V{y1 - r} A{r} {r} 0 0 0 {ax + r} {y1} "
                       f"H{x1 - r} A{r} {r} 0 0 0 {x1} {y1 - r} V{ay + r} A{r} {r} 0 0 0 {x1 - r} {ay} Z", CARD, 'fill-rule="evenodd"')
-        im = render(f'<svg xmlns="http://www.w3.org/2000/svg" width="{w * 2}" height="{h * 2}" viewBox="0 0 {w} {h}">{s}</svg>').resize((w, h), Image.LANCZOS)
+        svgs.append(f'<svg xmlns="http://www.w3.org/2000/svg" width="{w * 2}" height="{h * 2}" viewBox="0 0 {w} {h}">{s}</svg>')
+    frames = []
+    for im in render_all(svgs):
+        im = im.resize((w, h), Image.LANCZOS)
         d = ImageDraw.Draw(im)
         d.text((w / 2, TOP / 2 + 1), heading, font=title, fill=INK, anchor="mm")
         for (x, y), (name, *_) in zip(at, tiles):
-            d.text((x + tile_w / 2, y + tile_h - 13), name, font=word, fill=INK, anchor="ms")
+            d.text((x + tile_w / 2, y + tile_h - 13), name, font=fits(name), fill=INK, anchor="ms")
         frames.append(im)
+
+    if still:
+        frames[0].save(out, "WEBP", quality=82, method=6)
+        print(f"{os.path.basename(out)}: {os.path.getsize(out) / 1024:.1f} KB, {w} x {h}, still")
+        return
 
     # One palette for the loop. A pixel that did not change is stored as "transparent", which packs very small.
     palette = main_colours(frames[:: max(1, count // 6)], colours)
