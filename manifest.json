@@ -57278,6 +57278,856 @@
       ],
       "lessonId": "c-self-intro",
       "source": "ChatGPT Images"
+    },
+    "01-small-talk-in-short": {
+      "conceptId": "01-small-talk-in-short",
+      "family": "small-talk",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/small-talk/01-small-talk-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "small-talk",
+        "in-short"
+      ],
+      "lessonId": "c-small-talk",
+      "source": "ChatGPT Images"
+    },
+    "01-good-manners-in-short": {
+      "conceptId": "01-good-manners-in-short",
+      "family": "good-manners",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/good-manners/01-good-manners-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "good-manners",
+        "in-short"
+      ],
+      "lessonId": "c-good-manners",
+      "source": "ChatGPT Images"
+    },
+    "01-work-standup-in-short": {
+      "conceptId": "01-work-standup-in-short",
+      "family": "work-standup",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/work-standup/01-work-standup-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "work-standup",
+        "in-short"
+      ],
+      "lessonId": "c-work-standup",
+      "source": "ChatGPT Images"
+    },
+    "01-explaining-tech-in-short": {
+      "conceptId": "01-explaining-tech-in-short",
+      "family": "explaining-tech",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/explaining-tech/01-explaining-tech-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "explaining-tech",
+        "in-short"
+      ],
+      "lessonId": "c-explaining-tech",
+      "source": "ChatGPT Images"
+    },
+    "01-phone-video-calls-in-short": {
+      "conceptId": "01-phone-video-calls-in-short",
+      "family": "phone-video-calls",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/phone-video-calls/01-phone-video-calls-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "phone-video-calls",
+        "in-short"
+      ],
+      "lessonId": "c-phone-video-calls",
+      "source": "ChatGPT Images"
+    },
+    "01-work-email-phrases-in-short": {
+      "conceptId": "01-work-email-phrases-in-short",
+      "family": "work-email-phrases",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/work-email-phrases/01-work-email-phrases-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "work-email-phrases",
+        "in-short"
+      ],
+      "lessonId": "c-work-email-phrases",
+      "source": "ChatGPT Images"
+    },
+    "01-disagree-nicely-in-short": {
+      "conceptId": "01-disagree-nicely-in-short",
+      "family": "disagree-nicely",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/disagree-nicely/01-disagree-nicely-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "disagree-nicely",
+        "in-short"
+      ],
+      "lessonId": "c-disagree-nicely",
+      "source": "ChatGPT Images"
+    },
+    "01-asking-favours-in-short": {
+      "conceptId": "01-asking-favours-in-short",
+      "family": "asking-favours",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/asking-favours/01-asking-favours-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "asking-favours",
+        "in-short"
+      ],
+      "lessonId": "c-asking-favours",
+      "source": "ChatGPT Images"
+    },
+    "01-apologies-excuses-in-short": {
+      "conceptId": "01-apologies-excuses-in-short",
+      "family": "apologies-excuses",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/apologies-excuses/01-apologies-excuses-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "apologies-excuses",
+        "in-short"
+      ],
+      "lessonId": "c-apologies-excuses",
+      "source": "ChatGPT Images"
+    },
+    "01-invitations-plans-in-short": {
+      "conceptId": "01-invitations-plans-in-short",
+      "family": "invitations-plans",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/invitations-plans/01-invitations-plans-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "invitations-plans",
+        "in-short"
+      ],
+      "lessonId": "c-invitations-plans",
+      "source": "ChatGPT Images"
+    },
+    "01-offers-suggestions-in-short": {
+      "conceptId": "01-offers-suggestions-in-short",
+      "family": "offers-suggestions",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/offers-suggestions/01-offers-suggestions-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "offers-suggestions",
+        "in-short"
+      ],
+      "lessonId": "c-offers-suggestions",
+      "source": "ChatGPT Images"
+    },
+    "01-buying-time-in-short": {
+      "conceptId": "01-buying-time-in-short",
+      "family": "buying-time",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/buying-time/01-buying-time-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "buying-time",
+        "in-short"
+      ],
+      "lessonId": "c-buying-time",
+      "source": "ChatGPT Images"
+    },
+    "01-telling-stories-in-short": {
+      "conceptId": "01-telling-stories-in-short",
+      "family": "telling-stories",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/telling-stories/01-telling-stories-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "telling-stories",
+        "in-short"
+      ],
+      "lessonId": "c-telling-stories",
+      "source": "ChatGPT Images"
+    },
+    "01-hedging-softeners-in-short": {
+      "conceptId": "01-hedging-softeners-in-short",
+      "family": "hedging-softeners",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/hedging-softeners/01-hedging-softeners-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "hedging-softeners",
+        "in-short"
+      ],
+      "lessonId": "c-hedging-softeners",
+      "source": "ChatGPT Images"
+    },
+    "01-comparing-options-in-short": {
+      "conceptId": "01-comparing-options-in-short",
+      "family": "comparing-options",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/comparing-options/01-comparing-options-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "comparing-options",
+        "in-short"
+      ],
+      "lessonId": "c-comparing-options",
+      "source": "ChatGPT Images"
+    },
+    "01-vague-language-in-short": {
+      "conceptId": "01-vague-language-in-short",
+      "family": "vague-language",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/vague-language/01-vague-language-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "vague-language",
+        "in-short"
+      ],
+      "lessonId": "c-vague-language",
+      "source": "ChatGPT Images"
+    },
+    "01-had-i-known-in-short": {
+      "conceptId": "01-had-i-known-in-short",
+      "family": "had-i-known",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/had-i-known/01-had-i-known-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "had-i-known",
+        "in-short"
+      ],
+      "lessonId": "c-had-i-known",
+      "source": "ChatGPT Images"
+    },
+    "01-nothing-to-do-with-in-short": {
+      "conceptId": "01-nothing-to-do-with-in-short",
+      "family": "nothing-to-do-with",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/nothing-to-do-with/01-nothing-to-do-with-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "nothing-to-do-with",
+        "in-short"
+      ],
+      "lessonId": "c-nothing-to-do-with",
+      "source": "ChatGPT Images"
+    },
+    "01-chance-and-likelihood-in-short": {
+      "conceptId": "01-chance-and-likelihood-in-short",
+      "family": "chance-and-likelihood",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/chance-and-likelihood/01-chance-and-likelihood-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "chance-and-likelihood",
+        "in-short"
+      ],
+      "lessonId": "c-chance-and-likelihood",
+      "source": "ChatGPT Images"
+    },
+    "01-structure-what-you-say-in-short": {
+      "conceptId": "01-structure-what-you-say-in-short",
+      "family": "structure-what-you-say",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/structure-what-you-say/01-structure-what-you-say-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "structure-what-you-say",
+        "in-short"
+      ],
+      "lessonId": "c-structure-what-you-say",
+      "source": "ChatGPT Images"
+    },
+    "01-hedging-and-precision-in-short": {
+      "conceptId": "01-hedging-and-precision-in-short",
+      "family": "hedging-and-precision",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/hedging-and-precision/01-hedging-and-precision-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "hedging-and-precision",
+        "in-short"
+      ],
+      "lessonId": "c-hedging-and-precision",
+      "source": "ChatGPT Images"
+    },
+    "01-everyday-idioms-in-short": {
+      "conceptId": "01-everyday-idioms-in-short",
+      "family": "everyday-idioms",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/everyday-idioms/01-everyday-idioms-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "everyday-idioms",
+        "in-short"
+      ],
+      "lessonId": "c-everyday-idioms",
+      "source": "ChatGPT Images"
+    },
+    "01-complete-finish-in-short": {
+      "conceptId": "01-complete-finish-in-short",
+      "family": "complete-finish",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/complete-finish/01-complete-finish-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "complete-finish",
+        "in-short"
+      ],
+      "lessonId": "c-complete-finish",
+      "source": "ChatGPT Images"
+    },
+    "01-trap-discuss-this-in-short": {
+      "conceptId": "01-trap-discuss-this-in-short",
+      "family": "trap-discuss-this",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/trap-discuss-this/01-trap-discuss-this-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "trap-discuss-this",
+        "in-short"
+      ],
+      "lessonId": "c-trap-discuss-this",
+      "source": "ChatGPT Images"
+    },
+    "01-trap-take-medicine-in-short": {
+      "conceptId": "01-trap-take-medicine-in-short",
+      "family": "trap-take-medicine",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/trap-take-medicine/01-trap-take-medicine-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "trap-take-medicine",
+        "in-short"
+      ],
+      "lessonId": "c-trap-take-medicine",
+      "source": "ChatGPT Images"
+    },
+    "01-trap-office-english-in-short": {
+      "conceptId": "01-trap-office-english-in-short",
+      "family": "trap-office-english",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/trap-office-english/01-trap-office-english-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "trap-office-english",
+        "in-short"
+      ],
+      "lessonId": "c-trap-office-english",
+      "source": "ChatGPT Images"
+    },
+    "01-trap-explain-it-to-me-in-short": {
+      "conceptId": "01-trap-explain-it-to-me-in-short",
+      "family": "trap-explain-it-to-me",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/trap-explain-it-to-me/01-trap-explain-it-to-me-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "trap-explain-it-to-me",
+        "in-short"
+      ],
+      "lessonId": "c-trap-explain-it-to-me",
+      "source": "ChatGPT Images"
+    },
+    "01-trap-question-tags-in-short": {
+      "conceptId": "01-trap-question-tags-in-short",
+      "family": "trap-question-tags",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/trap-question-tags/01-trap-question-tags-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "trap-question-tags",
+        "in-short"
+      ],
+      "lessonId": "c-trap-question-tags",
+      "source": "ChatGPT Images"
+    },
+    "01-phrasal-verbs-in-short": {
+      "conceptId": "01-phrasal-verbs-in-short",
+      "family": "phrasal-verbs",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/phrasal-verbs/01-phrasal-verbs-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "phrasal-verbs",
+        "in-short"
+      ],
+      "lessonId": "phrasal-verbs",
+      "source": "ChatGPT Images"
+    },
+    "01-phrasal-work-in-short": {
+      "conceptId": "01-phrasal-work-in-short",
+      "family": "phrasal-work",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/phrasal-work/01-phrasal-work-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "phrasal-work",
+        "in-short"
+      ],
+      "lessonId": "c-phrasal-work",
+      "source": "ChatGPT Images"
+    },
+    "01-spoken-patterns-in-short": {
+      "conceptId": "01-spoken-patterns-in-short",
+      "family": "spoken-patterns",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/spoken-patterns/01-spoken-patterns-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "spoken-patterns",
+        "in-short"
+      ],
+      "lessonId": "spoken-patterns",
+      "source": "ChatGPT Images"
+    },
+    "01-functional-speaking-in-short": {
+      "conceptId": "01-functional-speaking-in-short",
+      "family": "functional-speaking",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/functional-speaking/01-functional-speaking-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "functional-speaking",
+        "in-short"
+      ],
+      "lessonId": "functional-speaking",
+      "source": "ChatGPT Images"
+    },
+    "01-workplace-english-in-short": {
+      "conceptId": "01-workplace-english-in-short",
+      "family": "workplace-english",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/workplace-english/01-workplace-english-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "workplace-english",
+        "in-short"
+      ],
+      "lessonId": "workplace-english",
+      "source": "ChatGPT Images"
+    },
+    "01-business-idioms-in-short": {
+      "conceptId": "01-business-idioms-in-short",
+      "family": "business-idioms",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/business-idioms/01-business-idioms-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "business-idioms",
+        "in-short"
+      ],
+      "lessonId": "business-idioms",
+      "source": "ChatGPT Images"
+    },
+    "01-feelings-reactions-in-short": {
+      "conceptId": "01-feelings-reactions-in-short",
+      "family": "feelings-reactions",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/feelings-reactions/01-feelings-reactions-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "feelings-reactions",
+        "in-short"
+      ],
+      "lessonId": "feelings-reactions",
+      "source": "ChatGPT Images"
+    },
+    "02-no-worries-not-at-all-anytime-in-short": {
+      "conceptId": "02-no-worries-not-at-all-anytime-in-short",
+      "family": "no-worries-not-at-all-anytime",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/no-worries-not-at-all-anytime/02-no-worries-not-at-all-anytime-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "no-worries-not-at-all-anytime",
+        "in-short"
+      ],
+      "lessonId": "nb-no-worries-not-at-all-anytime",
+      "source": "ChatGPT Images"
+    },
+    "02-speak-talk-audio-in-short": {
+      "conceptId": "02-speak-talk-audio-in-short",
+      "family": "speak-talk-audio",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/speak-talk-audio/02-speak-talk-audio-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "speak-talk-audio",
+        "in-short"
+      ],
+      "lessonId": "nb-speak-talk-audio",
+      "source": "ChatGPT Images"
+    },
+    "02-out-of-scope-in-short": {
+      "conceptId": "02-out-of-scope-in-short",
+      "family": "out-of-scope",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/out-of-scope/02-out-of-scope-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "out-of-scope",
+        "in-short"
+      ],
+      "lessonId": "nb-out-of-scope",
+      "source": "ChatGPT Images"
+    },
+    "02-as-far-as-i-know-in-short": {
+      "conceptId": "02-as-far-as-i-know-in-short",
+      "family": "as-far-as-i-know",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/as-far-as-i-know/02-as-far-as-i-know-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "as-far-as-i-know",
+        "in-short"
+      ],
+      "lessonId": "nb-as-far-as-i-know",
+      "source": "ChatGPT Images"
+    },
+    "01-get-the-hang-of-in-short": {
+      "conceptId": "01-get-the-hang-of-in-short",
+      "family": "get-the-hang-of",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/get-the-hang-of/01-get-the-hang-of-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "get-the-hang-of",
+        "in-short"
+      ],
+      "lessonId": "nb-get-the-hang-of",
+      "source": "ChatGPT Images"
+    },
+    "01-count-on-in-short": {
+      "conceptId": "01-count-on-in-short",
+      "family": "count-on",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/count-on/01-count-on-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "count-on",
+        "in-short"
+      ],
+      "lessonId": "nb-count-on",
+      "source": "ChatGPT Images"
+    },
+    "01-no-wonder-in-short": {
+      "conceptId": "01-no-wonder-in-short",
+      "family": "no-wonder",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/no-wonder/01-no-wonder-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "no-wonder",
+        "in-short"
+      ],
+      "lessonId": "nb-no-wonder",
+      "source": "ChatGPT Images"
+    },
+    "01-how-come-in-short": {
+      "conceptId": "01-how-come-in-short",
+      "family": "how-come",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/how-come/01-how-come-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "how-come",
+        "in-short"
+      ],
+      "lessonId": "nb-how-come",
+      "source": "ChatGPT Images"
+    },
+    "01-advanced-patterns-in-short": {
+      "conceptId": "01-advanced-patterns-in-short",
+      "family": "advanced-patterns",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/advanced-patterns/01-advanced-patterns-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "advanced-patterns",
+        "in-short"
+      ],
+      "lessonId": "advanced-patterns",
+      "source": "ChatGPT Images"
+    },
+    "01-pronunciation-in-short": {
+      "conceptId": "01-pronunciation-in-short",
+      "family": "pronunciation",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/pronunciation/01-pronunciation-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "pronunciation",
+        "in-short"
+      ],
+      "lessonId": "pronunciation",
+      "source": "ChatGPT Images"
+    },
+    "01-mispronounced-words-in-short": {
+      "conceptId": "01-mispronounced-words-in-short",
+      "family": "mispronounced-words",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/mispronounced-words/01-mispronounced-words-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "mispronounced-words",
+        "in-short"
+      ],
+      "lessonId": "c-mispronounced-words",
+      "source": "ChatGPT Images"
+    },
+    "02-multi-tenancy-in-short": {
+      "conceptId": "02-multi-tenancy-in-short",
+      "family": "multi-tenancy",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/multi-tenancy/02-multi-tenancy-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "multi-tenancy",
+        "in-short"
+      ],
+      "lessonId": "nb-multi-tenancy",
+      "source": "ChatGPT Images"
+    },
+    "02-load-balancer-in-short": {
+      "conceptId": "02-load-balancer-in-short",
+      "family": "load-balancer",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/load-balancer/02-load-balancer-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "load-balancer",
+        "in-short"
+      ],
+      "lessonId": "nb-load-balancer",
+      "source": "ChatGPT Images"
+    },
+    "02-transient-error-in-short": {
+      "conceptId": "02-transient-error-in-short",
+      "family": "transient-error",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/transient-error/02-transient-error-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "transient-error",
+        "in-short"
+      ],
+      "lessonId": "nb-transient-error",
+      "source": "ChatGPT Images"
+    },
+    "02-blameless-post-mortem-in-short": {
+      "conceptId": "02-blameless-post-mortem-in-short",
+      "family": "blameless-post-mortem",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/blameless-post-mortem/02-blameless-post-mortem-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "blameless-post-mortem",
+        "in-short"
+      ],
+      "lessonId": "nb-blameless-post-mortem",
+      "source": "ChatGPT Images"
     }
   }
 }
