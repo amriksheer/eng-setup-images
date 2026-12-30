@@ -131,8 +131,9 @@ def lips(kind, t=1.0, y=46):
     return line(f"M-18 {y + 2} L18 {y + 2}", 7, LIP)
 
 
-def big_front(skin, hair, style="short", eyes=(1, 1), look=(0, 0), shut="down", brow=0, angry=0, mouth="", cheeks="", extra="", nose=True):
-    """A front face centred on 0 0. brow lifts the eyebrows; angry above 0 pulls their inner ends down, below 0 lifts them."""
+def big_front(skin, hair, style="short", eyes=(1, 1), look=(0, 0), shut="down", brow=0, angry=0, mouth="", cheeks="", extra="", nose=True, turn=0):
+    """A front face centred on 0 0. brow lifts the eyebrows; angry above 0 pulls their inner ends down, below 0 lifts them.
+    turn slides the features sideways, as when the head turns."""
     c, d = skin
     h, h2 = hair
     s = ""
@@ -148,6 +149,7 @@ def big_front(skin, hair, style="short", eyes=(1, 1), look=(0, 0), shut="down", 
     if "beard" in extra:
         b = BLACK[0] if "black" in extra else SILVER[0]
         s += fill("M-65 -8 C-64 60 -46 100 0 104 C46 100 64 60 65 -8 C58 20 46 30 26 28 C10 22 -10 22 -26 28 C-46 30 -58 20 -65 -8 Z", b)
+    whole, s = s, ""
     if cheeks:
         s += oval(-42, 28, 12, 8, cheeks) + oval(42, 28, 12, 8, cheeks)
     for i, k in enumerate((-1, 1)):
@@ -157,7 +159,11 @@ def big_front(skin, hair, style="short", eyes=(1, 1), look=(0, 0), shut="down", 
         s += line("M0 8 Q7 24 -2 28", 5, d)
     if "moustache" in extra:
         s += line("M-26 38 Q-10 28 0 34 Q10 28 26 38", 10, h)
-    s += mouth
+    if "glasses" in extra:
+        s += ring(-28, 0, 21, 4, INK) + ring(28, 0, 21, 4, INK) + line("M-7 -2 L7 -2", 4, INK)
+    if "bindi" in extra:
+        s += oval(0, -28, 6, 6, RED[0])
+    s = whole + (shift(s + mouth, turn, 0) if turn else s + mouth)
     if style == "turban":
         s += fill("M-72 -8 C-92 -100 -40 -128 4 -128 C50 -128 92 -100 72 -8 C48 -44 24 -54 0 -56 C-24 -54 -48 -44 -72 -8 Z", h)
         s += line("M-66 -40 C-40 -88 10 -104 66 -88", 6, h2) + line("M-68 -20 C-40 -64 10 -84 74 -62", 6, h2)
@@ -169,10 +175,6 @@ def big_front(skin, hair, style="short", eyes=(1, 1), look=(0, 0), shut="down", 
         s += fill("M-68 8 C-86 -60 -50 -96 0 -96 C50 -96 86 -60 68 8 C62 -20 52 -36 36 -46 C14 -34 -30 -34 -46 -42 C-58 -30 -64 -14 -68 8 Z", h)
     if "earring" in extra:
         s += oval(-67, 28, 6, 8, YELLOW[0]) + oval(67, 28, 6, 8, YELLOW[0])
-    if "glasses" in extra:
-        s += ring(-28, 0, 21, 4, INK) + ring(28, 0, 21, 4, INK) + line("M-7 -2 L7 -2", 4, INK)
-    if "bindi" in extra:
-        s += oval(0, -28, 6, 6, RED[0])
     return s
 
 
