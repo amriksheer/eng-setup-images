@@ -3,6 +3,8 @@
 
 Each picture is an SVG written below; ffmpeg (librsvg) turns it into pixels and Pillow saves the WebP.
 No words are drawn in any picture.   Run: python3 draw-pictures.py
+
+Each picture also takes a position from 0 to 1 for its moving part (0 = the still picture); build-grid-gif.py uses it.
 """
 import io
 import os
@@ -36,6 +38,10 @@ def group(inner, transform):
     return f'<g transform="{transform}">{inner}</g>'
 
 
+def shift(inner, x, y):
+    return group(inner, f"translate({x:.1f} {y:.1f})")
+
+
 def open_hand(skin, shade, nail, sleeve="", arm=112):
     """Back of a hand, fingers pointing up and curled over something, forearm going down."""
     s = line("M0 60 C0 200 0 360 0 620", arm, skin)
@@ -65,7 +71,7 @@ def face(x, y, skin, shade, hair, lip, grey=False, brow=None):
 
 
 # ---------- the five pictures ----------
-def chop():
+def chop(m=0):
     skin, shade, nail = "#B9784A", "#96592F", "#E3AE88"
     s = box(0, 0, 960, 960, 0, "#F6C24F")
     s += box(120, 176, 720, 500, 44, "#A9692F") + box(120, 160, 720, 494, 44, "#D29A5B")
@@ -82,16 +88,16 @@ def chop():
     # slices
     for x, y, r in ((716, 356, 50), (770, 446, 46), (690, 484, 44), (752, 560, 42)):
         s += oval(x, y + 9, r, r * .86, "#D9611A") + oval(x, y, r, r * .86, "#F58B35") + oval(x, y, r * .45, r * .38, "#FBB160")
-    # knife
-    s += group(fill("M-34 -330 C-6 -300 34 -230 36 -140 L36 40 L-34 40 Z", "#E8EDF0")
-               + fill("M-34 -330 L-34 40 L-14 40 L-14 -306 Z", "#C3CDD3")
-               + box(-32, 34, 60, 230, 24, "#4A3230") + oval(-2, 84, 7, 7, "#C3CDD3") + oval(-2, 236, 7, 7, "#C3CDD3"),
-               "translate(622 470) rotate(-8)")
     bangles = "".join(line(f"M-58 {y} Q0 {y+20} 58 {y}", w, c) for y, w, c in
                       ((196, 13, "#C2213A"), (216, 9, "#F3D26B"), (234, 13, "#C2213A"), (254, 9, "#F3D26B"), (272, 13, "#C2213A")))
     sleeve = box(-82, 380, 164, 320, 20, "#1F7A74") + box(-82, 380, 164, 22, 10, "#F3D26B")
     s += group(open_hand(skin, shade, nail, bangles + sleeve), "translate(392 520) rotate(14)")
-    # right hand round the handle, seen from the back
+    # knife, and the right hand round its handle, seen from the back
+    still, s = s, ""
+    s += group(fill("M-34 -330 C-6 -300 34 -230 36 -140 L36 40 L-34 40 Z", "#E8EDF0")
+               + fill("M-34 -330 L-34 40 L-14 40 L-14 -306 Z", "#C3CDD3")
+               + box(-32, 34, 60, 230, 24, "#4A3230") + oval(-2, 84, 7, 7, "#C3CDD3") + oval(-2, 236, 7, 7, "#C3CDD3"),
+               "translate(622 470) rotate(-8)")
     s += line("M770 700 C830 780 890 880 930 1000", 116, skin)
     s += group(bangles, "translate(706 610) rotate(-31)")
     s += line("M880 880 L960 1030", 168, "#1F7A74", 'style="stroke-linecap:butt"')
@@ -101,10 +107,10 @@ def chop():
         s += line(f"M{a} {b} L{c} {d}", 40, skin)
     for a, b, c, d in ((714, 610, 646, 596), (724, 650, 652, 640), (734, 688, 664, 683)):
         s += line(f"M{a} {b} L{c} {d}", 4, shade)
-    return s
+    return still + shift(s, -8 * m, -64 * m)
 
 
-def peel():
+def peel(m=0):
     skin, shade, nail = "#D9A070", "#B97C4C", "#F0C8A4"
     s = box(0, 0, 960, 960, 0, "#F3A95C")
     # shirt
@@ -144,16 +150,17 @@ def peel():
     # peel curling off
     s += line("M556 640 C566 690 520 704 534 744 C542 766 566 760 560 742", 17, "#C79352")
     # peeler and right hand
+    still, s = s, ""
     s += group(box(-8, -34, 150, 26, 13, "#C2213A") + line("M-6 -22 C-40 -22 -40 -58 -70 -58 M-6 -22 C-40 -22 -40 14 -70 14", 9, "#AEB9C0")
                + line("M-70 -58 L-70 14", 13, "#E8EDF0"), "translate(596 640) rotate(14)")
     s += line("M660 720 L664 680", 78, skin)
     s += oval(676, 668, 52, 50, skin)
     for a, b, c, d in ((664, 634, 618, 634), (668, 658, 624, 662), (674, 684, 636, 690)):
         s += line(f"M{a} {b} L{c} {d}", 28, skin) + oval(c - 1, d, 8, 8, nail)
-    return s
+    return still + shift(s, -62 * m, -16 * m)
 
 
-def grate():
+def grate(m=0):
     skin, shade, nail = "#7A4A2E", "#5C3420", "#B98663"
     s = box(0, 0, 960, 960, 0, "#F9D58B")
     # steel plate
@@ -189,6 +196,7 @@ def grate():
     for x in (426, 467, 506):
         s += line(f"M{x} 146 L{x+4} 206", 4, shade)
     # carrot against the face
+    still, s = s, ""
     s += group(fill("M-46 -128 C-20 -146 22 -146 46 -128 L30 92 C16 108 -16 108 -30 92 Z", "#EE7623")
                + fill("M18 -140 C30 -138 40 -134 46 -128 L30 92 C24 99 14 103 4 104 Z", "#D9611A")
                + line("M-34 -60 L-10 -58", 6, "#D9611A") + line("M-28 10 L-6 12", 6, "#D9611A"),
@@ -201,10 +209,10 @@ def grate():
         s += line(f"M{a} {b} L{c} {d}", 37, skin) + oval(c - 1, d, 11, 10, nail)
     for a, b, c, d in ((640, 366, 566, 374), (648, 406, 562, 417), (660, 444, 572, 457)):
         s += line(f"M{a} {b} L{c} {d}", 4, shade)
-    return s
+    return still + shift(s, 14 * m, 130 * m)
 
 
-def knead():
+def knead(m=0):
     skin, shade, nail = "#C98A5B", "#A6683C", "#EDBE98"
     s = box(0, 0, 960, 960, 0, "#EE8F5B")
     hair = "#2B1B17"
@@ -224,13 +232,16 @@ def knead():
     # table and steel parat with dough
     s += box(0, 850, 960, 110, 0, "#B9562F") + box(0, 850, 960, 14, 0, "#CC6A3F")
     s += oval(480, 800, 344, 82, "#97A3AA") + oval(480, 786, 344, 80, "#DCE3E7") + oval(480, 790, 296, 60, "#B7C2C9")
+    still, s = s, ""
     s += fill("M262 792 C236 752 268 712 318 716 C336 672 410 652 452 676 C488 648 566 654 594 690 C650 672 716 712 704 764 "
               "C724 806 670 842 600 838 C540 856 400 856 350 838 C296 844 254 824 262 792 Z", "#EBCB98")
     s += fill("M262 792 C300 822 380 812 430 822 C520 836 640 822 704 764 C724 806 670 842 600 838 C540 856 400 856 350 838 C296 844 254 824 262 792 Z", "#D6B07A")
     s += line("M452 676 C462 690 480 698 500 698", 9, "#D6B07A") + line("M594 690 C584 700 576 704 566 706", 8, "#D6B07A")
     s += line("M318 716 C330 722 338 730 342 740", 8, "#D6B07A") + line("M450 780 C470 792 500 792 520 780", 8, "#D6B07A")
+    s = still + group(s, f"translate(480 838) scale({1 + .05 * m:.3f} {1 - .16 * m:.3f}) translate(-480 -838)")
     s += "".join(oval(x, y, q, q * .6, "#F7EAD2") for x, y, q in ((214, 800, 9), (232, 818, 6), (736, 814, 8), (752, 796, 6), (724, 832, 5)))
     # arms pressing down
+    still, s = s, ""
     for k in (-1, 1):
         X = lambda v: 480 + k * v
         s += line(f"M{X(214)} 580 C{X(262)} 640 {X(250)} 680 {X(206)} 700", 104, "#8E3B6D")
@@ -241,10 +252,10 @@ def knead():
             s += line(f"M{X(a)} {b} L{X(c)} {d}", 30, skin)
         for a, b, c, d in ((92, 719, 44, 728), (92, 743, 50, 757)):
             s += line(f"M{X(a)} {b} L{X(c)} {d}", 4, shade)
-    return s
+    return still + shift(s, 0, 24 * m)
 
 
-def fry():
+def fry(m=0):
     skin, shade, nail = "#8A5636", "#6B3F25", "#C39270"
     s = box(0, 0, 960, 960, 0, "#F5B98C")
     hair = "#8D8783"
@@ -273,6 +284,7 @@ def fry():
         s += oval(x, y + 5, q, q * .40, "#C77A22") + oval(x, y - 6, q, q * .42, "#E8A548") + oval(x - 14, y - 14, q * .42, q * .14, "#F7CB82")
     for x, y, q in ((466, 612, 7), (480, 626, 5), (612, 590, 6), (632, 634, 8), (654, 626, 5), (606, 628, 6), (796, 602, 7), (806, 618, 5), (650, 588, 5)):
         s += oval(x, y, q, q * .8, "#FFF1C4")
+    still, s = s, ""
     # slotted spoon lifting a puffed poori
     s += line("M640 470 L812 520", 17, "#8E9AA2")
     s += oval(806, 516, 84, 25, "#C9D3D9", 'transform="rotate(8 806 516)"')
@@ -292,7 +304,7 @@ def fry():
     for a, b, c, d in ((622, 436, 664, 454), (628, 460, 668, 480), (624, 484, 652, 500)):
         s += line(f"M{a} {b} L{c} {d}", 28, skin)
     s += line("M640 459 L676 469", 4, shade) + line("M636 480 L664 491", 4, shade)
-    return s
+    return still + shift(s, 0, -44 * m)
 
 
 PICTURES = [("chop", chop), ("peel", peel), ("grate", grate), ("knead", knead), ("fry", fry)]
