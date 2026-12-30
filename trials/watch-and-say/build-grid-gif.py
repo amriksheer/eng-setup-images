@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
-"""Builds watch-and-say-grid.gif: twelve kitchen actions in one grid, each one moving, with its English word.
+"""Builds a grid GIF: twelve actions, each one moving, with its English word.
 
-Uses the five pictures of draw-pictures.py and seven more drawn here. Needs ffmpeg (librsvg) and Pillow.
-Run: python3 build-grid-gif.py
+Run: python3 build-grid-gif.py            kitchen: watch-and-say-grid.gif
+     python3 build-grid-gif.py body       one set in its own folder: body/watch-and-say-grid-body.gif (also hand, office)
+
+The kitchen set uses the five pictures of draw-pictures.py and seven more drawn here. Every other set is drawn by
+<set>/draw-<set>.py, which gives TITLE, TILES and, if it needs another number of colours, COLOURS.
+Needs ffmpeg (librsvg) and Pillow.
 """
 import importlib.util
 import io
@@ -10,6 +14,7 @@ import math
 import os
 import random
 import subprocess
+import sys
 import tempfile
 from collections import Counter
 
@@ -20,10 +25,18 @@ FPS = 10
 COLOURS = 72              # fewer colours make a smaller file; 72 keeps the 3-second loop under 400 KB
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, "watch-and-say-grid.gif")
-spec = importlib.util.spec_from_file_location("draw_pictures", os.path.join(HERE, "draw-pictures.py"))
-art = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(art)
+
+
+def load(path):
+    """Loads a script whose name has a hyphen in it."""
+    spec = importlib.util.spec_from_file_location(os.path.basename(path)[:-3].replace("-", "_"), path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+sys.dont_write_bytecode = True          # no __pycache__ folders in the repo
+art = load(os.path.join(HERE, "draw-pictures.py"))
 line, fill, oval, box, group, shift = art.line, art.fill, art.oval, art.box, art.group, art.shift
 
 TITLE = "Kitchen actions"
@@ -221,7 +234,20 @@ def render(svg):
     return Image.open(io.BytesIO(png)).convert("RGB")
 
 
-def main_colours(frames):
+def save_stills(set_name, tiles, folder):
+    """Writes each tile of a set as a 960 x 960 picture with no words. The last value of a tile says which moment to show."""
+    for name, draw, _, _, p in tiles:
+        svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="960" height="960" viewBox="0 0 960 960">{draw(p, wave(p))}</svg>'
+        out = os.path.join(folder, f"01-{set_name}-{name.replace(' ', '-')}.webp")
+        render(svg).save(out, "WEBP", quality=90, method=6)
+        print(f"{os.path.basename(out)}: {os.path.getsize(out) / 1024:.1f} KB, {Image.open(out).size}")
+
+
+def wave(p):
+    return (1 - math.cos(2 * math.pi * p)) / 2
+
+
+def main_colours(frames, colours):
     """The most used colours, skipping near copies: flat art keeps its exact colours (an orange carrot stays orange)."""
     seen = Counter()
     for f in frames:
@@ -229,7 +255,7 @@ def main_colours(frames):
     chosen = []
     for near in (15, 8, 0):
         for c, n in seen.most_common(4000):
-            if len(chosen) < COLOURS and all(sum((a - b) ** 2 for a, b in zip(c, k)) > near ** 2 for k in chosen):
+            if len(chosen) < colours and all(sum((a - b) ** 2 for a, b in zip(c, k)) > near ** 2 for k in chosen):
                 chosen.append(c)
     chosen += chosen[-1:] * (256 - len(chosen))
     palette = Image.new("P", (1, 1))
@@ -238,10 +264,20 @@ def main_colours(frames):
 
 
 def main():
+    set_name = sys.argv[1] if len(sys.argv) > 1 else "kitchen"
+    if set_name == "kitchen":
+        build(TITLE, TILES, COLOURS, os.path.join(HERE, "watch-and-say-grid.gif"))
+    else:
+        folder = os.path.join(HERE, set_name)
+        one = load(os.path.join(folder, f"draw-{set_name}.py"))
+        build(one.TITLE, one.TILES, getattr(one, "COLOURS", COLOURS), os.path.join(folder, f"watch-and-say-grid-{set_name}.gif"))
+
+
+def build(heading, tiles, colours, out):
     tile_w, tile_h = ART_W + 2 * INSET, ART_H + INSET + LABEL
-    rows = math.ceil(len(TILES) / COLS)
+    rows = math.ceil(len(tiles) / COLS)
     w, h = 2 * SIDE + COLS * tile_w + (COLS - 1) * GAP, TOP + rows * tile_h + (rows - 1) * GAP + SIDE + 4
-    at = [(SIDE + (i % COLS) * (tile_w + GAP), TOP + (i // COLS) * (tile_h + GAP)) for i in range(len(TILES))]
+    at = [(SIDE + (i % COLS) * (tile_w + GAP), TOP + (i // COLS) * (tile_h + GAP)) for i in range(len(tiles))]
     path = next(p for p in FONTS if os.path.exists(p))
     title, word = ImageFont.truetype(path, 28), ImageFont.truetype(path, 21)
 
@@ -249,9 +285,9 @@ def main():
     frames = []
     for n in range(count):
         s = box(0, 0, w, h, 0, PAGE)
-        for (x, y), (name, draw, (vx, vy, vw), rate) in zip(at, TILES):
+        for (x, y), (name, draw, (vx, vy, vw), rate, *_) in zip(at, tiles):
             p = (n / count * max(1, round(rate * SECONDS))) % 1
-            m = (1 - math.cos(2 * math.pi * p)) / 2
+            m = wave(p)
             s += box(x, y + 3, tile_w, tile_h, 18, EDGE) + box(x, y, tile_w, tile_h, 18, CARD)
             ax, ay = x + INSET, y + INSET
             s += f'<svg x="{ax}" y="{ay}" width="{ART_W}" height="{ART_H}" viewBox="{vx} {vy} {vw} {vw * ART_H / ART_W:.1f}" overflow="hidden">{draw(p, m)}</svg>'
@@ -260,18 +296,18 @@ def main():
                       f"H{x1 - r} A{r} {r} 0 0 0 {x1} {y1 - r} V{ay + r} A{r} {r} 0 0 0 {x1 - r} {ay} Z", CARD, 'fill-rule="evenodd"')
         im = render(f'<svg xmlns="http://www.w3.org/2000/svg" width="{w * 2}" height="{h * 2}" viewBox="0 0 {w} {h}">{s}</svg>').resize((w, h), Image.LANCZOS)
         d = ImageDraw.Draw(im)
-        d.text((w / 2, TOP / 2 + 1), TITLE, font=title, fill=INK, anchor="mm")
-        for (x, y), (name, *_) in zip(at, TILES):
+        d.text((w / 2, TOP / 2 + 1), heading, font=title, fill=INK, anchor="mm")
+        for (x, y), (name, *_) in zip(at, tiles):
             d.text((x + tile_w / 2, y + tile_h - 13), name, font=word, fill=INK, anchor="ms")
         frames.append(im)
 
     # One palette for the loop. A pixel that did not change is stored as "transparent", which packs very small.
-    palette = main_colours(frames[:: max(1, count // 6)])
+    palette = main_colours(frames[:: max(1, count // 6)], colours)
     flat = b"".join(f.quantize(palette=palette, dither=Image.Dither.NONE).convert("RGB").tobytes() for f in frames)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{w}x{h}", "-r", str(FPS), "-i", "-", "-filter_complex",
-                    f"split[a][b];[a]palettegen=max_colors={COLOURS + 1}:reserve_transparent=1[p];[b][p]paletteuse=dither=none", "-gifflags", "+transdiff+offsetting",
-                    "-loop", "0", OUT], input=flat, check=True)
-    print(f"{os.path.basename(OUT)}: {os.path.getsize(OUT) / 1024:.1f} KB, {w} x {h}, {count} frames, {SECONDS} s loop")
+                    f"split[a][b];[a]palettegen=max_colors={colours + 1}:reserve_transparent=1[p];[b][p]paletteuse=dither=none", "-gifflags", "+transdiff+offsetting",
+                    "-loop", "0", out], input=flat, check=True)
+    print(f"{os.path.basename(out)}: {os.path.getsize(out) / 1024:.1f} KB, {w} x {h}, {count} frames, {SECONDS} s loop")
 
 
 if __name__ == "__main__":
