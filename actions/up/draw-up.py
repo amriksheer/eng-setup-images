@@ -16,7 +16,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(HERE))
-from figures import (BLACK, BROWN, DARK, FAIR, GREEN, GREY, INK, NAVY, ORANGE, PURPLE, RED, SILVER, STONE, WHEAT, WHITE, WOOD, YELLOW,  # noqa: E402
+from figures import (BLACK, BROWN, DARK, FAIR, GREEN, INK, NAVY, ORANGE, PURPLE, RED, STONE, WHEAT, WHITE, WOOD, YELLOW,  # noqa: E402
                      Person, box, ease, fill, flip, group, line, oval, pose_at)
 
 
@@ -36,7 +36,7 @@ COLOURS = 96
 
 # one family of warm yellows: the wall and the floor
 CORN, SAND, PEACH, CREAM = ("#FBE8A6", "#EBCB72"), ("#F2D39C", "#DDB277"), ("#FCDDB8", "#EDB988"), ("#FFF1C9", "#EFD58F")
-PAPER, RULE, SKYBLUE, WATER = "#FFFFFF", "#C9BFA6", "#BFE3F2", "#5AA9E6"
+PAPER, RULE, WATER = "#FFFFFF", "#C9BFA6", "#5AA9E6"
 FEET = 838                                                                 # where people stand
 
 
@@ -154,7 +154,7 @@ def get_up(q):
     s += group(clock, f"translate(850 482) rotate({jig:.1f})") + (burst(850, 482, 92, 124, (-60, -30, 30, 60), RED[0], 13) if ring else "")
     s += line("M70 610 L70 850 M700 620 L700 850", 34, WOOD[1]) + line("M70 400 L70 640", 40, WOOD[0]) + box(50, 602, 670, 66, 18, WOOD[0]) + box(64, 560, 646, 56, 24, PAPER)
     s += box(92, 492, 190, 84, 36, "#F3C8B0")
-    flat = 1 - go(q, .24, .4) + go(q, .95, 1)
+    flat = 1 if q > .96 else 1 - go(q, .24, .4)
     man = boy.draw(pose, asleep=q < .2 or q > .96)
     if .58 < q < .96:                                                       # he turns to us and stretches
         tall = Person(WHEAT, BLACK, "short", NAVY, NAVY, view="front", sleeve="long", size=.96, big_head=1.15, shoe=WHEAT[0])
