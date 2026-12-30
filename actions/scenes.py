@@ -73,20 +73,24 @@ def cos(p, k=1.0):
 
 # ---------- walking ----------
 def stand(person, q, ground=812, x=480):
-    """Puts the pose on the floor: the lower foot touches it."""
+    """Puts the pose on the floor: the hips stay level if the pose says how high they are, else the lower foot touches the floor."""
     j = person.joints({**q, "x": x, "y": 0})
-    return {**q, "x": x, "y": ground - max(j["foot"][1], j["foot2"][1])}
+    return {**q, "x": x, "y": ground - (q["high"] * person.size if "high" in q else max(j["foot"][1], j["foot2"][1]))}
 
 
-def gait(p, stride=25, knee=46, arms=24, elbow=18, lean=3, head=0, base=0):
-    """A side view of walking at moment p of one full step pair."""
+def gait(p, stride=25, knee=46, arms=24, elbow=18, lean=3, head=0, low=0, level=.6, bob=0):
+    """A side view of walking at moment p of one full pair of steps. The hips stay level, so only arms and legs move and the GIF stays small.
+    knee is how high the foot is carried; low makes the walker crouch, bob lets the hips rise and fall."""
     a = 2 * math.pi * p
-    q = dict(lean=lean, head=head)
+    wide = 298 * math.cos(math.radians(stride))
+    high = wide + (298 - wide) * (bob * math.cos(a) ** 2 if bob else level) - low
+    q = dict(lean=lean, head=head, high=high)
     for n, k in (("", 1), ("2", -1)):
-        th = base + k * stride * math.sin(a)
-        q["th" + n] = th
-        q["sh" + n] = th - 5 - knee * max(0, k * math.cos(a)) ** 1.3
-        q["ft" + n] = max(0, -k * math.sin(a)) * stride * .6
+        fx, fy = 298 * math.sin(math.radians(stride)) * k * math.sin(a), high - 1.3 * knee * max(0, k * math.cos(a)) ** 1.2
+        far = min(299, math.hypot(fx, fy))
+        way, bend = math.degrees(math.atan2(fx, fy)), math.degrees(math.acos(far / 300))
+        q["th" + n], q["sh" + n] = way + bend, way - bend
+        q["ft" + n] = max(0, -k * math.sin(a)) * stride * .7 if k * math.cos(a) > -.5 else 0
         q["ua" + n] = -k * arms * math.sin(a)
         q["la" + n] = q["ua" + n] + elbow
     return q

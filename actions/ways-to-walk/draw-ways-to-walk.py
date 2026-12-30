@@ -12,7 +12,7 @@ from scenes import *  # noqa: E402,F403
 
 TITLE = "Ways to walk"
 COLS = 4
-COLOURS = 72
+COLOURS = 60
 
 # one family of sand and peach
 SAND, PEACH, CREAM, ROSE = ("#FBE6BE", "#E9C586"), ("#FCD9C0", "#EDB08A"), ("#F6EBD2", "#DCC596"), ("#F8D3CC", "#E3A59B")
@@ -41,20 +41,20 @@ def stroll(p, m):
 
 def stride(p, m):
     man = Person(DARK, BLACK, "short", NAVY, BLACK, sleeve="long", shoe="#5C3420", size=1.02, extra="moustache")
-    q = gait(p, 43, 30, 36, 14, 4)
+    q = gait(p, 40, 34, 36, 14, 4, bob=.9)
     b = man.draw(stand(man, q, 812, 470))
     return street(PEACH, p * 2, 420, w=260) + b
 
 
 def hurry(p, m):
     man = Person(WHEAT, BLACK, "short", WHITE, NAVY, sleeve="long", shoe=INK, size=1.0, extra="glasses")
-    q = gait(p, 36, 74, 40, 70, 17, -6)
-    body = man.draw(stand(man, q, 806 - 16 * abs(sin(p)), 500))
+    q = gait(p, 36, 66, 40, 70, 17, -6, bob=.7)
+    body = man.draw(stand(man, q, 806, 500))
     hx, hy = man.at["hand2"]
     bag = box(hx - 62, hy + 10, 124, 88, 14, WOOD[1]) + line(f"M{hx - 24:.0f} {hy + 12:.0f} Q{hx:.0f} {hy - 22:.0f} {hx + 24:.0f} {hy + 12:.0f}", 10, WOOD[1])
     s = street(ROSE, p * 2, 330)
-    for y, x, n in ((330, 60, 190), (440, 20, 210), (560, 90, 150), (680, 40, 170)):
-        s += line(f"M{x + 40 * sin(p, 2):.0f} {y} l{n} 0", 18, PALE)
+    for y, x, n in ((330, 60, 190), (470, 20, 210), (610, 70, 150)):
+        s += line(f"M{x} {y} l{n} 0", 18, PALE)
     hx, hy = man.at["head"]
     drops = "".join(fill(f"M{hx + a:.0f} {hy + b:.0f} q-34 -4 -30 16 q14 14 30 -16 Z", "#5FA9DC") for a, b in ((-86, -70), (-112, -10)))
     return s + bag + body + drops
@@ -65,7 +65,7 @@ def march(p, m):
     for x in (260, 560):
         kid = Person(BROWN, BLACK, "short", GREEN, GREEN, sleeve="long", shoe=INK, size=.92, extra="", big_head=1.1)
         a = 2 * math.pi * p
-        q = dict(lean=-3, ua=-52 * math.sin(a), la=-46 * math.sin(a), ua2=52 * math.sin(a), la2=58 * math.sin(a))
+        q = dict(high=299, lean=-3, ua=-52 * math.sin(a), la=-46 * math.sin(a), ua2=52 * math.sin(a), la2=58 * math.sin(a))
         for n, k in (("", 1), ("2", -1)):
             up = max(0, k * math.sin(a)) ** .8
             q["th" + n], q["sh" + n] = 74 * up - 10 * max(0, -k * math.sin(a)), -10 * up - 12 * max(0, -k * math.sin(a))
@@ -97,9 +97,8 @@ def stomp(p, m):
 
 def tiptoe(p, m):
     boy = Person(WHEAT, BLACK, "short", YELLOW, WHITE, sleeve="long", shoe=None, size=.94, big_head=1.14)
-    q = gait(p, 15, 60, 0, 0, 10)
+    q = gait(p, 15, 40, 0, 0, 10)
     q.update(ua=54, la=196, ua2=30, la2=80, ft=46, ft2=46)
-    q["th"] += 6; q["th2"] += 6
     s = room(CREAM, 806) + marks(LIGHT[CREAM], p, 860, 200, 90) + shadow(340, 836, 130, "#C9B27E")
     s += boy.draw(stand(boy, q, 794, 340))
     # the baby asleep in a cradle
@@ -115,8 +114,7 @@ def tiptoe(p, m):
 def sneak(p, m):
     boy = Person(DARK, BLACK, "short", RED, NAVY, sleeve="short", shoe=None, size=.98, big_head=1.12)
     t = min(1, p / .78)
-    q = gait(p * 3 / .78 if p < .78 else 0, 25, 40, 12, 0, 46, -44, 32)
-    q["sh"] -= 34; q["sh2"] -= 34
+    q = gait(p * 3 / .78 if p < .78 else 0, 22, 30, 12, 0, 46, -44, 60)
     q["ua"] = 40 + 8 * sin(p, 4); q["la"] = 108; q["ua2"] = 58; q["la2"] = 118
     if p > .78:
         z = ease((p - .78) / .14)
@@ -130,7 +128,7 @@ def sneak(p, m):
 
 def shuffle(p, m):
     old = Person(BROWN, GREY, "bun", PURPLE, PURPLE, extra="glasses", legs="saree", sleeve="short", scarf=YELLOW[0], shoe=RED[0], size=1.0)
-    q = gait(p, 9, 0, 5, 40, 24, -8)
+    q = gait(p, 9, 0, 5, 40, 24, -8, 6)
     q.update(ft=0, ft2=0, ua=30, la=66)
     b = stand(old, q, 814, 440)
     body = old.draw(b)
@@ -184,7 +182,7 @@ def stagger(p, m):
 
 def toddle(p, m):
     baby = Person(FAIR, BLACK, "baby", YELLOW, WHITE, sleeve="short", shoe=None, legs="shorts", size=.72, big_head=1.95, width=1.4, arms=.86)
-    q = gait(p, 24, 44, 0, 0, 9 * sin(p, 1), 6)
+    q = gait(p, 24, 34, 0, 0, 9 * sin(p, 1), 6)
     q.update(ua=104 + 8 * sin(p), la=122 + 8 * sin(p), ua2=88 - 8 * sin(p), la2=104 - 8 * sin(p))
     s = room(ROSE, 806) + marks(LIGHT[ROSE], p, 860, 190, 80) + shadow(350, 836, 140, "#CF8B72")
     s += turn(baby.draw(stand(baby, q, 812, 340)), 5 * sin(p), 340, 812)
@@ -210,8 +208,8 @@ def pace(p, m):
 
 def hike(p, m):
     who = Person(DARK, BLACK, "short", RED, WOOD, sleeve="long", shoe="#5C3420", size=.86, big_head=1.08)
-    q = gait(p, 30, 60, 0, 0, 20, -8, 8)
-    q.update(ua=50 + 12 * sin(p), la=92 + 6 * sin(p), ua2=-10, la2=30)
+    q = gait(p, 30, 60, 0, 0, 20, -8)
+    q.update(ua=50, la=92, ua2=-10, la2=30)
     s = box(0, 0, 960, 960, 0, "#CFE4F2")
     s += fill("M-40 640 L220 210 L400 470 L620 130 L1000 640 L1000 960 L-40 960 Z", "#A9BFD6") + fill("M620 130 L700 240 L650 226 L616 262 L584 218 L548 240 Z M220 210 L276 290 L236 276 L204 300 L172 288 Z", PALE)
     hill = fill("M-100 744 L1060 484 L1060 1100 L-100 1100 Z", "#9CC27A")
@@ -221,7 +219,7 @@ def hike(p, m):
     body = who.draw(stand(who, q, 0, 0))
     bx, by = who.at["neck"]; hx2, hy2 = who.at["hip"]; hx, hy = who.at["hand"]
     pack = at(box(-150, -12, 120, 178, 34, ORANGE[0]) + box(-156, 70, 60, 76, 18, ORANGE[1]) + box(-146, -46, 118, 44, 22, NAVY[0]), bx, by, .86, 18)
-    pole = line(f"M{hx:.0f} {hy - 40:.0f} L{hx + 46 - 60 * p:.0f} 20", 13, WOOD[1])
+    pole = line(f"M{hx:.0f} {hy - 40:.0f} L{hx + 46:.0f} 20", 13, WOOD[1])
     man = group(pack + body + pole, "translate(440 676)")
     return s + hill + man
 
