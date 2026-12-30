@@ -3,9 +3,10 @@
 
 Run: python3 draw-up.py        the grid GIF: python3 ../build-grid-gif.py up
 
-One small word and twelve verbs: what goes up is different every time, so each tile is a scene of its own. A phrase with a meaning of
-its own is drawn by what it means: "turn up" is a sound that grows, "give up" is a man who stops and raises his hands, "look up" is a finger
-that runs down a list and finds the line. Each tile plays its little story once, settles and holds; frame 0 shows all twelve at the end.
+One small word and twelve verbs. Only phrases whose meaning still goes up are here: hands go up in "give up", the bars rise in "turn up",
+"keep up" stays level with somebody who climbs. Left out: "call up" (a phone call goes nowhere), "take up" (a hobby), "come up" (only a sunrise).
+"put up" and "set up" are both tents: a rope pulls the small one straight; the big one rises on its poles and is made ready.
+Each tile plays its little story once, settles and holds; frame 0 shows all twelve at the end.
 The first part (the room, the bag, the pointing hand, the clock of a tile) also serves ../out and ../on.
 """
 import importlib.util
@@ -16,7 +17,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(HERE))
-from figures import (BLACK, BROWN, DARK, FAIR, GREEN, INK, NAVY, ORANGE, PURPLE, RED, STONE, WHEAT, WHITE, WOOD, YELLOW,  # noqa: E402
+from figures import (BLACK, BROWN, DARK, FAIR, GREEN, GREY, INK, NAVY, ORANGE, PURPLE, RED, STONE, WHEAT, WHITE, WOOD, YELLOW,  # noqa: E402
                      Person, box, ease, fill, flip, group, line, oval, pose_at)
 
 
@@ -32,7 +33,7 @@ hands = load("hands", "hand", "draw-hand.py")
 finger, forearm, NAIL = hands.finger, hands.forearm, hands.NAIL
 
 TITLE = "UP"
-COLOURS = 96
+COLOURS = 72                                                               # 96 made 409 KB
 
 # one family of warm yellows: the wall and the floor
 CORN, SAND, PEACH, CREAM = ("#FBE8A6", "#EBCB72"), ("#F2D39C", "#DDB277"), ("#FCDDB8", "#EDB988"), ("#FFF1C9", "#EFD58F")
@@ -106,16 +107,6 @@ def burst(x, y, r0, r1, angles, c="#FFFFFF", w=18):
 def sun(x, y, r, turn=0, c=YELLOW[0]):
     s = "".join(line(f"M0 {-r * 1.28:.0f} L0 {-r * 1.6:.0f}", r * .2, c, f'transform="rotate({k * 45 + turn:.1f})"') for k in range(8))
     return group(s + oval(0, 0, r, r, c), f"translate({x:.0f} {y:.0f})")
-
-
-def mobile(x, y, turn=0, size=1.0, face="", c=INK):
-    """A mobile phone, seen from the front. `face` is what its screen shows."""
-    return group(box(-92, -170, 184, 340, 30, c) + box(-78, -146, 156, 292, 14, "#DDEAF5") + face, f"translate({x:.0f} {y:.0f}) rotate({turn:.1f}) scale({size})")
-
-
-def handset(c="#FFFFFF"):
-    """The old sign for a call, about 60 wide."""
-    return line("M-24 -20 C-18 6 0 22 24 26", 15, c) + line("M-26 -26 L-16 -10", 23, c) + line("M12 20 L28 28", 23, c)
 
 
 def sad(who):
@@ -198,6 +189,33 @@ def put_up(q):
     body = girl.draw(pull)
     hx, hy = girl.at["hand"]
     return s + line(f"M{x} {top - 6:.0f} L{960 - hx:.0f} {hy:.0f}", 10, INK) + flip(body)
+
+
+def set_up(q):
+    """A big striped canopy lies flat; two men raise it on its poles; the table goes under it and all is ready."""
+    left = Person(BROWN, BLACK, "short", GREEN, NAVY, extra="moustache", size=.8, big_head=1.12, shoe="#F4EFE4", arms=1.1)
+    right = Person(WHEAT, GREY, "short", PURPLE, WHITE, size=.8, big_head=1.12, shoe="#5C3420", arms=1.1)
+    t = go(q, .08, .56) - go(q, .95, 1)
+    y = 760 - 420 * t                                                       # the lower edge of the roof
+    s = room(CORN, 740) + shade(480, 846, 400, "#D3B055")
+    for x in (300, 660):
+        s += line(f"M{x} 790 L{x} {y:.0f}", 16, WOOD[1])
+    k = pop(part(q, .58, .72)) if q < .95 else 0
+    if k:
+        table = line("M-92 0 L-92 104 M92 0 L92 104", 18, WOOD[1]) + box(-124, -16, 248, 34, 8, WOOD[0])
+        table += box(-86, -58, 44, 42, 8, RED[0]) + box(-22, -70, 44, 54, 8, GREEN[0]) + box(42, -58, 44, 42, 8, RED[0])
+        s += group(table, f"translate(480 740) scale({k:.2f})")
+    peak = 60 + 100 * t
+    roof = fill(f"M190 {y:.0f} L480 {y - peak:.0f} L770 {y:.0f} Z", PAPER)
+    for a in (190, 422, 654):
+        roof += fill(f"M{a} {y:.0f} L480 {y - peak:.0f} L{a + 116} {y:.0f} Z", NAVY[0])
+    for j in range(5):
+        roof += fill(f"M{190 + 116 * j} {y - 2:.0f} l116 0 l0 34 a58 34 0 0 1 -116 0 Z", PAPER if j % 2 else NAVY[0])
+    s += roof + line(f"M480 {y - peak:.0f} l0 -46", 10, WOOD[1]) + fill(f"M480 {y - peak - 50:.0f} l58 20 l-58 20 Z", RED[0])
+    for x in (200, 760):
+        s += line(f"M{x} 846 L{x} {y + 4:.0f}", 20, WOOD[1])
+    pose = dict(x=96, y=FEET - 246, lean=16 - 14 * t, ua=52 + 58 * t, la=66 + 60 * t, ua2=44 + 44 * t, la2=74 + 40 * t, th=26 - 20 * t, sh=-16 + 14 * t, th2=-8, sh2=-14 + 6 * t)
+    return s + left.draw(pose) + flip(right.draw(pose))
 
 
 def hang_up(q):
@@ -289,45 +307,6 @@ def turn_up(q):
     return s
 
 
-def call_up(q):
-    """She phones somebody: the call goes up and over, and a phone far away rings with her face on it."""
-    woman = Person(BROWN, BLACK, "bun", RED, RED, view="front", extra="earring bindi", sleeve="short", size=1.12, scarf=YELLOW[0], arms=.96)
-    t = part(q, .12, .56)
-    ringing = q > .56 and q < .95
-    s = room(CORN, 1000)
-    a, b = (376, 330), (736, 470)
-    for k in range(13):
-        u = (k + .5) / 13
-        if u < t and q < .95:
-            s += oval(round(a[0] + (b[0] - a[0]) * u), round(a[1] + (b[1] - 190 - a[1]) * u - 4 * 150 * u * (1 - u)), 16, 16, NAVY[0])
-    body = woman.draw(dict(x=232, y=900, ua=36, la=176, ua2=10, la2=-8, head=3), mouth="open" if (q * 8) % 1 < .5 and ringing else "smile")
-    hx, hy = woman.at["hand"]
-    ex, ey = woman.at["head"]
-    s += body + group(box(-26, -84, 52, 168, 14, INK), f"translate({ex + 92:.0f} {ey + 22:.0f}) rotate(-8)")
-    s += "".join(line(f"M{ex + 134:.0f} {ey + 10 + 26 * k:.0f} L{ex + 98:.0f} {ey + 8 + 26 * k:.0f}", 28, BROWN[0]) for k in range(3)) + oval(ex + 136, ey + 44, 32, 46, BROWN[0])
-    jig = 7 * math.sin(36 * math.pi * q) if ringing and (q * 4) % 1 < .6 else 0
-    face = ""
-    if ringing:
-        small = Person(BROWN, BLACK, "bun", RED, RED, view="front", extra="earring bindi", size=.5, scarf=YELLOW[0])
-        tiny = small.draw(dict(x=0, y=60, ua=10, la=6))
-        face = '<clipPath id="scr"><rect x="-78" y="-146" width="156" height="292" rx="14"/></clipPath><g clip-path="url(#scr)">' + box(-78, -146, 156, 292, 0, "#FAD98A") + tiny + "</g>"
-        face += oval(0, 100, 38, 38, GREEN[0]) + group(handset(), "translate(0 100) scale(.62)")
-    s += mobile(b[0], b[1] + 100, jig, 1.42, face)
-    if ringing:
-        s += burst(b[0], b[1] + 100, 268, 316, (-42, -28, 28, 42), NAVY[0], 18)
-    return s
-
-
-def come_up(q):
-    """The sun comes up from behind the hills."""
-    t = go(q, .06, .7) - go(q, .95, 1)
-    y = 760 - 400 * t
-    s = box(0, 0, 960, 960, 0, "#FCE0A0") + oval(480, round(y), 330, 330, "#FDEBBE") + sun(480, y, 146, 50 * q, ORANGE[0])
-    s += fill("M-40 700 C140 560 330 580 500 690 C640 590 820 570 1000 680 L1000 960 L-40 960 Z", GREEN[0]) + fill("M-40 800 C200 690 420 720 560 790 C700 730 860 730 1000 780 L1000 960 L-40 960 Z", GREEN[1])
-    house = box(690, 640, 130, 110, 0, PAPER) + fill("M668 650 L755 570 L842 650 Z", RED[0]) + box(738, 690, 38, 60, 4, WOOD[1])
-    return s + house
-
-
 def look_up(q):
     """A finger runs down the list, line by line, and stops at the right one, which lights up."""
     rows, gap, y0 = 6, 104, 214
@@ -346,6 +325,47 @@ def look_up(q):
     y = y0 + gap * at
     tap = 14 * math.sin(math.pi * part(q, .62, .7))
     return s + group(pointer(WHEAT, GREEN), f"translate({470 - tap:.0f} {y + 26:.0f}) scale(-.92 .92) rotate(24)")
+
+
+def climb(k, x, y):
+    """One moment on a ladder, seen from behind; k counts rungs, y is the height of the hips."""
+    a = (1 - math.cos(math.pi * k)) / 2
+    return dict(x=x, y=y, ua=112 + 50 * a, la=196 - 12 * a, ua2=162 - 50 * a, la2=184 + 12 * a, th=12 + 40 * (1 - a), sh=-4 - 24 * (1 - a), th2=12 + 40 * a, sh2=-4 - 24 * a)
+
+
+def keep_up(q):
+    """Two climb side by side. She goes up a rung, he comes level; she goes up again, he comes level again."""
+    lead = Person(DARK, BLACK, "bun", RED, NAVY, view="front", size=.72, big_head=1.12, shoe="#F4EFE4", sleeve="long")
+    mate = Person(FAIR, BLACK, "short", GREEN, NAVY, view="front", legs="shorts", size=.72, big_head=1.12, shoe="#F4EFE4")
+    s = room(PEACH, 810) + shade(480, 852, 360, "#D9A06C")
+    for x in (270, 690):
+        s += line(f"M{x - 80} 856 L{x - 80} 40 M{x + 80} 856 L{x + 80} 40", 24, WOOD[1]) + "".join(line(f"M{x - 80} {v} L{x + 80} {v}", 20, WOOD[0]) for v in range(104, 850, 84))
+    k = 3 * part(q, .02, .80) if q < .96 else 0
+    i, u = int(k), k - int(k)
+    first, second = i + go(u, .08, .5), i + go(u, .3, .74)
+    if first - second < .06:                                                # level: a line from head to head
+        s += "".join(oval(v, round(406 - 84 * second), 12, 12, NAVY[0]) for v in range(400, 570, 40))
+    return s + lead.draw(climb(first, 270, 646 - 84 * first), face="back") + mate.draw(climb(second, 690, 646 - 84 * second), face="back")
+
+
+def catch_up(q):
+    """An uphill road. She is far ahead; he runs, the gap closes, and they go on side by side."""
+    girl = Person(WHEAT, BLACK, "braid", PURPLE, WHITE, size=.76, big_head=1.16, shoe="#5C3420")
+    boy = Person(BROWN, BLACK, "short", RED, NAVY, size=.76, big_head=1.16, shoe="#F4EFE4")
+    slope = lambda x: 870 - .3 * x
+    s = box(0, 0, 960, 960, 0, SAND[0]) + fill(f"M0 {slope(0):.0f} L960 {slope(960):.0f} L960 960 L0 960 Z", "#A9C793") + line(f"M-20 {slope(-20):.0f} L980 {slope(980):.0f}", 70, SAND[1])
+    if q > .96:
+        q = 0
+    t, after = part(q, .04, .6), part(q, .6, .94)
+    x1 = 570 + 130 * q / .96
+    x2 = 70 + 484 * t + 48 * after
+    level = go(q, .56, .68)
+    s += girl.draw(walk(2 * q + .1, x1, slope(x1) - 222, 20, 20))
+    run = walk(4 * t + .1 + .75 * after, x2, slope(x2) - 200, 44 - 22 * level, 50 - 28 * level)
+    run["lean"] = 18 - 14 * level
+    if t < 1:
+        s += "".join(line(f"M{x2 - 120 - 30 * j:.0f} {slope(x2) - 330 + 90 * j:.0f} l-70 21", 13, PAPER) for j in range(3))
+    return s + boy.draw(run)
 
 
 def give_up(q):
@@ -371,39 +391,11 @@ def give_up(q):
     return s + shade(214, 852, 150, "#D9BC6C") + (flag if t > .5 else "") + body + mouth
 
 
-def guitar():
-    """Lying along a line that points up: the middle of its body is at 0 0."""
-    s = box(-17, -440, 34, 330, 6, WOOD[1]) + box(-30, -500, 60, 84, 12, "#7A4526") + "".join(oval(k * 38, y, 11, 9, STONE[0]) for k in (-1, 1) for y in (-484, -446))
-    s += oval(0, 70, 142, 128, ORANGE[1]) + oval(0, -66, 108, 96, ORANGE[1]) + oval(0, 70, 126, 112, ORANGE[0]) + oval(0, -66, 92, 80, ORANGE[0])
-    return s + oval(0, 4, 42, 42, "#5E3417") + box(-46, 92, 92, 18, 6, "#7A4526") + line("M-7 -430 L-7 96 M7 -430 L7 96", 4, STONE[0])
-
-
-def take_up(q):
-    """A guitar stands by the wall; she takes it up and begins to play."""
-    girl = Person(FAIR, BLACK, "plaits", PURPLE, NAVY, view="front", size=1.02, big_head=1.1, shoe="#F4EFE4", sleeve="long")
-    t = go(q, .14, .44) - go(q, .95, 1)
-    s = room(PEACH, 780) + shade(400, 852, 170, "#D9A06C")
-    play = q > .44 and q < .95
-    strum = math.sin(10 * math.pi * part(q, .44, .94)) if play else 0
-    rest, held = (760, 640, 4), (360, 560, 62)
-    x, y, a = (u + (v - u) * t for u, v in zip(rest, held))
-    s += shade(760, 846, 130 * (1 - t), "#D9A06C") + line("M700 846 L730 760 M822 846 L792 760", 14, INK)
-    pose = pose_at(t, (0, stand(girl, 400, ua=34, la=70, ua2=14, la2=4)), (1, stand(girl, 400, ua=46, la=104, ua2=30, la2=-58 + 16 * strum)))
-    body = girl.draw(pose, arms=False, mouth="smile")
-    s += body + group(guitar(), f"translate({x:.0f} {y:.0f}) rotate({a:.1f}) scale(.92)") + girl.arm("2") + girl.arm("")
-    for k in range(3):
-        u = (part(q, .46, .94) * 2 + k / 3) % 1
-        if play and part(q, .46, .94) * 2 + k / 3 >= .34:
-            nx, ny = 690 + 80 * k - 30 * u, 470 - 250 * u
-            s += group(oval(0, 0, 25, 19, NAVY[1]) + line("M21 -4 L21 -92 L56 -72", 12, NAVY[1]), f"translate({nx:.0f} {ny:.0f}) rotate(8)")
-    return s
-
-
 TILES = tiles((
     ("get up", get_up, .80), ("pick up", pick_up, .74), ("put up", put_up, .84),
-    ("hang up", hang_up, .86), ("fill up", fill_up, .82), ("go up", go_up, .65),
-    ("turn up", turn_up, .78), ("call up", call_up, .72), ("come up", come_up, .88),
-    ("look up", look_up, .76), ("give up", give_up, .80), ("take up", take_up, .70)))
+    ("set up", set_up, .82), ("hang up", hang_up, .86), ("fill up", fill_up, .82),
+    ("go up", go_up, .65), ("turn up", turn_up, .78), ("look up", look_up, .76),
+    ("keep up", keep_up, .56), ("catch up", catch_up, .52), ("give up", give_up, .80)))
 
 if __name__ == "__main__":
     grid.save_stills("up", TILES, HERE)
