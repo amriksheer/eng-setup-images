@@ -60209,6 +60209,60 @@
       "lessonId": "passive-voice",
       "sectionId": "causative",
       "source": "ChatGPT Images"
+    },
+    "03-gerunds-infinitives-too-enough": {
+      "conceptId": "03-gerunds-infinitives-too-enough",
+      "family": "gerunds-infinitives",
+      "title": "too / enough + to; adjective + to",
+      "alt": "Heat, a test, a ride and a heavy bag illustrate too, adjective + enough and enough + noun.",
+      "src": "patterns/gerunds-infinitives/03-gerunds-infinitives-too-enough.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "gerunds-infinitives",
+        "too-enough"
+      ],
+      "lessonId": "gerunds-infinitives",
+      "sectionId": "too-enough",
+      "source": "ChatGPT Images"
+    },
+    "03-gerunds-infinitives-meaning-change": {
+      "conceptId": "03-gerunds-infinitives-meaning-change",
+      "family": "gerunds-infinitives",
+      "title": "Meaning changes",
+      "alt": "Paired door and plant examples distinguish remembering an action from remembering a task.",
+      "src": "patterns/gerunds-infinitives/03-gerunds-infinitives-meaning-change.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "gerunds-infinitives",
+        "meaning-change"
+      ],
+      "lessonId": "gerunds-infinitives",
+      "sectionId": "meaning-change",
+      "source": "ChatGPT Images"
+    },
+    "03-gerunds-infinitives-purpose": {
+      "conceptId": "03-gerunds-infinitives-purpose",
+      "family": "gerunds-infinitives",
+      "title": "Purpose: to, in order to",
+      "alt": "Four scenes show why people study, travel, carry an umbrella and add vegetables.",
+      "src": "patterns/gerunds-infinitives/03-gerunds-infinitives-purpose.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "gerunds-infinitives",
+        "purpose"
+      ],
+      "lessonId": "gerunds-infinitives",
+      "sectionId": "purpose",
+      "source": "ChatGPT Images"
     }
   }
 }
