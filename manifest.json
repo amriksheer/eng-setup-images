@@ -58978,6 +58978,193 @@
       ],
       "lessonId": "nb-comeback",
       "source": "ChatGPT Images"
+    },
+    "01-return-policy-in-short": {
+      "conceptId": "01-return-policy-in-short",
+      "family": "return-policy",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/return-policy/01-return-policy-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "return-policy",
+        "in-short"
+      ],
+      "lessonId": "nb-return-policy",
+      "source": "ChatGPT Images"
+    },
+    "01-school-fees-in-short": {
+      "conceptId": "01-school-fees-in-short",
+      "family": "school-fees",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/school-fees/01-school-fees-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "school-fees",
+        "in-short"
+      ],
+      "lessonId": "nb-school-fees",
+      "source": "ChatGPT Images"
+    },
+    "01-osho-witnessing-in-short": {
+      "conceptId": "01-osho-witnessing-in-short",
+      "family": "osho-witnessing",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/osho-witnessing/01-osho-witnessing-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "osho-witnessing",
+        "in-short"
+      ],
+      "lessonId": "c-osho-witnessing",
+      "source": "ChatGPT Images"
+    },
+    "01-osho-respond-in-short": {
+      "conceptId": "01-osho-respond-in-short",
+      "family": "osho-respond",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/osho-respond/01-osho-respond-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "osho-respond",
+        "in-short"
+      ],
+      "lessonId": "c-osho-respond",
+      "source": "ChatGPT Images"
+    },
+    "01-osho-here-now-in-short": {
+      "conceptId": "01-osho-here-now-in-short",
+      "family": "osho-here-now",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/osho-here-now/01-osho-here-now-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "osho-here-now",
+        "in-short"
+      ],
+      "lessonId": "c-osho-here-now",
+      "source": "ChatGPT Images"
+    },
+    "01-osho-meditation-in-short": {
+      "conceptId": "01-osho-meditation-in-short",
+      "family": "osho-meditation",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/osho-meditation/01-osho-meditation-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "osho-meditation",
+        "in-short"
+      ],
+      "lessonId": "c-osho-meditation",
+      "source": "ChatGPT Images"
+    },
+    "01-osho-zorba-buddha-in-short": {
+      "conceptId": "01-osho-zorba-buddha-in-short",
+      "family": "osho-zorba-buddha",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/osho-zorba-buddha/01-osho-zorba-buddha-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "osho-zorba-buddha",
+        "in-short"
+      ],
+      "lessonId": "c-osho-zorba-buddha",
+      "source": "ChatGPT Images"
+    },
+    "01-osho-love-freedom-in-short": {
+      "conceptId": "01-osho-love-freedom-in-short",
+      "family": "osho-love-freedom",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/osho-love-freedom/01-osho-love-freedom-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "osho-love-freedom",
+        "in-short"
+      ],
+      "lessonId": "c-osho-love-freedom",
+      "source": "ChatGPT Images"
+    },
+    "01-osho-your-path-in-short": {
+      "conceptId": "01-osho-your-path-in-short",
+      "family": "osho-your-path",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/osho-your-path/01-osho-your-path-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "osho-your-path",
+        "in-short"
+      ],
+      "lessonId": "c-osho-your-path",
+      "source": "ChatGPT Images"
+    },
+    "01-osho-zen-stories-in-short": {
+      "conceptId": "01-osho-zen-stories-in-short",
+      "family": "osho-zen-stories",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/osho-zen-stories/01-osho-zen-stories-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "osho-zen-stories",
+        "in-short"
+      ],
+      "lessonId": "c-osho-zen-stories",
+      "source": "ChatGPT Images"
+    },
+    "01-osho-ai-in-short": {
+      "conceptId": "01-osho-ai-in-short",
+      "family": "osho-ai",
+      "title": "In short",
+      "alt": "In short",
+      "src": "patterns/osho-ai/01-osho-ai-in-short.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "osho-ai",
+        "in-short"
+      ],
+      "lessonId": "c-osho-ai",
+      "source": "ChatGPT Images"
     }
   }
 }
