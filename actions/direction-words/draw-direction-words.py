@@ -134,10 +134,19 @@ def walk_to(who, p, x0, x1, ground, start=.08, end=.8, steps=2, flipx=False, bac
 
 
 def forward(p, m):
-    who = walker(0, .98)
-    body, x, t = walk_to(who, p, 200, 740, 800)
-    s = room(PLACE, 790) + "".join(oval(k, 850, 17, 17, TRAIL) for k in range(150, int(x) - 50, 74))
-    return s + shadow(x, 818, 110, SHADE) + body
+    """One of a line of people steps out in front of it, towards us: the others stay, his place is empty, and the dots show the way he came."""
+    s = box(0, 0, 960, 960, 0, WALL) + box(0, 470, 960, 490, 0, FLOOR)
+    t = min(1, max(0, (p - .08) / .72))
+    folk = [Person(FAIR, BLACK, "turban", GREEN, STONE, view="front", size=.56), Person(BROWN, BLACK, "plaits", PURPLE, WHITE, view="front", hem=.5, size=.56),
+            Person(DARK, BLACK, "short", YELLOW, NAVY, view="front", size=.56), Person(FAIR, BLACK, "bun", ORANGE, STONE, view="front", hem=.5, size=.56)]
+    for f, x in zip(folk, (90, 235, 525, 670)):
+        s += f.draw(stand(f, dict(ua=10, la=4, th=2, sh=0), 570, x))
+    x, y, z = 380 + 400 * t, 570 + 280 * t, .56 + .5 * t
+    who = Person(WHEAT, BLACK, "short", RED, NAVY, view="front", size=z)
+    k = math.sin(4 * math.pi * t)                                            # one knee up, then the other
+    q = dict(ua=12, la=4, th=3 + 20 * max(0, k), sh=-20 * max(0, k), th2=3 + 20 * max(0, -k), sh2=-20 * max(0, -k))
+    s += "".join(oval(round(380 + 400 * d), round(586 + 290 * d), round(12 + 10 * d), round(9 + 7 * d), TRAIL) for d in (0, .14, .28, .42, .56, .7) if d < t - .16)
+    return s + who.draw(stand(who, q, y, x))
 
 
 def backward(p, m):
@@ -343,7 +352,7 @@ def clockwise(p, m):
 TILES = [
     ("left", left, ALL, 1 / 3, .72), ("right", right, ALL, 1 / 3, .72), ("straight on", straight_on, ALL, 1 / 3, .7), ("around", around, ALL, 1 / 3, .6),
     ("up", up, ALL, 1 / 3, .5), ("down", down, ALL, 1 / 3, .5), ("upstairs", upstairs, ALL, 1 / 3, .5), ("downstairs", downstairs, ALL, 1 / 3, .5),
-    ("forward", forward, ALL, 1 / 3, .6), ("backward", backward, ALL, 1 / 3, .6), ("sideways", sideways, ALL, 1 / 3, .6), ("clockwise", clockwise, ALL, 1 / 3, .1),
+    ("forward", forward, ALL, 1 / 3, .74), ("backward", backward, ALL, 1 / 3, .6), ("sideways", sideways, ALL, 1 / 3, .6), ("clockwise", clockwise, ALL, 1 / 3, .1),
     ("uphill", uphill, ALL, 1 / 3, .6), ("downhill", downhill, ALL, 1 / 3, .6), ("inside", inside, ALL, 1 / 3, .75), ("outside", outside, ALL, 1 / 3, .75),
     ("across", across, ALL, 1 / 3, .5), ("through", through, ALL, 1 / 3, .52), ("past", past, ALL, 1 / 3, .75), ("away", away, ALL, 1 / 3, .5),
 ]
