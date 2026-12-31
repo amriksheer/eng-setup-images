@@ -61433,6 +61433,276 @@
       "lessonId": "workplace-english",
       "sectionId": "visitors",
       "source": "ChatGPT Images"
+    },
+    "03-perfect-continuous-already-yet-just": {
+      "conceptId": "03-perfect-continuous-already-yet-just",
+      "family": "perfect-continuous",
+      "title": "already, yet, just",
+      "alt": "Four scenes contrast an early breakfast, a late bus, a recent order and a question about arrival.",
+      "src": "patterns/perfect-continuous/03-perfect-continuous-already-yet-just.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "perfect-continuous",
+        "already-yet-just"
+      ],
+      "lessonId": "perfect-continuous",
+      "sectionId": "already-yet-just",
+      "source": "ChatGPT Images"
+    },
+    "03-perfect-continuous-experience": {
+      "conceptId": "03-perfect-continuous-experience",
+      "family": "perfect-continuous",
+      "title": "Experience: ever, never",
+      "alt": "Four speakers use ever and never to discuss travel, food, trekking and baking.",
+      "src": "patterns/perfect-continuous/03-perfect-continuous-experience.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "perfect-continuous",
+        "experience"
+      ],
+      "lessonId": "perfect-continuous",
+      "sectionId": "experience",
+      "source": "ChatGPT Images"
+    },
+    "03-perfect-continuous-past-perfect": {
+      "conceptId": "03-perfect-continuous-past-perfect",
+      "family": "perfect-continuous",
+      "title": "Past perfect in stories",
+      "alt": "Station, exam, meeting and accident scenes pair earlier past events with their later consequences.",
+      "src": "patterns/perfect-continuous/03-perfect-continuous-past-perfect.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "perfect-continuous",
+        "past-perfect"
+      ],
+      "lessonId": "perfect-continuous",
+      "sectionId": "past-perfect",
+      "source": "ChatGPT Images"
+    },
+    "03-perfect-continuous-continuous-uses": {
+      "conceptId": "03-perfect-continuous-continuous-uses",
+      "family": "perfect-continuous",
+      "title": "Continuous: temporary, changing, annoying",
+      "alt": "Rain, noise, a changing mood and a temporary gym routine illustrate the present continuous.",
+      "src": "patterns/perfect-continuous/03-perfect-continuous-continuous-uses.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "perfect-continuous",
+        "continuous-uses"
+      ],
+      "lessonId": "perfect-continuous",
+      "sectionId": "continuous-uses",
+      "source": "ChatGPT Images"
+    },
+    "03-perfect-continuous-future-perfect": {
+      "conceptId": "03-perfect-continuous-future-perfect",
+      "family": "perfect-continuous",
+      "title": "Future perfect with by",
+      "alt": "Study, cooking, travel and construction scenes pair completed outcomes with future deadlines.",
+      "src": "patterns/perfect-continuous/03-perfect-continuous-future-perfect.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "perfect-continuous",
+        "future-perfect"
+      ],
+      "lessonId": "perfect-continuous",
+      "sectionId": "future-perfect",
+      "source": "ChatGPT Images"
+    },
+    "03-phrasal-verbs-separable": {
+      "conceptId": "03-phrasal-verbs-separable",
+      "family": "phrasal-verbs",
+      "title": "it / them goes in the middle",
+      "alt": "Three-part headings place it or them between each verb and particle beside a vase, friends, a car and bread.",
+      "src": "patterns/phrasal-verbs/03-phrasal-verbs-separable.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "phrasal-verbs",
+        "separable"
+      ],
+      "lessonId": "phrasal-verbs",
+      "sectionId": "separable",
+      "source": "ChatGPT Images"
+    },
+    "03-questions-negatives-do-questions": {
+      "conceptId": "03-questions-negatives-do-questions",
+      "family": "questions-negatives",
+      "title": "Yes/no questions with do",
+      "alt": "Study, chores, travel and sport questions put do, does or did before the subject and a base verb after it.",
+      "src": "patterns/questions-negatives/03-questions-negatives-do-questions.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "questions-negatives",
+        "do-questions"
+      ],
+      "lessonId": "questions-negatives",
+      "sectionId": "do-questions",
+      "source": "ChatGPT Images"
+    },
+    "03-relative-clauses-which": {
+      "conceptId": "03-relative-clauses-which",
+      "family": "relative-clauses",
+      "title": "Things: which / that",
+      "alt": "Four questions identify a wallet, dress, pizza or phone through a following relative clause.",
+      "src": "patterns/relative-clauses/03-relative-clauses-which.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "relative-clauses",
+        "which"
+      ],
+      "lessonId": "relative-clauses",
+      "sectionId": "which",
+      "source": "ChatGPT Images"
+    },
+    "03-relative-clauses-commas": {
+      "conceptId": "03-relative-clauses-commas",
+      "family": "relative-clauses",
+      "title": "Extra information with commas",
+      "alt": "Commas enclose extra details about a sister, fort and dog, and introduce a comment about rain.",
+      "src": "patterns/relative-clauses/03-relative-clauses-commas.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "relative-clauses",
+        "commas"
+      ],
+      "lessonId": "relative-clauses",
+      "sectionId": "commas",
+      "source": "ChatGPT Images"
+    },
+    "03-tenses-aspects-present-continuous": {
+      "conceptId": "03-tenses-aspects-present-continuous",
+      "family": "tenses-aspects",
+      "title": "Present continuous",
+      "alt": "Study, cooking, rain and cricket scenes pair activities in progress with present continuous captions.",
+      "src": "patterns/tenses-aspects/03-tenses-aspects-present-continuous.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tenses-aspects",
+        "present-continuous"
+      ],
+      "lessonId": "tenses-aspects",
+      "sectionId": "present-continuous",
+      "source": "ChatGPT Images"
+    },
+    "03-tenses-aspects-present-perfect": {
+      "conceptId": "03-tenses-aspects-present-perfect",
+      "family": "tenses-aspects",
+      "title": "Present perfect",
+      "alt": "Travel, tea, exam results and a long acquaintance illustrate four uses of the present perfect simple.",
+      "src": "patterns/tenses-aspects/03-tenses-aspects-present-perfect.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tenses-aspects",
+        "present-perfect"
+      ],
+      "lessonId": "tenses-aspects",
+      "sectionId": "present-perfect",
+      "source": "ChatGPT Images"
+    },
+    "03-tenses-aspects-past-perfect": {
+      "conceptId": "03-tenses-aspects-past-perfect",
+      "family": "tenses-aspects",
+      "title": "Past perfect",
+      "alt": "A train timeline puts departure before arrival at the station, alongside three other pairs of past events.",
+      "src": "patterns/tenses-aspects/03-tenses-aspects-past-perfect.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tenses-aspects",
+        "past-perfect"
+      ],
+      "lessonId": "tenses-aspects",
+      "sectionId": "past-perfect",
+      "source": "ChatGPT Images"
+    },
+    "03-tenses-aspects-past-perfect-continuous": {
+      "conceptId": "03-tenses-aspects-past-perfect-continuous",
+      "family": "tenses-aspects",
+      "title": "Past perfect continuous",
+      "alt": "A twenty-minute waiting interval ends at the bus arrival, before now, alongside three past-duration examples.",
+      "src": "patterns/tenses-aspects/03-tenses-aspects-past-perfect-continuous.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tenses-aspects",
+        "past-perfect-continuous"
+      ],
+      "lessonId": "tenses-aspects",
+      "sectionId": "past-perfect-continuous",
+      "source": "ChatGPT Images"
+    },
+    "03-tenses-aspects-future-continuous": {
+      "conceptId": "03-tenses-aspects-future-continuous",
+      "family": "tenses-aspects",
+      "title": "Future continuous",
+      "alt": "A study interval spans 8 p.m. tomorrow, with further examples about travel, a meeting and cricket.",
+      "src": "patterns/tenses-aspects/03-tenses-aspects-future-continuous.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tenses-aspects",
+        "future-continuous"
+      ],
+      "lessonId": "tenses-aspects",
+      "sectionId": "future-continuous",
+      "source": "ChatGPT Images"
+    },
+    "03-tenses-aspects-future-perfect-continuous": {
+      "conceptId": "03-tenses-aspects-future-perfect-continuous",
+      "family": "tenses-aspects",
+      "title": "Future perfect continuous",
+      "alt": "A two-week study bar runs from the past through now to next Sunday, alongside work, travel and running examples.",
+      "src": "patterns/tenses-aspects/03-tenses-aspects-future-perfect-continuous.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tenses-aspects",
+        "future-perfect-continuous"
+      ],
+      "lessonId": "tenses-aspects",
+      "sectionId": "future-perfect-continuous",
+      "source": "ChatGPT Images"
     }
   }
 }
