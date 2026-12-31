@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Draws the twenty "Direction words" and saves each as a 960 x 960 WebP with no words.
+"""Draws the sixteen "Direction words" and saves each as a 960 x 960 WebP with no words.
 
-As in "Which way?", whatever moves leaves a trail of blue dots, so a still shows the way too.
+Around, up, down, across and through are small words: "Which way?" has them. As there, whatever moves leaves a trail of blue dots, so a still shows the way too.
 Run: python3 draw-direction-words.py        the grid GIF: python3 ../build-grid-gif.py direction-words
 """
 import os
@@ -108,16 +108,6 @@ def straight_on(p, m):
     return s + trees((130, 760), (830, 760), (150, 200), (820, 200)) + dots(way, t, .11, .2, 17) + at(car_top(), x, y, .95)
 
 
-def around(p, m):
-    s = box(0, 0, 960, 960, 0, GRASS) + oval(480, 484, 400, 372, KERB) + oval(480, 484, 386, 358, ROAD) + oval(480, 484, 176, 164, KERB) + oval(480, 484, 164, 152, GRASS2) + trees((480, 470))
-    s += "".join(oval(480 + x, 484 + y, 16, 16, c) for x, y, c in ((-100, 30, RED[0]), (-70, 84, YELLOW[0]), (90, 60, RED[0]), (102, -30, YELLOW[0]), (-90, -60, YELLOW[0]), (40, 104, RED[0])))
-    way = lambda t: (480 - 280 * math.cos(2 * math.pi * t), 484 - 262 * math.sin(2 * math.pi * t))
-    t = p
-    x, y = way(t)
-    trail = "".join(oval(*(round(v) for v in way(t - .08 - .055 * k)), 17 - k, 17 - k, TRAIL) for k in range(1, 10))
-    return s + trail + at(car_top(YELLOW), x, y, .8, heading(lambda q: way(q), t) if .02 < t < .98 else 0)
-
-
 def walker(kind=0, z=.86):
     return [Person(WHEAT, BLACK, "short", RED, NAVY, sleeve="short", shoe=INK, size=z, big_head=1.12),
             Person(BROWN, BLACK, "braid", PURPLE, WHITE, sleeve="short", hem=.5, shoe="#5C3420", size=z, big_head=1.08),
@@ -166,31 +156,6 @@ def sideways(p, m):
     crab += "".join(line(f"M{k * 100} -30 L{k * 190} -90 L{k * 160} -150", 28, RED[1]) + fill(f"M{k * 160} -140 C{k * 80} -170 {k * 90} -260 {k * 160} -270 L{k * 158} -210 L{k * 214} -250 C{k * 230} -190 {k * 210} -150 {k * 160} -140 Z", RED[0]) for k in (-1, 1))
     crab += oval(0, 20, 150, 100, RED[0]) + "".join(line(f"M{k * 40} -60 L{k * 44} -110", 14, RED[1]) + oval(k * 44, -120, 26, 26, PALE) + oval(k * 44 + 6, -120, 11, 12, INK) for k in (-1, 1)) + line("M-40 50 Q0 78 40 50", 9, DEEP)
     return s + shadow(x, 660, 210, "#E0CB98", 24) + at(crab, x, 540, .92)
-
-
-def lift(p, up):
-    """A lift in its shaft, with the doors open so its passenger is seen."""
-    t = going(p)
-    s = box(0, 0, 960, 960, 0, WALL) + box(270, 0, 420, 960, 0, SHADE) + "".join(box(0, y, 270, 26, 0, FLOOR) + box(690, y, 270, 26, 0, FLOOR) for y in (300, 600, 890))
-    s += box(300, 0, 360, 960, 0, "#5F9A8E")
-    way = (lambda q: (480, 760 - 420 * q)) if up else (lambda q: (480, 340 + 420 * q))
-    x, y = way(t)
-    s += line(f"M480 0 L480 {y - 170:.0f}", 12, STONE[1])
-    s += box(312, y - 176, 336, 330, 14, STONE[0]) + box(338, y - 150, 284, 280, 6, "#F6EBD2")
-    who = walker(1, .43)
-    body = who.draw(stand(who, dict(ua=8, la=16), y + 116, 480))
-    k = -1 if up else 1
-    ax = 835
-    s += body + line(f"M{ax} {480 - k * 120} L{ax} {480 + k * 120}", 34, TRAIL) + line(f"M{ax - 62} {480 + k * 62} L{ax} {480 + k * 126} L{ax + 62} {480 + k * 62}", 34, TRAIL)
-    return s
-
-
-def up(p, m):
-    return lift(p, True)
-
-
-def down(p, m):
-    return lift(p, False)
 
 
 def stairs(p, up):
@@ -286,32 +251,6 @@ def outside(p, m):
     return house(p, False)
 
 
-def across(p, m):
-    s = box(0, 0, 960, 960, 0, WALL) + box(0, 470, 960, 490, 0, FLOOR)
-    s += fill("M250 470 L710 470 L830 960 L130 960 Z", ROAD) + line("M250 470 L130 960 M710 470 L830 960", 18, KERB)
-    for k in range(5):                                                         # a zebra crossing
-        a, b = 236 + 104 * k, 292 + 104 * k
-        s += fill(f"M{a} 700 L{b} 700 L{b + (b - 480) * .1:.0f} 850 L{a + (a - 480) * .1:.0f} 850 Z", PALE)
-    s += box(60, 250, 20, 260, 6, STONE[1]) + box(28, 150, 84, 190, 20, INK) + oval(70, 200, 26, 26, "#6E1F27") + oval(70, 290, 28, 28, "#4CC47A")
-    who = walker(2, .86)
-    body, x, t = walk_to(who, p, 110, 850, 780, .04, .86, 3)
-    return s + "".join(oval(k, 802, 16, 16, TRAIL) for k in range(60, int(x) - 50, 74)) + body
-
-
-def through(p, m):
-    s = box(0, 0, 960, 960, 0, "#CDE9F1") + box(0, 740, 960, 220, 0, GRASS)
-    x = -330 + 1800 * p
-    rail = box(0, 736, 960, 16, 0, KERB)
-    train = box(-250, -190, 330, 170, 20, NAVY[0]) + box(-600, -190, 330, 170, 20, NAVY[0]) + fill("M100 -20 L100 -190 L190 -190 C260 -180 300 -100 300 -20 Z", RED[0]) + box(-280, -60, 420, 20, 0, YELLOW[0]) + box(-600, -60, 330, 20, 0, YELLOW[0])
-    train += "".join(box(k, -160, 60, 60, 10, "#E9F5F9") for k in (-570, -490, -410, -330, -220, -140, -60, 10, 130)) + "".join(oval(k, -14, 26, 26, INK) for k in (-560, -470, -390, -310, -210, -130, 0, 60, 150, 240)) + box(80, -130, 26, 60, 0, INK)
-    s += rail + shift(train, x, 740)
-    s += fill("M220 752 C230 420 330 250 480 250 C640 250 730 420 750 752 Z", "#86A66A") + fill("M300 480 C340 330 420 290 480 288 C400 340 360 420 340 560 Z", "#9CBC7E")
-    for k in (218, 752):                                                       # the two mouths of the tunnel
-        s += box(k - 26, 500, 52, 256, 20, WOOD[1])
-    s += "".join(oval(k, 812, 16, 16, TRAIL) for k in range(60, 960, 74) if k < x - 20)
-    return s
-
-
 def past(p, m):
     s = box(0, 0, 960, 960, 0, WALL) + box(0, 760, 960, 200, 0, FLOOR)
     s += box(300, 280, 380, 480, 8, "#F3C98B") + box(340, 460, 150, 180, 6, "#E9F5F9") + box(530, 470, 110, 290, 6, WOOD[1]) + oval(550, 620, 9, 9, YELLOW[0])
@@ -335,26 +274,33 @@ def away(p, m):
     return s + at(bus, 480, y - 120 * z, z)
 
 
-def clockwise(p, m):
-    s = box(0, 0, 960, 960, 0, WALL) + oval(480, 484, 250, 250, NAVY[0]) + oval(480, 484, 218, 218, PALE)
+def clock(p, way, rim):
+    """A clock whose red hand and arrows turn one way: 1 is clockwise, -1 is against it."""
+    s = box(0, 0, 960, 960, 0, WALL) + oval(480, 484, 250, 250, rim) + oval(480, 484, 218, 218, PALE)
     s += "".join(turn(line("M480 296 L480 326" if k % 3 else "M480 292 L480 340", 12 if k % 3 else 18, INK), 30 * k, 480, 484) for k in range(12))
-    s += line("M480 484 L390 432", 22, INK) + turn(line("M480 484 L480 320", 16, RED[0]), 360 * p, 480, 484) + oval(480, 484, 20, 20, RED[0])
+    s += line("M480 484 L390 432", 22, INK) + turn(line("M480 484 L480 320", 16, RED[0]), way * 360 * p, 480, 484) + oval(480, 484, 20, 20, RED[0])
     arc = ""
     for k in range(3):
         a0 = 360 * p + 120 * k
-        pts = [(480 + 318 * math.sin(math.radians(a0 + j * 8)), 484 - 318 * math.cos(math.radians(a0 + j * 8))) for j in range(10)]
-        arc += line(path(*pts), 26, TRAIL)
+        pts = [(480 + way * 318 * math.sin(math.radians(a0 + j * 8)), 484 - 318 * math.cos(math.radians(a0 + j * 8))) for j in range(10)]
         ex, ey = pts[-1]
-        arc += at(fill("M0 -52 L62 0 L0 52 Z", TRAIL), ex, ey, 1, a0 + 72)
+        arc += line(path(*pts), 26, TRAIL) + at(fill("M0 -52 L62 0 L0 52 Z", TRAIL), ex, ey, 1, a0 + 72 if way > 0 else 180 - a0 - 72)
     return s + arc
 
 
+def clockwise(p, m):
+    return clock(p, 1, NAVY[0])
+
+
+def anticlockwise(p, m):
+    return clock(p, -1, ORANGE[0])
+
+
 TILES = [
-    ("left", left, ALL, 1 / 3, .72), ("right", right, ALL, 1 / 3, .72), ("straight on", straight_on, ALL, 1 / 3, .7), ("around", around, ALL, 1 / 3, .6),
-    ("up", up, ALL, 1 / 3, .5), ("down", down, ALL, 1 / 3, .5), ("upstairs", upstairs, ALL, 1 / 3, .5), ("downstairs", downstairs, ALL, 1 / 3, .5),
-    ("forward", forward, ALL, 1 / 3, .74), ("backward", backward, ALL, 1 / 3, .6), ("sideways", sideways, ALL, 1 / 3, .6), ("clockwise", clockwise, ALL, 1 / 3, .1),
-    ("uphill", uphill, ALL, 1 / 3, .6), ("downhill", downhill, ALL, 1 / 3, .6), ("inside", inside, ALL, 1 / 3, .75), ("outside", outside, ALL, 1 / 3, .75),
-    ("across", across, ALL, 1 / 3, .5), ("through", through, ALL, 1 / 3, .52), ("past", past, ALL, 1 / 3, .75), ("away", away, ALL, 1 / 3, .5),
+    ("left", left, ALL, 1 / 3, .72), ("right", right, ALL, 1 / 3, .72), ("straight on", straight_on, ALL, 1 / 3, .7), ("sideways", sideways, ALL, 1 / 3, .6),
+    ("forward", forward, ALL, 1 / 3, .74), ("backward", backward, ALL, 1 / 3, .6), ("upstairs", upstairs, ALL, 1 / 3, .5), ("downstairs", downstairs, ALL, 1 / 3, .5),
+    ("clockwise", clockwise, ALL, 1 / 3, .1), ("anticlockwise", anticlockwise, ALL, 1 / 3, .1), ("uphill", uphill, ALL, 1 / 3, .6), ("downhill", downhill, ALL, 1 / 3, .6),
+    ("inside", inside, ALL, 1 / 3, .75), ("outside", outside, ALL, 1 / 3, .75), ("past", past, ALL, 1 / 3, .75), ("away", away, ALL, 1 / 3, .5),
 ]
 
 if __name__ == "__main__":
