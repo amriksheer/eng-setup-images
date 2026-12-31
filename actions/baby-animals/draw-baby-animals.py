@@ -62,33 +62,80 @@ def kitten():
     return on(LILAC, sitting(c, d, PALE, h, tail=line("M620 770 Q780 760 740 620 Q720 560 770 530", 38, d)))
 
 
+def beast(c, c2, head, hx, hy, z, w, h, leg, hoof=INK, over="", under="", thick=46, neck=100):
+    """An animal side on, its face to us: feet on y = 0, its middle on x = 0. w and h are half the body; the head goes to hx, hy at size z."""
+    top = -leg - h * .72
+    s = under + "".join(line(f"M{x:.0f} {top:.0f} L{x:.0f} -26", thick * .94, c2) + line(f"M{x:.0f} -20 L{x:.0f} -8", thick * .94, hoof) for x in (-w * .44, w * .7))
+    s += oval(0, round(top), w, h, c) + "".join(line(f"M{x:.0f} {top:.0f} L{x:.0f} -26", thick, c) + line(f"M{x:.0f} -20 L{x:.0f} -8", thick, hoof) for x in (-w * .7, w * .44))
+    return s + line(f"M{w * .66:.0f} {top - h * .1:.0f} L{hx} {hy + 40}", neck, c) + over + at(head, hx, hy, z)
+
+
+def faded(grown):
+    """The grown animal is paler than the young one, so the eye knows which of the two is the word."""
+    return f'<g opacity=".6">{grown}</g>'
+
+
+def family(back, grown, young, x=300, yx=700, z=1.0, yz=1.0, y=806):
+    """The young one in front on the right, the grown animal behind it on the left: only the two sizes together say "young"."""
+    return on(back, oval(x + 10, y, 270 * z, 26, "#000000", 'fill-opacity=".10"') + faded(at(grown, x, y, z)) + oval(yx, y + 22, 170 * yz, 20, "#000000", 'fill-opacity=".12"') + at(young, yx, y + 22, yz), 0, 0)
+
+
 def calf():
-    c = "#F4EDE2"
-    h = "".join(fill(f"M{k * 110} -60 C{k * 180} -120 {k * 250} -70 {k * 220} -20 C{k * 190} 10 {k * 140} 0 {k * 110} -20 Z", "#8A5636") for k in (-1, 1)) + fill("M-124 -90 C-120 -160 120 -160 124 -90 L104 90 C90 150 -90 150 -104 90 Z", c) + fill("M20 -140 C110 -150 130 -80 118 0 C80 30 40 10 30 -30 C10 -80 0 -120 20 -140 Z", "#8A5636") + oval(0, 96, 104, 70, "#F2B7AE") + oval(-40, 86, 13, 18, "#A8625C") + oval(40, 86, 13, 18, "#A8625C") + line("M-30 130 Q0 146 30 130", 7, "#A8625C") + eyes(66, -20, 22)
-    patch = fill("M250 500 C330 480 360 560 320 610 C260 640 220 600 230 540 Z", "#8A5636") + fill("M430 440 C500 430 560 470 540 520 C500 560 440 540 420 500 Z", "#8A5636")
-    return on(SKY, standing(c, "#D9CDBB", h, NOSE, patch, line("M206 520 Q140 600 160 690", 18, "#D9CDBB") + oval(162, 706, 20, 32, "#8A5636")), 816, 260)
+    c, d, b, pink = "#F4EDE2", "#D9CDBB", "#8A5636", "#F2B7AE"
+    ear = "".join(fill(f"M{k * 110} -60 C{k * 180} -120 {k * 250} -70 {k * 220} -20 C{k * 190} 10 {k * 140} 0 {k * 110} -20 Z", b) for k in (-1, 1))
+    skull = fill("M-124 -90 C-120 -160 120 -160 124 -90 L104 90 C90 150 -90 150 -104 90 Z", c) + fill("M20 -140 C110 -150 130 -80 118 0 C80 30 40 10 30 -30 C10 -80 0 -120 20 -140 Z", b)
+    nose = oval(0, 96, 104, 70, pink) + oval(-40, 86, 13, 18, "#A8625C") + oval(40, 86, 13, 18, "#A8625C") + line("M-30 130 Q0 146 30 130", 7, "#A8625C")
+    horns = "".join(fill(f"M{k * 50} -130 C{k * 120} -150 {k * 160} -190 {k * 150} -260 C{k * 220} -190 {k * 180} -100 {k * 90} -90 Z", "#E3D3B0") for k in (-1, 1))
+    long = fill("M-112 -100 C-108 -160 108 -160 112 -100 L92 150 C80 200 -80 200 -92 150 Z", c) + fill("M10 -146 C100 -156 120 -80 104 30 C70 40 40 10 30 -30 C10 -80 0 -120 10 -146 Z", b)
+    cow = horns + ear + long + at(nose, 0, 54, 1.02) + eyes(66, -14, 15)
+    spots = fill("M-190 -390 C-110 -420 -70 -330 -110 -270 C-180 -240 -230 -300 -190 -390 Z", b) + fill("M-20 -420 C60 -430 110 -400 90 -330 C40 -290 -30 -310 -20 -420 Z", b)
+    udder = oval(-50, -186, 62, 48, pink) + line("M-76 -150 v28 M-28 -150 v28", 18, pink)
+    tail = line("M-240 -350 Q-292 -280 -276 -190", 16, d) + oval(-276, -170, 18, 34, b)
+    old = beast(c, d, cow, 236, -520, .66, 254, 128, 210, NOSE, spots, tail + udder, 58, 130)
+    kid_spot = fill("M-110 -240 C-60 -270 -10 -230 -30 -180 C-70 -150 -120 -170 -110 -240 Z", b)
+    small = beast(c, d, ear + skull + nose + eyes(62, -24, 26), 84, -330, .78, 122, 70, 140, NOSE, kid_spot, line("M-112 -200 Q-150 -150 -136 -110", 12, d) + oval(-136, -96, 12, 20, b), 36, 84)
+    return family(SKY, old, small, 312, 716, .94, .92)
 
 
 def kid():
-    c, d = "#B9784A", "#8A5636"
-    h = "".join(fill(f"M{k * 100} -40 C{k * 170} -30 {k * 220} 60 {k * 180} 130 C{k * 130} 110 {k * 100} 40 {k * 90} 0 Z", d) + line(f"M{k * 40} -120 Q{k * 50} -170 {k * 70} -190", 24, "#D9CDBB") for k in (-1, 1)) + fill("M-104 -80 C-100 -150 100 -150 104 -80 L70 110 C54 150 -54 150 -70 110 Z", c) + fill("M-24 -134 L24 -134 L40 60 L-40 60 Z", PALE) + oval(0, 100, 62, 46, PALE) + oval(-20, 88, 8, 12, NOSE) + oval(20, 88, 8, 12, NOSE) + line("M-20 118 Q0 130 20 118", 6, NOSE) + eyes(66, -20, 21) + fill("M-16 146 L0 190 L16 146 Z", d)
-    return on(CREAM, standing(c, d, h, INK, fill("M330 470 C420 440 480 500 460 560 C400 600 320 560 330 470 Z", PALE), fill("M206 480 L150 420 L190 530 Z", d), leg=190, body=(210, 108)), 816, 250)
+    c, d, horn = "#B9784A", "#8A5636", "#D9CDBB"
+    ear = lambda q: "".join(fill(f"M{k * 100} -40 C{k * 170} -30 {k * 220} {60 * q:.0f} {k * 180} {130 * q:.0f} C{k * 130} {110 * q:.0f} {k * 100} 40 {k * 90} 0 Z", d) for k in (-1, 1))
+    nose = lambda y: oval(0, y, 62, 46, PALE) + oval(-20, y - 12, 8, 12, NOSE) + oval(20, y - 12, 8, 12, NOSE) + line(f"M-20 {y + 18} Q0 {y + 30} 20 {y + 18}", 6, NOSE)
+    horns = "".join(fill(f"M{k * 14} -120 C{k * 20} -230 {k * 90} -330 {k * 210} -330 C{k * 140} -290 {k * 90} -210 {k * 80} -110 Z", horn) for k in (-1, 1))
+    goat = horns + ear(1.1) + fill("M-104 -80 C-100 -150 100 -150 104 -80 L66 140 C50 180 -50 180 -66 140 Z", c) + fill("M-24 -134 L24 -134 L40 90 L-40 90 Z", PALE) + nose(130) + eyes(64, -20, 14) + fill("M-34 170 L0 300 L34 170 Z", d)
+    face = "".join(line(f"M{k * 40} -128 L{k * 44} -150", 26, horn) for k in (-1, 1)) + ear(.8) + fill("M-116 -70 C-112 -150 112 -150 116 -70 L78 90 C60 136 -60 136 -78 90 Z", c) + fill("M-24 -130 L24 -130 L40 50 L-40 50 Z", PALE) + nose(82) + eyes(66, -26, 26)
+    patch = fill("M-110 -390 C-20 -420 50 -360 30 -300 C-30 -260 -120 -300 -110 -390 Z", PALE)
+    old = beast(c, d, goat, 226, -490, .66, 226, 108, 210, INK, patch, fill("M-200 -340 L-268 -410 L-216 -290 Z", d) + oval(-44, -196, 48, 44, "#E8B9A6") + line("M-62 -160 v24 M-26 -160 v24", 15, "#E8B9A6"), 46, 110)
+    small = beast(c, d, face, 74, -310, .74, 106, 60, 140, INK, fill("M-60 -220 C-20 -240 20 -210 0 -180 C-30 -160 -70 -180 -60 -220 Z", PALE), fill("M-90 -196 L-130 -240 L-104 -170 Z", d), 32, 74)
+    return family(CREAM, old, small, 296, 706, .94, 1.02)
 
 
 def lamb():
-    w = "#F7F2E8"
-    fleece = "".join(oval(x, y, q, q, w) for x, y, q in ((250, 560, 84), (330, 490, 90), (430, 470, 92), (530, 500, 86), (580, 570, 76), (300, 630, 84), (410, 640, 90), (520, 630, 84), (420, 560, 130)))
-    legs = "".join(line(f"M{x} 660 L{x} 790", 42, INK) for x in (290, 350, 490, 550))
-    h = "".join(fill(f"M{k * 80} -20 C{k * 150} -50 {k * 200} -10 {k * 190} 30 C{k * 150} 40 {k * 100} 30 {k * 80} 10 Z", INK) for k in (-1, 1)) + fill("M-90 -60 C-90 -120 90 -120 90 -60 L64 100 C46 140 -46 140 -64 100 Z", "#3A2C2A") + "".join(oval(x, y, q, q, w) for x, y, q in ((-60, -100, 46), (0, -122, 54), (60, -100, 46), (-20, -80, 40), (30, -80, 40)))
-    h += "".join(oval(k * 40, 6, 19, 22, PALE) + oval(k * 40, 8, 11, 14, INK) for k in (-1, 1)) + line("M-14 84 L0 94 L14 84 M0 94 L0 108", 7, "#F2B7AE")
-    return on(MINT, legs + fleece + at(h, 640, 430, 1.0), 806, 260)
+    w, wool, dark = "#F7F2E8", "#E4DACA", "#3A2C2A"
+    puffs = lambda c, k, *q: "".join(oval(round(x * k), round(y * k), round(r * k), round(r * k), c) for x, y, r in q)
+    ear = "".join(fill(f"M{k * 80} -20 C{k * 150} -50 {k * 200} -10 {k * 190} 30 C{k * 150} 40 {k * 100} 30 {k * 80} 10 Z", INK) for k in (-1, 1))
+    mouth = lambda y: line(f"M-14 {y} L0 {y + 10} L14 {y} M0 {y + 10} L0 {y + 24}", 7, "#F2B7AE")
+    look = lambda q, y: "".join(oval(k * 42, y, q, q * 1.15, PALE) + oval(k * 42, y + 2, q * .6, q * .72, INK) for k in (-1, 1))
+    curls = "".join(f'<path d="M{k * 70} -70 c{k * 70} -70 {k * 170} 0 {k * 130} 80 c{k * -20} 50 {k * -90} 50 {k * -90} 0" fill="none" stroke="#C9AE84" stroke-width="40" stroke-linecap="round"/>' for k in (-1, 1))
+    sheep = ear + fill("M-90 -60 C-90 -120 90 -120 90 -60 L58 150 C42 186 -42 186 -58 150 Z", dark) + puffs(w, 1, (-60, -100, 46), (0, -122, 54), (60, -100, 46), (-20, -80, 40), (30, -80, 40)) + look(14, 6) + mouth(120) + curls
+    face = ear + fill("M-96 -60 C-96 -130 96 -130 96 -60 L68 80 C50 124 -50 124 -68 80 Z", dark) + puffs(w, 1, (-34, -112, 34), (0, -126, 38), (34, -112, 34)) + look(24, 0) + mouth(68)
+    legs = lambda xs, top, q: "".join(line(f"M{x} {top} L{x} -10", q, INK) for x in xs)
+    old = legs((-150, -90, 90, 150), -170, 44) + puffs(wool, 1, (-210, -250, 80), (-140, -180, 76), (-40, -170, 84), (70, -176, 80), (170, -200, 74)) + puffs(w, 1, (-200, -300, 88), (-120, -370, 96), (0, -390, 100), (110, -360, 96), (190, -290, 80), (-60, -270, 130), (70, -270, 110)) + at(sheep, 230, -400, .8)
+    small = legs((-76, -42, 42, 76), -120, 26) + oval(-112, -170, 26, 22, w) + puffs(w, 1, (-70, -170, 48), (-30, -200, 48), (20, -200, 48), (62, -176, 46), (0, -160, 62)) + at(face, 76, -270, .72)
+    return family(MINT, old, small, 300, 720, .9, 1.04)
 
 
 def foal():
     c, d = "#A8683C", "#7E4A28"
-    h = "".join(fill(f"M{k * 40} -120 L{k * 90} -210 L{k * 96} -100 Z", c) for k in (-1, 1)) + fill("M-92 -90 C-90 -150 90 -150 92 -90 L66 110 C54 170 -54 170 -66 110 Z", c) + fill("M-22 -130 L22 -130 L16 60 L-16 60 Z", PALE) + oval(0, 118, 66, 50, "#E8C9AE") + oval(-24, 110, 9, 13, NOSE) + oval(24, 110, 9, 13, NOSE) + line("M-20 140 Q0 150 20 140", 6, NOSE) + eyes(62, -26, 21) + fill("M-40 -140 C-30 -200 30 -200 44 -140 C30 -90 0 -100 -10 -70 C-30 -90 -44 -110 -40 -140 Z", INK)
-    s = standing(c, d, h, INK, "", line("M220 450 Q130 500 150 640", 44, INK), leg=300, x=620, y=290, z=.8, body=(200, 100))
-    return on(SKY, line("M600 330 Q560 380 540 440", 60, INK) + s, 816, 250)
+    ear = "".join(fill(f"M{k * 40} -120 L{k * 90} -210 L{k * 96} -100 Z", c) for k in (-1, 1))
+    nose = lambda y: oval(0, y, 66, 50, "#E8C9AE") + oval(-24, y - 8, 9, 13, NOSE) + oval(24, y - 8, 9, 13, NOSE) + line(f"M-20 {y + 22} Q0 {y + 32} 20 {y + 22}", 6, NOSE)
+    fringe = fill("M-40 -140 C-30 -200 30 -200 44 -140 C30 -90 0 -60 -10 -30 C-30 -70 -44 -110 -40 -140 Z", INK)
+    horse = ear + fill("M-88 -100 C-86 -160 86 -160 88 -100 L58 170 C48 220 -48 220 -58 170 Z", c) + fill("M-20 -130 L20 -130 L14 120 L-14 120 Z", PALE) + nose(180) + eyes(62, -26, 14) + fringe
+    face = ear + fill("M-100 -90 C-98 -154 98 -154 100 -90 L70 90 C58 146 -58 146 -70 90 Z", c) + fill("M-22 -130 L22 -130 L16 50 L-16 50 Z", PALE) + nose(94) + eyes(64, -30, 25) + fill("M-26 -140 C-20 -176 20 -176 28 -140 C16 -116 -10 -116 -26 -140 Z", INK)
+    mane = fill("M190 -690 C110 -640 60 -520 70 -400 C100 -380 130 -400 150 -430 C160 -520 200 -600 250 -640 Z", INK)
+    old = beast(c, d, horse, 236, -596, .62, 234, 112, 280, INK, mane, line("M-216 -390 Q-300 -330 -270 -130", 56, INK), 50, 124)
+    small = beast(c, d, face, 76, -400, .66, 104, 56, 236, INK, line("M44 -350 Q26 -320 30 -300", 26, INK), line("M-96 -270 Q-140 -240 -132 -180", 24, INK), 28, 70)
+    return family(SKY, old, small, 296, 716, .87, .98)
 
 
 def piglet():
@@ -116,28 +163,43 @@ def chick():
     return on(SKY, s + egg, 846, 250)
 
 
-def side_bird(c, c2, beak, neck=60, long=0):
-    """A young water bird, seen from the side."""
-    s = "".join(line(f"M{x} 730 L{x} 812 M{x} 812 L{x + 46} 816", 18, beak) for x in (440, 520))
-    s += fill("M210 560 C200 520 180 500 170 470 C230 490 270 500 330 490 C420 440 560 440 640 520 C700 600 660 740 500 750 C330 760 230 690 210 560 Z", c)
-    s += line(f"M600 540 Q{640 + long * .2} {470 - long * .4} {620} {360 - long}", 130 - long * .2, c) + oval(630, 320 - long, 112, 104, c)
-    s += fill(f"M716 {306 - long} C780 {300 - long} 836 {322 - long} 840 {344 - long} C800 {362 - long} 740 {362 - long} 712 {350 - long} Z", beak) + oval(666, 296 - long, 18, 21, INK) + oval(660, 288 - long, 6, 7, PALE)
-    return s + fill("M330 570 C420 520 520 540 560 610 C510 690 380 700 330 640 C346 620 330 600 330 570 Z", c2)
+def side_bird(c, c2, beak, feet=True):
+    """A grown water bird side on, standing on y = 0, still without its neck and head."""
+    s = "".join(line(f"M{x} -90 L{x} -8 M{x} -8 L{x + 46} -4", 18, beak) for x in (-40, 40)) if feet else ""
+    s += fill("M-280 -260 C-290 -300 -310 -320 -320 -350 C-250 -330 -210 -320 -150 -330 C-60 -380 80 -380 160 -300 C220 -220 180 -80 20 -70 C-150 -60 -260 -130 -280 -260 Z", c)
+    return s + fill("M-150 -250 C-60 -300 40 -280 80 -210 C30 -130 -100 -120 -150 -180 C-134 -200 -150 -220 -150 -250 Z", c2)
+
+
+def downy(c, c2, beak, feet=True):
+    """A chick of a water bird side on: a round ball of down, a big head, no neck."""
+    s = "".join(line(f"M{x} -50 L{x} -8 M{x} -8 l30 4", 13, beak) for x in (-24, 28)) if feet else ""
+    s += oval(-10, -120, 118, 86, c) + fill("M-90 -170 L-160 -200 L-118 -110 Z", c) + "".join(line(f"M{x} {y} l{a} {b}", 11, c) for x, y, a, b in ((-60, -196, -14, -16), (-30, -204, -8, -18), (-112, -90, -20, 6), (-96, -60, -16, 12)))
+    s += fill("M-70 -140 C-20 -170 30 -150 40 -110 C10 -80 -50 -80 -76 -110 Z", c2) + oval(60, -246, 92, 88, c) + line("M40 -330 q-10 -24 -26 -28 M56 -332 q0 -26 14 -34", 10, c)
+    return s + fill("M136 -262 C170 -266 196 -250 198 -236 C176 -222 150 -222 134 -230 Z", beak) + oval(88, -262, 19, 23, INK) + oval(82, -270, 7, 8, PALE)
 
 
 def duckling():
-    return on(MINT, side_bird(YELLOW[0], YELLOW[1], ORANGE[0]) + line("M600 224 q-20 -30 -44 -30", 14, YELLOW[1]), 826, 230)
+    duck = side_bird(PALE, "#DDE4E6", ORANGE[0]) + line("M130 -290 Q170 -350 140 -440", 104, PALE) + oval(156, -478, 92, 84, PALE) + fill("M226 -500 C280 -510 330 -486 334 -466 C300 -446 250 -444 222 -452 Z", ORANGE[0]) + oval(184, -496, 12, 14, INK)
+    return family(MINT, duck, downy(YELLOW[0], YELLOW[1], ORANGE[0]), 330, 700, 1.0, 1.0)
 
 
 def cygnet():
-    return on(LILAC, side_bird("#B4B1AE", "#94908C", "#55505A", long=90) + fill("M714 210 L740 214 L716 262 Z", INK), 826, 230)
+    swan = side_bird(PALE, "#DDE4E6", ORANGE[0], feet=False) + f'<path d="M140 -240 C230 -330 60 -420 90 -540 C104 -600 170 -610 196 -570" fill="none" stroke="{PALE}" stroke-width="64" stroke-linecap="round"/>' + oval(176, -580, 58, 48, PALE) + fill("M214 -604 C250 -600 300 -560 306 -540 C276 -530 232 -540 210 -556 Z", ORANGE[0]) + fill("M206 -612 L232 -602 L222 -556 L200 -560 Z", INK) + oval(190, -588, 9, 10, INK)
+    s = box(0, 0, 960, 960, 0, LILAC) + faded(at(swan, 340, 830, 1.0)) + waves(716, "#9CD3E8", .15, 10)
+    return s + at(downy("#A8A5A6", "#8B888C", "#4A4650", feet=False), 690, 850, 1.0) + waves(790, "#7CBFDB", .4, 10)
 
 
 def owlet():
-    c, d = "#B9A08A", "#8E745E"
-    s = oval(480, 580, 210, 236, c) + "".join(fill(f"M{480 + k * 180} 480 C{480 + k * 260} 560 {480 + k * 250} 720 {480 + k * 150} 770 C{480 + k * 130} 680 {480 + k * 130} 560 {480 + k * 180} 480 Z", d) for k in (-1, 1)) + oval(480, 640, 126, 150, "#EDE0CF") + "".join(line(f"M{x} {y} q14 18 28 0", 9, d) for y in (590, 640, 690) for x in (410, 466, 522))
-    s += oval(480, 360, 206, 180, c) + "".join(oval(480 + k * 80, 360, 92, 92, "#EDE0CF") + oval(480 + k * 74, 360, 58, 58, YELLOW[0]) + oval(480 + k * 74, 360, 34, 36, INK) + oval(480 + k * 74 - 12, 346, 11, 12, PALE) + fill(f"M{480 + k * 90} 210 L{480 + k * 180} 150 L{480 + k * 170} 270 Z", d) for k in (-1, 1)) + fill("M456 400 L504 400 L480 452 Z", ORANGE[1])
-    return on(CREAM, s + line("M200 826 L760 826", 36, WOOD[1]) + "".join(line(f"M{x} 812 v24", 15, ORANGE[1]) for x in (410, 434, 458, 502, 526, 550)), 0, 0)
+    c, d, pale = "#A9805A", "#7E5B3C", "#EDDCC2"
+    face = lambda q, r: "".join(oval(k * 80, 0, 92, 92, r) + oval(k * 74, 0, q, q, YELLOW[0]) + oval(k * 74, 0, q * .6, q * .62, INK) + oval(k * 74 - 12, -14, 11, 12, PALE) for k in (-1, 1)) + fill("M-24 40 L24 40 L0 92 Z", ORANGE[1])
+    old = oval(0, -270, 200, 276, c) + "".join(fill(f"M{k * 170} -400 C{k * 260} -300 {k * 240} -90 {k * 120} 60 C{k * 110} -100 {k * 120} -250 {k * 170} -400 Z", d) for k in (-1, 1)) + oval(0, -210, 118, 190, pale) + "".join(line(f"M{x} {y} q14 20 28 0", 11, d) for y in (-300, -240, -180, -120) for x in (-70, -14, 42))
+    old += oval(0, -530, 206, 166, c) + "".join(fill(f"M{k * 60} -670 L{k * 190} -770 L{k * 190} -590 Z", d) for k in (-1, 1)) + at(face(56, pale), 0, -530)
+    w, w2 = "#F3EEE8", "#D8CFC6"
+    fluff = "".join(oval(round(150 * math.cos(a)), round(-150 + 140 * math.sin(a)), 34, 34, w) for a in (2 * math.pi * k / 14 for k in range(14)))
+    small = fluff + oval(0, -150, 160, 150, w) + "".join(fill(f"M{k * 130} -210 C{k * 190} -170 {k * 180} -80 {k * 120} -50 C{k * 104} -100 {k * 104} -160 {k * 130} -210 Z", w2) for k in (-1, 1)) + "".join(oval(x, y, 10, 14, w2) for x, y in ((-40, -90), (0, -70), (40, -90), (-20, -40), (22, -40)))
+    small += "".join(oval(round(156 * math.cos(a)), round(-330 + 128 * math.sin(a)), 30, 30, w) for a in (2 * math.pi * k / 14 for k in range(14))) + oval(0, -330, 164, 134, w) + at(face(58, w2), 0, -324, .92)
+    feet = lambda x, q: "".join(line(f"M{x + k * q + j} 800 v26", 14, ORANGE[1]) for k in (-1, 1) for j in (-18, 0, 18))
+    return on(CREAM, line("M-20 822 L980 822", 40, WOOD[1]) + faded(at(old, 310, 806, .86) + feet(310, 50)) + at(small, 690, 806, .84) + feet(690, 44), 0, 0)
 
 
 def fawn():
