@@ -59183,6 +59183,1032 @@
       "lessonId": "sentence-foundations",
       "sectionId": "order",
       "sourceUrl": "https://share.gemini.google/ewlNtCWosjbn"
+    },
+    "02-advanced-patterns-be-to": {
+      "conceptId": "02-advanced-patterns-be-to",
+      "family": "advanced-patterns",
+      "title": "be about to / likely to / due to",
+      "alt": "Illustrated examples of be about to / likely to / due to.",
+      "src": "patterns/advanced-patterns/02-advanced-patterns-be-to.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "advanced-patterns",
+        "be-to"
+      ],
+      "lessonId": "advanced-patterns",
+      "sectionId": "be-to",
+      "source": "ChatGPT Images"
+    },
+    "02-articles-a-one": {
+      "conceptId": "02-articles-a-one",
+      "family": "articles",
+      "title": "a / an: one of many, first mention, jobs",
+      "alt": "Illustrated examples of a / an: one of many, first mention, jobs.",
+      "src": "patterns/articles/02-articles-a-one.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "articles",
+        "a-one"
+      ],
+      "lessonId": "articles",
+      "sectionId": "a-one",
+      "source": "ChatGPT Images"
+    },
+    "02-articles-the": {
+      "conceptId": "02-articles-the",
+      "family": "articles",
+      "title": "the: the one we both know",
+      "alt": "Illustrated examples of the: the one we both know.",
+      "src": "patterns/articles/02-articles-the.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "articles",
+        "the"
+      ],
+      "lessonId": "articles",
+      "sectionId": "the",
+      "source": "ChatGPT Images"
+    },
+    "02-articles-no-article": {
+      "conceptId": "02-articles-no-article",
+      "family": "articles",
+      "title": "No article: things in general",
+      "alt": "Illustrated examples of No article: things in general.",
+      "src": "patterns/articles/02-articles-no-article.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "articles",
+        "no-article"
+      ],
+      "lessonId": "articles",
+      "sectionId": "no-article",
+      "source": "ChatGPT Images"
+    },
+    "02-articles-places": {
+      "conceptId": "02-articles-places",
+      "family": "articles",
+      "title": "Places: work, school, home, the office",
+      "alt": "Illustrated examples of Places: work, school, home, the office.",
+      "src": "patterns/articles/02-articles-places.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "articles",
+        "places"
+      ],
+      "lessonId": "articles",
+      "sectionId": "places",
+      "source": "ChatGPT Images"
+    },
+    "02-articles-ladder": {
+      "conceptId": "02-articles-ladder",
+      "family": "articles",
+      "title": "Ladder: a → the → none",
+      "alt": "Illustrated examples of Ladder: a → the → none.",
+      "src": "patterns/articles/02-articles-ladder.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "articles",
+        "ladder"
+      ],
+      "lessonId": "articles",
+      "sectionId": "ladder",
+      "source": "ChatGPT Images"
+    },
+    "02-be-been-being-core": {
+      "conceptId": "02-be-been-being-core",
+      "family": "be-been-being",
+      "title": "The three forms",
+      "alt": "Illustrated examples of The three forms.",
+      "src": "patterns/be-been-being/02-be-been-being-core.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "be-been-being",
+        "core"
+      ],
+      "lessonId": "be-been-being",
+      "sectionId": "core",
+      "source": "ChatGPT Images"
+    },
+    "02-be-been-being-present": {
+      "conceptId": "02-be-been-being-present",
+      "family": "be-been-being",
+      "title": "Present",
+      "alt": "Illustrated examples of Present.",
+      "src": "patterns/be-been-being/02-be-been-being-present.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "be-been-being",
+        "present"
+      ],
+      "lessonId": "be-been-being",
+      "sectionId": "present",
+      "source": "ChatGPT Images"
+    },
+    "02-be-been-being-past": {
+      "conceptId": "02-be-been-being-past",
+      "family": "be-been-being",
+      "title": "Past",
+      "alt": "Illustrated examples of Past.",
+      "src": "patterns/be-been-being/02-be-been-being-past.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "be-been-being",
+        "past"
+      ],
+      "lessonId": "be-been-being",
+      "sectionId": "past",
+      "source": "ChatGPT Images"
+    },
+    "02-be-been-being-future": {
+      "conceptId": "02-be-been-being-future",
+      "family": "be-been-being",
+      "title": "Future",
+      "alt": "Illustrated examples of Future.",
+      "src": "patterns/be-been-being/02-be-been-being-future.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "be-been-being",
+        "future"
+      ],
+      "lessonId": "be-been-being",
+      "sectionId": "future",
+      "source": "ChatGPT Images"
+    },
+    "02-business-idioms-getting-going": {
+      "conceptId": "02-business-idioms-getting-going",
+      "family": "business-idioms",
+      "title": "Starting work and working under pressure",
+      "alt": "Illustrated examples of Starting work and working under pressure.",
+      "src": "patterns/business-idioms/02-business-idioms-getting-going.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "business-idioms",
+        "getting-going"
+      ],
+      "lessonId": "business-idioms",
+      "sectionId": "getting-going",
+      "source": "ChatGPT Images"
+    },
+    "02-business-idioms-status": {
+      "conceptId": "02-business-idioms-status",
+      "family": "business-idioms",
+      "title": "Plans and status",
+      "alt": "Illustrated examples of Plans and status.",
+      "src": "patterns/business-idioms/02-business-idioms-status.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "business-idioms",
+        "status"
+      ],
+      "lessonId": "business-idioms",
+      "sectionId": "status",
+      "source": "ChatGPT Images"
+    },
+    "02-business-idioms-decisions": {
+      "conceptId": "02-business-idioms-decisions",
+      "family": "business-idioms",
+      "title": "Decisions and opinions",
+      "alt": "Illustrated examples of Decisions and opinions.",
+      "src": "patterns/business-idioms/02-business-idioms-decisions.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "business-idioms",
+        "decisions"
+      ],
+      "lessonId": "business-idioms",
+      "sectionId": "decisions",
+      "source": "ChatGPT Images"
+    },
+    "02-business-idioms-problems": {
+      "conceptId": "02-business-idioms-problems",
+      "family": "business-idioms",
+      "title": "Problems, money and people",
+      "alt": "Illustrated examples of Problems, money and people.",
+      "src": "patterns/business-idioms/02-business-idioms-problems.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "business-idioms",
+        "problems"
+      ],
+      "lessonId": "business-idioms",
+      "sectionId": "problems",
+      "source": "ChatGPT Images"
+    },
+    "02-conditionals-zero": {
+      "conceptId": "02-conditionals-zero",
+      "family": "conditionals",
+      "title": "Zero conditional",
+      "alt": "Illustrated examples of Zero conditional.",
+      "src": "patterns/conditionals/02-conditionals-zero.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "conditionals",
+        "zero"
+      ],
+      "lessonId": "conditionals",
+      "sectionId": "zero",
+      "source": "ChatGPT Images"
+    },
+    "02-conditionals-first": {
+      "conceptId": "02-conditionals-first",
+      "family": "conditionals",
+      "title": "First conditional",
+      "alt": "Illustrated examples of First conditional.",
+      "src": "patterns/conditionals/02-conditionals-first.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "conditionals",
+        "first"
+      ],
+      "lessonId": "conditionals",
+      "sectionId": "first",
+      "source": "ChatGPT Images"
+    },
+    "02-conditionals-second": {
+      "conceptId": "02-conditionals-second",
+      "family": "conditionals",
+      "title": "Second conditional",
+      "alt": "Illustrated examples of Second conditional.",
+      "src": "patterns/conditionals/02-conditionals-second.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "conditionals",
+        "second"
+      ],
+      "lessonId": "conditionals",
+      "sectionId": "second",
+      "source": "ChatGPT Images"
+    },
+    "02-conditionals-third": {
+      "conceptId": "02-conditionals-third",
+      "family": "conditionals",
+      "title": "Third conditional",
+      "alt": "Illustrated examples of Third conditional.",
+      "src": "patterns/conditionals/02-conditionals-third.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "conditionals",
+        "third"
+      ],
+      "lessonId": "conditionals",
+      "sectionId": "third",
+      "source": "ChatGPT Images"
+    },
+    "02-conditionals-mixed": {
+      "conceptId": "02-conditionals-mixed",
+      "family": "conditionals",
+      "title": "Mixed conditionals",
+      "alt": "Illustrated examples of Mixed conditionals.",
+      "src": "patterns/conditionals/02-conditionals-mixed.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "conditionals",
+        "mixed"
+      ],
+      "lessonId": "conditionals",
+      "sectionId": "mixed",
+      "source": "ChatGPT Images"
+    },
+    "02-conditionals-unless": {
+      "conceptId": "02-conditionals-unless",
+      "family": "conditionals",
+      "title": "unless, as long as, provided, in case, otherwise",
+      "alt": "Illustrated examples of unless, as long as, provided, in case, otherwise.",
+      "src": "patterns/conditionals/02-conditionals-unless.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "conditionals",
+        "unless"
+      ],
+      "lessonId": "conditionals",
+      "sectionId": "unless",
+      "source": "ChatGPT Images"
+    },
+    "02-conditionals-wish": {
+      "conceptId": "02-conditionals-wish",
+      "family": "conditionals",
+      "title": "wish, if only",
+      "alt": "Illustrated examples of wish, if only.",
+      "src": "patterns/conditionals/02-conditionals-wish.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "conditionals",
+        "wish"
+      ],
+      "lessonId": "conditionals",
+      "sectionId": "wish",
+      "source": "ChatGPT Images"
+    },
+    "02-everyday-phrases-home": {
+      "conceptId": "02-everyday-phrases-home",
+      "family": "everyday-phrases",
+      "title": "Housework",
+      "alt": "Illustrated examples of Housework.",
+      "src": "patterns/everyday-phrases/02-everyday-phrases-home.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "everyday-phrases",
+        "home"
+      ],
+      "lessonId": "everyday-phrases",
+      "sectionId": "home",
+      "source": "ChatGPT Images"
+    },
+    "02-everyday-phrases-table": {
+      "conceptId": "02-everyday-phrases-table",
+      "family": "everyday-phrases",
+      "title": "At the table and in a restaurant",
+      "alt": "Illustrated examples of At the table and in a restaurant.",
+      "src": "patterns/everyday-phrases/02-everyday-phrases-table.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "everyday-phrases",
+        "table"
+      ],
+      "lessonId": "everyday-phrases",
+      "sectionId": "table",
+      "source": "ChatGPT Images"
+    },
+    "02-everyday-phrases-shopping": {
+      "conceptId": "02-everyday-phrases-shopping",
+      "family": "everyday-phrases",
+      "title": "Shopping",
+      "alt": "Illustrated examples of Shopping.",
+      "src": "patterns/everyday-phrases/02-everyday-phrases-shopping.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "everyday-phrases",
+        "shopping"
+      ],
+      "lessonId": "everyday-phrases",
+      "sectionId": "shopping",
+      "source": "ChatGPT Images"
+    },
+    "02-everyday-phrases-out": {
+      "conceptId": "02-everyday-phrases-out",
+      "family": "everyday-phrases",
+      "title": "Out and travelling",
+      "alt": "Illustrated examples of Out and travelling.",
+      "src": "patterns/everyday-phrases/02-everyday-phrases-out.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "everyday-phrases",
+        "out"
+      ],
+      "lessonId": "everyday-phrases",
+      "sectionId": "out",
+      "source": "ChatGPT Images"
+    },
+    "02-everyday-phrases-weather": {
+      "conceptId": "02-everyday-phrases-weather",
+      "family": "everyday-phrases",
+      "title": "Weather",
+      "alt": "Illustrated examples of Weather.",
+      "src": "patterns/everyday-phrases/02-everyday-phrases-weather.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "everyday-phrases",
+        "weather"
+      ],
+      "lessonId": "everyday-phrases",
+      "sectionId": "weather",
+      "source": "ChatGPT Images"
+    },
+    "02-feelings-reactions-apology": {
+      "conceptId": "02-feelings-reactions-apology",
+      "family": "feelings-reactions",
+      "title": "Apologising and replying",
+      "alt": "Illustrated examples of Apologising and replying.",
+      "src": "patterns/feelings-reactions/02-feelings-reactions-apology.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "feelings-reactions",
+        "apology"
+      ],
+      "lessonId": "feelings-reactions",
+      "sectionId": "apology",
+      "source": "ChatGPT Images"
+    },
+    "02-feelings-reactions-sympathy": {
+      "conceptId": "02-feelings-reactions-sympathy",
+      "family": "feelings-reactions",
+      "title": "Sympathy and comfort",
+      "alt": "Illustrated examples of Sympathy and comfort.",
+      "src": "patterns/feelings-reactions/02-feelings-reactions-sympathy.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "feelings-reactions",
+        "sympathy"
+      ],
+      "lessonId": "feelings-reactions",
+      "sectionId": "sympathy",
+      "source": "ChatGPT Images"
+    },
+    "02-feelings-reactions-thanks": {
+      "conceptId": "02-feelings-reactions-thanks",
+      "family": "feelings-reactions",
+      "title": "Thanks and congratulations",
+      "alt": "Illustrated examples of Thanks and congratulations.",
+      "src": "patterns/feelings-reactions/02-feelings-reactions-thanks.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "feelings-reactions",
+        "thanks"
+      ],
+      "lessonId": "feelings-reactions",
+      "sectionId": "thanks",
+      "source": "ChatGPT Images"
+    },
+    "02-feelings-reactions-fear-surprise": {
+      "conceptId": "02-feelings-reactions-fear-surprise",
+      "family": "feelings-reactions",
+      "title": "Fear and surprise",
+      "alt": "Illustrated examples of Fear and surprise.",
+      "src": "patterns/feelings-reactions/02-feelings-reactions-fear-surprise.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "feelings-reactions",
+        "fear-surprise"
+      ],
+      "lessonId": "feelings-reactions",
+      "sectionId": "fear-surprise",
+      "source": "ChatGPT Images"
+    },
+    "02-functional-speaking-meetings": {
+      "conceptId": "02-functional-speaking-meetings",
+      "family": "functional-speaking",
+      "title": "In meetings",
+      "alt": "Illustrated examples of In meetings.",
+      "src": "patterns/functional-speaking/02-functional-speaking-meetings.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "functional-speaking",
+        "meetings"
+      ],
+      "lessonId": "functional-speaking",
+      "sectionId": "meetings",
+      "source": "ChatGPT Images"
+    },
+    "02-functional-speaking-calls": {
+      "conceptId": "02-functional-speaking-calls",
+      "family": "functional-speaking",
+      "title": "Phone and video calls",
+      "alt": "Illustrated examples of Phone and video calls.",
+      "src": "patterns/functional-speaking/02-functional-speaking-calls.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "functional-speaking",
+        "calls"
+      ],
+      "lessonId": "functional-speaking",
+      "sectionId": "calls",
+      "source": "ChatGPT Images"
+    },
+    "02-functional-speaking-small-talk": {
+      "conceptId": "02-functional-speaking-small-talk",
+      "family": "functional-speaking",
+      "title": "Small talk",
+      "alt": "Illustrated examples of Small talk.",
+      "src": "patterns/functional-speaking/02-functional-speaking-small-talk.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "functional-speaking",
+        "small-talk"
+      ],
+      "lessonId": "functional-speaking",
+      "sectionId": "small-talk",
+      "source": "ChatGPT Images"
+    },
+    "02-gerunds-infinitives-meaning-change": {
+      "conceptId": "02-gerunds-infinitives-meaning-change",
+      "family": "gerunds-infinitives",
+      "title": "Meaning changes",
+      "alt": "Illustrated examples of Meaning changes.",
+      "src": "patterns/gerunds-infinitives/02-gerunds-infinitives-meaning-change.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "gerunds-infinitives",
+        "meaning-change"
+      ],
+      "lessonId": "gerunds-infinitives",
+      "sectionId": "meaning-change",
+      "source": "ChatGPT Images"
+    },
+    "02-gerunds-infinitives-purpose": {
+      "conceptId": "02-gerunds-infinitives-purpose",
+      "family": "gerunds-infinitives",
+      "title": "Purpose: to, in order to",
+      "alt": "Illustrated examples of Purpose: to, in order to.",
+      "src": "patterns/gerunds-infinitives/02-gerunds-infinitives-purpose.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "gerunds-infinitives",
+        "purpose"
+      ],
+      "lessonId": "gerunds-infinitives",
+      "sectionId": "purpose",
+      "source": "ChatGPT Images"
+    },
+    "02-gerunds-infinitives-too-enough": {
+      "conceptId": "02-gerunds-infinitives-too-enough",
+      "family": "gerunds-infinitives",
+      "title": "too / enough + to; adjective + to",
+      "alt": "Illustrated examples of too / enough + to; adjective + to.",
+      "src": "patterns/gerunds-infinitives/02-gerunds-infinitives-too-enough.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "gerunds-infinitives",
+        "too-enough"
+      ],
+      "lessonId": "gerunds-infinitives",
+      "sectionId": "too-enough",
+      "source": "ChatGPT Images"
+    },
+    "02-gerunds-infinitives-make-let": {
+      "conceptId": "02-gerunds-infinitives-make-let",
+      "family": "gerunds-infinitives",
+      "title": "make, let, help + base verb",
+      "alt": "Illustrated examples of make, let, help + base verb.",
+      "src": "patterns/gerunds-infinitives/02-gerunds-infinitives-make-let.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "gerunds-infinitives",
+        "make-let"
+      ],
+      "lessonId": "gerunds-infinitives",
+      "sectionId": "make-let",
+      "source": "ChatGPT Images"
+    },
+    "02-gerunds-infinitives-effort-try": {
+      "conceptId": "02-gerunds-infinitives-effort-try",
+      "family": "gerunds-infinitives",
+      "title": "Trying hard and testing: make an effort to, try + -ing",
+      "alt": "Illustrated examples of Trying hard and testing: make an effort to, try + -ing.",
+      "src": "patterns/gerunds-infinitives/02-gerunds-infinitives-effort-try.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "gerunds-infinitives",
+        "effort-try"
+      ],
+      "lessonId": "gerunds-infinitives",
+      "sectionId": "effort-try",
+      "source": "ChatGPT Images"
+    },
+    "02-have-has-had-possession": {
+      "conceptId": "02-have-has-had-possession",
+      "family": "have-has-had",
+      "title": "Having something",
+      "alt": "Illustrated examples of Having something.",
+      "src": "patterns/have-has-had/02-have-has-had-possession.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "have-has-had",
+        "possession"
+      ],
+      "lessonId": "have-has-had",
+      "sectionId": "possession",
+      "source": "ChatGPT Images"
+    },
+    "02-have-has-had-have-to": {
+      "conceptId": "02-have-has-had-have-to",
+      "family": "have-has-had",
+      "title": "Duty: have to",
+      "alt": "Illustrated examples of Duty: have to.",
+      "src": "patterns/have-has-had/02-have-has-had-have-to.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "have-has-had",
+        "have-to"
+      ],
+      "lessonId": "have-has-had",
+      "sectionId": "have-to",
+      "source": "ChatGPT Images"
+    },
+    "02-have-has-had-perfect": {
+      "conceptId": "02-have-has-had-perfect",
+      "family": "have-has-had",
+      "title": "Done already: have / has / had + V3",
+      "alt": "Illustrated examples of Done already: have / has / had + V3.",
+      "src": "patterns/have-has-had/02-have-has-had-perfect.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "have-has-had",
+        "perfect"
+      ],
+      "lessonId": "have-has-had",
+      "sectionId": "perfect",
+      "source": "ChatGPT Images"
+    },
+    "02-have-has-had-have-actions": {
+      "conceptId": "02-have-has-had-have-actions",
+      "family": "have-has-had",
+      "title": "have for actions and events",
+      "alt": "Illustrated examples of have for actions and events.",
+      "src": "patterns/have-has-had/02-have-has-had-have-actions.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "have-has-had",
+        "have-actions"
+      ],
+      "lessonId": "have-has-had",
+      "sectionId": "have-actions",
+      "source": "ChatGPT Images"
+    },
+    "02-modal-verbs-ability": {
+      "conceptId": "02-modal-verbs-ability",
+      "family": "modal-verbs",
+      "title": "Ability",
+      "alt": "Illustrated examples of Ability.",
+      "src": "patterns/modal-verbs/02-modal-verbs-ability.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "modal-verbs",
+        "ability"
+      ],
+      "lessonId": "modal-verbs",
+      "sectionId": "ability",
+      "source": "ChatGPT Images"
+    },
+    "02-modal-verbs-permission": {
+      "conceptId": "02-modal-verbs-permission",
+      "family": "modal-verbs",
+      "title": "Permission and requests",
+      "alt": "Illustrated examples of Permission and requests.",
+      "src": "patterns/modal-verbs/02-modal-verbs-permission.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "modal-verbs",
+        "permission"
+      ],
+      "lessonId": "modal-verbs",
+      "sectionId": "permission",
+      "source": "ChatGPT Images"
+    },
+    "02-modal-verbs-duty": {
+      "conceptId": "02-modal-verbs-duty",
+      "family": "modal-verbs",
+      "title": "Obligation",
+      "alt": "Illustrated examples of Obligation.",
+      "src": "patterns/modal-verbs/02-modal-verbs-duty.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "modal-verbs",
+        "duty"
+      ],
+      "lessonId": "modal-verbs",
+      "sectionId": "duty",
+      "source": "ChatGPT Images"
+    },
+    "02-modal-verbs-no-need": {
+      "conceptId": "02-modal-verbs-no-need",
+      "family": "modal-verbs",
+      "title": "don't have to vs mustn't",
+      "alt": "Illustrated examples of don't have to vs mustn't.",
+      "src": "patterns/modal-verbs/02-modal-verbs-no-need.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "modal-verbs",
+        "no-need"
+      ],
+      "lessonId": "modal-verbs",
+      "sectionId": "no-need",
+      "source": "ChatGPT Images"
+    },
+    "02-modal-verbs-advice": {
+      "conceptId": "02-modal-verbs-advice",
+      "family": "modal-verbs",
+      "title": "Advice",
+      "alt": "Illustrated examples of Advice.",
+      "src": "patterns/modal-verbs/02-modal-verbs-advice.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "modal-verbs",
+        "advice"
+      ],
+      "lessonId": "modal-verbs",
+      "sectionId": "advice",
+      "source": "ChatGPT Images"
+    },
+    "02-modal-verbs-possibility": {
+      "conceptId": "02-modal-verbs-possibility",
+      "family": "modal-verbs",
+      "title": "Possibility",
+      "alt": "Illustrated examples of Possibility.",
+      "src": "patterns/modal-verbs/02-modal-verbs-possibility.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "modal-verbs",
+        "possibility"
+      ],
+      "lessonId": "modal-verbs",
+      "sectionId": "possibility",
+      "source": "ChatGPT Images"
+    },
+    "02-modal-verbs-deduction-now": {
+      "conceptId": "02-modal-verbs-deduction-now",
+      "family": "modal-verbs",
+      "title": "Deduction now: must be, can’t be",
+      "alt": "Illustrated examples of Deduction now: must be, can’t be.",
+      "src": "patterns/modal-verbs/02-modal-verbs-deduction-now.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "modal-verbs",
+        "deduction-now"
+      ],
+      "lessonId": "modal-verbs",
+      "sectionId": "deduction-now",
+      "source": "ChatGPT Images"
+    },
+    "02-modal-verbs-deduction-past": {
+      "conceptId": "02-modal-verbs-deduction-past",
+      "family": "modal-verbs",
+      "title": "Deduction about the past: must have, can’t have, might have",
+      "alt": "Illustrated examples of Deduction about the past: must have, can’t have, might have.",
+      "src": "patterns/modal-verbs/02-modal-verbs-deduction-past.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "modal-verbs",
+        "deduction-past"
+      ],
+      "lessonId": "modal-verbs",
+      "sectionId": "deduction-past",
+      "source": "ChatGPT Images"
+    },
+    "02-modal-verbs-regret": {
+      "conceptId": "02-modal-verbs-regret",
+      "family": "modal-verbs",
+      "title": "Regret and missed chances: should have, could have",
+      "alt": "Illustrated examples of Regret and missed chances: should have, could have.",
+      "src": "patterns/modal-verbs/02-modal-verbs-regret.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "modal-verbs",
+        "regret"
+      ],
+      "lessonId": "modal-verbs",
+      "sectionId": "regret",
+      "source": "ChatGPT Images"
+    },
+    "02-passive-voice-present": {
+      "conceptId": "02-passive-voice-present",
+      "family": "passive-voice",
+      "title": "Present simple passive",
+      "alt": "Illustrated examples of Present simple passive.",
+      "src": "patterns/passive-voice/02-passive-voice-present.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "passive-voice",
+        "present"
+      ],
+      "lessonId": "passive-voice",
+      "sectionId": "present",
+      "source": "ChatGPT Images"
+    },
+    "02-passive-voice-past": {
+      "conceptId": "02-passive-voice-past",
+      "family": "passive-voice",
+      "title": "Past simple passive",
+      "alt": "Illustrated examples of Past simple passive.",
+      "src": "patterns/passive-voice/02-passive-voice-past.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "passive-voice",
+        "past"
+      ],
+      "lessonId": "passive-voice",
+      "sectionId": "past",
+      "source": "ChatGPT Images"
+    },
+    "02-passive-voice-continuous": {
+      "conceptId": "02-passive-voice-continuous",
+      "family": "passive-voice",
+      "title": "Continuous passive",
+      "alt": "Illustrated examples of Continuous passive.",
+      "src": "patterns/passive-voice/02-passive-voice-continuous.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "passive-voice",
+        "continuous"
+      ],
+      "lessonId": "passive-voice",
+      "sectionId": "continuous",
+      "source": "ChatGPT Images"
+    },
+    "02-passive-voice-perfect": {
+      "conceptId": "02-passive-voice-perfect",
+      "family": "passive-voice",
+      "title": "Perfect passive",
+      "alt": "Illustrated examples of Perfect passive.",
+      "src": "patterns/passive-voice/02-passive-voice-perfect.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "passive-voice",
+        "perfect"
+      ],
+      "lessonId": "passive-voice",
+      "sectionId": "perfect",
+      "source": "ChatGPT Images"
+    },
+    "02-passive-voice-future-modal": {
+      "conceptId": "02-passive-voice-future-modal",
+      "family": "passive-voice",
+      "title": "Future and modal passive",
+      "alt": "Illustrated examples of Future and modal passive.",
+      "src": "patterns/passive-voice/02-passive-voice-future-modal.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "passive-voice",
+        "future-modal"
+      ],
+      "lessonId": "passive-voice",
+      "sectionId": "future-modal",
+      "source": "ChatGPT Images"
+    },
+    "02-passive-voice-causative": {
+      "conceptId": "02-passive-voice-causative",
+      "family": "passive-voice",
+      "title": "Have / get something done",
+      "alt": "Illustrated examples of Have / get something done.",
+      "src": "patterns/passive-voice/02-passive-voice-causative.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "passive-voice",
+        "causative"
+      ],
+      "lessonId": "passive-voice",
+      "sectionId": "causative",
+      "source": "ChatGPT Images"
     }
   }
 }
