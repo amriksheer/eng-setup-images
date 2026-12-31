@@ -7,7 +7,8 @@ Run: python3 build-grid-gif.py            kitchen: watch-and-say-grid.gif
 
 The kitchen set uses the five pictures of draw-pictures.py and seven more drawn here. Every other set is drawn by
 <set>/draw-<set>.py, which gives TITLE, TILES and, if it needs them, COLOURS (another number of colours), COLS (4 for sixteen or
-twenty tiles; the tile keeps its size and the picture grows) and STILL = True (one WebP that does not move).
+twenty tiles; the tile keeps its size and the picture grows), STILL = True (one WebP that does not move) and LINES = 2 (a label that
+is a sentence: it may take two lines, so every tile is 24 pixels taller; the picture in it keeps its size).
 Needs ffmpeg (librsvg) and Pillow.
 """
 import importlib.util
@@ -282,17 +283,27 @@ def main():
         one = load(os.path.join(folder, f"draw-{set_name}.py"))
         still = getattr(one, "STILL", False) is True
         build(one.TITLE, one.TILES, getattr(one, "COLOURS", COLOURS), os.path.join(folder, f"watch-and-say-grid-{set_name}.{'webp' if still else 'gif'}"),
-              getattr(one, "COLS", COLS), still)
+              getattr(one, "COLS", COLS), still, getattr(one, "LINES", 1))
 
 
-def build(heading, tiles, colours, out, cols=COLS, still=False):
-    tile_w, tile_h = ART_W + 2 * INSET, ART_H + INSET + LABEL
+def two_lines(text, font, room):
+    """The text on one line if it fits, else on two that are as even as they can be."""
+    words = text.split()
+    if font.getlength(text) <= room or len(words) == 1:
+        return [text]
+    cuts = [(" ".join(words[:k]), " ".join(words[k:])) for k in range(1, len(words))]
+    return list(min(cuts, key=lambda c: max(font.getlength(t) for t in c)))
+
+
+def build(heading, tiles, colours, out, cols=COLS, still=False, lines=1):
+    tile_w, tile_h = ART_W + 2 * INSET, ART_H + INSET + LABEL + 24 * (lines - 1)
     rows = math.ceil(len(tiles) / cols)
     w, h = 2 * SIDE + cols * tile_w + (cols - 1) * GAP, TOP + rows * tile_h + (rows - 1) * GAP + SIDE + 4
     at = [(SIDE + (i % cols) * (tile_w + GAP), TOP + (i // cols) * (tile_h + GAP)) for i in range(len(tiles))]
     path = next(p for p in FONTS if os.path.exists(p))
     title, word = ImageFont.truetype(path, 28), ImageFont.truetype(path, 21)
     sizes = [word, ImageFont.truetype(path, 18), ImageFont.truetype(path, 16)]          # the smaller two are for a word too long for its tile
+    sentence = sizes[1]
     room = tile_w - 6
     long = [name for name, *_ in tiles if word.getlength(name) > room]
     if len(long) > len(tiles) / 4:                                                      # many long words: one smaller size for the whole set
@@ -321,7 +332,12 @@ def build(heading, tiles, colours, out, cols=COLS, still=False):
         d = ImageDraw.Draw(im)
         d.text((w / 2, TOP / 2 + 1), heading, font=title, fill=INK, anchor="mm")
         for (x, y), (name, *_) in zip(at, tiles):
-            d.text((x + tile_w / 2, y + tile_h - 13), name, font=fits(name), fill=INK, anchor="ms")
+            if lines == 1:
+                d.text((x + tile_w / 2, y + tile_h - 13), name, font=fits(name), fill=INK, anchor="ms")
+                continue
+            rows_ = two_lines(name, sentence, room)                                     # sentences: one size for the whole set
+            for k, part in enumerate(rows_):
+                d.text((x + tile_w / 2, y + tile_h - 13 - (22 * (1 - k) if len(rows_) == 2 else 11)), part, font=sentence, fill=INK, anchor="ms")
         frames.append(im)
 
     if still:
