@@ -219,8 +219,7 @@ def step_back(q):
     s = box(0, 0, 960, 960, 0, B[0])
     p = part(q, .4, .9)
     if .3 < q < .98:
-        x = 1240 - 1000 * go(q, .3, .5) if q < .86 else 240 - 1400 * part(q, .86, .97)
-        x = max(-1400, x + 330)
+        x = 570 + 700 * (1 - go(q, .3, .5)) + 700 * go(q, .86, .97)            # it stops at the end of its track, and goes out again
         s += box(x, 200, 1300, 600, 60, NAVY[0]) + box(x, 640, 1300, 40, 0, YELLOW[0]) + "".join(box(x + 60 + 250 * k, 290, 180, 180, 20, "#D7EEF6") for k in range(5))
     s += box(0, 800, 960, 160, 0, "#7D8B95") + box(-20, 740, 560, 230, 0, "#D5CFC6") + box(430, 740, 60, 16, 0, YELLOW[0]) + box(520, 740, 20, 230, 0, "#A39D98")
     b = he(.9)
