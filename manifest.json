@@ -59165,6 +59165,24 @@
       ],
       "lessonId": "c-osho-ai",
       "source": "ChatGPT Images"
+    },
+    "02-sentence-foundations-order": {
+      "conceptId": "02-sentence-foundations-order",
+      "family": "sentence-foundations",
+      "title": "I walk in the park every morning.",
+      "alt": "Think “where, then when”: place before time at the end of the sentence.",
+      "src": "patterns/sentence-foundations/02-sentence-foundations-order.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "sentence-foundations",
+        "order"
+      ],
+      "lessonId": "sentence-foundations",
+      "sectionId": "order",
+      "sourceUrl": "https://share.gemini.google/ewlNtCWosjbn"
     }
   }
 }
