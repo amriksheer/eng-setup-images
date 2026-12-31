@@ -9,6 +9,7 @@ import sys
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from scenes import *  # noqa: E402,F403
+from figures import head_back  # noqa: E402
 
 one = load("jobs_1", "jobs-1", "draw-jobs-1.py")
 worker, apron, shirt, coat, cap, helmet, tool, hand_ = one.worker, one.apron, one.shirt, one.coat, one.cap, one.helmet, one.tool, one.hand_
@@ -33,9 +34,15 @@ def dentist():
 
 
 def chemist():
-    shelf = "".join(box(30, y, 900, 18, 4, STEEL2) for y in (270, 460, 650)) + "".join(box(x, y - h, w, h, 8, c) + (box(x + 8, y - h - 18, w - 16, 22, 4, PALE) if k % 2 else "") for y in (270, 460, 650) for k, (x, w, h, c) in enumerate(((50, 70, 110, "#8CC8EE"), (136, 56, 90, ORANGE[0]), (206, 80, 70, GREEN[0]), (680, 60, 100, RED[0]), (756, 76, 76, YELLOW[0]), (848, 56, 110, "#8CC8EE"))))
-    pack = box(560, 640, 170, 110, 8, PALE) + box(560, 640, 170, 34, 6, GREEN[0]) + box(630, 686, 30, 54, 3, RED[0]) + box(618, 698, 54, 30, 3, RED[0])
-    return worker(SKY, BROWN, BLACK, "long", COAT, left=(300, 780, 250, 760), right=(640, 770, 740, 780), behind=shelf, chest=coat(inside=RED), item=desk(810, (PALE, STONE[0])) + pack + box(240, 700, 60, 90, 10, ORANGE[1]) + box(246, 684, 48, 24, 4, PALE) + box(246, 726, 48, 34, 2, PALE), extra="earring")
+    """Medicines on every shelf, a green cross on the sign, a bottle and a strip of tablets handed over."""
+    bottles = lambda y, row: "".join(box(x, y - h, w, h, 10, c) + box(x + 10, y - h - 20, w - 20, 24, 4, PALE) + box(x + 6, y - h * .62, w - 12, h * .34, 3, PALE) for x, w, h, c in row)
+    shelf = box(0, 0, 960, 960, 0, "#BFD9E6") + "".join(box(0, y, 960, 20, 0, STEEL2) for y in (310, 530, 750))
+    shelf += bottles(530, ((36, 76, 120, ORANGE[1]), (130, 70, 96, GREEN[0]), (742, 70, 110, RED[0]), (832, 80, 130, ORANGE[1]))) + bottles(750, ((30, 70, 100, RED[0]), (118, 76, 130, BLUE[0]), (770, 72, 126, BLUE[0]), (860, 70, 96, GREEN[0])))
+    shelf += bottles(310, ((36, 70, 110, BLUE[0]), (128, 80, 130, ORANGE[1])))
+    sign = box(690, 104, 220, 220, 26, PALE) + box(770, 134, 60, 160, 6, GREEN[0]) + box(720, 184, 160, 60, 6, GREEN[0])
+    big = box(196, 590, 150, 214, 26, ORANGE[1]) + box(216, 546, 110, 56, 10, PALE) + box(196, 644, 150, 104, 0, PALE) + box(256, 660, 30, 72, 3, GREEN[0]) + box(235, 681, 72, 30, 3, GREEN[0])
+    strip = turn(box(610, 600, 200, 130, 14, STEEL) + "".join(oval(646 + 43 * k, 634 + 62 * j, 17, 21, RED[0] if j else PALE) for k in range(4) for j in range(2)), -14, 700, 670)
+    return worker(SKY, BROWN, BLACK, "long", COAT, left=(330, 740, 270, 860), right=(650, 740, 740, 860), behind=shelf + sign, chest=coat(inside=RED), item=desk(806, (PALE, STONE[0])) + big + strip, extra="earring")
 
 
 def vet():
@@ -51,9 +58,13 @@ def judge():
 
 
 def clerk():
-    files = "".join(box(90 + 8 * (k % 2), 760 - 46 * k, 250, 40, 6, c) + box(110 + 8 * (k % 2), 768 - 46 * k, 40, 24, 3, PALE) for k, c in enumerate((RED[0], BLUE[0], YELLOW[0], GREEN[0], RED[0], BLUE[0])))
-    stamp = box(566, 650, 60, 60, 20, WOOD[1]) + box(550, 700, 92, 30, 6, RED[1])
-    return worker(CREAM, WHEAT, BLACK, "short", WHITE, left=(390, 790, 330, 820), right=(596, 640, 740, 740), item=desk() + files + fill("M430 830 L760 830 L800 900 L400 900 Z", PALE) + stamp + "".join(line(f"M{440 - 10 * k} {846 + 18 * k} L{560} {846 + 18 * k}", 6, STEEL) for k in range(3)) + box(780, 740, 70, 60, 8, DARK_) + line("M796 740 L786 660 M816 740 L816 650 M832 740 L844 664", 10, BLUE[0]), chest=shirt(WHITE[1]) + fill("M466 540 L494 540 L506 740 L480 780 L454 740 Z", RED[0]), extra="glasses")
+    """Paper on all sides: a cabinet of drawers behind, files piled up, a register to write in."""
+    cabinet = "".join(box(x, 140 + 170 * j, 210, 156, 8, STEEL) + box(x + 60, 176 + 170 * j, 90, 34, 4, PALE) + box(x + 70, 232 + 170 * j, 70, 16, 8, DARK_) for x in (30, 720) for j in range(4))
+    pile = lambda x, n, first: "".join(box(x + 12 * ((k + first) % 2), 760 - 46 * k, 236, 40, 6, c) + box(x + 20 + 12 * ((k + first) % 2), 768 - 46 * k, 44, 24, 3, PALE) for k, c in ((k, (RED[0], BLUE[0], YELLOW[0], GREEN[0])[(k + first) % 4]) for k in range(n)))
+    book = fill("M480 800 C420 770 340 770 270 790 L230 920 C320 896 420 900 480 926 Z", PALE) + fill("M480 800 C540 770 620 770 690 790 L730 920 C640 896 540 900 480 926 Z", PALE) + line("M480 800 L480 926", 7, STEEL2)
+    book += "".join(line(f"M{300 - 9 * k} {816 + 25 * k} Q380 {798 + 25 * k} 450 {820 + 25 * k}", 7, STEEL2) for k in range(4)) + line("M520 822 Q570 806 600 806", 7, STEEL2)
+    pen = line("M606 812 L668 690", 17, BLUE[0]) + line("M600 822 L608 806", 9, INK)
+    return worker(CREAM, WHEAT, BLACK, "short", WHITE, left=(330, 830, 300, 870), right=(642, 772, 770, 860), behind=cabinet, item=desk(790) + pile(10, 7, 0) + pile(712, 5, 2) + book + pen, chest=shirt(WHITE[1]) + fill("M466 540 L494 540 L506 740 L480 780 L454 740 Z", RED[0]), extra="glasses", look=(0, 5), mouth=lips("flat"))
 
 
 def cashier():
@@ -63,10 +74,14 @@ def cashier():
 
 
 def receptionist():
-    set_ = line("M-70 0 C-80 -120 80 -120 70 0", 9, INK) + oval(-68, 8, 14, 22, INK) + oval(68, 8, 14, 22, INK) + line("M-68 20 Q-60 60 -24 56", 6, INK) + oval(-20, 56, 8, 6, INK)
-    bell = oval(200, 800, 90, 20, WOOD[1]) + fill("M120 790 C120 700 280 700 280 790 Z", YELLOW[0]) + oval(200, 716, 16, 14, YELLOW[1]) + line("M150 760 Q160 730 184 724", 8, "#FBE08A")
-    flower = box(730, 690, 80, 120, 14, BLUE[0]) + "".join(line(f"M770 700 L{770 + a} 600", 8, GREEN[1]) + oval(770 + a, 590, 34, 32, c) + oval(770 + a, 590, 11, 11, YELLOW[0]) for a, c in ((-54, RED[0]), (0, PALE), (54, PURPLE[0])))
-    return worker(LILAC, WHEAT, BLACK, "long", RED, left=(400, 790, 290, 820), right=(590, 790, 690, 820), item=desk(806) + bell + flower + fill("M410 820 L590 820 L610 880 L390 880 Z", PALE), hat=set_, chest=fill("M430 498 L480 620 L530 498 Q480 540 430 498 Z", PALE) + line("M424 498 L480 640 L536 498", 12, RED[1]), extra="earring")
+    """The front desk of a hotel: the keys behind, a phone at the ear, a bell, and a guest with a suitcase in front."""
+    keys = box(430, 104, 500, 400, 14, WOOD[1]) + "".join(box(452 + 118 * k, 126 + 124 * j, 102, 108, 5, "#8A5226") + line(f"M{503 + 118 * k} {140 + 124 * j} v24", 6, STEEL) + box(486 + 118 * k, 164 + 124 * j, 34, 52, 8, YELLOW[0]) for k in range(4) for j in range(3))
+    phone = line("M-72 -16 C-104 20 -92 54 -52 66", 28, PALE) + oval(-68, -18, 21, 24, PALE) + oval(-48, 66, 22, 18, PALE)
+    top = box(0, 706, 960, 254, 0, WOOD[0]) + box(0, 690, 960, 34, 0, WOOD[1]) + "".join(box(40 + 230 * k, 760, 190, 180, 8, "#DDA868") for k in range(4))
+    bell = fill("M400 688 C400 610 540 610 540 688 Z", YELLOW[0]) + oval(470, 624, 15, 13, YELLOW[1]) + box(388, 680, 164, 16, 8, INK)
+    guest = fill("M10 980 C10 760 60 690 190 680 C320 690 370 760 370 980 Z", GREEN[0]) + line("M190 600 L190 700", 80, BROWN[1]) + at(head_back(BLACK, "short", BROWN), 190, 520, 1.5)
+    case = box(400, 800, 210, 190, 24, YELLOW[0]) + box(434, 800, 24, 190, 0, YELLOW[1]) + box(552, 800, 24, 190, 0, YELLOW[1]) + line("M460 798 V748 H550 V798", 18, INK)
+    return worker(LILAC, WHEAT, BLACK, "long", RED, x=690, y=350, z=1.5, left=(586, 440, 500, 620), right=(800, 690, 880, 700), behind=keys, item=at(phone, 690, 350, 1.5), hat="", chest=fill("M646 520 L690 630 L734 520 Q690 560 646 520 Z", PALE), extra="earring", over=top + bell + hand_(800, 690, WHEAT) + case + guest)
 
 
 def waiter():
