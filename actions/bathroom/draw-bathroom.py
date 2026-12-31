@@ -37,8 +37,14 @@ def bucket():
 
 
 def mug():
-    s = line("M640 430 C830 400 830 700 620 690", 54, GREEN[1]) + fill("M210 340 L680 340 L640 780 L250 780 Z", GREEN[0]) + fill("M570 340 L680 340 L640 780 L540 780 Z", GREEN[1]) + oval(445, 340, 235, 56, "#7DBB88") + oval(445, 346, 204, 40, GREEN[1]) + line("M280 440 L300 700", 24, "#7DBB88")
-    return on(PINK, s, 800, 250)
+    """The plastic bathing mug, tipped over its bucket: a pouring lip, a long open handle, and water, not tea."""
+    pail = fill("M60 700 L660 700 L630 980 L90 980 Z", NAVY[0]) + fill("M560 700 L660 700 L630 980 L540 980 Z", "#2F5A85") + oval(360, 700, 300, 62, "#5B8DBD") + oval(360, 706, 268, 46, WATER)
+    pour = fill("M244 398 C192 402 176 470 176 560 L176 700 L262 700 L262 560 C262 500 268 452 296 412 Z", WATER) + line("M216 470 L216 690", 12, "#BFE3F5") + f'<ellipse cx="220" cy="706" rx="80" ry="15" fill="none" stroke="#DFF1F5" stroke-width="7"/>'
+    cup = f'<path d="M196 -120 L330 -120 Q352 -120 352 -96 L352 110" fill="none" stroke="{GREEN[1]}" stroke-width="50" stroke-linejoin="round" stroke-linecap="round"/>'
+    cup += fill("M-200 -190 L200 -190 L176 200 Q172 226 146 226 L-146 226 Q-172 226 -176 200 Z", GREEN[0]) + fill("M96 -190 L200 -190 L176 200 Q172 226 146 226 L66 226 Z", GREEN[1])
+    cup += fill("M-196 -206 C-250 -200 -272 -190 -280 -176 C-250 -150 -216 -130 -190 -110 Z", GREEN[0]) + oval(0, -190, 204, 44, "#7DBB88") + fill("M-190 -196 C-230 -196 -262 -190 -280 -178 C-240 -160 -200 -160 -160 -166 Z", "#7DBB88") + oval(-8, -188, 172, 30, GREEN[1]) + fill("M-176 -182 C-120 -160 40 -160 120 -168 C60 -210 -160 -206 -230 -184 Z", WATER)
+    cup += "".join(line(f"M{-184 + 6 * k} {-60 + 90 * k} L{184 - 6 * k} {-60 + 90 * k}", 9, "#7DBB88") for k in range(3))
+    return on(PINK, pail + pour + at(cup, 540, 380, .92, -38), 0, 0)
 
 
 def soap():
