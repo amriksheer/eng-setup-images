@@ -60263,6 +60263,168 @@
       "lessonId": "gerunds-infinitives",
       "sectionId": "purpose",
       "source": "ChatGPT Images"
+    },
+    "03-regression-overview": {
+      "conceptId": "03-regression-overview",
+      "family": "regression",
+      "title": "Regression",
+      "alt": "All uses.",
+      "src": "patterns/regression/03-regression-overview.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "regression",
+        "overview"
+      ],
+      "lessonId": "nb-regression",
+      "sourceUrl": "https://share.gemini.google/2PMoRTi7HdD3"
+    },
+    "03-regression-rgr-what": {
+      "conceptId": "03-regression-rgr-what",
+      "family": "regression",
+      "title": "introduce / cause a regression · a regression in X",
+      "alt": "introduce / cause a regression · a regression in X.",
+      "src": "patterns/regression/03-regression-rgr-what.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "regression",
+        "rgr-what"
+      ],
+      "lessonId": "nb-regression",
+      "sectionId": "rgr-what",
+      "sourceUrl": "https://share.gemini.google/2PMoRTi7HdD3"
+    },
+    "03-regression-rgr-test": {
+      "conceptId": "03-regression-rgr-test",
+      "family": "regression",
+      "title": "regression test / testing / suite · catch a regression",
+      "alt": "regression test / testing / suite · catch a regression.",
+      "src": "patterns/regression/03-regression-rgr-test.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "regression",
+        "rgr-test"
+      ],
+      "lessonId": "nb-regression",
+      "sectionId": "rgr-test",
+      "sourceUrl": "https://share.gemini.google/2PMoRTi7HdD3"
+    },
+    "03-regression-rgr-vs": {
+      "conceptId": "03-regression-rgr-vs",
+      "family": "regression",
+      "title": "regression vs bug vs known issue vs flaky test",
+      "alt": "regression vs bug vs known issue vs flaky test.",
+      "src": "patterns/regression/03-regression-rgr-vs.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "regression",
+        "rgr-vs"
+      ],
+      "lessonId": "nb-regression",
+      "sectionId": "rgr-vs",
+      "sourceUrl": "https://share.gemini.google/2PMoRTi7HdD3"
+    },
+    "03-regression-rgr-kinds": {
+      "conceptId": "03-regression-rgr-kinds",
+      "family": "regression",
+      "title": "performance / silent regression · linear regression · regress",
+      "alt": "performance / silent regression · linear regression · regress.",
+      "src": "patterns/regression/03-regression-rgr-kinds.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "regression",
+        "rgr-kinds"
+      ],
+      "lessonId": "nb-regression",
+      "sectionId": "rgr-kinds",
+      "sourceUrl": "https://share.gemini.google/2PMoRTi7HdD3"
+    },
+    "03-regression-rgr-natural": {
+      "conceptId": "03-regression-rgr-natural",
+      "family": "regression",
+      "title": "Say it naturally — a regression in X · from 4.1 · catch them early",
+      "alt": "Say it naturally — a regression in X · from 4.1 · catch them early.",
+      "src": "patterns/regression/03-regression-rgr-natural.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "regression",
+        "rgr-natural"
+      ],
+      "lessonId": "nb-regression",
+      "sectionId": "rgr-natural",
+      "sourceUrl": "https://share.gemini.google/2PMoRTi7HdD3"
+    },
+    "03-regression-rgr-speaking": {
+      "conceptId": "03-regression-rgr-speaking",
+      "family": "regression",
+      "title": "Build natural stand-up sentences with REGRESSION",
+      "alt": "Build natural stand-up sentences with REGRESSION.",
+      "src": "patterns/regression/03-regression-rgr-speaking.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "regression",
+        "rgr-speaking"
+      ],
+      "lessonId": "nb-regression",
+      "sectionId": "rgr-speaking",
+      "sourceUrl": "https://share.gemini.google/2PMoRTi7HdD3"
+    },
+    "03-regression-rgr-snake-slide": {
+      "conceptId": "03-regression-rgr-snake-slide",
+      "family": "regression",
+      "title": "Under the hood: the ladder, the snake and the old squares",
+      "alt": "Under the hood: the ladder, the snake and the old squares.",
+      "src": "patterns/regression/03-regression-rgr-snake-slide.jpg",
+      "roles": [
+        "learning-visual",
+        "real-life-example"
+      ],
+      "tags": [
+        "regression",
+        "rgr-snake-slide"
+      ],
+      "lessonId": "nb-regression",
+      "sectionId": "rgr-snake-slide",
+      "sourceUrl": "https://share.gemini.google/2PMoRTi7HdD3"
+    },
+    "03-regression-contrast": {
+      "conceptId": "03-regression-contrast",
+      "family": "regression",
+      "title": "Regression",
+      "alt": "Related words for contrast.",
+      "src": "patterns/regression/03-regression-contrast.jpg",
+      "roles": [
+        "main",
+        "visual-atlas",
+        "mental-model"
+      ],
+      "tags": [
+        "regression",
+        "contrast"
+      ],
+      "lessonId": "nb-regression",
+      "sourceUrl": "https://share.gemini.google/2PMoRTi7HdD3"
     }
   }
 }
