@@ -60263,6 +60263,1014 @@
       "lessonId": "gerunds-infinitives",
       "sectionId": "purpose",
       "source": "ChatGPT Images"
+    },
+    "02-perfect-continuous-already-yet-just": {
+      "conceptId": "02-perfect-continuous-already-yet-just",
+      "family": "perfect-continuous",
+      "title": "already, yet, just",
+      "alt": "A breakfast, a homecoming and a train delay illustrate events before now, moments ago and still awaited.",
+      "src": "patterns/perfect-continuous/02-perfect-continuous-already-yet-just.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "perfect-continuous",
+        "already-yet-just"
+      ],
+      "lessonId": "perfect-continuous",
+      "sectionId": "already-yet-just",
+      "source": "ChatGPT Images"
+    },
+    "02-perfect-continuous-experience": {
+      "conceptId": "02-perfect-continuous-experience",
+      "family": "perfect-continuous",
+      "title": "Experience: ever, never",
+      "alt": "Travel, food, trekking and course dialogues ask about lifetime experience.",
+      "src": "patterns/perfect-continuous/02-perfect-continuous-experience.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "perfect-continuous",
+        "experience"
+      ],
+      "lessonId": "perfect-continuous",
+      "sectionId": "experience",
+      "source": "ChatGPT Images"
+    },
+    "02-perfect-continuous-since-for": {
+      "conceptId": "02-perfect-continuous-since-for",
+      "family": "perfect-continuous",
+      "title": "since and for",
+      "alt": "A timeline links a start date and elapsed years to examples of studying, working and keeping a dog.",
+      "src": "patterns/perfect-continuous/02-perfect-continuous-since-for.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "perfect-continuous",
+        "since-for"
+      ],
+      "lessonId": "perfect-continuous",
+      "sectionId": "since-for",
+      "source": "ChatGPT Images"
+    },
+    "02-perfect-continuous-perfect-vs-past": {
+      "conceptId": "02-perfect-continuous-perfect-vs-past",
+      "family": "perfect-continuous",
+      "title": "Present perfect vs past simple",
+      "alt": "Paired speakers contrast open time periods and current results with dated visits, meals and train trips.",
+      "src": "patterns/perfect-continuous/02-perfect-continuous-perfect-vs-past.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "perfect-continuous",
+        "perfect-vs-past"
+      ],
+      "lessonId": "perfect-continuous",
+      "sectionId": "perfect-vs-past",
+      "source": "ChatGPT Images"
+    },
+    "02-perfect-continuous-how-long-vs-how-many": {
+      "conceptId": "02-perfect-continuous-how-long-vs-how-many",
+      "family": "perfect-continuous",
+      "title": "have been -ing vs have V3",
+      "alt": "Pairs of scenes compare time spent on a project, journey or meal with the finished result.",
+      "src": "patterns/perfect-continuous/02-perfect-continuous-how-long-vs-how-many.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "perfect-continuous",
+        "how-long-vs-how-many"
+      ],
+      "lessonId": "perfect-continuous",
+      "sectionId": "how-long-vs-how-many",
+      "source": "ChatGPT Images"
+    },
+    "02-perfect-continuous-past-perfect": {
+      "conceptId": "02-perfect-continuous-past-perfect",
+      "family": "perfect-continuous",
+      "title": "Past perfect in stories",
+      "alt": "A two-point timeline orders earlier and later events in train, exam, birthday and hospital stories.",
+      "src": "patterns/perfect-continuous/02-perfect-continuous-past-perfect.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "perfect-continuous",
+        "past-perfect"
+      ],
+      "lessonId": "perfect-continuous",
+      "sectionId": "past-perfect",
+      "source": "ChatGPT Images"
+    },
+    "02-perfect-continuous-continuous-uses": {
+      "conceptId": "02-perfect-continuous-continuous-uses",
+      "family": "perfect-continuous",
+      "title": "Continuous: temporary, changing, annoying",
+      "alt": "Rain, construction noise, fever, power cuts and honking are labelled temporary, changing and annoying.",
+      "src": "patterns/perfect-continuous/02-perfect-continuous-continuous-uses.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "perfect-continuous",
+        "continuous-uses"
+      ],
+      "lessonId": "perfect-continuous",
+      "sectionId": "continuous-uses",
+      "source": "ChatGPT Images"
+    },
+    "02-perfect-continuous-future-perfect": {
+      "conceptId": "02-perfect-continuous-future-perfect",
+      "family": "perfect-continuous",
+      "title": "Future perfect with by",
+      "alt": "A timeline and four scenes connect assignments, travel, cooking and construction to future deadlines.",
+      "src": "patterns/perfect-continuous/02-perfect-continuous-future-perfect.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "perfect-continuous",
+        "future-perfect"
+      ],
+      "lessonId": "perfect-continuous",
+      "sectionId": "future-perfect",
+      "source": "ChatGPT Images"
+    },
+    "02-phrasal-verbs-separable": {
+      "conceptId": "02-phrasal-verbs-separable",
+      "family": "phrasal-verbs",
+      "title": "it / them goes in the middle",
+      "alt": "A seated man, fruit bowl, trophy winner and folded shirt occupy the middle of a group.",
+      "src": "patterns/phrasal-verbs/02-phrasal-verbs-separable.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "phrasal-verbs",
+        "separable"
+      ],
+      "lessonId": "phrasal-verbs",
+      "sectionId": "separable",
+      "source": "ChatGPT Images"
+    },
+    "02-phrasal-verbs-make-do": {
+      "conceptId": "02-phrasal-verbs-make-do",
+      "family": "phrasal-verbs",
+      "title": "make or do",
+      "alt": "Cooking, homework, bicycle repair and office work illustrate make and do collocations.",
+      "src": "patterns/phrasal-verbs/02-phrasal-verbs-make-do.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "phrasal-verbs",
+        "make-do"
+      ],
+      "lessonId": "phrasal-verbs",
+      "sectionId": "make-do",
+      "source": "ChatGPT Images"
+    },
+    "02-prepositions-time": {
+      "conceptId": "02-prepositions-time",
+      "family": "prepositions",
+      "title": "Time: at, on, in",
+      "alt": "A watch, calendar date, weekday and season distinguish at, on and in.",
+      "src": "patterns/prepositions/02-prepositions-time.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "prepositions",
+        "time"
+      ],
+      "lessonId": "prepositions",
+      "sectionId": "time",
+      "source": "ChatGPT Images"
+    },
+    "02-prepositions-place": {
+      "conceptId": "02-prepositions-place",
+      "family": "prepositions",
+      "title": "Place: at, on, in",
+      "alt": "A gate, bench, room and cardboard box illustrate points, surfaces and enclosures.",
+      "src": "patterns/prepositions/02-prepositions-place.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "prepositions",
+        "place"
+      ],
+      "lessonId": "prepositions",
+      "sectionId": "place",
+      "source": "ChatGPT Images"
+    },
+    "02-prepositions-movement": {
+      "conceptId": "02-prepositions-movement",
+      "family": "prepositions",
+      "title": "Movement",
+      "alt": "Arrows trace a girl climbing stairs, a ball rising and a passenger boarding a train.",
+      "src": "patterns/prepositions/02-prepositions-movement.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "prepositions",
+        "movement"
+      ],
+      "lessonId": "prepositions",
+      "sectionId": "movement",
+      "source": "ChatGPT Images"
+    },
+    "02-prepositions-for-since": {
+      "conceptId": "02-prepositions-for-since",
+      "family": "prepositions",
+      "title": "for, since, by, until, during",
+      "alt": "A runner, student, deadline, train departure and hospital stay illustrate five time prepositions.",
+      "src": "patterns/prepositions/02-prepositions-for-since.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "prepositions",
+        "for-since"
+      ],
+      "lessonId": "prepositions",
+      "sectionId": "for-since",
+      "source": "ChatGPT Images"
+    },
+    "02-quantity-comparison-much-many": {
+      "conceptId": "02-quantity-comparison-much-many",
+      "family": "quantity-comparison",
+      "title": "much, many, a lot of",
+      "alt": "Water and rice contrast with countable mangoes and books, while festival crowds and money illustrate a lot of.",
+      "src": "patterns/quantity-comparison/02-quantity-comparison-much-many.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "quantity-comparison",
+        "much-many"
+      ],
+      "lessonId": "quantity-comparison",
+      "sectionId": "much-many",
+      "source": "ChatGPT Images"
+    },
+    "02-quantity-comparison-few-little": {
+      "conceptId": "02-quantity-comparison-few-little",
+      "family": "quantity-comparison",
+      "title": "a few, a little, few, little",
+      "alt": "Books and apples contrast with milk and water to show when a small quantity feels sufficient or scarce.",
+      "src": "patterns/quantity-comparison/02-quantity-comparison-few-little.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "quantity-comparison",
+        "few-little"
+      ],
+      "lessonId": "quantity-comparison",
+      "sectionId": "few-little",
+      "source": "ChatGPT Images"
+    },
+    "02-quantity-comparison-every-each-both": {
+      "conceptId": "02-quantity-comparison-every-each-both",
+      "family": "quantity-comparison",
+      "title": "every, each, all, both, none, either, neither",
+      "alt": "Students, medal winners and a tea-or-coffee choice illustrate quantifiers for individuals, pairs and groups.",
+      "src": "patterns/quantity-comparison/02-quantity-comparison-every-each-both.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "quantity-comparison",
+        "every-each-both"
+      ],
+      "lessonId": "quantity-comparison",
+      "sectionId": "every-each-both",
+      "source": "ChatGPT Images"
+    },
+    "02-quantity-comparison-comparative": {
+      "conceptId": "02-quantity-comparison-comparative",
+      "family": "quantity-comparison",
+      "title": "Comparatives",
+      "alt": "Height, speed, prices and temperatures supply measured comparisons between pairs.",
+      "src": "patterns/quantity-comparison/02-quantity-comparison-comparative.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "quantity-comparison",
+        "comparative"
+      ],
+      "lessonId": "quantity-comparison",
+      "sectionId": "comparative",
+      "source": "ChatGPT Images"
+    },
+    "02-quantity-comparison-superlative": {
+      "conceptId": "02-quantity-comparison-superlative",
+      "family": "quantity-comparison",
+      "title": "Superlatives",
+      "alt": "Height labels, temperatures, dish ratings and a crowded station show the highest degree in a group.",
+      "src": "patterns/quantity-comparison/02-quantity-comparison-superlative.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "quantity-comparison",
+        "superlative"
+      ],
+      "lessonId": "quantity-comparison",
+      "sectionId": "superlative",
+      "source": "ChatGPT Images"
+    },
+    "02-quantity-comparison-as-as": {
+      "conceptId": "02-quantity-comparison-as-as",
+      "family": "quantity-comparison",
+      "title": "as … as, the same, different",
+      "alt": "Equal heights and bags of mangoes illustrate as … as, while two pets illustrate different from.",
+      "src": "patterns/quantity-comparison/02-quantity-comparison-as-as.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "quantity-comparison",
+        "as-as"
+      ],
+      "lessonId": "quantity-comparison",
+      "sectionId": "as-as",
+      "source": "ChatGPT Images"
+    },
+    "02-questions-negatives-do-questions": {
+      "conceptId": "02-questions-negatives-do-questions",
+      "family": "questions-negatives",
+      "title": "Yes/no questions with do",
+      "alt": "Four conversations show do at the start of a question and in short yes or no answers.",
+      "src": "patterns/questions-negatives/02-questions-negatives-do-questions.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "questions-negatives",
+        "do-questions"
+      ],
+      "lessonId": "questions-negatives",
+      "sectionId": "do-questions",
+      "source": "ChatGPT Images"
+    },
+    "02-questions-negatives-wh-questions": {
+      "conceptId": "02-questions-negatives-wh-questions",
+      "family": "questions-negatives",
+      "title": "Wh- questions",
+      "alt": "A book, railway platform, tomato price and history class prompt different information questions.",
+      "src": "patterns/questions-negatives/02-questions-negatives-wh-questions.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "questions-negatives",
+        "wh-questions"
+      ],
+      "lessonId": "questions-negatives",
+      "sectionId": "wh-questions",
+      "source": "ChatGPT Images"
+    },
+    "02-questions-negatives-subject-questions": {
+      "conceptId": "02-questions-negatives-subject-questions",
+      "family": "questions-negatives",
+      "title": "Subject questions (no do)",
+      "alt": "Who and what questions are paired with highlighted answers naming the cook, traveller, ball or winning team.",
+      "src": "patterns/questions-negatives/02-questions-negatives-subject-questions.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "questions-negatives",
+        "subject-questions"
+      ],
+      "lessonId": "questions-negatives",
+      "sectionId": "subject-questions",
+      "source": "ChatGPT Images"
+    },
+    "02-questions-negatives-tags": {
+      "conceptId": "02-questions-negatives-tags",
+      "family": "questions-negatives",
+      "title": "Question tags",
+      "alt": "Speakers at home, school and a shop attach contrasting tags to statements to check agreement.",
+      "src": "patterns/questions-negatives/02-questions-negatives-tags.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "questions-negatives",
+        "tags"
+      ],
+      "lessonId": "questions-negatives",
+      "sectionId": "tags",
+      "source": "ChatGPT Images"
+    },
+    "02-relative-clauses-who": {
+      "conceptId": "02-relative-clauses-who",
+      "family": "relative-clauses",
+      "title": "People: who / that",
+      "alt": "Highlighted who and that clauses identify a student, doctor, guitarist and group of volunteers.",
+      "src": "patterns/relative-clauses/02-relative-clauses-who.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "relative-clauses",
+        "who"
+      ],
+      "lessonId": "relative-clauses",
+      "sectionId": "who",
+      "source": "ChatGPT Images"
+    },
+    "02-relative-clauses-which": {
+      "conceptId": "02-relative-clauses-which",
+      "family": "relative-clauses",
+      "title": "Things: which / that",
+      "alt": "A phone, lost bag, home internet connection and fort illustrate relative clauses describing things.",
+      "src": "patterns/relative-clauses/02-relative-clauses-which.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "relative-clauses",
+        "which"
+      ],
+      "lessonId": "relative-clauses",
+      "sectionId": "which",
+      "source": "ChatGPT Images"
+    },
+    "02-relative-clauses-whose-where-when": {
+      "conceptId": "02-relative-clauses-whose-where-when",
+      "family": "relative-clauses",
+      "title": "whose, where, when, the reason why",
+      "alt": "A trophy, café, festival and rain delay distinguish relatives for ownership, place, time and reason.",
+      "src": "patterns/relative-clauses/02-relative-clauses-whose-where-when.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "relative-clauses",
+        "whose-where-when"
+      ],
+      "lessonId": "relative-clauses",
+      "sectionId": "whose-where-when",
+      "source": "ChatGPT Images"
+    },
+    "02-relative-clauses-commas": {
+      "conceptId": "02-relative-clauses-commas",
+      "family": "relative-clauses",
+      "title": "Extra information with commas",
+      "alt": "Arrows point to removable details between commas in captions about a reader, fort, tea and birthday.",
+      "src": "patterns/relative-clauses/02-relative-clauses-commas.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "relative-clauses",
+        "commas"
+      ],
+      "lessonId": "relative-clauses",
+      "sectionId": "commas",
+      "source": "ChatGPT Images"
+    },
+    "02-reported-speech-statements": {
+      "conceptId": "02-reported-speech-statements",
+      "family": "reported-speech",
+      "title": "Statements",
+      "alt": "Four speakers state a fact, recall a train, give a film opinion and report a meeting time.",
+      "src": "patterns/reported-speech/02-reported-speech-statements.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "reported-speech",
+        "statements"
+      ],
+      "lessonId": "reported-speech",
+      "sectionId": "statements",
+      "source": "ChatGPT Images"
+    },
+    "02-reported-speech-still-true": {
+      "conceptId": "02-reported-speech-still-true",
+      "family": "reported-speech",
+      "title": "When it is still true",
+      "alt": "Speech bubbles retain present tense for a doctor’s job, ongoing rain, a trip and a scheduled exam.",
+      "src": "patterns/reported-speech/02-reported-speech-still-true.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "reported-speech",
+        "still-true"
+      ],
+      "lessonId": "reported-speech",
+      "sectionId": "still-true",
+      "source": "ChatGPT Images"
+    },
+    "02-reported-speech-commands": {
+      "conceptId": "02-reported-speech-commands",
+      "family": "reported-speech",
+      "title": "Commands and requests",
+      "alt": "Direct orders at home and on the road contrast with polite classroom and shop requests.",
+      "src": "patterns/reported-speech/02-reported-speech-commands.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "reported-speech",
+        "commands"
+      ],
+      "lessonId": "reported-speech",
+      "sectionId": "commands",
+      "source": "ChatGPT Images"
+    },
+    "02-reported-speech-time-words": {
+      "conceptId": "02-reported-speech-time-words",
+      "family": "reported-speech",
+      "title": "Time and place words change",
+      "alt": "Paired speech bubbles change yesterday, today, here, now and tomorrow when a speaker reports an event.",
+      "src": "patterns/reported-speech/02-reported-speech-time-words.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "reported-speech",
+        "time-words"
+      ],
+      "lessonId": "reported-speech",
+      "sectionId": "time-words",
+      "source": "ChatGPT Images"
+    },
+    "03-sentence-foundations-svo": {
+      "conceptId": "03-sentence-foundations-svo",
+      "family": "sentence-foundations",
+      "title": "Subject + verb + object",
+      "alt": "Color-coded subject, verb and object tiles align beneath four everyday actions.",
+      "src": "patterns/sentence-foundations/03-sentence-foundations-svo.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sentence-foundations",
+        "svo"
+      ],
+      "lessonId": "sentence-foundations",
+      "sectionId": "svo",
+      "source": "ChatGPT Images"
+    },
+    "03-sentence-foundations-agreement": {
+      "conceptId": "03-sentence-foundations-agreement",
+      "family": "sentence-foundations",
+      "title": "Agreement: he / she / it + -s",
+      "alt": "Highlighted verbs pair he, she and it with singular endings and contrast them with other subjects.",
+      "src": "patterns/sentence-foundations/03-sentence-foundations-agreement.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sentence-foundations",
+        "agreement"
+      ],
+      "lessonId": "sentence-foundations",
+      "sectionId": "agreement",
+      "source": "ChatGPT Images"
+    },
+    "03-sentence-foundations-there": {
+      "conceptId": "03-sentence-foundations-there",
+      "family": "sentence-foundations",
+      "title": "Saying something exists",
+      "alt": "Speakers use there is and there are to point out mangoes, a temple, rain and interest in a subject.",
+      "src": "patterns/sentence-foundations/03-sentence-foundations-there.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sentence-foundations",
+        "there"
+      ],
+      "lessonId": "sentence-foundations",
+      "sectionId": "there",
+      "source": "ChatGPT Images"
+    },
+    "03-sentence-foundations-joining": {
+      "conceptId": "03-sentence-foundations-joining",
+      "family": "sentence-foundations",
+      "title": "Joining ideas",
+      "alt": "Paired clauses join study, ice cream, rain and play scenes with and, but, because or so.",
+      "src": "patterns/sentence-foundations/03-sentence-foundations-joining.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sentence-foundations",
+        "joining"
+      ],
+      "lessonId": "sentence-foundations",
+      "sectionId": "joining",
+      "source": "ChatGPT Images"
+    },
+    "03-sentence-foundations-frequency": {
+      "conceptId": "03-sentence-foundations-frequency",
+      "family": "sentence-foundations",
+      "title": "How often: adverb position",
+      "alt": "Highlighted frequency adverbs appear before action verbs and after is, beside a frequency scale.",
+      "src": "patterns/sentence-foundations/03-sentence-foundations-frequency.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sentence-foundations",
+        "frequency"
+      ],
+      "lessonId": "sentence-foundations",
+      "sectionId": "frequency",
+      "source": "ChatGPT Images"
+    },
+    "03-sentence-foundations-ladder": {
+      "conceptId": "03-sentence-foundations-ladder",
+      "family": "sentence-foundations",
+      "title": "Grow one sentence (ladder)",
+      "alt": "Upward arrows expand sentences one detail at a time around a central ladder.",
+      "src": "patterns/sentence-foundations/03-sentence-foundations-ladder.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "sentence-foundations",
+        "ladder"
+      ],
+      "lessonId": "sentence-foundations",
+      "sectionId": "ladder",
+      "source": "ChatGPT Images"
+    },
+    "02-spoken-patterns-preferences": {
+      "conceptId": "02-spoken-patterns-preferences",
+      "family": "spoken-patterns",
+      "title": "Preferences and wants",
+      "alt": "Four pairs discuss food, television, travel and study choices with prefer and want.",
+      "src": "patterns/spoken-patterns/02-spoken-patterns-preferences.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "spoken-patterns",
+        "preferences"
+      ],
+      "lessonId": "spoken-patterns",
+      "sectionId": "preferences",
+      "source": "ChatGPT Images"
+    },
+    "02-spoken-patterns-habits": {
+      "conceptId": "02-spoken-patterns-habits",
+      "family": "spoken-patterns",
+      "title": "Habits: used to, be used to, get used to",
+      "alt": "Cycling memories, city noise and settling into a hostel distinguish past habits, familiarity and adaptation.",
+      "src": "patterns/spoken-patterns/02-spoken-patterns-habits.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "spoken-patterns",
+        "habits"
+      ],
+      "lessonId": "spoken-patterns",
+      "sectionId": "habits",
+      "source": "ChatGPT Images"
+    },
+    "02-tenses-aspects-present-simple": {
+      "conceptId": "02-tenses-aspects-present-simple",
+      "family": "tenses-aspects",
+      "title": "Present simple",
+      "alt": "Breakfast, football, sunrise and a bus timetable illustrate routines, facts and schedules.",
+      "src": "patterns/tenses-aspects/02-tenses-aspects-present-simple.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tenses-aspects",
+        "present-simple"
+      ],
+      "lessonId": "tenses-aspects",
+      "sectionId": "present-simple",
+      "source": "ChatGPT Images"
+    },
+    "02-tenses-aspects-present-continuous": {
+      "conceptId": "02-tenses-aspects-present-continuous",
+      "family": "tenses-aspects",
+      "title": "Present continuous",
+      "alt": "A student, cook, artist and traveller illustrate activities in progress and a fixed future arrangement.",
+      "src": "patterns/tenses-aspects/02-tenses-aspects-present-continuous.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tenses-aspects",
+        "present-continuous"
+      ],
+      "lessonId": "tenses-aspects",
+      "sectionId": "present-continuous",
+      "source": "ChatGPT Images"
+    },
+    "02-tenses-aspects-present-perfect": {
+      "conceptId": "02-tenses-aspects-present-perfect",
+      "family": "tenses-aspects",
+      "title": "Present perfect",
+      "alt": "A past-to-now timeline joins examples of college admission, travel, a recent meal and ongoing study.",
+      "src": "patterns/tenses-aspects/02-tenses-aspects-present-perfect.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tenses-aspects",
+        "present-perfect"
+      ],
+      "lessonId": "tenses-aspects",
+      "sectionId": "present-perfect",
+      "source": "ChatGPT Images"
+    },
+    "02-tenses-aspects-present-perfect-continuous": {
+      "conceptId": "02-tenses-aspects-present-perfect-continuous",
+      "family": "tenses-aspects",
+      "title": "Present perfect continuous",
+      "alt": "A study timer, cooking, rain and exercise show elapsed activity and its effects now.",
+      "src": "patterns/tenses-aspects/02-tenses-aspects-present-perfect-continuous.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tenses-aspects",
+        "present-perfect-continuous"
+      ],
+      "lessonId": "tenses-aspects",
+      "sectionId": "present-perfect-continuous",
+      "source": "ChatGPT Images"
+    },
+    "02-tenses-aspects-past-simple": {
+      "conceptId": "02-tenses-aspects-past-simple",
+      "family": "tenses-aspects",
+      "title": "Past simple",
+      "alt": "Calendar labels and past-tense verbs mark a meal yesterday, a trip last month and last summer’s cricket.",
+      "src": "patterns/tenses-aspects/02-tenses-aspects-past-simple.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tenses-aspects",
+        "past-simple"
+      ],
+      "lessonId": "tenses-aspects",
+      "sectionId": "past-simple",
+      "source": "ChatGPT Images"
+    },
+    "02-tenses-aspects-past-continuous": {
+      "conceptId": "02-tenses-aspects-past-continuous",
+      "family": "tenses-aspects",
+      "title": "Past continuous",
+      "alt": "A shaded past interval accompanies studying at eight, rain interrupting a walk and two simultaneous activities.",
+      "src": "patterns/tenses-aspects/02-tenses-aspects-past-continuous.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tenses-aspects",
+        "past-continuous"
+      ],
+      "lessonId": "tenses-aspects",
+      "sectionId": "past-continuous",
+      "source": "ChatGPT Images"
+    },
+    "02-tenses-aspects-past-perfect": {
+      "conceptId": "02-tenses-aspects-past-perfect",
+      "family": "tenses-aspects",
+      "title": "Past perfect",
+      "alt": "Train, cake, exam and rain scenes compare past events alongside before-and-after timelines.",
+      "src": "patterns/tenses-aspects/02-tenses-aspects-past-perfect.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tenses-aspects",
+        "past-perfect"
+      ],
+      "lessonId": "tenses-aspects",
+      "sectionId": "past-perfect",
+      "source": "ChatGPT Images"
+    },
+    "02-tenses-aspects-past-perfect-continuous": {
+      "conceptId": "02-tenses-aspects-past-perfect-continuous",
+      "family": "tenses-aspects",
+      "title": "Past perfect continuous",
+      "alt": "A duration band precedes a past event in examples about study, rain, waiting and illness.",
+      "src": "patterns/tenses-aspects/02-tenses-aspects-past-perfect-continuous.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tenses-aspects",
+        "past-perfect-continuous"
+      ],
+      "lessonId": "tenses-aspects",
+      "sectionId": "past-perfect-continuous",
+      "source": "ChatGPT Images"
+    },
+    "02-tenses-aspects-future-simple": {
+      "conceptId": "02-tenses-aspects-future-simple",
+      "family": "tenses-aspects",
+      "title": "Future simple (will)",
+      "alt": "A promise, rain prediction, decision to take a cab and offer to carry a bag illustrate will plus a base verb.",
+      "src": "patterns/tenses-aspects/02-tenses-aspects-future-simple.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tenses-aspects",
+        "future-simple"
+      ],
+      "lessonId": "tenses-aspects",
+      "sectionId": "future-simple",
+      "source": "ChatGPT Images"
+    },
+    "02-tenses-aspects-future-continuous": {
+      "conceptId": "02-tenses-aspects-future-continuous",
+      "family": "tenses-aspects",
+      "title": "Future continuous",
+      "alt": "A future-time diagram sits between travel, study, cricket and hospital-duty scenes.",
+      "src": "patterns/tenses-aspects/02-tenses-aspects-future-continuous.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tenses-aspects",
+        "future-continuous"
+      ],
+      "lessonId": "tenses-aspects",
+      "sectionId": "future-continuous",
+      "source": "ChatGPT Images"
+    },
+    "02-tenses-aspects-future-perfect": {
+      "conceptId": "02-tenses-aspects-future-perfect",
+      "family": "tenses-aspects",
+      "title": "Future perfect",
+      "alt": "A check mark before a future time illustrates completion by exam, train, project and dinner deadlines.",
+      "src": "patterns/tenses-aspects/02-tenses-aspects-future-perfect.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tenses-aspects",
+        "future-perfect"
+      ],
+      "lessonId": "tenses-aspects",
+      "sectionId": "future-perfect",
+      "source": "ChatGPT Images"
+    },
+    "02-tenses-aspects-future-perfect-continuous": {
+      "conceptId": "02-tenses-aspects-future-perfect-continuous",
+      "family": "tenses-aspects",
+      "title": "Future perfect continuous",
+      "alt": "A duration bar links study, work, travel and practice to future milestones.",
+      "src": "patterns/tenses-aspects/02-tenses-aspects-future-perfect-continuous.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tenses-aspects",
+        "future-perfect-continuous"
+      ],
+      "lessonId": "tenses-aspects",
+      "sectionId": "future-perfect-continuous",
+      "source": "ChatGPT Images"
+    },
+    "02-tenses-aspects-going-used": {
+      "conceptId": "02-tenses-aspects-going-used",
+      "family": "tenses-aspects",
+      "title": "Plans and past habits",
+      "alt": "Plans for university, travel, a bike and a wedding contrast with memories of former habits.",
+      "src": "patterns/tenses-aspects/02-tenses-aspects-going-used.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "tenses-aspects",
+        "going-used"
+      ],
+      "lessonId": "tenses-aspects",
+      "sectionId": "going-used",
+      "source": "ChatGPT Images"
+    },
+    "02-workplace-english-running-meetings": {
+      "conceptId": "02-workplace-english-running-meetings",
+      "family": "workplace-english",
+      "title": "Running a meeting",
+      "alt": "Meeting leaders set agendas, invite ideas and close with decisions in project and video meetings.",
+      "src": "patterns/workplace-english/02-workplace-english-running-meetings.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "workplace-english",
+        "running-meetings"
+      ],
+      "lessonId": "workplace-english",
+      "sectionId": "running-meetings",
+      "source": "ChatGPT Images"
+    },
+    "02-workplace-english-phone": {
+      "conceptId": "02-workplace-english-phone",
+      "family": "workplace-english",
+      "title": "On the phone",
+      "alt": "People call a client, a relative and roadside assistance, with examples of calls and holding.",
+      "src": "patterns/workplace-english/02-workplace-english-phone.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "workplace-english",
+        "phone"
+      ],
+      "lessonId": "workplace-english",
+      "sectionId": "phone",
+      "source": "ChatGPT Images"
+    },
+    "02-workplace-english-visitors": {
+      "conceptId": "02-workplace-english-visitors",
+      "family": "workplace-english",
+      "title": "Reception and visitors",
+      "alt": "A receptionist checks in a business guest, interview candidate, courier and family visitor.",
+      "src": "patterns/workplace-english/02-workplace-english-visitors.webp",
+      "roles": [
+        "main",
+        "visual-atlas"
+      ],
+      "tags": [
+        "workplace-english",
+        "visitors"
+      ],
+      "lessonId": "workplace-english",
+      "sectionId": "visitors",
+      "source": "ChatGPT Images"
     }
   }
 }
