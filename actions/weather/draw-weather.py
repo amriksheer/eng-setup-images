@@ -78,15 +78,25 @@ def breeze(p, m):
 
 
 def windy(p, m):
-    j = 2 * sin(p, 2)
-    s = ground("#D9E6EC") + tree(330, 800, 34 + j, 1.1)
-    for k, (y, n) in enumerate(((230, 260), (560, 300), (690, 220))):
-        x = (k * 330 + 960 * p) % 1300 - 300
+    """A gale: the palm is bent over, and a hat has gone from its owner's head."""
+    man = Person(WHEAT, BLACK, "short", YELLOW, NAVY, sleeve="long", size=.8, big_head=1.12)
+    j = 3 * sin(p, 3)
+    s = ground("#D9E6EC") + tree(70, 800, 38 + j, 1.02)
+    for k, (y, n) in enumerate(((190, 200), (650, 240))):
+        x = (k * 620 + 1300 * p) % 1300 - 300
         s += line(f"M{x:.0f} {y} h{n} q60 0 60 -44 q0 -36 -36 -36 q-28 0 -28 26", 20, PALE)
-    for k in range(5):
-        t = (p + k / 5) % 1
-        s += at(oval(0, 0, 26, 12, GREEN[0] if k % 2 else ORANGE[0]), 420 + 640 * t, 300 + 90 * k + 40 * math.sin(9 * t), 1, 700 * t)
-    return s
+    for k in range(4):
+        t = (2 * p + k / 4) % 1
+        s += at(oval(0, 0, 26, 12, GREEN[0]), 300 + 760 * t, 250 + 150 * k + 40 * math.sin(9 * t), 1, 700 * t)
+    t = min(1, max(0, (p - .1) / .8))                                        # the hat: on, then off and away
+    up = ease(t * 4)
+    q = dict(lean=9 + 7 * up, th=16, sh=2, th2=-14, sh2=-24, ua=12 + 118 * up, la=20 + 106 * up, ua2=-10 + 110 * up, la2=100 * up)
+    body = man.draw(stand(man, q, 836, 540))
+    hx, hy = man.at["head"]
+    s += body
+    hat = oval(0, 0, 118, 24, WOOD[0]) + fill("M-66 -4 C-66 -96 66 -96 66 -4 Z", WOOD[0]) + fill("M-67 -8 L-64 -36 L64 -36 L67 -8 Q0 10 -67 -8 Z", RED[0])
+    fx, fy = hx + 4 + 460 * t ** 1.3, hy - 52 - 170 * math.sin(math.pi * min(1, t * 1.15) * .62) + 26 * math.sin(9 * t) * t
+    return s + at(hat, fx, fy, .95, 12 * (1 - up) + 250 * t)
 
 
 def drizzle(p, m):
@@ -282,7 +292,7 @@ def sunset(p, m):
 
 
 TILES = [
-    ("sunny", sunny, ALL, 1 / 3, .1), ("cloudy", cloudy, ALL, 1 / 3, .1), ("breeze", breeze, ALL, 2 / 3, .2), ("windy", windy, ALL, 2 / 3, .3),
+    ("sunny", sunny, ALL, 1 / 3, .1), ("cloudy", cloudy, ALL, 1 / 3, .1), ("breeze", breeze, ALL, 2 / 3, .2), ("windy", windy, ALL, 1 / 3, .42),
     ("drizzle", drizzle, ALL, 2 / 3, .1), ("rain", rain, ALL, 2 / 3, .1), ("downpour", downpour, ALL, 1, .1), ("hail", hail, ALL, 1, .1),
     ("lightning", lightning, ALL, 2 / 3, .58), ("storm", storm, ALL, 2 / 3, .68), ("snow", snow, ALL, 1 / 3, .1), ("fog", fog, ALL, 1 / 3, .1),
     ("hot", hot, ALL, 2 / 3, .3), ("cold", cold, ALL, 1, .1), ("sunrise", sunrise, ALL, 1 / 3, .6), ("sunset", sunset, ALL, 1 / 3, .45),
