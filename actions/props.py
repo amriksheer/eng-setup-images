@@ -369,7 +369,7 @@ def girl(size=.9, view="side", top=PURPLE, bottom=WHITE, **k):
 
 
 def man(size=.95, view="side", top=GREEN, bottom=STONE, turban=ORANGE, **k):
-    return Person(FAIR, turban, "turban", top, bottom, view=view, **{**dict(sleeve="long", extra="black beard moustache", shoe=INK, size=size), **k})
+    return Person(FAIR, turban, "turban", top, bottom, view=view, **{**dict(sleeve="long", extra="black beard moustache" if view == "side" else "", shoe=INK, size=size), **k})
 
 
 def woman(size=.92, view="side", top=RED, bottom=YELLOW, **k):
